@@ -8803,15 +8803,20 @@ function priceChartFigureHtml(chart, site, pts, caption, { compact = false } = {
   // A series whose last check is more than four days old is labelled as the
   // last check, not "Now", so an old price is never presented as current.
   const stale = Date.now() - lastTs > 4 * dayMs + dayMs;
+  // On the across-sites line each reading names its site. StubHub's price is
+  // before fees, so no percentage is given between it and another site's price.
+  const seller = (point) => (point.by ? ` · ${escapeHtml(point.by)}${escapeHtml(beforeFeesSuffix(point.provider))}` : "");
+  const sameBasis = (point) => beforeFeesSuffix(point.provider) === beforeFeesSuffix(last.provider);
+  const siteLabel = `${site.name}${beforeFeesSuffix(site.provider)}`;
   const labels = stale ? ["Last check", "A week before", "A month before"] : ["Now", "A week ago", "A month ago"];
   const reading = (label, n) => {
-    if (n === 0) return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(last.price))}</dd><dd class="price-reading-note">${day(last.day)}</dd></div>`;
+    if (n === 0) return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(last.price))}</dd><dd class="price-reading-note">${day(last.day)}${seller(last)}</dd></div>`;
     const point = deriveReadingNear(pts, back(n));
     if (!point) return `<div><dt>${label}</dt><dd class="price-reading-none">No check</dd><dd class="price-reading-note">near ${day(back(n))}</dd></div>`;
     const change = (last.price - point.price) / point.price * 100;
     const word = stale ? "last check" : "now";
     const note = Math.abs(change) < 2 ? `${word} about the same` : `${word} ${change < 0 ? "down" : "up"} ${Math.round(Math.abs(change))}%`;
-    return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(point.price))}</dd><dd class="price-reading-note">${day(point.day)} · ${note}</dd></div>`;
+    return `<div><dt>${label}</dt><dd>${escapeHtml(fmt(point.price))}</dd><dd class="price-reading-note">${day(point.day)}${seller(point)}${sameBasis(point) ? ` · ${note}` : ""}</dd></div>`;
   };
   const readings = `<dl class="price-readings">${reading(labels[0], 0)}${reading(labels[1], 7)}${reading(labels[2], 30)}</dl>`;
   const midDay = (list) => {
@@ -8822,7 +8827,7 @@ function priceChartFigureHtml(chart, site, pts, caption, { compact = false } = {
   // Axis labels come from the plotted points, so they match the chart's scale.
   const plot = (svg, list, range) => {
     const prices = list.map((point) => point.price);
-    const data = list.map((point) => `${point.day}:${point.price}${point.by ? `:${String(point.by).replace(/[,:]/g, " ")}` : ""}`).join(",");
+    const data = list.map((point) => `${point.day}:${point.price}${point.by ? `:${String(`${point.by}${beforeFeesSuffix(point.provider)}`).replace(/[,:]/g, " ")}` : ""}`).join(",");
     return `<div class="price-chart-view" data-range="${range}"><div class="price-chart-plot" data-chart-points="${escapeAttr(data)}" data-currency="${escapeAttr(currency)}" tabindex="0"><span class="price-chart-y price-chart-y--hi">${escapeHtml(fmt(Math.max(...prices)))}</span>${svg}<span class="price-chart-y price-chart-y--lo">${escapeHtml(fmt(Math.min(...prices)))}</span></div><div class="price-chart-axis"><span>${day(list[0].day)}</span><span>${day(midDay(list))}</span><span>${day(list[list.length - 1].day)}</span></div></div>`;
   };
   // Range views: only where the window holds enough recorded days and is
@@ -8841,9 +8846,9 @@ function priceChartFigureHtml(chart, site, pts, caption, { compact = false } = {
   const note = `${pts.length} recorded ${pts.length === 1 ? "day" : "days"}, ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)}. ${gaps ? "Gaps are days with no check, left blank. " : "Days with no check are left blank. "}Tap or hover the chart for a day's price.`;
   if (compact) {
     const short = `${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)}. Tap or hover the chart for a day's price.`;
-    return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-unit">Lowest listed price, ${escapeHtml(currency)}</span></div>${readings}${views}<p class="price-chart-note muted">${escapeHtml(short)}</p></figure>`;
+    return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(siteLabel)}</strong><span class="price-chart-unit">Lowest listed price, ${escapeHtml(currency)}</span></div>${readings}${views}<p class="price-chart-note muted">${escapeHtml(short)}</p></figure>`;
   }
-  return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(site.name)}</strong><span class="price-chart-unit">Lowest listed price, ${escapeHtml(currency)}</span></div>${readings}${views}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption><p class="price-chart-note muted">${escapeHtml(note)}</p></figure>`;
+  return `<figure class="price-chart-figure"><div class="price-chart-head"><strong>${escapeHtml(siteLabel)}</strong><span class="price-chart-unit">Lowest listed price, ${escapeHtml(currency)}</span></div>${readings}${views}<figcaption class="price-history-caption muted">${escapeHtml(caption)}</figcaption><p class="price-chart-note muted">${escapeHtml(note)}</p></figure>`;
 }
 
 // Event section: each displayable site's listed-price span since tracking began
@@ -8851,13 +8856,13 @@ function priceChartFigureHtml(chart, site, pts, caption, { compact = false } = {
 // price at each day's last capture (see functions/_event-price-range.js), shown
 // with the site, currency and the days they cover; never a total, a trend call
 // or buying advice.
-function renderEventPriceRangeHtml(row, rangeSeries) {
+function renderEventPriceRangeHtml(row, rangeSeries, country = "") {
   const range = row?.lanes?.length ? deriveEventPriceRange(row.lanes, rangeSeries) : null;
   if (!range) return "";
   const fmt = (amount, currency) => formatServerPrice(amount, currency);
   const items = range.sites
     .map((site) => {
-      const text = `${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
+      const text = `${site.name}${beforeFeesSuffix(site.provider)}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
       // One chart per site, in that site's own currency, only from its recorded
       // days (never interpolated), and only with enough of them.
       const pts = Array.isArray(site.points) ? site.points : [];
@@ -8869,7 +8874,12 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
       return `<li>${escapeHtml(text)}${priceChartFigureHtml(chart, site, pts, caption)}</li>`;
     })
     .join("");
-  const overall = deriveLowestAcrossSites(range.sites);
+  // The across-sites line ends on the price the top of the page names as lowest
+  // (row.claim). Outside the US and Canada a Vivid Seats price is not compared
+  // with other sellers' (VIVID_NON_US_NOTE), so those dates get each site's own
+  // chart and no combined line.
+  const vividNotComparable = vividNonUsBasis(country) && row.lanes.some((lane) => lane.provider === "vivid-seats");
+  const overall = vividNotComparable ? null : deriveLowestAcrossSites(range.sites, row.claim || null);
   let body = `<ul class="price-chart-list">${items}</ul>`;
   let intro = "";
   if (overall) {
@@ -8877,9 +8887,9 @@ function renderEventPriceRangeHtml(row, rangeSeries) {
     if (oChart) {
       const first = overall.points[0];
       const last = overall.points[overall.points.length - 1];
-      const caption = `${overall.name} · ${overall.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, overall.currency)} then, ${fmt(last.price, overall.currency)} at last check`;
+      const caption = `${overall.name} · ${overall.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, overall.currency)}${beforeFeesSuffix(first.provider)} then, ${fmt(last.price, overall.currency)}${beforeFeesSuffix(last.provider)} at last check`;
       intro = `<ul class="price-chart-list"><li>${priceChartFigureHtml(oChart, overall, overall.points, caption)}</li></ul><p class="muted">${escapeHtml(
-        `The lowest listed price across ${overall.sites.join(", ")} for this date. Only days when every one of these sites had a check are counted, so the line does not move because a site appeared or dropped out. Hover or tap a point to see which site listed it.`
+        `The lowest listed price across ${overall.sites.join(", ")} for this date.${range.sites.some((site) => beforeFeesSuffix(site.provider)) ? " StubHub's price is before fees, so it counts as the lowest only on days it would still be lowest with fees allowed for." : ""} Only days when every one of these sites had a check are counted, so the line does not move because a site appeared or dropped out. Hover or tap a point to see which site listed it.`
       )}</p>`;
       body = `<details class="price-compare-details"><summary>Compare seller history</summary>${body}</details>`;
     }
@@ -8904,7 +8914,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
       if (!chart) return "";
       const first = pts[0];
       const last = pts[pts.length - 1];
-      const text = `${site.name}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
+      const text = `${site.name}${beforeFeesSuffix(site.provider)}: ${fmt(site.low, site.currency)} to ${fmt(site.high, site.currency)} · ${site.days} days`;
       const caption = `${site.name} · ${site.currency} · ${formatObservationDate(`${first.day}T00:00:00Z`)} to ${formatObservationDate(`${last.day}T00:00:00Z`)} · ${fmt(first.price, site.currency)} then, ${fmt(last.price, site.currency)} at last check`;
       return `<li>${escapeHtml(text)}${priceChartFigureHtml(chart, site, pts, caption, { compact: true })}</li>`;
     })
@@ -8920,7 +8930,7 @@ function renderTourPriceHistoryHtml(artist, series, { titleId, upcomingCount = 0
       const now = `${fmt(trend.to.price, site.currency)} on ${day(trend.to.day)}`;
       const then = `${fmt(trend.from.price, site.currency)} on ${day(trend.from.day)}`;
       const change = trend.direction === "level" ? `about the same as ${then}` : [trend.direction, `${trend.percent}%`, "from", then].join(" ");
-      return `<li>${escapeHtml(`${site.name}: lowest listed price ${now}, ${change}.`)}</li>`;
+      return `<li>${escapeHtml(`${site.name}${beforeFeesSuffix(site.provider)}: lowest listed price ${now}, ${change}.`)}</li>`;
     })
     .filter(Boolean)
     .join("");
@@ -9084,7 +9094,7 @@ function renderEventPageBody(route, events, env) {
       for (const lane of row.lanes) {
         const laneAmount = formatServerPrice(lane.price, lane.currency);
         const checked = formatServerSnapshotTime(lane.fetchedAt);
-        if (laneAmount) priceItems.push(["From", `${laneAmount} on ${lane.name}${checked ? `, checked ${checked}` : ""}${lane === row.lowest && lowText ? ` · ${lowText}` : ""}`].join(" "));
+        if (laneAmount) priceItems.push(["From", `${laneAmount} on ${lane.name}${beforeFeesSuffix(lane.provider)}${checked ? `, checked ${checked}` : ""}${lane === row.lowest && lowText ? ` · ${lowText}` : ""}`].join(" "));
       }
     }
     const move = derivePriceMove(row.lowest, priceMoveSeries.get(`${row.showId}|${row.lowest.provider}`) || []);
@@ -9129,7 +9139,7 @@ function renderEventPageBody(route, events, env) {
   // starting price, never a cross-site claim or a total.
   const answerSentenceHtml = verdictAmount && verdictChecked && row?.lowest
     ? `<p class="lead event-price-sentence" data-event-price-sentence>${escapeHtml(
-        `${artist.name} at ${show.venue}, ${show.city} on ${formatShowDateServer(show.dateTimeISO, show.timezone)}: the lowest listed starting price we have is ${verdictAmount} on ${row.lowest.name}, checked ${verdictChecked}. Other ticket sites list different prices, and seats and fees vary, so confirm the full total at checkout.`
+        `${artist.name} at ${show.venue}, ${show.city} on ${formatShowDateServer(show.dateTimeISO, show.timezone)}: the lowest listed starting price we have is ${verdictAmount} on ${row.lowest.name}${beforeFeesSuffix(row.lowest.provider)}, checked ${verdictChecked}. Other ticket sites list different prices, and seats and fees vary, so confirm the full total at checkout.`
       )}</p>`
     : "";
   const pricesHtml = priceItems.length
@@ -9142,7 +9152,7 @@ function renderEventPageBody(route, events, env) {
   // of listed prices since tracking began, and the venue's own door rules. Both
   // render on every live date, only from data that exists: no tracked days or
   // no sourced venue record means nothing renders.
-  const priceRangeHtml = !held ? renderEventPriceRangeHtml(row, route.eventPriceRange) : "";
+  const priceRangeHtml = !held ? renderEventPriceRangeHtml(row, route.eventPriceRange, show.country) : "";
   const venueFactsHtml = !held ? renderVenueFactsHtml(show) : "";
 
   const dateLabel = formatShowDateServer(show.dateTimeISO, show.timezone);
@@ -10345,7 +10355,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // Any page with a price-history panel (artist, artist-city, city, venue,
   // comparison hub) gets the form template and the module that opens panels.
   if (next.includes("data-price-history=") || next.includes("data-price-alert-interest=") || next.includes("data-chart-points=")) {
-    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261215d" defer></script></body>`);
+    next = next.replace("</body>", `${PRICE_ALERT_INTEREST_TEMPLATE}<script src="/price-history.js?v=20261227a" defer></script></body>`);
   }
   if (route.type === "event" && route.planYourConcert) {
     next = next.replace("</body>", `${PLAN_YOUR_CONCERT_SCRIPT}</body>`);

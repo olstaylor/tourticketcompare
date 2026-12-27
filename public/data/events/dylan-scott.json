@@ -356,7 +356,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-scott-tickets-waukee-vibrant-music-hall-1-23-2027/production/7564243",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-scott-waukee-iowa-01-23-2027/event/2100652ACF9E5751",
-    "last_verified_at": "2026-12-01",
+    "last_verified_at": "2026-12-27",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -409,11 +409,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8268807",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8268807/Dylan-Scott-tickets-Sat-Jan-23-2027-Vibrant-Music-Hall",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-09-25T15:00:00Z",
-        "end": "2026-12-27T04:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-09-25T15:00:00Z",

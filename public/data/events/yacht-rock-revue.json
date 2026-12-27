@@ -1367,7 +1367,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7oAU",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7oAU",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/atlanta-georgia-the-eastern-atlanta-2027-02-27-8-pm/concert/18687365",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-atlanta-the-eastern-2-27-2027/production/7658881",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7oAU",
     "last_verified_at": null,
@@ -1389,11 +1389,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7658881,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-atlanta-the-eastern-2-27-2027/production/7658881",
+        "verified": true,
+        "last_verified_at": "2026-12-27",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1721,7 +1721,7 @@
         "event_id": 8000978,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-uncasville-sun-patio-at-mohegan-sun-5-30-2027--concerts-rock/production/8000978",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "stubhub": {

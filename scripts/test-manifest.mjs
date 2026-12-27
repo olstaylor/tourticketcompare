@@ -1,8 +1,8 @@
 // Single source of truth for the validation lanes.
 //
 // `test:mvp` is the complete suite and must stay that way: SAFE_PUBLISHING_RULES.md
-// gates every sanctioned auto-merge on "test:mvp passing in-job on exactly the
-// proposed content", so a step that silently left the suite would weaken those
+// gates every sanctioned auto-merge on it passing as the `test-mvp` check on the
+// exact PR head, so a step that silently left the suite would weaken those
 // exceptions. `test:quick` and `test:units` are not separate suites — they are
 // this same ordered list filtered by `lane`, split into a fast pre-commit lane
 // (data and route checks) and a script-unit lane (tooling self-tests).

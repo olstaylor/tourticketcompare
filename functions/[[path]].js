@@ -241,7 +241,7 @@ const HOW_IT_WORKS_LEAD =
 // <<< site-proposition <<<
 
 const RESERVED_PREFIXES = ["/api/", "/data/", "/admin/"];
-const RESERVED_FILES = new Set(["/app.js", "/styles.css", "/favicon.svg", "/robots.txt", "/sitemap.xml", "/blog/rss.xml", "/admin"]);
+const RESERVED_FILES = new Set(["/app.js", "/styles.css", "/favicon.svg", "/robots.txt", "/sitemap.xml", "/blog/rss.xml", "/admin", "/.well-known/mcp-registry-auth"]);
 
 // HTML stays freshly rendered on every request, but these JSON files are
 // immutable for one Pages deployment. Reusing a successfully parsed value

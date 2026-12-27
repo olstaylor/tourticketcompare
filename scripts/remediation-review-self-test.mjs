@@ -71,7 +71,7 @@ for (const sheet of ["public/ttc-shell.css", "public/styles.css"]) {
   const css = (await readFile(new URL(`../${sheet}`, import.meta.url), "utf8")).replace(/\/\*[\s\S]*?\*\//g, "");
   assert.equal(css.split("{").length, css.split("}").length, `${sheet} has unbalanced braces`);
 }
-assert.equal(shell.match(/\/ttc-shell\.css\?v=([0-9a-z]+)/)?.[1], "20261223k");
+assert.equal(shell.match(/\/ttc-shell\.css\?v=([0-9a-z]+)/)?.[1], "20261227a");
 assert.equal(route.match(/\/ttc-home\.css\?v=([0-9a-z]+)/)?.[1], "20261023b");
 assert.equal(route.match(/\/ttc-home\.js\?v=([0-9a-z]+)/)?.[1], "20261127a");
 assert.match(route, /\/artist-board\.js\?v=20261222d/);

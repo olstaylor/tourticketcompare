@@ -3695,7 +3695,7 @@ code {
 /* Card notes read as one short block: the check age and the StubHub fee note run on in one paragraph. */
 .show-card .provider-cta-notes { display: block; }
 .show-card .provider-cta-notes > .disclosure-note { display: inline; margin: 0; }
-.show-card .provider-cta-notes > .disclosure-note + .disclosure-note::before { content: ". "; }
+.show-card .provider-cta-notes > .disclosure-note + .disclosure-note::before { content: " "; }
 @media (max-width: 340px) {
   .rows-on .show-card { grid-template-columns: 54px minmax(0, 1fr); column-gap: 10px; padding-inline: 10px; }
   .rows-on .show-card > .show-row-toggle { font-size: 0.86rem; gap: 6px; }

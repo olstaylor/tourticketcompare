@@ -2262,7 +2262,7 @@ function renderShowCardPriceNotes(ctaSpecs, pricesChecked = false, show = null) 
   time.textContent = checkAgeRange(fetched);
   const lowSpec = lowestListedSpec(ctaSpecs, show);
   const checkedOnce = lowSpec && checkAgeRange(fetched) === relativeCheckAge(lowSpec.lane.fetchedAt);
-  note.append("Checked ", time);
+  note.append("Checked ", time, ".");
   if (!checkedOnce) wrap.append(note);
   if (["GB", "GBR", "United Kingdom"].includes(displayCountry(show?.country)) && priced.some((spec) => spec.lane?.currency !== "GBP")) {
     text(wrap, "p", "This UK event has prices in a foreign currency. Figures are shown as supplied; your bank or seller may charge for conversion.", "disclosure-note currency-note");

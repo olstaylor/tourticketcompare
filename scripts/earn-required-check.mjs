@@ -118,6 +118,15 @@ if (process.argv.includes("--self-test")) {
     "passed"
   );
 
+  // Reuse only what the poll below would accept: an older success under a newer
+  // red must not stop a retry from dispatching a fresh run.
+  const passedThenRed = (conclusion) => [
+    { status: "completed", conclusion: "success", completed_at: "2026-12-27T09:00:00Z" },
+    { status: "completed", conclusion, completed_at: "2026-12-27T09:05:00Z" },
+  ];
+  check("a newer failure is not reused", hasUsableCheck(passedThenRed("failure")), false);
+  check("a newer cancellation is not reused", hasUsableCheck(passedThenRed("cancelled")), false);
+
   // The loop itself: dispatch once, poll until the verdict, never merge on red.
   const calls = [];
   const scripted = (responses) => async (method, path, body) => {

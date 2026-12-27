@@ -24,10 +24,11 @@ export const DEFAULT_POLL_MS = 15000;
 // dispatching one. It normally appears within seconds of the PR opening.
 export const DEFAULT_GRACE_MS = 90 * 1000;
 
-// True when the SHA already has a run that will, or did, give a usable verdict.
-// A lone red or cancelled run is not reused, so a retry validates again.
+// True when the SHA already has a run still going, or a finished verdict that
+// classifyCheck() accepts. A newest verdict that is red or cancelled is not
+// reused, so a retry validates again.
 export function hasUsableCheck(runs) {
-  return (runs || []).some((run) => run && (run.status !== "completed" || run.conclusion === "success"));
+  return (runs || []).some((run) => run && run.status !== "completed") || classifyCheck(runs).state === "passed";
 }
 
 // Classifies one poll of the check runs on a SHA. Kept separate from the loop

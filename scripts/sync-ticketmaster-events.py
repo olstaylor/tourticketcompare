@@ -324,6 +324,10 @@ def storefront_event_id_from_url(parsed_url):
                      /event/ is an event-NAME slug shared by every date on the
                      tour; the identifying id is the trailing number.
 
+    France has no /event/ segment at all:
+      /fr/manifestation/<name>-billet/idmanif/<show>/idseance/<date>
+    The date id identifies one night; a page without it is the show's own id.
+
     Taking the segment after /event/ unconditionally gave all nine Gracie Abrams
     continental-European dates the same id, and all six Niall Horan ones. Since
     showIdentity/mergeShows key on ticketmaster_event_id, those distinct dates
@@ -332,6 +336,14 @@ def storefront_event_id_from_url(parsed_url):
     if not parsed_url:
         return ""
     path_parts = [urllib.parse.unquote(part) for part in (parsed_url.path or "").split("/") if part]
+    host = (parsed_url.hostname or "").lower()
+    if (host == "ticketmaster.fr" or host.endswith(".ticketmaster.fr")) and path_parts[:2] == ["fr", "manifestation"]:
+        for marker in ("idseance", "idmanif"):
+            if marker in path_parts[:-1]:
+                value = path_parts[path_parts.index(marker) + 1]
+                if value.isdigit():
+                    return value
+        return ""
     for idx, part in enumerate(path_parts[:-1]):
         if part.lower() != "event":
             continue
@@ -1158,6 +1170,17 @@ def self_test():
         "deceptive host containing 'ticketmaster' is blocked",
         not host_allowed("ticketmaster.evil.example", allowed_hosts),
     )
+
+    french = "https://www.ticketmaster.fr/fr/manifestation/u2-billet/idmanif/677347"
+    for name, url, expected in (
+        ("French dated page uses its own date id", french + "/idseance/4451258", "4451258"),
+        ("French show page uses the show id", french, "677347"),
+        ("French price-tier page uses the show id", french + "/idtier/18864121", "677347"),
+        ("French page without an id is rejected", "https://www.ticketmaster.fr/fr/manifestation/u2-billet", ""),
+        ("French path shape on another storefront is not an id", french.replace("ticketmaster.fr", "ticketmaster.com"), ""),
+    ):
+        check(name, storefront_event_id_from_url(urllib.parse.urlparse(url)) == expected)
+    check("French storefront is allowlisted", host_allowed("www.ticketmaster.fr", allowed_hosts))
 
     def make_event(**overrides):
         event = {

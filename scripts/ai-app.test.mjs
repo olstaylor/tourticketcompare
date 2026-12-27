@@ -199,7 +199,15 @@ for (const file of ["data/guides-content.json", "data/blog-content.json"]) asset
 const privacy = async (flag) => (await page({ request: new Request("https://tourticketcompare.com/privacy"), env: env({ AI_APP_ENABLED: flag }), next: () => new Response("asset") })).text();
 assert.match(await privacy("true"), /AI assistant lookup/);
 const offPage = await privacy("false");
+const fetchPage = async (path) => (await page({ request: new Request(`https://tourticketcompare.com${path}`), env: env(), next: () => new Response("asset") })).text();
 assert.match(offPage, /Privacy policy/);
 assert.ok(!/AI assistant lookup/.test(offPage));
+
+// The connector's help page is public, out of search, and names no person in its own copy.
+const help = await fetchPage("/ai-assistants");
+assert.match(help, /Tour Ticket Compare in AI assistants/);
+assert.match(help, /api\/mcp\?app=claude/);
+assert.match(help, /noindex/);
+assert.ok(!/Ollie/.test(help.slice(help.indexOf('<main'), help.indexOf('</main>'))));
 
 console.log("ai app tests passed");

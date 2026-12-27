@@ -46,6 +46,7 @@ const TRUST_PATHS = new Set([
   "/about/ollie-taylor",
   "/contact",
   "/press",
+  "/ai-assistants",
   "/editorial-policy",
   "/affiliate-disclosure",
   "/privacy",

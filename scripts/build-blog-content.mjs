@@ -129,6 +129,7 @@ const INTERNAL_LINK_EXACT = new Set([
   "/editorial-policy",
   "/affiliate-disclosure",
   "/press",
+  "/ai-assistants",
   // The yearly tours hub moves with TOURS_HUB_YEAR, so only the live year resolves.
   TOURS_HUB_PATH,
   WORTH_WAITING_PATH

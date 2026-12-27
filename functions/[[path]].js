@@ -114,7 +114,8 @@ const PUBLIC_HTML_ROUTES = new Set([
   "/about",
   "/about/ollie-taylor",
   "/contact",
-  "/press"
+  "/press",
+  "/ai-assistants"
 ]);
 
 // The creator's standalone page. One copy of the bio serves the visible page
@@ -326,7 +327,8 @@ const EDGE_CACHEABLE_STATIC_PATHS = new Set([
   "/about",
   "/about/ollie-taylor",
   "/contact",
-  "/press"
+  "/press",
+  "/ai-assistants"
 ]);
 
 function edgeCacheableRoute(route) {
@@ -10035,6 +10037,12 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       "/contact",
       "button button-secondary"
     )}</div></section></main>`;
+  }
+
+  // The help page for the AI assistant lookup (functions/_ai-app.js). Linked from
+  // its connector listing, so it says what the lookup does and does not do.
+  if (route.path === "/ai-assistants") {
+    return `<main id="mainContent"><section class="content-page" aria-labelledby="aiAssistantsTitle">${renderBreadcrumbHtml(route)}<h1 id="aiAssistantsTitle">Tour Ticket Compare in AI assistants</h1><p class="lead">Ask Claude or ChatGPT about tour dates and listed ticket prices.</p><section class="nested-panel"><h2>Set it up in Claude</h2><ol><li>Open Claude on the web, then Customize and Connectors.</li><li>Choose Add custom connector.</li><li>Paste <strong>https://tourticketcompare.com/api/mcp?app=claude</strong> as the address. There is nothing to sign in to.</li></ol></section><section class="nested-panel"><h2>Set it up in ChatGPT</h2><ol><li>Open chatgpt.com/plugins on the web and choose Add custom MCP server.</li><li>Paste <strong>https://tourticketcompare.com/api/mcp?app=chatgpt</strong> as the address and choose No authentication.</li><li>Install the plugin, then type @ in a chat to pick it.</li></ol></section><section class="nested-panel"><h2>Things to ask</h2><ul class="check-list"><li>What are Olivia Rodrigo tickets going for?</li><li>When is Metallica playing Las Vegas, and what are the listed prices?</li><li>Show me Noah Kahan's upcoming dates with ticket prices.</li></ul></section><section class="nested-panel"><h2>What you get</h2><p>Up to ten upcoming dates at a time, each with its venue, the recorded starting price from StubHub International, TicketNetwork and Vivid Seats where one is listed, when it was checked, and a link to the date on this site. Name a city to narrow the list.</p><p>Prices are cached starting prices, not checkout totals. Fees, seats and quantities differ between sites, and no site is ranked. It covers artists with a page on this site. It does not sell tickets or check live availability. Tour Ticket Compare may earn commission if you buy through links on its pages.</p></section><section class="nested-panel"><h2>If something is wrong</h2><ul class="check-list"><li><strong>No date found:</strong> check the spelling of the artist, or leave out the city.</li><li><strong>Too many requests:</strong> wait a minute and ask again.</li><li><strong>A price differs on the ticket site:</strong> it has changed since it was checked.</li></ul><p>Email ${anchor("hello@tourticketcompare.com", "mailto:hello@tourticketcompare.com")} about anything else. The ${anchor("privacy policy", "/privacy")} covers what the lookup receives.</p></section></section></main>`;
   }
 
   if (route.path === "/press") {

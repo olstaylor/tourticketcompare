@@ -80,7 +80,7 @@ Open items:
 
 ### 5. Switch on artist date-alert emails (added 2026-10-02 at the owner's request)
 
-The sender, unsubscribe page and manual `date-alerts.yml` workflow shipped in PR #1279; nothing sends until these owner steps are done. On 2026-10-02, 4 alerts were due (Olivia Rodrigo, Tame Impala, Shakira, Gracie Abrams; the last looks like an owner test address).
+Done: Resend is set up, and since 27 December 2026 `date-alerts.yml` sends on its own (owner approved). Original notes follow. The sender, unsubscribe page and manual `date-alerts.yml` workflow shipped in PR #1279. On 2026-10-02, 4 alerts were due (Olivia Rodrigo, Tame Impala, Shakira, Gracie Abrams; the last looks like an owner test address).
 
 1. Create a Resend account and verify `tourticketcompare.com` (DNS records in Cloudflare).
 2. Add GitHub Actions secrets `RESEND_API_KEY` and, for the weekly digest and outreach, `ALERT_POSTAL_ADDRESS` (a PO box is fine; price-alert and date-alert emails send without it, owner decision 2026-12-14). `ALERT_EMAIL_FROM` defaults to `TourTicketCompare <alerts@tourticketcompare.com>` in the workflow; `ALERT_REPLY_TO` is optional.

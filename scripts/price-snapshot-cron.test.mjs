@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
-import { isStale, checkLane, run, LANES, STALE_AFTER_MINUTES } from "../workers/price-snapshot-cron/index.js";
+import { readFileSync } from "node:fs";
+import { isStale, checkLane, run, watchBeyonce, BEYONCE_ATTRACTION_ID, LANES, STALE_AFTER_MINUTES } from "../workers/price-snapshot-cron/index.js";
 
 const now = Date.parse("2026-11-16T20:00:00Z");
 const ago = (m) => new Date(now - m * 60000).toISOString();
@@ -52,5 +53,33 @@ assert.equal(r.action, "error");
 
 // Missing secret fails loudly.
 await assert.rejects(() => run({}), /GITHUB_TOKEN/);
+
+// Beyoncé watch.
+const registry = JSON.parse(readFileSync(new URL("../data/provider-identities.json", import.meta.url)));
+assert.equal(BEYONCE_ATTRACTION_ID, registry.artists.find((a) => a.slug === "beyonce").ticketmaster_attraction_id);
+
+function watchFetch({ events = [], listed = 0, lastDispatch = null }) {
+  const posts = [];
+  const f = async (url, init = {}) => {
+    if (url.startsWith("https://tourticketcompare.com/")) return { ok: true, json: async () => events };
+    if (url.startsWith("https://app.ticketmaster.com/")) return { ok: true, json: async () => ({ page: { totalElements: listed } }) };
+    if (url.includes("/runs?")) return { ok: true, json: async () => ({ workflow_runs: lastDispatch ? [{ created_at: lastDispatch }] : [] }) };
+    posts.push({ workflow: url.split("/workflows/")[1].split("/")[0], inputs: JSON.parse(init.body).inputs });
+    return { ok: true, status: 204 };
+  };
+  return { f, posts };
+}
+const watch = (options) => {
+  const { f, posts } = watchFetch(options);
+  return watchBeyonce({ token: "t", tmKey: "k", fetchImpl: f, now }).then(() => posts);
+};
+const future = { datetime_iso: "2027-06-01T19:00:00Z" };
+
+assert.deepEqual(await watch({}), [], "nothing listed, nothing dispatched");
+assert.deepEqual(await watch({ listed: 12 }), [{ workflow: "tm-new-shows-pr.yml", inputs: { artist: "beyonce", mode: "write-pr", auto_merge: "true" } }]);
+assert.deepEqual(await watch({ listed: 12, lastDispatch: ago(60) }), [], "stands down after a recent dispatch");
+assert.deepEqual((await watch({ events: [future] })).map((p) => p.workflow), ["seatgeek-cta-sync.yml", "vividseats-cta-sync.yml"]);
+assert.deepEqual((await watch({ events: [{ ...future, seatgeek_url: "https://seatgeek.com/x" }] })).map((p) => p.workflow), ["vividseats-cta-sync.yml"]);
+assert.deepEqual(await watch({ events: [future], lastDispatch: ago(60) }), []);
 
 console.log("price-snapshot-cron self-test passed");

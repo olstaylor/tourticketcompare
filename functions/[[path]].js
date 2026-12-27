@@ -687,6 +687,12 @@ async function routeForPath(pathname, env) {
 const BLOG_TICKET_ROUTE_ARTIST_LIMIT = 3;
 const BLOG_TICKET_ROUTE_CITY_LIMIT = 4;
 
+// A post written to say no tour has been announced goes wrong the moment that
+// artist's dates reach the data, hours before anyone can rewrite it. While the
+// artist has upcoming shows, the post says so up top and the artist page stops
+// linking it. Post slug -> artist slug.
+const PRE_ANNOUNCEMENT_POSTS = new Map([["beyonce-2027-tour-what-we-know", "beyonce"]]);
+
 async function deriveBlogArtistTicketRoutes(env, artistSlugs) {
   const slugs = (Array.isArray(artistSlugs) ? artistSlugs : []).slice(0, BLOG_TICKET_ROUTE_ARTIST_LIMIT);
   if (!slugs.length) return [];
@@ -800,18 +806,24 @@ async function resolveRoute(pathname, env) {
     if (!postMatch) return null;
     const post = findBlogPost(posts, postMatch[1]);
     if (!post) return null;
+    const artistTicketRoutes = await deriveBlogArtistTicketRoutes(env, post.relatedArtists);
+    const supersededBy = artistTicketRoutes.find((row) => row.slug === PRE_ANNOUNCEMENT_POSTS.get(post.slug));
+    const heading = supersededBy ? `${supersededBy.name} tour: dates are now listed` : "";
+    const summary = supersededBy
+      ? `This article was written before any ${supersededBy.name} dates were listed, so anything below saying no tour has been announced is out of date.`
+      : "";
     return {
       type: "blog-post",
       path,
       indexable: blogPostIndexable(post),
-      title: post.seoTitle,
-      description: post.description,
+      title: heading || post.seoTitle,
+      description: summary || post.description,
       datePublished: post.datePublished,
       lastmod: post.dateModified,
-      post,
+      post: supersededBy ? { ...post, title: heading, summary } : post,
       posts,
       tags,
-      artistTicketRoutes: await deriveBlogArtistTicketRoutes(env, post.relatedArtists),
+      artistTicketRoutes,
       breadcrumb: [
         { name: "Blog", path: BLOG_INDEX_PATH },
         { name: post.title, path }
@@ -11082,7 +11094,13 @@ async function renderRequest(context) {
   }
   if (route.type === "artist") {
     const allBlogPosts = deriveBlogPosts(await loadBlogContent(env));
-    const artistBlogPosts = postsForArtist(allBlogPosts, route.artist.slug);
+    let artistBlogPosts = postsForArtist(allBlogPosts, route.artist.slug);
+    if (
+      artistBlogPosts.some((post) => PRE_ANNOUNCEMENT_POSTS.get(post.slug) === route.artist.slug) &&
+      futureShowsForArtist(await loadArtistEvents(env, route.artist.slug), route.artist.slug, 1).length
+    ) {
+      artistBlogPosts = artistBlogPosts.filter((post) => PRE_ANNOUNCEMENT_POSTS.get(post.slug) !== route.artist.slug);
+    }
     if (artistBlogPosts.length) renderRoute = { ...renderRoute, artistBlogPosts };
     const cityReport = findArtistCityReport(allBlogPosts, route.artist.slug);
     if (cityReport) renderRoute = { ...renderRoute, cityReport };

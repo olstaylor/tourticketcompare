@@ -195,6 +195,9 @@ export const WATCHED_LANES = [
   // Daily price-drop alert send: reads D1 and emails only confirmed opt-ins, records each
   // send in D1 and deletes lapsed unconfirmed requests; writes nothing to the repository.
   { file: "price-alerts.yml", name: "Price-drop alerts", cadence: "daily 17:37", maxAgeHours: 30, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false },
+  // Date-alert send: reads D1 and emails watchlist signups whose artist has dates,
+  // records each send in D1; writes nothing to the repository.
+  { file: "date-alerts.yml", name: "Artist date alerts", cadence: "daily 17:23 + lane completions", maxAgeHours: 30, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false },
   // Daily city report refresh: reads D1, opens one PR of report files that merges
   // once Prelaunch Validation passes on its head; writes no event data. A run that
   // stands down for an open refresh PR is green.
@@ -752,7 +755,7 @@ if (SELF_TEST) {
   );
   assert.deepEqual(
     WATCHED_LANES.filter((lane) => !lane.sharesMainGate).map((lane) => lane.file).sort(),
-    ["artist-city-reports.yml", "automation-health.yml", "autopublish-digest.yml", "beyonce-watch.yml", "bing-export.yml", "blog-ideas.yml", "funnel-daily.yml", "generated-freshness.yml", "label-passed-dates.yml", "plan-scoreboard.yml", "pr-validation-head-guard.yml", "price-alerts.yml", "price-coverage-report.yml", "price-drop-drafts.yml", "price-guide-candidates.yml", "pricing-history-repair.yml", "show-priority.yml", "site-health.yml"],
+    ["artist-city-reports.yml", "automation-health.yml", "autopublish-digest.yml", "beyonce-watch.yml", "bing-export.yml", "blog-ideas.yml", "date-alerts.yml", "funnel-daily.yml", "generated-freshness.yml", "label-passed-dates.yml", "plan-scoreboard.yml", "pr-validation-head-guard.yml", "price-alerts.yml", "price-coverage-report.yml", "price-drop-drafts.yml", "price-guide-candidates.yml", "pricing-history-repair.yml", "show-priority.yml", "site-health.yml"],
     "the sensors, digest, editorial screen, coverage report, site health, scoreboard, funnel check, show-priority ranking and price-history repair are excluded from writer correlation"
   );
   // GitHub accepts either extension for a workflow file, so the coverage scan

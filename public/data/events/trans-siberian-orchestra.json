@@ -3498,11 +3498,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8255124",
-        "url": "https://www.ticketnetwork.com/en/p/8255124",
-        "verified": true,
-        "last_verified_at": "2026-12-26",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8255124",
@@ -3515,7 +3515,7 @@
     "ticketmaster_discovery_event_id": "vv1AeZkf_GkdMWuvf",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255124",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255124/Trans-Siberian-Orchestra-tickets-Sat-Dec-26-2026-Prudential-Center",
     "genre": "Rock"
   },
@@ -3568,11 +3568,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8255125",
-        "url": "https://www.ticketnetwork.com/en/p/8255125",
-        "verified": true,
-        "last_verified_at": "2026-12-26",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8255125",
@@ -3589,7 +3589,7 @@
       "FRANK PRODUCTIONS",
       "LIVE NATION MUSIC"
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8255125",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8255125/Trans-Siberian-Orchestra-tickets-Sat-Dec-26-2026-Fiserv-Forum",
     "ticket_limit": 14,
     "genre": "Rock"
@@ -3646,7 +3646,7 @@
         "event_id": "8255128",
         "url": "https://www.ticketnetwork.com/en/p/8255128",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3727,7 +3727,7 @@
         "event_id": "8255130",
         "url": "https://www.ticketnetwork.com/en/p/8255130",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4015,7 +4015,7 @@
         "event_id": "8255134",
         "url": "https://www.ticketnetwork.com/en/p/8255134",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4095,7 +4095,7 @@
         "event_id": "8255136",
         "url": "https://www.ticketnetwork.com/en/p/8255136",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -4166,7 +4166,7 @@
         "event_id": "8255139",
         "url": "https://www.ticketnetwork.com/en/p/8255139",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-27",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

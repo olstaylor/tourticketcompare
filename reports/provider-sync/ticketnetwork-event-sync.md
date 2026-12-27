@@ -1,6 +1,6 @@
 # TicketNetwork event sync log
 
-Generated: 2026-12-26T17:43:39.923Z
+Generated: 2026-12-27T18:08:09.916Z
 
 Written by `scripts/sync-impact-marketplace-events.mjs`. One Impact catalog
 fetch per registry-verified artist; a link is written only for one
@@ -10,16 +10,16 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 ## Run summary
 
 - Mode: apply
-- Events selected: 4543
-- API calls made: 346
+- Events selected: 4545
+- API calls made: 349
 - Verified provenance written: 0
-- Verified dates refreshed (link re-confirmed against the live listing): 3577
-- URLs added: 8
+- Verified dates refreshed (link re-confirmed against the live listing): 3582
+- URLs added: 2
 - URLs corrected: 0
 - URLs cleared: 0
-- Provenance un-verified: 0
+- Provenance un-verified: 3
 - Conflicts (ambiguous, untouched): 0
-- No qualifying listing (complete catalog): 957
+- No qualifying listing (complete catalog): 960
 - Not checked (catalog incomplete): 1
 
 ## Outcomes
@@ -554,8 +554,8 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-tobymac-2027-fargo-vv1akzkf_gkd8vyo- | TobyMac | refresh (applied) | 8239104 | https://www.ticketnetwork.com/en/p/8239104 | - |
 | tm-tobymac-2027-tulsa-1aozkf_gkdn-dht | TobyMac | refresh (applied) | 8239106 | https://www.ticketnetwork.com/en/p/8239106 | - |
 | tm-fkj-2027-new-orleans-z7r9jz1a7pd1a | FKJ | refresh (applied) | 8012974 | https://www.ticketnetwork.com/en/p/8012974 | - |
-| tm-trans-siberian-orchestra-2026-newark-vv1aezkf_gkdmwuvf | Trans-Siberian Orchestra | refresh (applied) | 8255124 | https://www.ticketnetwork.com/en/p/8255124 | - |
-| tm-trans-siberian-orchestra-2026-milwaukee-vv1a6zkfogkdqpudv | Trans-Siberian Orchestra | refresh (applied) | 8255125 | https://www.ticketnetwork.com/en/p/8255125 | - |
+| tm-trans-siberian-orchestra-2026-newark-vv1aezkf_gkdmwuvf | Trans-Siberian Orchestra | unverify (applied) | 8255124 | https://www.ticketnetwork.com/en/p/8255124 | no qualifying listing (the complete catalog no longer lists the stored link) |
+| tm-trans-siberian-orchestra-2026-milwaukee-vv1a6zkfogkdqpudv | Trans-Siberian Orchestra | unverify (applied) | 8255125 | https://www.ticketnetwork.com/en/p/8255125 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-trans-siberian-orchestra-2026-washington-17a8v0g62bwqi08 | Trans-Siberian Orchestra | refresh (applied) | 8255128 | https://www.ticketnetwork.com/en/p/8255128 | - |
 | tm-trans-siberian-orchestra-2026-minneapolis-vv1akzkfbgkelyd6x | Trans-Siberian Orchestra | refresh (applied) | 8255130 | https://www.ticketnetwork.com/en/p/8255130 | - |
 | tm-alan-walker-2027-austin-z7r9jz1aavtfx | Alan Walker | refresh (applied) | 8265244 | https://www.ticketnetwork.com/en/p/8265244 | - |
@@ -1960,7 +1960,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-john-mayer-2027-las-vegas-16vjz_komg7zqfu | John Mayer | refresh (applied) | 8311174 | https://www.ticketnetwork.com/en/p/8311174 | - |
 | tm-john-mayer-2027-las-vegas-16vjz_komg7zcf2 | John Mayer | refresh (applied) | 8311175 | https://www.ticketnetwork.com/en/p/8311175 | - |
 | tm-john-mayer-2027-las-vegas-16vjz_komg7zwf4 | John Mayer | refresh (applied) | 8311176 | https://www.ticketnetwork.com/en/p/8311176 | - |
-| tm-backstreet-boys-2026-las-vegas-17ayv0g62tqwir3 | Backstreet Boys | refresh (applied) | 8223803 | https://www.ticketnetwork.com/en/p/8223803 | - |
+| tm-backstreet-boys-2026-las-vegas-17ayv0g62tqwir3 | Backstreet Boys | unverify (applied) | 8223803 | https://www.ticketnetwork.com/en/p/8223803 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-backstreet-boys-2026-las-vegas-17ayv0g62tqtbry | Backstreet Boys | refresh (applied) | 8223802 | https://www.ticketnetwork.com/en/p/8223802 | - |
 | tm-backstreet-boys-2027-las-vegas-17ayv0g62th2fwx | Backstreet Boys | refresh (applied) | 8194445 | https://www.ticketnetwork.com/en/p/8194445 | - |
 | tm-backstreet-boys-2027-las-vegas-17ayv0g62thois9 | Backstreet Boys | refresh (applied) | 8194446 | https://www.ticketnetwork.com/en/p/8194446 | - |
@@ -4561,11 +4561,13 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk | Forrest Frank | refresh (applied) | 8404408 | https://www.ticketnetwork.com/en/p/8404408 | - |
 | tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5 | Forrest Frank | refresh (applied) | 8404411 | https://www.ticketnetwork.com/en/p/8404411 | - |
 | tm-forrest-frank-2027-houston-g5diz_blwobwd | Forrest Frank | refresh (applied) | 8404412 | https://www.ticketnetwork.com/en/p/8404412 | - |
-| tm-widespread-panic-2026-charlotte-g5evz_k6h0bfs | Widespread Panic | add (applied) | 8277126 | https://www.ticketnetwork.com/en/p/8277126 | - |
-| tm-widespread-panic-2027-charlotte-g5evz_k6hpnaa | Widespread Panic | add (applied) | 8277127 | https://www.ticketnetwork.com/en/p/8277127 | - |
-| tm-widespread-panic-2027-nashville-g5viz_plljegq | Widespread Panic | add (applied) | 8362661 | https://www.ticketnetwork.com/en/p/8362661 | - |
-| tm-widespread-panic-2027-nashville-g5viz_pllexuf | Widespread Panic | add (applied) | 8362663 | https://www.ticketnetwork.com/en/p/8362663 | - |
-| tm-widespread-panic-2027-nashville-g5viz_pllixui | Widespread Panic | add (applied) | 8362665 | https://www.ticketnetwork.com/en/p/8362665 | - |
-| tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ae | Widespread Panic | add (applied) | 8407682 | https://www.ticketnetwork.com/en/p/8407682 | - |
-| tm-widespread-panic-2027-saint-augustine-z7r9jz1aaaupj | Widespread Panic | add (applied) | 8407683 | https://www.ticketnetwork.com/en/p/8407683 | - |
-| tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ak | Widespread Panic | add (applied) | 8407684 | https://www.ticketnetwork.com/en/p/8407684 | - |
+| tm-widespread-panic-2026-charlotte-g5evz_k6h0bfs | Widespread Panic | refresh (applied) | 8277126 | https://www.ticketnetwork.com/en/p/8277126 | - |
+| tm-widespread-panic-2027-charlotte-g5evz_k6hpnaa | Widespread Panic | refresh (applied) | 8277127 | https://www.ticketnetwork.com/en/p/8277127 | - |
+| tm-widespread-panic-2027-nashville-g5viz_plljegq | Widespread Panic | refresh (applied) | 8362661 | https://www.ticketnetwork.com/en/p/8362661 | - |
+| tm-widespread-panic-2027-nashville-g5viz_pllexuf | Widespread Panic | refresh (applied) | 8362663 | https://www.ticketnetwork.com/en/p/8362663 | - |
+| tm-widespread-panic-2027-nashville-g5viz_pllixui | Widespread Panic | refresh (applied) | 8362665 | https://www.ticketnetwork.com/en/p/8362665 | - |
+| tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ae | Widespread Panic | refresh (applied) | 8407682 | https://www.ticketnetwork.com/en/p/8407682 | - |
+| tm-widespread-panic-2027-saint-augustine-z7r9jz1aaaupj | Widespread Panic | refresh (applied) | 8407683 | https://www.ticketnetwork.com/en/p/8407683 | - |
+| tm-widespread-panic-2027-saint-augustine-z7r9jz1aak7ak | Widespread Panic | refresh (applied) | 8407684 | https://www.ticketnetwork.com/en/p/8407684 | - |
+| tm-alanis-morissette-2027-las-vegas-1a9zk4ogkdokyif | Alanis Morissette | add (applied) | 8332980 | https://www.ticketnetwork.com/en/p/8332980 | - |
+| tm-alanis-morissette-2027-atlantic-city-vv1aezk4bgkdkcau6 | Alanis Morissette | add (applied) | 8344176 | https://www.ticketnetwork.com/en/p/8344176 | - |

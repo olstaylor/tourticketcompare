@@ -2,9 +2,9 @@
 title: "Carly Rae Jepsen tour tickets: listed prices city by city"
 seo_title: "Carly Rae Jepsen ticket prices by city"
 description: "Carly Rae Jepsen tour: the next date in 20 cities, $46 in Charlotte at the low end, $338.10 in Chicago at the high end."
-summary: "TicketNetwork's lowest listed price for the next Carly Rae Jepsen date in each of 20 cities, each figure with the time it was captured. Snapshots 27 December 2026."
+summary: "TicketNetwork's lowest listed price for the next Carly Rae Jepsen date in each of 20 cities, each figure with the time it was captured. Snapshots 28 December 2026."
 date: 2026-10-26
-updated: 2026-12-27
+updated: 2026-12-28
 status: published
 tags:
   - tour-data
@@ -20,26 +20,26 @@ Carly Rae Jepsen's Day and Night Tour has 27 dates that Tour Ticket Compare trac
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Charlotte](/artists/carly-rae-jepsen/tickets/charlotte-united-states) | 12 May 2027 | Skyla Credit Union Amphitheatre | $46 | TicketNetwork | 27 December, 16:26 UTC |
-| [Phoenix](/artists/carly-rae-jepsen/tickets/phoenix-united-states) | 1 May 2027 | Arizona Financial Theatre | $50.60 | TicketNetwork | 27 December, 16:26 UTC |
-| [Inglewood](/artists/carly-rae-jepsen/tickets/inglewood-united-states) | 22 April 2027 | Kia Forum | $66.70 | TicketNetwork | 27 December, 16:26 UTC |
-| [Irving](/artists/carly-rae-jepsen/tickets/irving-united-states) | 5 May 2027 | The Pavilion at Toyota Music Factory | $66.70 | TicketNetwork | 27 December, 16:26 UTC |
-| [Salt Lake City](/artists/carly-rae-jepsen/tickets/salt-lake-city-united-states) | 27 April 2027 | Rockwell at The Complex - UT | $69 | TicketNetwork | 27 December, 16:26 UTC |
-| [Austin](/artists/carly-rae-jepsen/tickets/austin-united-states) | 7 May 2027 | Moody Amphitheater | $70.15 | TicketNetwork | 27 December, 16:26 UTC |
-| [Morrison](/artists/carly-rae-jepsen/tickets/morrison-united-states) | 25 April 2027 | Red Rocks Amphitheatre | $75.90 | TicketNetwork | 27 December, 16:26 UTC |
-| [Detroit](/artists/carly-rae-jepsen/tickets/detroit-united-states) | 22 May 2027 | Fox Theatre Detroit | $78.20 | TicketNetwork | 27 December, 16:26 UTC |
-| [Philadelphia](/artists/carly-rae-jepsen/tickets/philadelphia-united-states) | 18 May 2027 | The Met Presented by Highmark | $79.35 | TicketNetwork | 27 December, 16:26 UTC |
-| [Boston](/artists/carly-rae-jepsen/tickets/boston-united-states) | 19 May 2027 | MGM Music Hall at Fenway | $87.40 | TicketNetwork | 27 December, 16:26 UTC |
-| [Nashville](/artists/carly-rae-jepsen/tickets/nashville-united-states) | 10 May 2027 | The Truth | $92 | TicketNetwork | 27 December, 16:26 UTC |
-| [New York](/artists/carly-rae-jepsen/tickets/new-york-united-states) | 15 May 2027 | Madison Square Garden | $98.90 | TicketNetwork | 27 December, 16:26 UTC |
-| [San Diego](/artists/carly-rae-jepsen/tickets/san-diego-united-states) | 23 April 2027 | Petco Park | $102.35 | TicketNetwork | 27 December, 16:26 UTC |
-| [San Francisco](/artists/carly-rae-jepsen/tickets/san-francisco-united-states) | 21 April 2027 | Bill Graham Civic Auditorium | $102.35 | TicketNetwork | 27 December, 16:26 UTC |
-| [Houston](/artists/carly-rae-jepsen/tickets/houston-united-states) | 8 May 2027 | 713 Music Hall | $116.15 | TicketNetwork | 27 December, 16:26 UTC |
-| [Las Vegas](/artists/carly-rae-jepsen/tickets/las-vegas-united-states) | 30 April 2027 | The Cosmopolitan of Las Vegas | $119.60 | TicketNetwork | 27 December, 16:26 UTC |
-| [Atlanta](/artists/carly-rae-jepsen/tickets/atlanta-united-states) | 11 May 2027 | Coca-Cola Roxy | $121.90 | TicketNetwork | 27 December, 16:26 UTC |
-| [Washington](/artists/carly-rae-jepsen/tickets/washington-united-states) | 14 May 2027 | The Anthem | $147.20 | TicketNetwork | 27 December, 16:26 UTC |
-| [Portland](/artists/carly-rae-jepsen/tickets/portland-united-states) | 19 April 2027 | Arlene Schnitzer Concert Hall | $152.95 | TicketNetwork | 27 December, 16:26 UTC |
-| [Chicago](/artists/carly-rae-jepsen/tickets/chicago-united-states) | 21 May 2027 | The Chicago Theatre | $338.10 | TicketNetwork | 27 December, 16:26 UTC |
+| [Charlotte](/artists/carly-rae-jepsen/tickets/charlotte-united-states) | 12 May 2027 | Skyla Credit Union Amphitheatre | $46 | TicketNetwork | 28 December, 22:12 UTC |
+| [Phoenix](/artists/carly-rae-jepsen/tickets/phoenix-united-states) | 1 May 2027 | Arizona Financial Theatre | $50.60 | TicketNetwork | 28 December, 22:12 UTC |
+| [Inglewood](/artists/carly-rae-jepsen/tickets/inglewood-united-states) | 22 April 2027 | Kia Forum | $66.70 | TicketNetwork | 28 December, 22:12 UTC |
+| [Irving](/artists/carly-rae-jepsen/tickets/irving-united-states) | 5 May 2027 | The Pavilion at Toyota Music Factory | $66.70 | TicketNetwork | 28 December, 22:12 UTC |
+| [Austin](/artists/carly-rae-jepsen/tickets/austin-united-states) | 7 May 2027 | Moody Amphitheater | $70.15 | TicketNetwork | 28 December, 22:12 UTC |
+| [San Diego](/artists/carly-rae-jepsen/tickets/san-diego-united-states) | 23 April 2027 | Petco Park | $71.30 | TicketNetwork | 28 December, 22:12 UTC |
+| [Morrison](/artists/carly-rae-jepsen/tickets/morrison-united-states) | 25 April 2027 | Red Rocks Amphitheatre | $75.90 | TicketNetwork | 28 December, 22:12 UTC |
+| [Detroit](/artists/carly-rae-jepsen/tickets/detroit-united-states) | 22 May 2027 | Fox Theatre Detroit | $78.20 | TicketNetwork | 28 December, 22:12 UTC |
+| [Philadelphia](/artists/carly-rae-jepsen/tickets/philadelphia-united-states) | 18 May 2027 | The Met Presented by Highmark | $79.35 | TicketNetwork | 28 December, 22:12 UTC |
+| [Boston](/artists/carly-rae-jepsen/tickets/boston-united-states) | 19 May 2027 | MGM Music Hall at Fenway | $87.40 | TicketNetwork | 28 December, 22:12 UTC |
+| [Nashville](/artists/carly-rae-jepsen/tickets/nashville-united-states) | 10 May 2027 | The Truth | $92 | TicketNetwork | 28 December, 22:12 UTC |
+| [Salt Lake City](/artists/carly-rae-jepsen/tickets/salt-lake-city-united-states) | 27 April 2027 | Rockwell at The Complex - UT | $94.30 | TicketNetwork | 28 December, 22:12 UTC |
+| [New York](/artists/carly-rae-jepsen/tickets/new-york-united-states) | 15 May 2027 | Madison Square Garden | $98.90 | TicketNetwork | 28 December, 22:12 UTC |
+| [Houston](/artists/carly-rae-jepsen/tickets/houston-united-states) | 8 May 2027 | 713 Music Hall | $116.15 | TicketNetwork | 28 December, 22:12 UTC |
+| [San Francisco](/artists/carly-rae-jepsen/tickets/san-francisco-united-states) | 21 April 2027 | Bill Graham Civic Auditorium | $116.15 | TicketNetwork | 28 December, 22:12 UTC |
+| [Las Vegas](/artists/carly-rae-jepsen/tickets/las-vegas-united-states) | 30 April 2027 | The Cosmopolitan of Las Vegas | $119.60 | TicketNetwork | 28 December, 22:12 UTC |
+| [Atlanta](/artists/carly-rae-jepsen/tickets/atlanta-united-states) | 11 May 2027 | Coca-Cola Roxy | $121.90 | TicketNetwork | 28 December, 22:12 UTC |
+| [Washington](/artists/carly-rae-jepsen/tickets/washington-united-states) | 14 May 2027 | The Anthem | $144.90 | TicketNetwork | 28 December, 22:12 UTC |
+| [Portland](/artists/carly-rae-jepsen/tickets/portland-united-states) | 19 April 2027 | Arlene Schnitzer Concert Hall | $148.35 | TicketNetwork | 28 December, 22:12 UTC |
+| [Chicago](/artists/carly-rae-jepsen/tickets/chicago-united-states) | 21 May 2027 | The Chicago Theatre | $338.10 | TicketNetwork | 28 December, 22:12 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -49,24 +49,24 @@ Vivid Seats also had a recent listed price for the next date in 18 of these citi
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Portland](/artists/carly-rae-jepsen/tickets/portland-united-states) | 19 April 2027 | Arlene Schnitzer Concert Hall | $201 | Vivid Seats | 27 December, 16:28 UTC |
-| [San Francisco](/artists/carly-rae-jepsen/tickets/san-francisco-united-states) | 21 April 2027 | Bill Graham Civic Auditorium | $120 | Vivid Seats | 27 December, 16:28 UTC |
-| [Inglewood](/artists/carly-rae-jepsen/tickets/inglewood-united-states) | 22 April 2027 | Kia Forum | $66 | Vivid Seats | 27 December, 16:28 UTC |
-| [San Diego](/artists/carly-rae-jepsen/tickets/san-diego-united-states) | 23 April 2027 | Petco Park | $54 | Vivid Seats | 27 December, 16:28 UTC |
-| [Morrison](/artists/carly-rae-jepsen/tickets/morrison-united-states) | 25 April 2027 | Red Rocks Amphitheatre | $87 | Vivid Seats | 27 December, 16:28 UTC |
-| [Salt Lake City](/artists/carly-rae-jepsen/tickets/salt-lake-city-united-states) | 27 April 2027 | Rockwell at The Complex - UT | $89 | Vivid Seats | 27 December, 16:28 UTC |
-| [Las Vegas](/artists/carly-rae-jepsen/tickets/las-vegas-united-states) | 30 April 2027 | The Cosmopolitan of Las Vegas | $96 | Vivid Seats | 27 December, 16:28 UTC |
-| [Phoenix](/artists/carly-rae-jepsen/tickets/phoenix-united-states) | 1 May 2027 | Arizona Financial Theatre | $64 | Vivid Seats | 27 December, 16:28 UTC |
-| [Irving](/artists/carly-rae-jepsen/tickets/irving-united-states) | 5 May 2027 | The Pavilion at Toyota Music Factory | $69 | Vivid Seats | 27 December, 16:28 UTC |
-| [Austin](/artists/carly-rae-jepsen/tickets/austin-united-states) | 7 May 2027 | Moody Amphitheater | $60 | Vivid Seats | 27 December, 16:28 UTC |
-| [Houston](/artists/carly-rae-jepsen/tickets/houston-united-states) | 8 May 2027 | 713 Music Hall | $99 | Vivid Seats | 27 December, 16:28 UTC |
-| [Nashville](/artists/carly-rae-jepsen/tickets/nashville-united-states) | 10 May 2027 | The Truth | $94 | Vivid Seats | 27 December, 16:28 UTC |
-| [Atlanta](/artists/carly-rae-jepsen/tickets/atlanta-united-states) | 11 May 2027 | Coca-Cola Roxy | $104 | Vivid Seats | 27 December, 16:28 UTC |
-| [Charlotte](/artists/carly-rae-jepsen/tickets/charlotte-united-states) | 12 May 2027 | Skyla Credit Union Amphitheatre | $59 | Vivid Seats | 27 December, 16:28 UTC |
-| [Washington](/artists/carly-rae-jepsen/tickets/washington-united-states) | 14 May 2027 | The Anthem | $134 | Vivid Seats | 27 December, 16:28 UTC |
-| [New York](/artists/carly-rae-jepsen/tickets/new-york-united-states) | 15 May 2027 | Madison Square Garden | $80 | Vivid Seats | 27 December, 16:28 UTC |
-| [Boston](/artists/carly-rae-jepsen/tickets/boston-united-states) | 19 May 2027 | MGM Music Hall at Fenway | $68 | Vivid Seats | 27 December, 16:28 UTC |
-| [Detroit](/artists/carly-rae-jepsen/tickets/detroit-united-states) | 22 May 2027 | Fox Theatre Detroit | $80 | Vivid Seats | 27 December, 16:28 UTC |
+| [Portland](/artists/carly-rae-jepsen/tickets/portland-united-states) | 19 April 2027 | Arlene Schnitzer Concert Hall | $192 | Vivid Seats | 28 December, 23:02 UTC |
+| [San Francisco](/artists/carly-rae-jepsen/tickets/san-francisco-united-states) | 21 April 2027 | Bill Graham Civic Auditorium | $120 | Vivid Seats | 28 December, 23:02 UTC |
+| [Inglewood](/artists/carly-rae-jepsen/tickets/inglewood-united-states) | 22 April 2027 | Kia Forum | $66 | Vivid Seats | 28 December, 23:02 UTC |
+| [San Diego](/artists/carly-rae-jepsen/tickets/san-diego-united-states) | 23 April 2027 | Petco Park | $54 | Vivid Seats | 28 December, 23:02 UTC |
+| [Morrison](/artists/carly-rae-jepsen/tickets/morrison-united-states) | 25 April 2027 | Red Rocks Amphitheatre | $84 | Vivid Seats | 28 December, 23:02 UTC |
+| [Salt Lake City](/artists/carly-rae-jepsen/tickets/salt-lake-city-united-states) | 27 April 2027 | Rockwell at The Complex - UT | $89 | Vivid Seats | 28 December, 23:02 UTC |
+| [Las Vegas](/artists/carly-rae-jepsen/tickets/las-vegas-united-states) | 30 April 2027 | The Cosmopolitan of Las Vegas | $96 | Vivid Seats | 28 December, 23:02 UTC |
+| [Phoenix](/artists/carly-rae-jepsen/tickets/phoenix-united-states) | 1 May 2027 | Arizona Financial Theatre | $64 | Vivid Seats | 28 December, 23:02 UTC |
+| [Irving](/artists/carly-rae-jepsen/tickets/irving-united-states) | 5 May 2027 | The Pavilion at Toyota Music Factory | $69 | Vivid Seats | 28 December, 23:02 UTC |
+| [Austin](/artists/carly-rae-jepsen/tickets/austin-united-states) | 7 May 2027 | Moody Amphitheater | $60 | Vivid Seats | 28 December, 23:02 UTC |
+| [Houston](/artists/carly-rae-jepsen/tickets/houston-united-states) | 8 May 2027 | 713 Music Hall | $99 | Vivid Seats | 28 December, 23:02 UTC |
+| [Nashville](/artists/carly-rae-jepsen/tickets/nashville-united-states) | 10 May 2027 | The Truth | $94 | Vivid Seats | 28 December, 23:02 UTC |
+| [Atlanta](/artists/carly-rae-jepsen/tickets/atlanta-united-states) | 11 May 2027 | Coca-Cola Roxy | $104 | Vivid Seats | 28 December, 23:02 UTC |
+| [Charlotte](/artists/carly-rae-jepsen/tickets/charlotte-united-states) | 12 May 2027 | Skyla Credit Union Amphitheatre | $59 | Vivid Seats | 28 December, 23:02 UTC |
+| [Washington](/artists/carly-rae-jepsen/tickets/washington-united-states) | 14 May 2027 | The Anthem | $125 | Vivid Seats | 28 December, 23:02 UTC |
+| [New York](/artists/carly-rae-jepsen/tickets/new-york-united-states) | 15 May 2027 | Madison Square Garden | $80 | Vivid Seats | 28 December, 23:02 UTC |
+| [Boston](/artists/carly-rae-jepsen/tickets/boston-united-states) | 19 May 2027 | MGM Music Hall at Fenway | $68 | Vivid Seats | 28 December, 23:02 UTC |
+| [Detroit](/artists/carly-rae-jepsen/tickets/detroit-united-states) | 22 May 2027 | Fox Theatre Detroit | $80 | Vivid Seats | 28 December, 23:02 UTC |
 
 ## How this was worked out
 

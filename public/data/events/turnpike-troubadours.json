@@ -270,7 +270,7 @@
         "event_id": "107686382",
         "url": "https://www.stubhub.ie/turnpike-troubadours-morrison-tickets-5-13-2027/event/107686382",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-28",
         "availability_status": "listed"
       }
     },
@@ -348,7 +348,7 @@
         "event_id": "107686383",
         "url": "https://www.stubhub.ie/turnpike-troubadours-morrison-tickets-5-14-2027/event/107686383",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-28",
         "availability_status": "listed"
       }
     },
@@ -491,6 +491,13 @@
         "verified": true,
         "last_verified_at": "2026-12-28",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693151",
+        "url": "https://www.stubhub.ie/kyle-nix-the-woodlands-tickets-4-3-2027/event/107693151",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bKiwj4X",
@@ -502,7 +509,8 @@
     "ticket_limit": 8,
     "genre": "Country",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419931",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8419931/Turnpike-Troubadours-tickets-Sat-Apr-3-2027-The-Cynthia-Woods-Mitchell-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8419931/Turnpike-Troubadours-tickets-Sat-Apr-3-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/kyle-nix-the-woodlands-tickets-4-3-2027/event/107693151"
   },
   {
     "id": "tm-turnpike-troubadours-2027-laughlin-1ayzk4zgkdc6pzh",

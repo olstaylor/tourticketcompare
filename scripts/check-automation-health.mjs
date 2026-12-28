@@ -197,7 +197,7 @@ export const WATCHED_LANES = [
   { file: "price-alerts.yml", name: "Price-drop alerts", cadence: "daily 17:37", maxAgeHours: 30, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false },
   // Date-alert send: reads D1 and emails watchlist signups whose artist has dates,
   // records each send in D1; writes nothing to the repository.
-  { file: "date-alerts.yml", name: "Artist date alerts", cadence: "daily 17:23 + lane completions", maxAgeHours: 30, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false },
+  { file: "date-alerts.yml", name: "Artist date alerts", cadence: "daily 17:23 + lane completions", maxAgeHours: 30, eventDriven: false, failuresBeforeIncident: 1, sharesMainGate: false, alsoEvents: ["workflow_run"] },
   // Daily city report refresh: reads D1, opens one PR of report files that merges
   // once Prelaunch Validation passes on its head; writes no event data. A run that
   // stands down for an open refresh PR is green.
@@ -346,6 +346,17 @@ export function classifyLane(runs, { now, maxAgeHours, failuresBeforeIncident = 
   }
 
   return { status: "failing", detail, consecutiveFailures, latest: verdicts[0] };
+}
+
+/**
+ * A lane that also does its work off other lanes (`alsoEvents`): those runs can
+ * fail or recover it, but only the scheduled ones show the schedule is alive.
+ */
+export function classifyWithTriggered(scheduled, triggered, options) {
+  const all = classifyLane([...scheduled, ...triggered], options);
+  if (!triggered.length || all.status === "failing" || all.status === "flaky") return all;
+  const own = classifyLane(scheduled, options);
+  return ["stale", "stalled", "never"].includes(own.status) ? own : all;
 }
 
 /**
@@ -840,6 +851,20 @@ if (SELF_TEST) {
   assert.equal(shuffled.status, "failing");
   assert.equal(shuffled.consecutiveFailures, 1);
 
+  // Date alerts mostly run off other lanes (workflow_run). On 2026-12-28 two of
+  // those runs failed and the sensor, reading scheduled runs only, saw nothing.
+  const dateAlerts = WATCHED_LANES.find((lane) => lane.file === "date-alerts.yml");
+  assert.deepEqual(dateAlerts.alsoEvents, ["workflow_run"]);
+  const dateOptions = { now, maxAgeHours: 30 };
+  const oldPass = run({ created_at: "2026-09-11T05:00:00Z" });
+  const chainedFail = run({ conclusion: "failure", created_at: "2026-09-11T11:30:00Z" });
+  assert.equal(classifyWithTriggered([oldPass], [chainedFail], dateOptions).status, "failing");
+  assert.equal(classifyWithTriggered([], [chainedFail], { ...dateOptions, workflowAgeHours: 6 }).status, "failing");
+  assert.equal(classifyWithTriggered([run({ conclusion: "failure", created_at: "2026-09-11T05:00:00Z" })], [run({})], dateOptions).status, "ok", "a later chained pass clears a scheduled failure");
+  // A chained run is no proof the schedule is still delivered.
+  assert.equal(classifyWithTriggered([run({ created_at: "2026-09-09T05:00:00Z" })], [run({})], dateOptions).status, "stale");
+  assert.equal(classifyWithTriggered([oldPass], [], dateOptions).status, "ok");
+
   console.log(`OK: automation health self-test (${WATCHED_LANES.length} lanes watched)`);
   process.exit(0);
 }
@@ -882,9 +907,9 @@ const now = Date.now();
 const rows = [];
 
 for (const lane of WATCHED_LANES) {
-  // Scheduled runs only. A manual dispatch or a push-triggered run proves the
-  // workflow works; it does not prove the schedule is still being delivered,
-  // which is the thing this sensor exists to see.
+  // Scheduled runs only, apart from a lane's `alsoEvents`. A manual dispatch or
+  // a push-triggered run proves the workflow works; it does not prove the
+  // schedule is still being delivered, which this sensor exists to see.
   let runs = [];
   try {
     // 50, not 10. `stalled` is judged on the age of the last pass/fail verdict,
@@ -923,7 +948,13 @@ for (const lane of WATCHED_LANES) {
     }
   }
 
-  const verdict = classifyLane(runs, {
+  const triggered = [];
+  for (const event of lane.alsoEvents ?? []) {
+    const response = await github(`/actions/workflows/${encodeURIComponent(lane.file)}/runs?event=${event}&per_page=50`);
+    triggered.push(...(response.workflow_runs ?? []));
+  }
+
+  const verdict = classifyWithTriggered(runs, triggered, {
     now,
     workflowAgeHours,
     maxAgeHours: lane.maxAgeHours,

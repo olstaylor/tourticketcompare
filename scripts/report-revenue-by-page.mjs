@@ -114,9 +114,13 @@ const SOURCE_LABEL = { ai_assistant: "AI assistant", organic_search: "Search", s
 // Add a day only after checking it (the report cannot read user_agent).
 //   2026-12-22: 441 visitor-days against ~100 normally, mostly old or fake
 //   browsers (confirmed 23 Dec, see #2972).
+//   2026-12-24: ~2,100 eligible seller clicks against ~135 a day, ~2,600 of the
+//   day's raw clicks from one Windows Chrome/15x signature that normally sends
+//   10 to 50 a day (checked 28 Dec). That signature also has real users, so the
+//   whole day is left out of click columns instead of filtering by browser.
 // Any other day above 3x the window median is only FLAGGED, never removed: a
 // press story or a big on-sale is a real surge we want to see.
-export const CONFIRMED_BOT_DAYS = ["2026-12-22"];
+export const CONFIRMED_BOT_DAYS = ["2026-12-22", "2026-12-24"];
 export function buildDailyVisitorsQuery(since) {
   assert.match(since, ISO_DAY);
   return `SELECT substr(created_at, 1, 10) day, COUNT(DISTINCT request_key) visitor_days
@@ -425,7 +429,7 @@ function selfTest() {
   assert.match(buildSourceFunnelQuery("2026-12-01", ["2026-12-22"]), /NOT IN \('2026-12-22'\)[\s\S]*NOT IN \('2026-12-22'\)/);
   assert.match(renderPerformanceViews([], [], [], [], "2026-12-01", ["2026-12-22"]), /Left out of the visitor and click columns above: 2026-12-22 \(confirmed bot traffic\)/);
   assert.match(renderPerformanceViews([], [], [], [], "2026-12-01", [], ["2027-01-05"]), /Unusually busy days, still counted: 2027-01-05/);
-  assert.deepEqual(CONFIRMED_BOT_DAYS, ["2026-12-22"]);
+  assert.deepEqual(CONFIRMED_BOT_DAYS, ["2026-12-22", "2026-12-24"]);
   assert.equal(bucketOf({ referrer: "https://chatgpt.com" }), "ai_assistant");
   assert.equal(bucketOf({ referrer: "https://www.bing.com/" }), "organic_search");
   assert.equal(bucketOf({ referrer: "https://notchatgpt.com" }), "referral");

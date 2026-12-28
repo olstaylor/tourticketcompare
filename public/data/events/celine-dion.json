@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8427253",
+        "url": "https://www.ticketliquidator.com/tickets/8427253/Celine-Dion-tickets-Sun-Jul-4-2027-Hyde-Park-London",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkp6GkdaLVvl",
@@ -71,7 +78,8 @@
       "AEG PRESENTS",
       "THE ROYAL PARKS"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8427253/Celine-Dion-tickets-Sun-Jul-4-2027-Hyde-Park-London"
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkemmz5v",
@@ -134,6 +142,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8403836",
+        "url": "https://www.ticketliquidator.com/tickets/8403836/Celine-Dion-tickets-Thu-Jul-8-2027-Hyde-Park-London",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpeGkeMmz5V",
@@ -145,7 +160,8 @@
       "AEG PRESENTS",
       "THE ROYAL PARKS"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8403836/Celine-Dion-tickets-Thu-Jul-8-2027-Hyde-Park-London"
   },
   {
     "id": "tm-celine-dion-2027-london-1amzkpegkddo_6i",
@@ -208,6 +224,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8403837",
+        "url": "https://www.ticketliquidator.com/tickets/8403837/Celine-Dion-tickets-Fri-Jul-9-2027-Hyde-Park-London",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpeGkddo_6I",
@@ -219,6 +242,7 @@
       "AEG PRESENTS",
       "THE ROYAL PARKS"
     ],
-    "ticket_limit": 6
+    "ticket_limit": 6,
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8403837/Celine-Dion-tickets-Fri-Jul-9-2027-Hyde-Park-London"
   }
 ]

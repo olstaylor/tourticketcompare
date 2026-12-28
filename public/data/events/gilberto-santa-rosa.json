@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420031",
+        "url": "https://www.ticketliquidator.com/tickets/8420031/Gilberto-Santa-Rosa-tickets-Thu-Oct-28-2027-Cobb-Energy-Performing-Arts-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_blpZmZX",
@@ -74,7 +81,8 @@
         "end": "2027-10-29T00:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-atlanta-tickets-10-28-2027/event/107692636"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-atlanta-tickets-10-28-2027/event/107692636",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420031/Gilberto-Santa-Rosa-tickets-Thu-Oct-28-2027-Cobb-Energy-Performing-Arts-Centre"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-rosemont-vv1kvzvpxbga1gwmt",
@@ -144,6 +152,13 @@
         "verified": true,
         "last_verified_at": "2026-12-22",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8424330",
+        "url": "https://www.ticketliquidator.com/tickets/8424330/Gilberto-Santa-Rosa-tickets-Fri-Oct-29-2027-Rosemont-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvZvPxbGA1gwmt",
@@ -153,7 +168,8 @@
     "ticket_limit": 12,
     "genre": "Latin",
     "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-rosemont-tickets-10-29-2027/event/107692313",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2710292000"
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2710292000",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8424330/Gilberto-Santa-Rosa-tickets-Fri-Oct-29-2027-Rosemont-Theatre"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-charlotte-g5evz_bjhxba7",
@@ -216,6 +232,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8424331",
+        "url": "https://www.ticketliquidator.com/tickets/8424331/Gilberto-Santa-Rosa-tickets-Sun-Oct-31-2027-Ovens-Auditorium",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bJhxBa7",
@@ -227,7 +250,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-charlotte-tickets-10-31-2027/event/107692648"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-charlotte-tickets-10-31-2027/event/107692648",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8424331/Gilberto-Santa-Rosa-tickets-Sun-Oct-31-2027-Ovens-Auditorium"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-hollywood-vv1aazkpagkd_4vaf",
@@ -290,6 +314,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420032",
+        "url": "https://www.ticketliquidator.com/tickets/8420032/Gilberto-Santa-Rosa-tickets-Thu-Nov-4-2027-Dolby-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpaGkd_4vaF",
@@ -297,7 +328,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420032",
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-hollywood-tickets-11-4-2027/event/107692466"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-hollywood-tickets-11-4-2027/event/107692466",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420032/Gilberto-Santa-Rosa-tickets-Thu-Nov-4-2027-Dolby-Theatre"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-tucson-1av0z_bgknwx6z8",
@@ -353,13 +385,21 @@
         "verified": true,
         "last_verified_at": "2026-12-28",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420033",
+        "url": "https://www.ticketliquidator.com/tickets/8420033/Gilberto-Santa-Rosa-tickets-Fri-Nov-5-2027-Centennial-Hall-AZ",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_bGknwX6Z8",
     "timezone": "America/Phoenix",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8420033",
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420033/Gilberto-Santa-Rosa-tickets-Fri-Nov-5-2027-Centennial-Hall-AZ"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-las-vegas-z7r9jz1aakag7",
@@ -415,13 +455,21 @@
         "verified": true,
         "last_verified_at": "2026-12-28",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423853",
+        "url": "https://www.ticketliquidator.com/tickets/8423853/Gilberto-Santa-Rosa-tickets-Sat-Nov-6-2027-The-Theater-at-Virgin-Hotels-Las-Vegas",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAG7",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423853",
-    "genre": "World"
+    "genre": "World",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423853/Gilberto-Santa-Rosa-tickets-Sat-Nov-6-2027-The-Theater-at-Virgin-Hotels-Las-Vegas"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-san-jose-g5vyz_bcn7szi",
@@ -484,6 +532,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8424332",
+        "url": "https://www.ticketliquidator.com/tickets/8424332/Gilberto-Santa-Rosa-tickets-Sun-Nov-7-2027-San-Jose-Center-For-The-Performing-Arts",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_bcN7SzI",
@@ -494,7 +549,8 @@
       "LOUD AND LIVE"
     ],
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-san-jose-tickets-11-7-2027/event/107692656"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-san-jose-tickets-11-7-2027/event/107692656",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8424332/Gilberto-Santa-Rosa-tickets-Sun-Nov-7-2027-San-Jose-Center-For-The-Performing-Arts"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-grand-prairie-z7r9jz1aakaga",
@@ -550,13 +606,21 @@
         "verified": true,
         "last_verified_at": "2026-12-28",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8422776",
+        "url": "https://www.ticketliquidator.com/tickets/8422776/Gilberto-Santa-Rosa-tickets-Thu-Nov-18-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkAGA",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8422776",
-    "genre": "World"
+    "genre": "World",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8422776/Gilberto-Santa-Rosa-tickets-Thu-Nov-18-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-sugar-land-z7r9jz1aak7_-",
@@ -626,6 +690,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8426491",
+        "url": "https://www.ticketliquidator.com/tickets/8426491/Gilberto-Santa-Rosa-tickets-Fri-Nov-19-2027-Smart-Financial-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7_-",
@@ -634,7 +705,8 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8426491",
     "genre": "World",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2711192000",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-sugar-land-tickets-11-19-2027/event/107693158"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-sugar-land-tickets-11-19-2027/event/107693158",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8426491/Gilberto-Santa-Rosa-tickets-Fri-Nov-19-2027-Smart-Financial-Centre"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-salt-lake-city-z7r9jz1aak7fb",
@@ -690,13 +762,21 @@
         "verified": true,
         "last_verified_at": "2026-12-28",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423503",
+        "url": "https://www.ticketliquidator.com/tickets/8423503/Gilberto-Santa-Rosa-tickets-Sun-Nov-21-2027-Delta-Hall-at-The-George-S-and-Dolores-Dore-Eccles-Theater",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk7Fb",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423503",
-    "genre": "World"
+    "genre": "World",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423503/Gilberto-Santa-Rosa-tickets-Sun-Nov-21-2027-Delta-Hall-at-The-George-S-and-Dolores-Dore-Eccles-Theater"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-boston-vv177z_bgkrln54j",
@@ -759,6 +839,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420034",
+        "url": "https://www.ticketliquidator.com/tickets/8420034/Gilberto-Santa-Rosa-tickets-Fri-Dec-10-2027-Wang-Theater-At-The-Boch-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_bGkRLn54J",
@@ -770,7 +857,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-boston-tickets-12-10-2027/event/107692282"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-boston-tickets-12-10-2027/event/107692282",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420034/Gilberto-Santa-Rosa-tickets-Fri-Dec-10-2027-Wang-Theater-At-The-Boch-Center"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-fairfax-1avfz_bgkr5zqyu",
@@ -833,6 +921,13 @@
         "verified": true,
         "last_verified_at": "2026-12-22",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420035",
+        "url": "https://www.ticketliquidator.com/tickets/8420035/Gilberto-Santa-Rosa-tickets-Sat-Dec-11-2027-EagleBank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_bGkR5zQYU",
@@ -844,7 +939,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712112000"
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712112000",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420035/Gilberto-Santa-Rosa-tickets-Sat-Dec-11-2027-EagleBank-Arena"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-newark-vv17fz_bgkl_wnws",
@@ -907,6 +1003,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420037",
+        "url": "https://www.ticketliquidator.com/tickets/8420037/Gilberto-Santa-Rosa-tickets-Sun-Dec-12-2027-Prudential-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkl_WNwS",
@@ -918,7 +1021,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-newark-tickets-12-12-2027/event/107692284"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-newark-tickets-12-12-2027/event/107692284",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420037/Gilberto-Santa-Rosa-tickets-Sun-Dec-12-2027-Prudential-Center"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-orlando-1aefz_bgklq5aej",
@@ -988,6 +1092,13 @@
         "verified": true,
         "last_verified_at": "2026-12-22",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420038",
+        "url": "https://www.ticketliquidator.com/tickets/8420038/Gilberto-Santa-Rosa-tickets-Thu-Dec-16-2027-Kia-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AeFZ_bGklq5AEj",
@@ -1000,7 +1111,8 @@
     "ticket_limit": 12,
     "genre": "Latin",
     "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-orlando-tickets-12-16-2027/event/107692307",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712162000"
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa-2712162000",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420038/Gilberto-Santa-Rosa-tickets-Thu-Dec-16-2027-Kia-Center"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-miami-vvg1vz_brjkibe",
@@ -1070,6 +1182,13 @@
         "verified": true,
         "last_verified_at": "2026-12-22",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420039",
+        "url": "https://www.ticketliquidator.com/tickets/8420039/Gilberto-Santa-Rosa-tickets-Fri-Dec-17-2027-Kaseya-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bRjKIBe",
@@ -1081,7 +1200,8 @@
     ],
     "genre": "Latin",
     "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-miami-tickets-12-17-2027/event/107692654",
-    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa"
+    "ticombo_url": "https://www.ticombo.com/en/discover/event/gilberto-santa-rosa",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420039/Gilberto-Santa-Rosa-tickets-Fri-Dec-17-2027-Kaseya-Center"
   },
   {
     "id": "tm-gilberto-santa-rosa-2027-estero-vvg1vz_bn0h5g6",
@@ -1144,6 +1264,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8420040",
+        "url": "https://www.ticketliquidator.com/tickets/8420040/Gilberto-Santa-Rosa-tickets-Sun-Dec-19-2027-Hertz-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bN0H5g6",
@@ -1162,6 +1289,7 @@
         "end": "2027-12-19T22:00:00Z"
       }
     ],
-    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-estero-tickets-12-19-2027/event/107692644"
+    "stubhub_international_url": "https://www.stubhub.ie/gilberto-santa-rosa-estero-tickets-12-19-2027/event/107692644",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8420040/Gilberto-Santa-Rosa-tickets-Sun-Dec-19-2027-Hertz-Arena"
   }
 ]

@@ -1211,12 +1211,20 @@
         "verified": true,
         "last_verified_at": "2026-12-28",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8404939",
+        "url": "https://www.ticketliquidator.com/tickets/8404939/Lenny-Pearce-tickets-Sun-Aug-15-2027-Red-Rocks-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAgQ6",
     "timezone": "America/Denver",
     "status": "on-sale",
     "genre": "Dance/Electronic",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404939"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404939",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404939/Lenny-Pearce-tickets-Sun-Aug-15-2027-Red-Rocks-Amphitheatre"
   }
 ]

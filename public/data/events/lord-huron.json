@@ -1179,7 +1179,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-oakland-fox-theater-oakland-1-3-2027--concerts-country-and-folk/production/7382450",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-oakland-california-01-03-2027/event/1C0064FDDECE549A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1233,13 +1233,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180382/Lord-Huron-tickets-Sun-Jan-3-2027-Fox-Theater-Oakland",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T17:00:00Z",
-        "end": "2026-12-28T06:00:00Z"
-      }
     ],
     "genre": "Rock"
   },

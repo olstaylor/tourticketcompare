@@ -90473,7 +90473,7 @@
     "vividseats_url": "https://www.vividseats.com/sylvan-esso-tickets-del-mar-the-sound---del-mar-3-1-2027--concerts-dance-electronica/production/7144132",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sylvan-esso-del-mar-california-03-01-2027/event/0A0064C5CB48B87E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -90526,14 +90526,7 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8042799/Sylvan-Esso-tickets-Mon-Mar-1-2027-The-Sound-At-The-Del-Mar-Fairgrounds",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8042799",
     "ticket_limit": 4,
-    "genre": "Dance/Electronic",
-    "presales": [
-      {
-        "name": "Me + 3 4-Pack Offer",
-        "start": "2026-11-06T21:00:00Z",
-        "end": "2026-12-28T07:59:00Z"
-      }
-    ]
+    "genre": "Dance/Electronic"
   },
   {
     "id": "tm-sylvan-esso-2027-phoenix-17k8v0g6g3yxemg",
@@ -347993,7 +347986,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-oakland-fox-theater-oakland-1-3-2027--concerts-country-and-folk/production/7382450",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-oakland-california-01-03-2027/event/1C0064FDDECE549A",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -348047,13 +348040,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180382/Lord-Huron-tickets-Sun-Jan-3-2027-Fox-Theater-Oakland",
     "organizer_names": [
       "ANOTHER PLANET"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T17:00:00Z",
-        "end": "2026-12-28T06:00:00Z"
-      }
     ],
     "genre": "Rock"
   },
@@ -471554,7 +471540,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-san-jose-california-04-15-2027/event/1C00650BF7D1F3E2",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471628,11 +471614,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-21T17:00:00Z",
         "end": "2027-04-09T05:00:00Z"
-      },
-      {
-        "name": "Holiday Flash Sale",
-        "start": "2026-12-24T18:00:00Z",
-        "end": "2026-12-28T06:00:00Z"
       },
       {
         "name": "New Year's Flash Sale",
@@ -471857,7 +471838,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-glendale-desert-diamond-arena-4-24-2027/production/7447791",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-glendale-arizona-04-24-2027/event/1900650EB92CA8F9",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -471927,11 +471908,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-08-21T17:00:00Z",
         "end": "2027-04-18T05:00:00Z"
-      },
-      {
-        "name": "Holiday Flash Sale",
-        "start": "2026-12-24T17:00:00Z",
-        "end": "2026-12-28T05:00:00Z"
       },
       {
         "name": "New Year's Flash Sale",
@@ -472052,7 +472028,7 @@
     "vividseats_url": "https://www.vividseats.com/yuri-tickets-rosemont-rosemont-theatre-5-1-2027/production/7447793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuri-lucero-entre-amigas-tour-rosemont-illinois-05-01-2027/event/04006506BA39BA05",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -472125,11 +472101,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-08-21T15:00:00Z",
         "end": "2027-04-25T03:00:00Z"
-      },
-      {
-        "name": "Holiday Flash Sale",
-        "start": "2026-12-24T16:00:00Z",
-        "end": "2026-12-28T04:00:00Z"
       },
       {
         "name": "New Year's Flash",
@@ -508212,7 +508183,7 @@
     "vividseats_url": "https://www.vividseats.com/alanis-morissette-tickets-las-vegas-fontainebleau-las-vegas-1-1-2027--concerts-pop/production/7730452",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alanis-morissette-las-vegas-nevada-01-01-2027/event/17006551D11B0B08",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -508255,7 +508226,12 @@
     "ticketmaster_discovery_event_id": "1A9Zk4oGkdokYiF",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-alanis-morissette-2027-atlantic-city-vv1aezk4bgkdkcau6",
@@ -508273,7 +508249,7 @@
     "vividseats_url": "https://www.vividseats.com/alanis-morissette-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-1-2-2027/production/7761493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alanis-morissette-atlantic-city-new-jersey-01-02-2027/event/02006558C6389347",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -508316,6 +508292,11 @@
     "ticketmaster_discovery_event_id": "vv1AeZk4bGkdkCau6",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344176"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344176",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   }
 ]

@@ -1403,7 +1403,7 @@
     "vividseats_url": "https://www.vividseats.com/sylvan-esso-tickets-del-mar-the-sound---del-mar-3-1-2027--concerts-dance-electronica/production/7144132",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/sylvan-esso-del-mar-california-03-01-2027/event/0A0064C5CB48B87E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1456,14 +1456,7 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8042799/Sylvan-Esso-tickets-Mon-Mar-1-2027-The-Sound-At-The-Del-Mar-Fairgrounds",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8042799",
     "ticket_limit": 4,
-    "genre": "Dance/Electronic",
-    "presales": [
-      {
-        "name": "Me + 3 4-Pack Offer",
-        "start": "2026-11-06T21:00:00Z",
-        "end": "2026-12-28T07:59:00Z"
-      }
-    ]
+    "genre": "Dance/Electronic"
   },
   {
     "id": "tm-sylvan-esso-2027-phoenix-17k8v0g6g3yxemg",

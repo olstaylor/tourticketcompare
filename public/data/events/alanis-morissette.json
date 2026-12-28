@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/alanis-morissette-tickets-las-vegas-fontainebleau-las-vegas-1-1-2027--concerts-pop/production/7730452",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alanis-morissette-las-vegas-nevada-01-01-2027/event/17006551D11B0B08",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -58,7 +58,12 @@
     "ticketmaster_discovery_event_id": "1A9Zk4oGkdokYiF",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-alanis-morissette-2027-atlantic-city-vv1aezk4bgkdkcau6",
@@ -76,7 +81,7 @@
     "vividseats_url": "https://www.vividseats.com/alanis-morissette-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-1-2-2027/production/7761493",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alanis-morissette-atlantic-city-new-jersey-01-02-2027/event/02006558C6389347",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-28",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -119,6 +124,11 @@
     "ticketmaster_discovery_event_id": "vv1AeZk4bGkdkCau6",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344176"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8344176",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   }
 ]

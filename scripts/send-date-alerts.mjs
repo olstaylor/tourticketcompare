@@ -135,6 +135,10 @@ export function listedDatesFor(events, artistSlug, now = Date.now()) {
 
 // ── Who is due ─────────────────────────────────────────────────────────────
 
+// Domains reserved for documentation (RFC 2606). Resend rejects them, and a
+// failed send stays due, so one such signup would fail every run.
+const RESERVED_DOMAIN = /@(?:[^@]*\.)?(?:example\.(?:com|net|org)|example|invalid)$/i;
+
 export function planAlerts({ interests = [], unsubscribes = [], sends = [], artists = [], events = [], now = Date.now() }) {
   const artistBySlug = new Map(artists.map((artist) => [artist.slug, artist]));
   const unsubscribedAt = new Map(unsubscribes.map((row) => [row.email, row.unsubscribed_at]));
@@ -147,10 +151,11 @@ export function planAlerts({ interests = [], unsubscribes = [], sends = [], arti
   );
   const datesCache = new Map();
   const due = [];
-  const skipped = { unknown_artist: 0, artist_under_review: 0, no_listed_dates: 0, unsubscribed: 0, already_sent: 0 };
+  const skipped = { unknown_artist: 0, artist_under_review: 0, no_listed_dates: 0, unsubscribed: 0, already_sent: 0, undeliverable: 0 };
 
   for (const interest of interests) {
     const { email, artist_slug: slug } = interest;
+    if (RESERVED_DOMAIN.test(email)) { skipped.undeliverable += 1; continue; }
     const artist = artistBySlug.get(slug);
     if (!artist) { skipped.unknown_artist += 1; continue; }
     if (artist.indexing_status === "review_required") { skipped.artist_under_review += 1; continue; }
@@ -469,7 +474,8 @@ function selfTest() {
     { email: "d@x.test", artist_slug: "olivia-rodrigo", updated_at: "2026-09-30T00:00:00Z" },
     { email: "e@x.test", artist_slug: "tame-impala", updated_at: "2026-07-24T00:00:00Z" },
     { email: "f@x.test", artist_slug: "rosalia", updated_at: "2026-07-24T00:00:00Z" },
-    { email: "g@x.test", artist_slug: "gone", updated_at: "2026-07-24T00:00:00Z" }
+    { email: "g@x.test", artist_slug: "gone", updated_at: "2026-07-24T00:00:00Z" },
+    { email: "h@example.com", artist_slug: "olivia-rodrigo", updated_at: "2026-07-24T00:00:00Z" }
   ];
   const unsubscribes = [
     { email: "b@x.test", unsubscribed_at: "2026-08-01T00:00:00Z" },
@@ -481,7 +487,7 @@ function selfTest() {
   ];
   const plan = planAlerts({ interests, unsubscribes, sends, artists, events, now });
   assert.deepEqual(plan.due.map((alert) => alert.email).sort(), ["a@x.test", "d@x.test"], "due: a failed send (retried), and a re-signup after unsubscribing");
-  assert.deepEqual(plan.skipped, { unknown_artist: 1, artist_under_review: 1, no_listed_dates: 1, unsubscribed: 1, already_sent: 1 });
+  assert.deepEqual(plan.skipped, { unknown_artist: 1, artist_under_review: 1, no_listed_dates: 1, unsubscribed: 1, already_sent: 1, undeliverable: 1 });
   assert.deepEqual(summarizeByArtist(plan.due), [["olivia-rodrigo", 2]]);
 
   const token = "a".repeat(48);

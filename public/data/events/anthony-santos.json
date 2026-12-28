@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-27",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8383230",
+        "url": "https://www.ticketliquidator.com/tickets/8383230/Anthony-Santos-tickets-Sat-May-29-2027-Prudential-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-28",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4SGkdQnkwJ",
@@ -68,6 +75,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8383230",
     "stubhub_international_url": "https://www.stubhub.ie/anthony-santos-newark-tickets-5-29-2027/event/107685781",
     "ticket_limit": 8,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8383230/Anthony-Santos-tickets-Sat-May-29-2027-Prudential-Center"
   }
 ]

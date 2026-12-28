@@ -77,6 +77,7 @@ export const OG_CARDS = {
   "/artists/blue-october/tickets/portland-united-states": {"url":"/og/artists-blue-october-tickets-portland-united-states.png","alt":"Tickets: Blue October in Portland"},
   "/artists/blue-october/tickets/sacramento-united-states": {"url":"/og/artists-blue-october-tickets-sacramento-united-states.png","alt":"Tickets: Blue October in Sacramento"},
   "/artists/bon-jovi": {"url":"/og/artists-bon-jovi.png","alt":"Tickets & tour dates: Bon Jovi"},
+  "/artists/bon-jovi/presale": {"url":"/og/artists-bon-jovi-presale.png","alt":"Presale: Bon Jovi"},
   "/artists/bon-jovi/ticket-prices": {"url":"/og/artists-bon-jovi-ticket-prices.png","alt":"Ticket prices: Bon Jovi"},
   "/artists/bon-jovi/tickets/munich-germany": {"url":"/og/artists-bon-jovi-tickets-munich-germany.png","alt":"Tickets: Bon Jovi in Munich"},
   "/artists/bon-jovi/tickets/vienna-austria": {"url":"/og/artists-bon-jovi-tickets-vienna-austria.png","alt":"Tickets: Bon Jovi in Vienna"},

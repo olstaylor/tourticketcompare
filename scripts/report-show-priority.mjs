@@ -1,15 +1,15 @@
 #!/usr/bin/env node
 // Daily ranked list of upcoming shows (owner decision 2026-10-11). The stored
 // list keeps the legacy expected-commission order for the lanes that read it;
-// the issue and markdown show observed clicks, tiers and £ ranges instead
+// private markdown shows observed clicks, tiers and £ ranges instead
 // (owner request 2026-11-23, scripts/lib/show-priority-report.mjs). Scoring lives in scripts/lib/show-priority.mjs; this script
 // gathers the inputs, prints the top of the list, and with flags:
 //
 //   --apply        stores the list in D1 (`show_priority`) for the lanes that
 //                  read it: price snapshots refresh these shows first, and
 //                  the provider sync checks their artists first
-//   --issue        rewrites the rolling `automation:show-priority` issue, which
-//                  the weekly social pack reads
+//   --issue        updates the rolling `automation:show-priority` status issue
+//                  without publishing the private ranking
 //   --json <file>  writes the full ranking (select-event-indexing-batch.mjs
 //                  --priority-file reads it)
 //   --gap-artists <provider>  prints the stored list's artists missing that
@@ -40,7 +40,7 @@ const execFileAsync = promisify(execFile);
 const REPO_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const DATABASE = "tourticketcompare-demand";
 const LABEL = "automation:show-priority";
-const ISSUE_TITLE = "Show priority: where visitors are clicking";
+const ISSUE_TITLE = "Show priority: daily status";
 const STORED_ROWS = 100;
 const STORED_GAPS = 50;
 const DAY_MS = 86400000;
@@ -125,7 +125,7 @@ export function renderMarkdown(ranked, { top = 25, generatedAt, localDates = new
     lines.push(`| ${i + 1} | ${row.artist_name}, ${row.venue || row.city} (${row.city}) | ${showDate(row)} | ${urgencyBand(row.days_out)} | ${row.event_clickers_14d} | ${TIER_LABEL[evidenceTier(row)]} | ${price} | ${paying} | ${formatRange(weeklyRange(row))} |`);
   });
   if (!events.length) lines.push("| | No show has a recorded seller click in 14 days | | | | | | | |");
-  if (events.length > top) lines.push("", `${events.length - top} more shows have 1+ clicks (full list in the run artifact).`);
+  if (events.length > top) lines.push("", `${events.length - top} more shows have 1+ clicks (use private JSON output for the full list).`);
 
   const artists = artistLevel(ranked);
   if (artists.length) {
@@ -165,11 +165,29 @@ async function gh(method, apiPath, body) {
   return res.json();
 }
 
+// Public status is intentionally independent of the ranked rows. The same
+// status is used for the issue even when an operator runs the script locally.
+export function renderPublicStatus(generatedAt, stored) {
+  return [
+    "# Show priority: daily status", "", `Updated ${generatedAt}.`, "",
+    stored ? "Ranking stored successfully." : "Ranking completed (not stored).", "",
+    "Detailed figures are withheld from the public repository. Use the private operator report."
+  ].join("\n");
+}
+
+export function validateOutputFlags(argv, actions) {
+  if (actions && (argv.includes("--json") || argv.includes("--markdown"))) {
+    throw new Error("Private ranking files must not be written by GitHub Actions.");
+  }
+}
+
 async function main(argv) {
   const arg = (name, fallback) => {
     const i = argv.indexOf(name);
     return i === -1 ? fallback : argv[i + 1];
   };
+  const actions = process.env.GITHUB_ACTIONS === "true";
+  validateOutputFlags(argv, actions);
   const remote = !argv.includes("--local");
   const top = Math.max(1, Math.min(100, Number(arg("--top", 25)) || 25));
 
@@ -189,8 +207,8 @@ async function main(argv) {
   const events = readJson("public/data/events.json");
   const ranked = rankShows({ events, isConfigured: providerConfiguredTest(readJson("public/data/catalog.json")), ...inputs, now: now.getTime() });
   const generatedAt = now.toISOString().slice(0, 16).replace("T", " ") + " UTC";
-  const body = renderMarkdown(ranked, { top, generatedAt, localDates: localDatesById(events) });
-  console.log(body);
+  const body = actions ? null : renderMarkdown(ranked, { top, generatedAt, localDates: localDatesById(events) });
+  if (body !== null) console.log(body);
 
   const jsonPath = arg("--json", "");
   if (jsonPath) writeFileSync(jsonPath, `${JSON.stringify({ generated_at: now.toISOString(), shows: ranked }, null, 2)}\n`);
@@ -200,12 +218,13 @@ async function main(argv) {
   if (argv.includes("--apply")) {
     const sql = buildReplaceSql(rowsToStore(ranked), now.toISOString()).map((s) => `${s};`).join("\n");
     await execFileAsync("npx", ["wrangler", "d1", "execute", DATABASE, remote ? "--remote" : "--local", "--command", sql, "--json"], { cwd: REPO_ROOT, maxBuffer: 10 * 1024 * 1024, timeout: 120000 });
-    console.log(`Stored ${rowsToStore(ranked).length} shows in show_priority.`);
+    console.log(actions ? "Ranking stored successfully." : `Stored ${rowsToStore(ranked).length} shows in show_priority.`);
   }
   if (argv.includes("--issue")) {
     const open = await gh("GET", `/issues?state=open&labels=${encodeURIComponent(LABEL)}`);
-    if (open[0]) await gh("PATCH", `/issues/${open[0].number}`, { title: ISSUE_TITLE, body });
-    else await gh("POST", "/issues", { title: ISSUE_TITLE, body, labels: [LABEL] });
+    const publicBody = renderPublicStatus(generatedAt, argv.includes("--apply"));
+    if (open[0]) await gh("PATCH", `/issues/${open[0].number}`, { title: ISSUE_TITLE, body: publicBody });
+    else await gh("POST", "/issues", { title: ISSUE_TITLE, body: publicBody, labels: [LABEL] });
     console.log(`Show priority issue ${open[0] ? `#${open[0].number} updated` : "created"}.`);
   }
   return 0;
@@ -316,7 +335,14 @@ function selfTest() {
   const expected = ["2027-03-05", "2027-03-06", "2027-03-10", "2027-03-12 (UTC, venue date unknown)"];
   assert.deepEqual(dateCells(printed), [...expected, ...expected], "US evenings print the venue's night in both tables; an unknown zone says so");
   assert.equal(JSON.stringify(nightRows), before, "rows, order and stored dates are untouched");
-  return 36;
+  const status = renderPublicStatus("2026-10-11 12:00 UTC", true);
+  assert.equal(status, "# Show priority: daily status\n\nUpdated 2026-10-11 12:00 UTC.\n\nRanking stored successfully.\n\nDetailed figures are withheld from the public repository. Use the private operator report.");
+  assert.ok(!renderPublicStatus("x", false).includes("stored successfully"));
+  assert.throws(() => validateOutputFlags(["--json", "private.json"], true), /Private ranking files/);
+  assert.throws(() => validateOutputFlags(["--markdown", "private.md"], true), /Private ranking files/);
+  assert.doesNotThrow(() => validateOutputFlags(["--json", "private.json", "--markdown", "private.md"], false));
+  assert.doesNotThrow(() => validateOutputFlags(["--gap-artists", "ticketnetwork"], true));
+  return 42;
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -325,7 +351,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     console.log(`Show priority self-test passed (${selfTest()} checks).`);
   } else {
     main(argv).then((code) => process.exit(code), (error) => {
-      console.error([error?.message, error?.stderr].filter(Boolean).join("\n") || error);
+      // A rejected child process can include SQL arguments and result data.
+      console.error(process.env.GITHUB_ACTIONS === "true" ? "Show priority failed; inspect the private operator report." : [error?.message, error?.stderr].filter(Boolean).join("\n") || error);
       process.exit(1);
     });
   }

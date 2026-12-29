@@ -806,6 +806,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   const us = await read(VIVID_LOW_US);
   assert(us.top === "USD 90 on Vivid Seats" && us.button === "vivid-seats" && us.card.includes("USD 90 on Vivid Seats"), `in the US Vivid Seats is still named lowest (got ${us.top}, ${us.card})`);
   assert(!us.body.includes(LEFT_OUT), "and nothing is said to be left out");
+  assert(us.body.includes("StubHub prices are before fees") && !us.answer.includes("StubHub"), "a StubHub fee note about another seller sits under the list, not in the price card");
 
   const de = await read(VIVID_LOW_DE);
   assert(de.card.includes("USD 110 on StubHub International"), `outside the US and Canada the card leaves Vivid Seats out (got ${de.card})`);

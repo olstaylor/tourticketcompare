@@ -8174,9 +8174,14 @@ function sellerFeeText(spec, show) {
 // Why the seller named cheapest is the one it is, when a StubHub price is on
 // the night: its before-fee figure can be the smallest number without being the
 // lowest price. "" when no StubHub price is shown.
-function nightFeeNoteHtml(row) {
+// `part` splits it on a show page: the price card carries the note only when it
+// is about the price the card names ("card"); otherwise it sits under the seller
+// list, beside the StubHub price it explains ("list").
+function nightFeeNoteHtml(row, part = "") {
   const stubhub = STUBHUB_FEE_TEST ? row?.lanes.find((lane) => lane.provider === STUBHUB_SLUG) : null;
   if (!stubhub) return "";
+  const aboutCard = !row.claim || row.claim.provider === STUBHUB_SLUG || stubhub.price < row.claim.price;
+  if (part && aboutCard !== (part === "card")) return "";
   const amount = formatServerPrice(stubhub.price, stubhub.currency);
   const claim = row.claim;
   if (!claim) return `<p class="night-why"><strong>No cheapest seller named here.</strong> StubHub's ${escapeHtml(amount)} is before fees, and we can't confirm the fees on every other price.</p>`;
@@ -8227,7 +8232,7 @@ function nightsSpanYears(shows) {
 // Every seller for one date, in the site's usual order, with the same tracked
 // links as every other date card. Used inside a night on the artist page and as
 // the list on the show's own page.
-function nightSellersHtml(show, row, specs, { artist, isIndexableArtist, artistChecks = [], feeNote = true }) {
+function nightSellersHtml(show, row, specs, { artist, isIndexableArtist, artistChecks = [], feeNote = true, feeNotePart = "" }) {
   const showId = String(show.id || "");
   const claim = nightPrice(row);
   const onsalePending = publicOnsalePending(show);
@@ -8252,7 +8257,7 @@ function nightSellersHtml(show, row, specs, { artist, isIndexableArtist, artistC
   const noneHtml = !specs.length && !onsalePending ? `<p class="disclosure-note">No ticket link for this date yet.</p>` : "";
   const groupHtml = buttons.length || checkButtons.length ? `<div class="provider-cta-group">${buttons.join("")}${checkButtons.join("")}</div>` : "";
   const checkNoteHtml = checks.length && !specs.length ? `<p class="disclosure-note" data-artist-check-note>${escapeHtml(artistCheckNoteText(artist.name, checks))}</p>` : "";
-  return `${onsaleHtml}${noneHtml}${groupHtml}${checkNoteHtml}${feeNote ? nightFeeNoteHtml(row) : ""}${specs.length ? renderServerPriceNotes(specs, pricesWereChecked(show), show, { feeNoteHtml: "" }) : ""}`;
+  return `${onsaleHtml}${noneHtml}${groupHtml}${checkNoteHtml}${feeNote ? nightFeeNoteHtml(row, feeNotePart) : ""}${specs.length ? renderServerPriceNotes(specs, pricesWereChecked(show), show, { feeNoteHtml: "" }) : ""}`;
 }
 
 // One night: the closed row (date, seller, price) and, inside it, every seller
@@ -8374,7 +8379,7 @@ function renderNightListHtml(artist, shows, rows, options) {
   const sortable = sortCurrencies.length >= 3 && new Set(sortCurrencies).size === 1;
   const sortHtml = sortable ? '<button type="button" class="night-sort" data-night-sort aria-pressed="false" hidden>Price: low to high</button>' : "";
   const key = anyPrice && groups.length > 1
-    ? `<div class="night-tools"><p class="night-key">Taller bar, higher price.${bestShowId ? ' <span><i aria-hidden="true"></i>Cheapest.</span>' : ""}</p>${sortHtml}</div>`
+    ? `<div class="night-tools"><p class="night-key"><span>Taller bar, higher price.</span>${bestShowId ? ' <span><i aria-hidden="true"></i>Cheapest night</span>' : ""}</p>${sortHtml}</div>`
     : "";
   const cutNote = cuts.length ? `<p class="night-note">Bars stop at ${escapeHtml(joinNames(cuts))}, so the dearest nights cost more than their bar suggests.</p>` : "";
   return `<section class="night-list" aria-labelledby="artistShowBoard" data-night-list><div class="night-head"><h2 id="artistShowBoard">${groups.length > 1 ? "Every night, by city" : shows.length > 1 ? "Every night" : "Compare sellers"}</h2>${filters}</div>${key}<div class="city-list">${cities}</div><p class="night-note" data-night-empty role="status" hidden></p>${cutNote}${renderMoneyDisclosureHtml({ prices: shows.some(hasApprovedServerPriceSnapshot) })}</section>`;
@@ -9451,7 +9456,7 @@ function renderShowPriceHtml(artist, show, row, { gaugeHtml, dateLabel }) {
     ? "Price before fees"
     : lane.provider === "vivid-seats" && !vividNonUsBasis(show.country) ? "Says fees are included" : "Fees not confirmed";
   const heading = !row.claim ? "One listed price" : row.comparable.length > 1 ? "Lowest price we can compare" : row.lanes.length > 1 ? "The one price we can compare" : "The one price we can show";
-  const why = nightFeeNoteHtml(row);
+  const why = nightFeeNoteHtml(row, "card");
   return `<section class="cheap show-price" aria-labelledby="eventAnswerTitle"><div><h2 id="eventAnswerTitle">${heading}</h2><p class="cheap-price">${priceFigureHtml(amount)}</p><p>on <strong>${escapeHtml(lane.name)}</strong></p><p class="cheap-basis">${escapeHtml(fee)}. The final total is set at checkout. ${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}</p></div><div class="cheap-act">${gaugeHtml}${button}${why}</div></section>`;
 }
 
@@ -9699,7 +9704,7 @@ function renderEventPageBody(route, events, env) {
   const rescheduledHtml = eventLifecycle(show) === EVENT_LIFECYCLE.RESCHEDULED
     ? `<p class="night-facts" data-event-lifecycle="rescheduled">Date changed: this is the new date.${previousDate ? ` Previously scheduled: <time datetime="${escapeAttr(previousDate)}">${escapeHtml(formatShowDateServer(previousDate, show.previous_start_timezone))}</time>.` : ""}</p>`
     : "";
-  const sellersHtml = nightSellersHtml(show, row, ctaSpecs, { artist, isIndexableArtist: true, feeNote: !answerHtml });
+  const sellersHtml = nightSellersHtml(show, row, ctaSpecs, { artist, isIndexableArtist: true, feeNote: true, feeNotePart: answerHtml ? "list" : "" });
   const otherNightsHtml = renderCityNightsHtml(artist, show, route, events, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability });
   const sideHtml = `${otherNightsHtml}${priceRangeHtml}`;
   const alertHtml = renderEventAlertHtml(artist, show, row, held);

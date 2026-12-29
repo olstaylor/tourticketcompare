@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "3C006538EE3C378B",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-new-york-new-york-02-19-2027/event/3C006538EE3C378B",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/new-york-new-york-radio-city-music-hall-2027-02-19-8-pm/concert/18622124",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-new-york-radio-city-music-hall-2-19-2027/production/7610981",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-new-york-new-york-02-19-2027/event/3C006538EE3C378B",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7610981,
+        "url": "https://www.vividseats.com/all-time-low-tickets-new-york-radio-city-music-hall-2-19-2027/production/7610981",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -77,7 +77,7 @@
     "ticketmaster_event_id": "3C006538EE4F378F",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-new-york-new-york-02-20-2027/event/3C006538EE4F378F",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/new-york-new-york-radio-city-music-hall-2027-02-20-8-pm/concert/18633991",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-new-york-radio-city-music-hall-2-20-2027/production/7626266",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-new-york-new-york-02-20-2027/event/3C006538EE4F378F",
     "last_verified_at": null,
@@ -99,11 +99,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7626266,
+        "url": "https://www.vividseats.com/all-time-low-tickets-new-york-radio-city-music-hall-2-20-2027/production/7626266",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -137,7 +137,7 @@
     "ticketmaster_event_id": "0E006578E605BE8A",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-atlanta-georgia-07-11-2027/event/0E006578E605BE8A",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/atlanta-georgia-coca-cola-roxy-theatre-2027-07-11-7-pm/concert/19022791",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-atlanta-coca-cola-roxy-theatre-7-11-2027--concerts-alternative/production/7979331",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-atlanta-georgia-07-11-2027/event/0E006578E605BE8A",
     "last_verified_at": null,
@@ -159,11 +159,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979331,
+        "url": "https://www.vividseats.com/all-time-low-tickets-atlanta-coca-cola-roxy-theatre-7-11-2027--concerts-alternative/production/7979331",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -190,7 +190,7 @@
     "ticketmaster_event_id": "2D006577B8CB9ECD",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-charlotte-north-carolina-07-13-2027/event/2D006577B8CB9ECD",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/charlotte-north-carolina-skyla-credit-union-amphitheatre-2027-07-13-7-pm/concert/19022790",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-charlotte-skyla-credit-union-amphitheatre-7-13-2027--concerts-alternative/production/7979333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-charlotte-north-carolina-07-13-2027/event/2D006577B8CB9ECD",
     "last_verified_at": null,
@@ -212,11 +212,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979333,
+        "url": "https://www.vividseats.com/all-time-low-tickets-charlotte-skyla-credit-union-amphitheatre-7-13-2027--concerts-alternative/production/7979333",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -243,7 +243,7 @@
     "ticketmaster_event_id": "1B00657EEBE849C3",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-nashville-tennessee-07-14-2027/event/1B00657EEBE849C3",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/nashville-tennessee-the-truth-nashville-2027-07-14-7-pm/concert/19022792",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-nashville-the-truth-7-14-2027--concerts-alternative/production/7979335",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-nashville-tennessee-07-14-2027/event/1B00657EEBE849C3",
     "last_verified_at": null,
@@ -265,11 +265,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979335,
+        "url": "https://www.vividseats.com/all-time-low-tickets-nashville-the-truth-7-14-2027--concerts-alternative/production/7979335",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -303,7 +303,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAVOy",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVOy",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/central-east-austin-texas-united-heritage-hall-2027-07-16-7-pm/concert/19022793",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-central-east-austin-united-heritage-hall-7-16-2027--concerts-alternative/production/7979409",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVOy",
     "last_verified_at": null,
@@ -325,11 +325,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979409,
+        "url": "https://www.vividseats.com/all-time-low-tickets-central-east-austin-united-heritage-hall-7-16-2027--concerts-alternative/production/7979409",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -356,7 +356,7 @@
     "ticketmaster_event_id": "0C006582D7DC760B",
     "ticketmaster_url": "https://www.ticketmaster.com/alt-1037-presents-all-time-low-irving-texas-07-17-2027/event/0C006582D7DC760B",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/irving-texas-the-pavilion-at-toyota-music-factory-2027-07-17-7-pm/concert/19022794",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-irving-pavilion-at-toyota-music-factory-7-17-2027--concerts-alternative/production/7979339",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alt-1037-presents-all-time-low-irving-texas-07-17-2027/event/0C006582D7DC760B",
     "last_verified_at": null,
@@ -378,11 +378,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979339,
+        "url": "https://www.vividseats.com/all-time-low-tickets-irving-pavilion-at-toyota-music-factory-7-17-2027--concerts-alternative/production/7979339",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -409,7 +409,7 @@
     "ticketmaster_event_id": "190065822460B0BF",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-phoenix-arizona-07-19-2027/event/190065822460B0BF",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/phoenix-arizona-arizona-financial-theatre-2027-07-19-7-pm/concert/19022795",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-phoenix-arizona-financial-theatre-7-19-2027--concerts-alternative/production/7979341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-phoenix-arizona-07-19-2027/event/190065822460B0BF",
     "last_verified_at": null,
@@ -431,11 +431,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979341,
+        "url": "https://www.vividseats.com/all-time-low-tickets-phoenix-arizona-financial-theatre-7-19-2027--concerts-alternative/production/7979341",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -469,7 +469,7 @@
     "ticketmaster_event_id": "09006582B92E9C3D",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-los-angeles-california-07-20-2027/event/09006582B92E9C3D",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/los-angeles-california-the-greek-theatre-los-angeles-2027-07-20-7-pm/concert/19022802",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-los-angeles-greek-theatre---los-angeles-7-20-2027--concerts-alternative/production/7979345",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-los-angeles-california-07-20-2027/event/09006582B92E9C3D",
     "last_verified_at": null,
@@ -491,11 +491,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979345,
+        "url": "https://www.vividseats.com/all-time-low-tickets-los-angeles-greek-theatre---los-angeles-7-20-2027--concerts-alternative/production/7979345",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -522,7 +522,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAMb9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMb9",
     "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/san-francisco-california-the-midway-sf-2027-07-21-8-pm/concert/19022803",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-san-francisco-the-midway---san-francisco-7-21-2027--concerts-alternative/production/7979411",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMb9",
     "last_verified_at": null,
@@ -544,11 +544,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979411,
+        "url": "https://www.vividseats.com/all-time-low-tickets-san-francisco-the-midway---san-francisco-7-21-2027--concerts-alternative/production/7979411",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -575,7 +575,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAzeA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzeA",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-portland-stumptown-music-hall-7-23-2027--concerts-alternative/production/7991783",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzeA",
     "last_verified_at": null,
@@ -597,11 +597,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991783,
+        "url": "https://www.vividseats.com/all-time-low-tickets-portland-stumptown-music-hall-7-23-2027--concerts-alternative/production/7991783",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -628,7 +628,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAV-x",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAV-x",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-tacoma-dune-peninsula-at-point-defiance-park-7-24-2027--concerts-alternative/production/7979413",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAV-x",
     "last_verified_at": null,
@@ -650,11 +650,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979413,
+        "url": "https://www.vividseats.com/all-time-low-tickets-tacoma-dune-peninsula-at-point-defiance-park-7-24-2027--concerts-alternative/production/7979413",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -734,7 +734,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAz7g",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7g",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-morrison-red-rocks-amphitheatre-7-27-2027--concerts-alternative/production/7979425",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7g",
     "last_verified_at": null,
@@ -756,11 +756,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979425,
+        "url": "https://www.vividseats.com/all-time-low-tickets-morrison-red-rocks-amphitheatre-7-27-2027--concerts-alternative/production/7979425",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -787,7 +787,7 @@
     "ticketmaster_event_id": "07006574D9539176",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-milwaukee-wisconsin-07-30-2027/event/07006574D9539176",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-milwaukee-landmark-credit-union-live-7-30-2027--concerts-alternative/production/7979347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-milwaukee-wisconsin-07-30-2027/event/07006574D9539176",
     "last_verified_at": null,
@@ -809,11 +809,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979347,
+        "url": "https://www.vividseats.com/all-time-low-tickets-milwaukee-landmark-credit-union-live-7-30-2027--concerts-alternative/production/7979347",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -840,7 +840,7 @@
     "ticketmaster_event_id": "05006581912AA7F9",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-indianapolis-indiana-07-31-2027/event/05006581912AA7F9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-7-31-2027--concerts-alternative/production/7979429",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-indianapolis-indiana-07-31-2027/event/05006581912AA7F9",
     "last_verified_at": null,
@@ -862,11 +862,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979429,
+        "url": "https://www.vividseats.com/all-time-low-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-7-31-2027--concerts-alternative/production/7979429",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -905,7 +905,7 @@
     "ticketmaster_event_id": "0800657EEA55797B",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-sterling-heights-michigan-08-01-2027/event/0800657EEA55797B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-sterling-heights-michigan-lottery-amphitheatre-at-freedom-hill-8-1-2027--concerts-alternative/production/7979363",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-sterling-heights-michigan-08-01-2027/event/0800657EEA55797B",
     "last_verified_at": null,
@@ -927,11 +927,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979363,
+        "url": "https://www.vividseats.com/all-time-low-tickets-sterling-heights-michigan-lottery-amphitheatre-at-freedom-hill-8-1-2027--concerts-alternative/production/7979363",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1011,7 +1011,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAzvx",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzvx",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-cleveland-jacobs-pavilion-at-nautica-8-4-2027--concerts-alternative/production/7979431",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzvx",
     "last_verified_at": null,
@@ -1033,11 +1033,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979431,
+        "url": "https://www.vividseats.com/all-time-low-tickets-cleveland-jacobs-pavilion-at-nautica-8-4-2027--concerts-alternative/production/7979431",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1064,7 +1064,7 @@
     "ticketmaster_event_id": "1D006576FC4D33AC",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-uncasville-connecticut-08-06-2027/event/1D006576FC4D33AC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-uncasville-mohegan-sun-arena-ct-8-6-2027--concerts-alternative/production/7979365",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-uncasville-connecticut-08-06-2027/event/1D006576FC4D33AC",
     "last_verified_at": null,
@@ -1086,11 +1086,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979365,
+        "url": "https://www.vividseats.com/all-time-low-tickets-uncasville-mohegan-sun-arena-ct-8-6-2027--concerts-alternative/production/7979365",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1117,7 +1117,7 @@
     "ticketmaster_event_id": "010065819C437896",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-07-2027/event/010065819C437896",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-7-2027--concerts-alternative/production/7979367",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-07-2027/event/010065819C437896",
     "last_verified_at": null,
@@ -1139,11 +1139,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979367,
+        "url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-7-2027--concerts-alternative/production/7979367",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1177,7 +1177,7 @@
     "ticketmaster_event_id": "01006581BAD0B144",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-08-2027/event/01006581BAD0B144",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-8-2027/production/8005183",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-08-2027/event/01006581BAD0B144",
     "last_verified_at": null,
@@ -1199,11 +1199,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8005183,
+        "url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-8-2027/production/8005183",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1237,7 +1237,7 @@
     "ticketmaster_event_id": "1600658196D84452",
     "ticketmaster_url": "https://www.ticketmaster.com/wxdx-presents-all-time-low-presents-pittsburgh-pennsylvania-08-10-2027/event/1600658196D84452",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-pittsburgh-citizens-live-at-the-wylie-8-10-2027--concerts-alternative/production/7979369",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/wxdx-presents-all-time-low-presents-pittsburgh-pennsylvania-08-10-2027/event/1600658196D84452",
     "last_verified_at": null,
@@ -1259,11 +1259,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979369,
+        "url": "https://www.vividseats.com/all-time-low-tickets-pittsburgh-citizens-live-at-the-wylie-8-10-2027--concerts-alternative/production/7979369",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1290,7 +1290,7 @@
     "ticketmaster_event_id": "1600657EA3A34A60",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-cincinnati-ohio-08-11-2027/event/1600657EA3A34A60",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-cincinnati-andrew-j-brady-music-center-8-11-2027--concerts-alternative/production/7979373",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-cincinnati-ohio-08-11-2027/event/1600657EA3A34A60",
     "last_verified_at": null,
@@ -1312,11 +1312,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979373,
+        "url": "https://www.vividseats.com/all-time-low-tickets-cincinnati-andrew-j-brady-music-center-8-11-2027--concerts-alternative/production/7979373",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1343,7 +1343,7 @@
     "ticketmaster_event_id": "0200657DD50279CD",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-philadelphia-pennsylvania-08-13-2027/event/0200657DD50279CD",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-philadelphia-skyline-stage-at-the-mann-8-13-2027/production/7979329",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-philadelphia-pennsylvania-08-13-2027/event/0200657DD50279CD",
     "last_verified_at": null,
@@ -1365,11 +1365,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979329,
+        "url": "https://www.vividseats.com/all-time-low-tickets-philadelphia-skyline-stage-at-the-mann-8-13-2027/production/7979329",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1396,7 +1396,7 @@
     "ticketmaster_event_id": "15006581B3275A40",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-baltimore-maryland-08-14-2027/event/15006581B3275A40",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-baltimore-cfg-bank-arena-8-14-2027--concerts-alternative/production/7979381",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-baltimore-maryland-08-14-2027/event/15006581B3275A40",
     "last_verified_at": null,
@@ -1418,11 +1418,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979381,
+        "url": "https://www.vividseats.com/all-time-low-tickets-baltimore-cfg-bank-arena-8-14-2027--concerts-alternative/production/7979381",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1502,7 +1502,7 @@
     "ticketmaster_event_id": "36006583EFD1A111",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/all-time-low-glasgow-06-09-2027/event/36006583EFD1A111",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-glasgow-ovo-hydro-9-6-2027--concerts-alternative/production/7979393",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-glasgow-06-09-2027/event/36006583EFD1A111",
     "last_verified_at": null,
@@ -1524,11 +1524,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979393,
+        "url": "https://www.vividseats.com/all-time-low-tickets-glasgow-ovo-hydro-9-6-2027--concerts-alternative/production/7979393",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1608,7 +1608,7 @@
     "ticketmaster_event_id": "23006587A88E0CA8",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/all-time-low-birmingham-09-09-2027/event/23006587A88E0CA8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027--concerts-alternative/production/7979443",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-birmingham-09-09-2027/event/23006587A88E0CA8",
     "last_verified_at": null,
@@ -1630,11 +1630,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979443,
+        "url": "https://www.vividseats.com/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027--concerts-alternative/production/7979443",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1661,7 +1661,7 @@
     "ticketmaster_event_id": "37006587A848210F",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/all-time-low-london-10-09-2027/event/37006587A848210F",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-london-ovo-arena-wembley-9-10-2027--concerts-alternative/production/7979445",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-london-10-09-2027/event/37006587A848210F",
     "last_verified_at": null,
@@ -1683,11 +1683,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979445,
+        "url": "https://www.vividseats.com/all-time-low-tickets-london-ovo-arena-wembley-9-10-2027--concerts-alternative/production/7979445",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1714,7 +1714,7 @@
     "ticketmaster_event_id": "37006583A8695C1D",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/all-time-low-manchester-11-09-2027/event/37006583A8695C1D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-manchester-co-op-live-9-11-2027--concerts-alternative/production/7979397",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-manchester-11-09-2027/event/37006583A8695C1D",
     "last_verified_at": null,
@@ -1736,11 +1736,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979397,
+        "url": "https://www.vividseats.com/all-time-low-tickets-manchester-co-op-live-9-11-2027--concerts-alternative/production/7979397",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

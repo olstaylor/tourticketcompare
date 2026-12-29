@@ -178,7 +178,7 @@
         "event_id": 18608820,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-02-12-9-pm/concert/18608820",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -267,7 +267,7 @@
         "event_id": 18608822,
         "url": "https://seatgeek.com/marc-anthony-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-02-13-9-pm/concert/18608822",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1140,7 +1140,7 @@
         "event_id": 18753475,
         "url": "https://seatgeek.com/marc-anthony-tickets/toronto-canada-scotiabank-arena-2027-04-01-8-pm/concert/18753475",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1210,7 +1210,7 @@
         "event_id": 18753477,
         "url": "https://seatgeek.com/marc-anthony-tickets/montreal-canada-centre-bell-2027-04-04-8-pm/concert/18753477",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1291,7 +1291,7 @@
         "event_id": 18753476,
         "url": "https://seatgeek.com/marc-anthony-tickets/brooklyn-new-york-barclays-center-2027-04-08-8-pm/concert/18753476",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1388,7 +1388,7 @@
         "event_id": 18753478,
         "url": "https://seatgeek.com/marc-anthony-tickets/reading-pennsylvania-santander-arena-2027-04-10-8-pm/concert/18753478",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1477,7 +1477,7 @@
         "event_id": 18753479,
         "url": "https://seatgeek.com/marc-anthony-tickets/newark-new-jersey-prudential-center-2027-04-15-8-pm/concert/18753479",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1574,7 +1574,7 @@
         "event_id": 18753480,
         "url": "https://seatgeek.com/marc-anthony-tickets/chicago-illinois-united-center-2027-04-17-8-pm/concert/18753480",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1961,7 +1961,7 @@
         "event_id": 18753494,
         "url": "https://seatgeek.com/marc-anthony-tickets/anaheim-california-honda-center-2027-05-09-8-pm/concert/18753494",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2058,7 +2058,7 @@
         "event_id": 18753497,
         "url": "https://seatgeek.com/marc-anthony-tickets/denver-colorado-ball-arena-2027-05-13-8-pm/concert/18753497",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2155,7 +2155,7 @@
         "event_id": 18753501,
         "url": "https://seatgeek.com/marc-anthony-tickets/san-francisco-california-chase-center-2027-05-16-8-pm/concert/18753501",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2254,7 +2254,7 @@
         "event_id": 18753495,
         "url": "https://seatgeek.com/marc-anthony-tickets/glendale-arizona-desert-diamond-arena-2027-05-07-8-pm/concert/18753495",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2373,5 +2373,57 @@
     ],
     "genre": "Latin",
     "stubhub_international_url": "https://www.stubhub.ie/marc-anthony-tickets-madrid-movistar-arena-palacio-de-los-deportes-22-7-2027/event/107693091"
+  },
+  {
+    "id": "axs-marc-anthony-2027-houston-1683723",
+    "artist_slug": "marc-anthony",
+    "artist_name": "Marc Anthony",
+    "event_name": "Marc Anthony",
+    "city": "Houston",
+    "country": "United States Of America",
+    "venue": "Toyota Center",
+    "datetime_iso": "2027-05-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/marc-anthony-tickets/houston-texas-toyota-center-2027-05-02-8-pm/concert/18753490",
+    "vividseats_url": "",
+    "source_type": "axs",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18753490,
+        "url": "https://seatgeek.com/marc-anthony-tickets/houston-texas-toyota-center-2027-05-02-8-pm/concert/18753490",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

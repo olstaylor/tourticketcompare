@@ -384,5 +384,868 @@
     "stubhub_international_url": "https://www.stubhub.ie/slash-tickets-london-eventim-apollo-7-7-2027/event/107672423",
     "ticket_limit": 6,
     "genre": "Rock"
+  },
+  {
+    "id": "tm-slash-2027-reno-1a9zk4vgkexbges",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash Feat. Myles Kennedy And The Conspirators",
+    "city": "Reno",
+    "country": "United States Of America",
+    "venue": "Grand Sierra Resort and Casino",
+    "datetime_iso": "2027-04-24T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006541A2E8C0B3",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-reno-nevada-04-23-2027/event/17006541A2E8C0B3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-reno-nevada-04-23-2027/event/17006541A2E8C0B3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006541A2E8C0B3",
+        "discovery_event_id": "1A9Zk4vGkexBGeS",
+        "url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-reno-nevada-04-23-2027/event/17006541A2E8C0B3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9Zk4vGkexBGeS",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® / AAdvantage® Preferred Cardmember",
+        "start": "2026-10-09T17:59:00Z",
+        "end": "2027-04-24T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-los-angeles-vv170z_kgkzb-pis",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash feat. Myles Kennedy & The Conspirators",
+    "city": "Los Angeles",
+    "country": "United States Of America",
+    "venue": "The Wiltern",
+    "datetime_iso": "2027-04-27T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900653E3A865B31",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-26-2027/event/0900653E3A865B31",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-26-2027/event/0900653E3A865B31",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900653E3A865B31",
+        "discovery_event_id": "vv170Z_KGkzB-Pis",
+        "url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-26-2027/event/0900653E3A865B31",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv170Z_KGkzB-Pis",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-09T17:00:00Z",
+        "end": "2027-03-27T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-los-angeles-vv170z_kgkzbhar_",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash feat. Myles Kennedy & The Conspirators",
+    "city": "Los Angeles",
+    "country": "United States Of America",
+    "venue": "The Wiltern",
+    "datetime_iso": "2027-04-28T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900653E3AF05BD9",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-27-2027/event/0900653E3AF05BD9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-27-2027/event/0900653E3AF05BD9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900653E3AF05BD9",
+        "discovery_event_id": "vv170Z_KGkzBHAR_",
+        "url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-27-2027/event/0900653E3AF05BD9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv170Z_KGkzBHAR_",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-09T17:00:00Z",
+        "end": "2027-03-26T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-del-mar-vvg1iz_fkkzbqb",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash featuring Myles Kennedy and The Conspirators",
+    "city": "Del Mar",
+    "country": "United States Of America",
+    "venue": "The Sound",
+    "datetime_iso": "2027-04-30T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0A006541930186BA",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-del-mar-california-04-29-2027/event/0A006541930186BA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-del-mar-california-04-29-2027/event/0A006541930186BA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A006541930186BA",
+        "discovery_event_id": "vvG1IZ_fkKZbQB",
+        "url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-del-mar-california-04-29-2027/event/0A006541930186BA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_fkKZbQB",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-09T17:00:00Z",
+        "end": "2027-04-02T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-denver-g5vzz_fkmpyjd",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash feat. Myles Kennedy & The Conspirators",
+    "city": "Denver",
+    "country": "United States Of America",
+    "venue": "Fillmore Auditorium (Denver)",
+    "datetime_iso": "2027-05-03T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E006541AE5B9983",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-denver-colorado-05-02-2027/event/1E006541AE5B9983",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-denver-colorado-05-02-2027/event/1E006541AE5B9983",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006541AE5B9983",
+        "discovery_event_id": "G5vzZ_fkmpyJd",
+        "url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-denver-colorado-05-02-2027/event/1E006541AE5B9983",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_fkmpyJd",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-09T16:00:00Z",
+        "end": "2027-04-19T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-kansas-city-z7r9jz1aae90u",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash Feat. Myles Kennedy and the Conspirators",
+    "city": "Kansas City",
+    "country": "United States Of America",
+    "venue": "The Midland Theatre - MO",
+    "datetime_iso": "2027-05-05T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAe90U",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe90U",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-05-04-8-pm/concert/18642523",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe90U",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAe90U",
+        "discovery_event_id": "Z7r9jZ1AAe90U",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe90U",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18642523,
+        "url": "https://seatgeek.com/slash-tickets/kansas-city-missouri-the-midland-theatre-mo-2027-05-04-8-pm/concert/18642523",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAe90U",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-slash-2027-west-des-moines-z7r9jz1aae9_u",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash Feat. Myles Kennedy and the Conspirators",
+    "city": "West Des Moines",
+    "country": "United States Of America",
+    "venue": "Val Air Ballroom",
+    "datetime_iso": "2027-05-06T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAe9_U",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe9_U",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/west-des-moines-iowa-val-air-ballroom-2027-05-05-7-30-pm/concert/18642524",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe9_U",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAe9_U",
+        "discovery_event_id": "Z7r9jZ1AAe9_U",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe9_U",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18642524,
+        "url": "https://seatgeek.com/slash-tickets/west-des-moines-iowa-val-air-ballroom-2027-05-05-7-30-pm/concert/18642524",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAe9_U",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-slash-2027-windsor-1f7zvp884kz7uugc",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "SLASH ft. Myles Kennedy and The Conspirators - Flying Blind World Tour",
+    "city": "Windsor",
+    "country": "Canada",
+    "venue": "The Colosseum at Caesars Windsor",
+    "datetime_iso": "2027-05-08T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "100065410553CCBD",
+    "ticketmaster_url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-windsor-ontario-05-07-2027/event/100065410553CCBD",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-windsor-ontario-05-07-2027/event/100065410553CCBD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "100065410553CCBD",
+        "discovery_event_id": "1F7ZvP884KZ7uuGC",
+        "url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-windsor-ontario-05-07-2027/event/100065410553CCBD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1F7ZvP884KZ7uuGC",
+    "timezone": "America/Toronto",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "2 for 1 Tickets Special Offer",
+        "start": "2026-11-27T08:00:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-niagara-falls-1avzz_kgkbuxfgy",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "SLASH ft Myles Kennedy and The Conspirators - Flying Blind World Tour",
+    "city": "Niagara Falls",
+    "country": "Canada",
+    "venue": "OLG Stage at Fallsview Casino",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1000653E8DF94D79",
+    "ticketmaster_url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-niagara-falls-ontario-05-08-2027/event/1000653E8DF94D79",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-niagara-falls-ontario-05-08-2027/event/1000653E8DF94D79",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1000653E8DF94D79",
+        "discovery_event_id": "1AvZZ_KGkBuXfgy",
+        "url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-niagara-falls-ontario-05-08-2027/event/1000653E8DF94D79",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvZZ_KGkBuXfgy",
+    "timezone": "America/Toronto",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-slash-2027-boston-vv177z_kgkdfkwrm",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash featuring Myles Kennedy and The Conspirators",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "Citizens House of Blues Boston",
+    "datetime_iso": "2027-05-10T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0100653ED44FDBEE",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-boston-massachusetts-05-10-2027/event/0100653ED44FDBEE",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-boston-massachusetts-05-10-2027/event/0100653ED44FDBEE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100653ED44FDBEE",
+        "discovery_event_id": "vv177Z_KGkDfKWRm",
+        "url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-boston-massachusetts-05-10-2027/event/0100653ED44FDBEE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_KGkDfKWRm",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-09T14:00:00Z",
+        "end": "2027-04-10T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-new-york-g5diz_kbsujiv",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash feat. Myles Kennedy & The Conspirators",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "Beacon Theatre",
+    "datetime_iso": "2027-05-13T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3B00653EB1366B01",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-new-york-new-york-05-12-2027/event/3B00653EB1366B01",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-new-york-new-york-05-12-2027/event/3B00653EB1366B01",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3B00653EB1366B01",
+        "discovery_event_id": "G5diZ_KBsuJiv",
+        "url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-new-york-new-york-05-12-2027/event/3B00653EB1366B01",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5diZ_KBsuJiv",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-09T14:00:00Z",
+        "end": "2027-05-13T00:30:00Z"
+      },
+      {
+        "name": "City National Bank Cardholder Preferred",
+        "start": "2026-10-09T14:00:00Z",
+        "end": "2027-05-13T00:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-nashville-z7r9jz1aaekbz",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash Feat. Myles Kennedy And The Conspirators Flying Blind Tour 2027",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "Ryman Auditorium",
+    "datetime_iso": "2027-05-18T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAeKbZ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeKbZ",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/nashville-tennessee-ryman-auditorium-2027-05-17-7-30-pm/concert/18642535",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeKbZ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAeKbZ",
+        "discovery_event_id": "Z7r9jZ1AAeKbZ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeKbZ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18642535,
+        "url": "https://seatgeek.com/slash-tickets/nashville-tennessee-ryman-auditorium-2027-05-17-7-30-pm/concert/18642535",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAeKbZ",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-slash-2027-saint-louis-1kf8vp88ga1okpo",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "SLASH feat Myles Kennedy and The Conspirators Flying Blind World Tour",
+    "city": "Saint Louis",
+    "country": "United States Of America",
+    "venue": "The Factory",
+    "datetime_iso": "2027-05-20T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "210065410A8065A0",
+    "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "210065410A8065A0",
+        "discovery_event_id": "1kF8vP88GA1OkpO",
+        "url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kF8vP88GA1OkpO",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-09T15:00:00Z",
+        "end": "2027-04-21T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-slash-2027-dusseldorf-z698xzc2z16vongy8s",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash featuring Myles Kennedy & the Conspirators",
+    "city": "Düsseldorf",
+    "country": "Germany",
+    "venue": "Mitsubishi Electric HALLE",
+    "datetime_iso": "2027-06-28T18:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1463339433",
+    "ticketmaster_url": "https://www.ticketmaster.de/event/slash-featuring-myles-kennedy--the-conspirators-tickets/1463339433?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.de/event/slash-featuring-myles-kennedy--the-conspirators-tickets/1463339433?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1463339433",
+        "discovery_event_id": "Z698xZC2Z16voNGy8S",
+        "url": "https://www.ticketmaster.de/event/slash-featuring-myles-kennedy--the-conspirators-tickets/1463339433?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZC2Z16voNGy8S",
+    "timezone": "Europe/Berlin",
+    "status": "on-sale"
+  },
+  {
+    "id": "sg-slash-2027-norman-18632497",
+    "artist_slug": "slash",
+    "artist_name": "Slash",
+    "event_name": "Slash",
+    "city": "Norman",
+    "country": "United States Of America",
+    "venue": "Riverwind Casino",
+    "datetime_iso": "2027-05-22T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/norman-oklahoma-riverwind-casino-2027-05-21-8-pm/concert/18632497",
+    "vividseats_url": "",
+    "source_type": "seatgeek",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18632497,
+        "url": "https://seatgeek.com/slash-tickets/norman-oklahoma-riverwind-casino-2027-05-21-8-pm/concert/18632497",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "official_seller": "seatgeek"
   }
 ]

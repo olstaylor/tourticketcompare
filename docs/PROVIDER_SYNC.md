@@ -8,6 +8,9 @@ This runbook describes how verified provider identities, event links, and provid
 - Use official APIs or approved affiliate/catalog feeds; never scrape.
 - Match exact events with provider-specific identity, date/time, city, venue, URL-shape, and ambiguity gates.
 - Zero or multiple qualifying candidates do not write.
+- Ticketmaster lists some shows that SeatGeek sells and links to SeatGeek from its own record. The recogniser (`scripts/sync-ticketmaster-events.py`) keeps the Ticketmaster identity, stores the SeatGeek link and leaves `ticketmaster_url` blank.
+- An artist billed under a second Ticketmaster attraction (Slash and Slash featuring Myles Kennedy) lists it as `ticketmaster_also_billed_as` in `data/provider-identities.json`.
+- A deleted add-on, parking or package listing in `data/deleted-events.json` carries no `venue`: with one, it also hides the concert that night.
 - Transient/auth/incomplete-feed failures never clear a stored verified link.
 - Apply modes regenerate derived data, run validation, and propose changes through a pull request.
 - `tour_name`, new artists, and ambiguous/withheld rows remain human-gated.

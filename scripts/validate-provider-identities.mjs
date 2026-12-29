@@ -125,6 +125,9 @@ for (const entry of entries) {
 
   if (tmId !== null && (typeof tmId !== 'string' || !tmId.trim()))
     fail(`${tag}: ticketmaster_attraction_id must be null or a non-empty string`);
+  const alsoBilled = entry.ticketmaster_also_billed_as;
+  if (alsoBilled !== undefined && !(Array.isArray(alsoBilled) && alsoBilled.length && alsoBilled.every((id) => typeof id === 'string' && /^[A-Za-z0-9_-]{6,32}$/.test(id) && id !== tmId)))
+    fail(`${tag}: ticketmaster_also_billed_as must list other Ticketmaster attraction ids`);
   if (tmUrl !== null && typeof tmUrl !== 'string')
     fail(`${tag}: ticketmaster_artist_url must be null or a string`);
   if (sgId !== null && !Number.isInteger(sgId))

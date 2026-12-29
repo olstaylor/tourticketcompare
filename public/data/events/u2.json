@@ -2133,7 +2133,7 @@
         "event_id": 18869412,
         "url": "https://seatgeek.com/u2-tickets/toronto-canada-rogers-stadium-toronto-2027-09-07-7-30-pm/concert/18869412",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2199,7 +2199,7 @@
         "event_id": 18869413,
         "url": "https://seatgeek.com/u2-tickets/toronto-canada-rogers-stadium-toronto-2027-09-09-7-30-pm/concert/18869413",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2929,7 +2929,7 @@
         "event_id": 19036336,
         "url": "https://seatgeek.com/u2-tickets/miami-gardens-florida-hard-rock-stadium-2027-08-14-7-30-pm/concert/19036336",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3018,7 +3018,7 @@
         "event_id": 19036337,
         "url": "https://seatgeek.com/u2-tickets/east-rutherford-new-jersey-metlife-stadium-2027-08-30-7-30-pm/concert/19036337",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3172,7 +3172,7 @@
         "event_id": 19036338,
         "url": "https://seatgeek.com/u2-tickets/foxborough-massachusetts-gillette-stadium-2027-09-17-7-30-pm/concert/19036338",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3261,7 +3261,7 @@
         "event_id": 19036339,
         "url": "https://seatgeek.com/u2-tickets/inglewood-california-sofi-stadium-2027-10-05-7-30-pm/concert/19036339",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3318,5 +3318,167 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409933",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409933/U2-tickets-Tue-Oct-5-2027-SoFi-Stadium",
     "stubhub_international_url": "https://www.stubhub.ie/u2-inglewood-tickets-10-5-2027/event/107691509"
+  },
+  {
+    "id": "tm-u2-2027-baltimore-1a4zk4mgkecjg9k",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "event_name": "U2",
+    "city": "Baltimore",
+    "country": "United States Of America",
+    "venue": "M&T Bank Stadium",
+    "datetime_iso": "2027-08-20T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/u2-tickets/baltimore-maryland-m-t-bank-stadium-2027-08-20-7-30-pm/concert/18589981",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": "1A4Zk4MGkecJg9K",
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18589981,
+        "url": "https://seatgeek.com/u2-tickets/baltimore-maryland-m-t-bank-stadium-2027-08-20-7-30-pm/concert/18589981",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A4Zk4MGkecJg9K",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "official_seller": "seatgeek"
+  },
+  {
+    "id": "tm-u2-2027-baltimore-1a4zkpegkdkhqem",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "event_name": "U2",
+    "city": "Baltimore",
+    "country": "United States Of America",
+    "venue": "M&T Bank Stadium",
+    "datetime_iso": "2027-08-22T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/u2-tickets/baltimore-maryland-m-t-bank-stadium-2027-08-22-7-30-pm/concert/18992314",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": "1A4ZkpeGkdkhQeM",
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18992314,
+        "url": "https://seatgeek.com/u2-tickets/baltimore-maryland-m-t-bank-stadium-2027-08-22-7-30-pm/concert/18992314",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A4ZkpeGkdkhQeM",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "official_seller": "seatgeek"
+  },
+  {
+    "id": "tm-u2-2027-arlington-vvg1yz_9rednyh",
+    "artist_slug": "u2",
+    "artist_name": "U2",
+    "event_name": "U2",
+    "city": "Arlington",
+    "country": "United States Of America",
+    "venue": "AT&T Stadium",
+    "datetime_iso": "2027-09-28T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/u2-tickets/arlington-texas-at-t-stadium-2027-09-27-7-30-pm/concert/18744739",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": "vvG1YZ_9rEDNYH",
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18744739,
+        "url": "https://seatgeek.com/u2-tickets/arlington-texas-at-t-stadium-2027-09-27-7-30-pm/concert/18744739",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_9rEDNYH",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "official_seller": "seatgeek"
   }
 ]

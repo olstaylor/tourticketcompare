@@ -381,5 +381,58 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/shania-twain-tickets-woodstock-blenheim-palace-29-6-2027/event/107679154",
     "genre": "Country"
+  },
+  {
+    "id": "tm-shania-twain-2027-exeter-g5vhz_kn_sgl2",
+    "artist_slug": "shania-twain",
+    "artist_name": "Shania Twain",
+    "event_name": "Shania Twain - The Places I'll Go Tour",
+    "city": "Exeter",
+    "country": "Great Britain",
+    "venue": "Powderham Castle",
+    "datetime_iso": "2027-06-24T16:00:00Z",
+    "tour_name": "The Places I'll Go Tour",
+    "ticketmaster_event_id": "1F006538D9C75ACF",
+    "ticketmaster_url": "https://www.ticketmaster.co.uk/shania-twain-the-places-ill-go-exeter-24-06-2027/event/1F006538D9C75ACF",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.co.uk/shania-twain-the-places-ill-go-exeter-24-06-2027/event/1F006538D9C75ACF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1F006538D9C75ACF",
+        "discovery_event_id": "G5vHZ_KN_sgl2",
+        "url": "https://www.ticketmaster.co.uk/shania-twain-the-places-ill-go-exeter-24-06-2027/event/1F006538D9C75ACF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vHZ_KN_sgl2",
+    "timezone": "Europe/London",
+    "status": "on-sale"
   }
 ]

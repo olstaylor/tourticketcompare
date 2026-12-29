@@ -126,6 +126,15 @@ assert(/showId=fixture-matched-event/.test(matchedCard.replace(/&amp;/g, "&")), 
 assert(!/not this date/.test(matchedCard), "the matched date shows no artist-page note");
 
 
+// "Where to buy" (owner request 2026-12-29) lists every site the page can open
+// for this artist, each through /api/out, none posing as a date match.
+const everySite = await render(`/artists/${withSg.slug}`, [UNMATCHED, MATCHED], { TICKETNETWORK_PUBLIC_ENABLED: "true", TICKETLIQUIDATOR_PUBLIC_ENABLED: "true", STUBHUB_INTERNATIONAL_PUBLIC_ENABLED: "true" });
+const whereToBuy = (everySite.html.match(/<section class="where-to-buy"[\s\S]*?<\/section>/) || [""])[0];
+const whereLinks = [...whereToBuy.matchAll(/<a class="provider-cta" href="([^"]*)"/g)].map((m) => new URL(m[1].replace(/&amp;/g, "&"), ORIGIN));
+assert(["seatgeek", "ticketnetwork", "ticket-liquidator", "stubhub-international"].every((site) => whereLinks.some((link) => link.searchParams.get("provider") === site)), `Where to buy lists every site we can open (got ${whereLinks.map((link) => link.searchParams.get("provider"))})`);
+assert(whereLinks.every((link) => link.pathname === "/api/out" && !link.searchParams.has("showId") && link.searchParams.get("ctaLocation") === "artist_provider_panel"), "every Where to buy link goes through /api/out and names no date");
+assert(/not one date/.test(whereToBuy) && !/\$\s?\d|lowest|cheapest/i.test(whereToBuy.replace(/<[^>]+>/g, " ")), "Where to buy says it is not one date and claims no price");
+
 // Without SeatGeek configured the button never renders (it would be refused).
 const unconfigured = await render(`/artists/${withSg.slug}`, [UNMATCHED], { IMPACT_SEATGEEK_ACCOUNT_SID: "", IMPACT_SEATGEEK_AUTH_TOKEN: "", IMPACT_SEATGEEK_CAMPAIGN_ID: "" });
 assert(checkLinks(unconfigured.html).length === 0 && !unconfigured.html.includes("data-artist-checks"), "no button when SeatGeek is not configured");

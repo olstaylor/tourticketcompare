@@ -823,7 +823,7 @@
         "event_id": "8367044",
         "url": "https://www.ticketnetwork.com/en/p/8367044",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -895,7 +895,7 @@
         "event_id": "8361500",
         "url": "https://www.ticketnetwork.com/en/p/8361500",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1052,6 +1052,13 @@
         "verified": true,
         "last_verified_at": "2026-12-28",
         "availability_status": "listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8442863",
+        "url": "https://www.ticketnetwork.com/en/p/8442863",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZk4YGkd4ogXU",
@@ -1060,6 +1067,7 @@
     "ticket_limit": 6,
     "genre": "Hip-Hop/Rap",
     "stubhub_international_url": "https://www.stubhub.ie/a-boogie-wit-da-hoodie-tickets-london-ovo-arena-wembley-2-2-2027/event/107682615",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8442863/A-Boogie-Wit-Da-Hoodie-tickets-Tue-Feb-2-2027-OVO-Arena-Wembley"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8442863/A-Boogie-Wit-Da-Hoodie-tickets-Tue-Feb-2-2027-OVO-Arena-Wembley",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8442863"
   }
 ]

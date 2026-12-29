@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8278401",
+        "url": "https://www.ticketnetwork.com/en/p/8278401",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeeOO",
     "timezone": "America/Indiana/Indianapolis",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8278401"
   },
   {
     "id": "tm-skillet-2027-new-philadelphia-z7r9jz1aa7nan",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8333465",
+        "url": "https://www.ticketnetwork.com/en/p/8333465",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7NAN",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333465"
   },
   {
     "id": "tm-skillet-2027-louisville-1apzkpvgkdw0gfm",
@@ -152,6 +168,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411269",
+        "url": "https://www.ticketnetwork.com/en/p/8411269",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpvGkdw0GfM",
@@ -168,7 +191,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-05T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411269"
   },
   {
     "id": "tm-skillet-2027-chicago-z7r9jz1aaazz9",
@@ -217,11 +241,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415074",
+        "url": "https://www.ticketnetwork.com/en/p/8415074",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ9",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415074"
   },
   {
     "id": "tm-skillet-2027-tulsa-z7r9jz1aaazzb",
@@ -270,11 +302,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410349",
+        "url": "https://www.ticketnetwork.com/en/p/8410349",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZb",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410349"
   },
   {
     "id": "tm-skillet-2027-park-city-vv1akzkpvgkdg95nk",
@@ -383,11 +423,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415223",
+        "url": "https://www.ticketnetwork.com/en/p/8415223",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ_",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415223"
   },
   {
     "id": "tm-skillet-2027-mankato-vv1akzkpegkdd15li",
@@ -436,6 +484,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411273",
+        "url": "https://www.ticketnetwork.com/en/p/8411273",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpeGkdd15li",
@@ -447,7 +502,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-03-13T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411273"
   },
   {
     "id": "tm-skillet-2027-la-crosse-vv17jz_9gkmwu7dh",
@@ -496,6 +552,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411276",
+        "url": "https://www.ticketnetwork.com/en/p/8411276",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17jZ_9GkmwU7Dh",
@@ -507,7 +570,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-03-14T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411276"
   },
   {
     "id": "tm-skillet-2027-green-bay-z7r9jz1aaazzo",
@@ -556,11 +620,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8412264",
+        "url": "https://www.ticketnetwork.com/en/p/8412264",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZO",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412264"
   },
   {
     "id": "tm-skillet-2027-east-moline-z7r9jz1aaazz-",
@@ -609,11 +681,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410396",
+        "url": "https://www.ticketnetwork.com/en/p/8410396",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ-",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410396"
   },
   {
     "id": "tm-skillet-2027-cincinnati-1avbz_9gkbjj0dl",
@@ -662,6 +742,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411279",
+        "url": "https://www.ticketnetwork.com/en/p/8411279",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_9GkBJj0Dl",
@@ -673,7 +760,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-05T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411279"
   },
   {
     "id": "tm-skillet-2027-indianapolis-vv1aazkpdgkewj-up",
@@ -722,6 +810,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411283",
+        "url": "https://www.ticketnetwork.com/en/p/8411283",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkeWj-uP",
@@ -733,7 +828,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411283"
   },
   {
     "id": "tm-skillet-2027-cleveland-z7r9jz1aaazzx",
@@ -782,11 +878,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414572",
+        "url": "https://www.ticketnetwork.com/en/p/8414572",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZx",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414572"
   },
   {
     "id": "tm-skillet-2027-johnstown-1apzkpdgkdp-qia",
@@ -835,6 +939,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411286",
+        "url": "https://www.ticketnetwork.com/en/p/8411286",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpdGkdP-qIA",
@@ -846,7 +957,8 @@
         "start": "2026-12-11T05:00:00Z",
         "end": "2027-03-25T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411286"
   },
   {
     "id": "tm-skillet-2027-rochester-k7vgf_b5-in6g",
@@ -895,11 +1007,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411289",
+        "url": "https://www.ticketnetwork.com/en/p/8411289",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_b5-IN6g",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411289"
   },
   {
     "id": "tm-skillet-2027-reading-vv1aezkpvgkduflua",
@@ -948,6 +1068,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411290",
+        "url": "https://www.ticketnetwork.com/en/p/8411290",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkduFlUa",
@@ -959,7 +1086,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-28T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411290"
   },
   {
     "id": "tm-skillet-2027-portland-vv177z_9gkddrn4z",
@@ -1008,6 +1136,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411294",
+        "url": "https://www.ticketnetwork.com/en/p/8411294",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_9GkDdRn4z",
@@ -1019,7 +1154,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-31T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411294"
   },
   {
     "id": "tm-skillet-2027-new-haven-z7r9jz1aaazzn",
@@ -1068,11 +1204,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410414",
+        "url": "https://www.ticketnetwork.com/en/p/8410414",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZN",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410414"
   },
   {
     "id": "tm-skillet-2027-nashville-g5viz_bkdgnmv",
@@ -1121,6 +1265,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411295",
+        "url": "https://www.ticketnetwork.com/en/p/8411295",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bkDGnmv",
@@ -1142,7 +1293,8 @@
         "start": "2026-12-14T16:00:00Z",
         "end": "2027-01-01T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411295"
   },
   {
     "id": "tm-skillet-2027-spartanburg-g5evz_901-mig",
@@ -1191,6 +1343,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411296",
+        "url": "https://www.ticketnetwork.com/en/p/8411296",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_901-Mig",
@@ -1202,7 +1361,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-04-04T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411296"
   },
   {
     "id": "tm-skillet-2027-birmingham-1aozkpdgkdhp4wx",
@@ -1251,6 +1411,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411297",
+        "url": "https://www.ticketnetwork.com/en/p/8411297",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGkdhP4wX",
@@ -1262,7 +1429,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-04-08T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411297"
   },
   {
     "id": "tm-skillet-2027-dothan-z7r9jz1aaam3b",
@@ -1311,11 +1479,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410082",
+        "url": "https://www.ticketnetwork.com/en/p/8410082",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAM3b",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410082"
   },
   {
     "id": "tm-skillet-2027-atlanta-vvg1zz_9ykicnn",
@@ -1364,6 +1540,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411298",
+        "url": "https://www.ticketnetwork.com/en/p/8411298",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9YkICNn",
@@ -1380,6 +1563,7 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-04-16T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411298"
   }
 ]

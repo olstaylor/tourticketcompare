@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367269",
+        "url": "https://www.ticketnetwork.com/en/p/8367269",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_pOjf4P4",
@@ -57,7 +64,8 @@
         "start": "2026-11-19T16:00:00Z",
         "end": "2027-04-28T04:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367269"
   },
   {
     "id": "tm-deftones-2027-san-antonio-g5diz_p9wbnqa",
@@ -106,6 +114,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367270",
+        "url": "https://www.ticketnetwork.com/en/p/8367270",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_p9WBNQa",
@@ -117,7 +132,8 @@
         "start": "2026-11-19T16:00:00Z",
         "end": "2027-04-29T04:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367270"
   },
   {
     "id": "tm-deftones-2027-the-woodlands-g5diz_pp2vhky",
@@ -166,6 +182,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367271",
+        "url": "https://www.ticketnetwork.com/en/p/8367271",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_pp2VHky",
@@ -177,7 +200,8 @@
         "start": "2026-11-19T16:00:00Z",
         "end": "2027-05-01T04:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367271"
   },
   {
     "id": "tm-deftones-2027-albuquerque-g5vzz_ppeinsj",
@@ -226,6 +250,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367272",
+        "url": "https://www.ticketnetwork.com/en/p/8367272",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_ppEiNsJ",
@@ -237,7 +268,8 @@
         "start": "2026-11-19T17:00:00Z",
         "end": "2027-05-03T05:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367272"
   },
   {
     "id": "tm-deftones-2027-phoenix-1a_zk4pgkexsuym",
@@ -286,6 +318,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367273",
+        "url": "https://www.ticketnetwork.com/en/p/8367273",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4PGkeXSUyM",
@@ -297,7 +336,8 @@
         "start": "2026-11-19T17:00:00Z",
         "end": "2027-05-05T06:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367273"
   },
   {
     "id": "tm-deftones-2027-wheatland-g5vyz_poagxh_",
@@ -346,6 +386,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367274",
+        "url": "https://www.ticketnetwork.com/en/p/8367274",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_poaGXH_",
@@ -357,7 +404,8 @@
         "start": "2026-11-19T18:00:00Z",
         "end": "2027-05-09T06:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367274"
   },
   {
     "id": "tm-deftones-2027-hollywood-vvg1iz_penmg6y",
@@ -406,6 +454,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367275",
+        "url": "https://www.ticketnetwork.com/en/p/8367275",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_pEnMg6y",
@@ -422,7 +477,8 @@
         "start": "2026-11-19T18:00:00Z",
         "end": "2027-05-11T06:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367275"
   },
   {
     "id": "tm-deftones-2027-hollywood-vvg1iz_9d2v7ij",
@@ -471,6 +527,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8376521",
+        "url": "https://www.ticketnetwork.com/en/p/8376521",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_9d2v7IJ",
@@ -487,7 +550,8 @@
         "start": "2026-11-19T18:00:00Z",
         "end": "2027-05-11T06:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376521"
   },
   {
     "id": "tm-deftones-2027-concord-g5vyz_poavmx7",
@@ -536,6 +600,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367276",
+        "url": "https://www.ticketnetwork.com/en/p/8367276",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_poaVmX7",
@@ -547,7 +618,8 @@
         "start": "2026-11-19T18:00:00Z",
         "end": "2027-05-19T06:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367276"
   },
   {
     "id": "tm-deftones-2027-auburn-vvg1hz_pp22vor",
@@ -596,6 +668,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367277",
+        "url": "https://www.ticketnetwork.com/en/p/8367277",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_pp22Vor",
@@ -607,7 +686,8 @@
         "start": "2026-11-19T18:00:00Z",
         "end": "2027-05-21T06:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367277"
   },
   {
     "id": "tm-deftones-2027-ridgefield-vvg1hz_pkr1dlz",
@@ -656,6 +736,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367278",
+        "url": "https://www.ticketnetwork.com/en/p/8367278",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_pKR1Dlz",
@@ -667,7 +754,8 @@
         "start": "2026-11-19T18:00:00Z",
         "end": "2027-05-22T06:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367278"
   },
   {
     "id": "tm-deftones-2027-kansas-city-1a-zk4jgkd3aoqo",
@@ -781,6 +869,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367281",
+        "url": "https://www.ticketnetwork.com/en/p/8367281",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvP_bGACDI2f",
@@ -792,7 +887,8 @@
         "start": "2026-11-19T16:00:00Z",
         "end": "2027-05-27T04:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367281"
   },
   {
     "id": "tm-deftones-2027-atlanta-vvg1zz_p_e6zq2",
@@ -841,6 +937,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367282",
+        "url": "https://www.ticketnetwork.com/en/p/8367282",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_p_e6zq2",
@@ -852,7 +955,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-05-29T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367282"
   },
   {
     "id": "tm-deftones-2027-charlotte-g5evz_ppmdn2x",
@@ -901,6 +1005,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367283",
+        "url": "https://www.ticketnetwork.com/en/p/8367283",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_ppmDn2x",
@@ -912,7 +1023,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-05-30T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367283"
   },
   {
     "id": "tm-deftones-2027-clarkston-vv17oz_pgkrgglug",
@@ -961,6 +1073,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367291",
+        "url": "https://www.ticketnetwork.com/en/p/8367291",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_pGkRgglug",
@@ -972,7 +1091,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-06-01T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367291"
   },
   {
     "id": "tm-deftones-2027-noblesville-vv1kfz_pf-g7vd7_",
@@ -1021,6 +1141,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367292",
+        "url": "https://www.ticketnetwork.com/en/p/8367292",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_pf-G7Vd7_",
@@ -1032,7 +1159,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-06-02T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367292"
   },
   {
     "id": "tm-deftones-2027-cincinnati-16vbz_ppog7gf37",
@@ -1081,6 +1209,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367298",
+        "url": "https://www.ticketnetwork.com/en/p/8367298",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vbZ_ppoG7gf37",
@@ -1092,7 +1227,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-06-04T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367298"
   },
   {
     "id": "tm-deftones-2027-bristow-1a4zk4jgkegzufs",
@@ -1141,6 +1277,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367299",
+        "url": "https://www.ticketnetwork.com/en/p/8367299",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk4JGkegZUFS",
@@ -1152,7 +1295,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-06-05T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367299"
   },
   {
     "id": "tm-deftones-2027-virginia-beach-vv1avzk4pgkdnggvx",
@@ -1201,6 +1345,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367300",
+        "url": "https://www.ticketnetwork.com/en/p/8367300",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4PGkdNggVX",
@@ -1212,7 +1363,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-06-07T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367300"
   },
   {
     "id": "tm-deftones-2027-camden-vv1aezk4jgkdlfxhp",
@@ -1261,6 +1413,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367301",
+        "url": "https://www.ticketnetwork.com/en/p/8367301",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4JGkdlFxhP",
@@ -1272,7 +1431,8 @@
         "start": "2026-11-19T15:00:00Z",
         "end": "2027-06-08T03:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367301"
   },
   {
     "id": "tm-deftones-2027-forest-hills-z7r9jz1aaaf8z",
@@ -1321,11 +1481,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367302",
+        "url": "https://www.ticketnetwork.com/en/p/8367302",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAF8Z",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367302"
   },
   {
     "id": "tm-deftones-2027-forest-hills-z7r9jz1aaaf3f",
@@ -1374,11 +1542,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8376574",
+        "url": "https://www.ticketnetwork.com/en/p/8376574",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAf3F",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376574"
   },
   {
     "id": "tm-deftones-2027-toronto-1a8zk4pgkdu8li-",

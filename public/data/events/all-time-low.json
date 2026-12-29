@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8294488",
+        "url": "https://www.ticketnetwork.com/en/p/8294488",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_KNm2dr5",
@@ -62,7 +69,8 @@
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-02-20T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294488"
   },
   {
     "id": "tm-all-time-low-2027-new-york-g5dyz_knmksr2",
@@ -111,6 +119,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8296638",
+        "url": "https://www.ticketnetwork.com/en/p/8296638",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_KNmKSr2",
@@ -122,7 +137,8 @@
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-02-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8296638"
   },
   {
     "id": "tm-all-time-low-2027-atlanta-vvg1zz_9njvhb1",
@@ -171,11 +187,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404499",
+        "url": "https://www.ticketnetwork.com/en/p/8404499",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9NJvhB1",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404499"
   },
   {
     "id": "tm-all-time-low-2027-charlotte-g5evz_9rzwydu",
@@ -224,11 +248,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404500",
+        "url": "https://www.ticketnetwork.com/en/p/8404500",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_9rzwyDu",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404500"
   },
   {
     "id": "tm-all-time-low-2027-nashville-g5viz_9dlb7ed",
@@ -277,6 +309,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404501",
+        "url": "https://www.ticketnetwork.com/en/p/8404501",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9DlB7Ed",
@@ -288,7 +327,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-06-15T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404501"
   },
   {
     "id": "tm-all-time-low-2027-austin-z7r9jz1aaavoy",
@@ -337,11 +377,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404723",
+        "url": "https://www.ticketnetwork.com/en/p/8404723",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVOy",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404723"
   },
   {
     "id": "tm-all-time-low-2027-irving-vvg1yz_b59m6b5",
@@ -390,11 +438,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404502",
+        "url": "https://www.ticketnetwork.com/en/p/8404502",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_b59M6b5",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404502"
   },
   {
     "id": "tm-all-time-low-2027-phoenix-1fk8vpoxooz7gvg8",
@@ -443,6 +499,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404503",
+        "url": "https://www.ticketnetwork.com/en/p/8404503",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Fk8vPOxoOZ7GvG8",
@@ -454,7 +517,8 @@
         "start": "2026-12-11T17:00:00Z",
         "end": "2027-06-22T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404503"
   },
   {
     "id": "tm-all-time-low-2027-los-angeles-vv1aazkpegkey5tyw",
@@ -503,11 +567,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404504",
+        "url": "https://www.ticketnetwork.com/en/p/8404504",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkey5tYW",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404504"
   },
   {
     "id": "tm-all-time-low-2027-san-francisco-z7r9jz1aaamb9",
@@ -556,11 +628,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8408819",
+        "url": "https://www.ticketnetwork.com/en/p/8408819",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAMb9",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408819"
   },
   {
     "id": "tm-all-time-low-2027-portland-z7r9jz1aaazea",
@@ -609,11 +689,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8407913",
+        "url": "https://www.ticketnetwork.com/en/p/8407913",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzeA",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407913"
   },
   {
     "id": "tm-all-time-low-2027-tacoma-z7r9jz1aaav-x",
@@ -662,11 +750,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404726",
+        "url": "https://www.ticketnetwork.com/en/p/8404726",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAV-x",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404726"
   },
   {
     "id": "tm-all-time-low-2027-salt-lake-city-z7r9jz1aaaz7v",
@@ -715,11 +811,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404727",
+        "url": "https://www.ticketnetwork.com/en/p/8404727",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAz7V",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404727"
   },
   {
     "id": "tm-all-time-low-2027-morrison-z7r9jz1aaaz7g",
@@ -768,11 +872,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404579",
+        "url": "https://www.ticketnetwork.com/en/p/8404579",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAz7g",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404579"
   },
   {
     "id": "tm-all-time-low-2027-milwaukee-vv1a6zk4vgkd_fyau",
@@ -821,11 +933,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404505",
+        "url": "https://www.ticketnetwork.com/en/p/8404505",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A6Zk4VGkd_fyAU",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404505"
   },
   {
     "id": "tm-all-time-low-2027-indianapolis-vv16azkpv03za55f81",
@@ -874,6 +994,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404506",
+        "url": "https://www.ticketnetwork.com/en/p/8404506",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16AZkpv03ZA55F81",
@@ -890,7 +1017,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-29T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404506"
   },
   {
     "id": "tm-all-time-low-2027-sterling-heights-vv17oz_9gkdn49pd",
@@ -939,11 +1067,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404507",
+        "url": "https://www.ticketnetwork.com/en/p/8404507",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_9GkDn49PD",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404507"
   },
   {
     "id": "tm-all-time-low-2027-toronto-1a8zkpegketg61g",
@@ -1045,11 +1181,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404728",
+        "url": "https://www.ticketnetwork.com/en/p/8404728",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzvx",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404728"
   },
   {
     "id": "tm-all-time-low-2027-uncasville-g5vvz_9hhkkci",
@@ -1098,11 +1242,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404508",
+        "url": "https://www.ticketnetwork.com/en/p/8404508",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_9hHKKCi",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404508"
   },
   {
     "id": "tm-all-time-low-2027-boston-vv1a8vpo_gag8mxp",
@@ -1151,6 +1303,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404509",
+        "url": "https://www.ticketnetwork.com/en/p/8404509",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPO_GAG8Mxp",
@@ -1162,7 +1321,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-03T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404509"
   },
   {
     "id": "tm-all-time-low-2027-boston-vv1avzkpvgkebv5a7",
@@ -1211,6 +1371,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8412019",
+        "url": "https://www.ticketnetwork.com/en/p/8412019",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpvGkeBV5A7",
@@ -1222,7 +1389,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-07-04T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412019"
   },
   {
     "id": "tm-all-time-low-2027-pittsburgh-16vbz_bkpg7u7o3",
@@ -1271,11 +1439,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404510",
+        "url": "https://www.ticketnetwork.com/en/p/8404510",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vbZ_bkpG7U7o3",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404510"
   },
   {
     "id": "tm-all-time-low-2027-cincinnati-1avbz_9gkbnivto",
@@ -1324,11 +1500,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404511",
+        "url": "https://www.ticketnetwork.com/en/p/8404511",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_9GkBNIVtO",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404511"
   },
   {
     "id": "tm-all-time-low-2027-philadelphia-vv17fz_9gkm4zeeu",
@@ -1377,11 +1561,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404512",
+        "url": "https://www.ticketnetwork.com/en/p/8404512",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_9GkM4ZEEu",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404512"
   },
   {
     "id": "tm-all-time-low-2027-baltimore-1a4zkpvgkesagtz",
@@ -1430,11 +1622,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404513",
+        "url": "https://www.ticketnetwork.com/en/p/8404513",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4ZkpvGkeSagtZ",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404513"
   },
   {
     "id": "tm-all-time-low-2027-dublin-16bzkpej6zacc8a8",
@@ -1748,10 +1948,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8404515",
+        "url": "https://www.ticketnetwork.com/en/p/8404515",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpdGkeIQ4Yq",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404515"
   }
 ]

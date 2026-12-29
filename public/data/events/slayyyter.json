@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399914",
+        "url": "https://www.ticketnetwork.com/en/p/8399914",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_43p_VDi",
@@ -57,7 +64,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-05-25T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399914"
   },
   {
     "id": "tm-slayyyter-2027-charlotte-g5evz_43mmxzf",
@@ -106,6 +114,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399916",
+        "url": "https://www.ticketnetwork.com/en/p/8399916",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_43MmXZf",
@@ -117,7 +132,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-05-05T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399916"
   },
   {
     "id": "tm-slayyyter-2027-tampa-vvg1vz_4kcpxch",
@@ -166,6 +182,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399917",
+        "url": "https://www.ticketnetwork.com/en/p/8399917",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_4KcPXCh",
@@ -177,7 +200,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-05-29T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399917"
   },
   {
     "id": "tm-slayyyter-2027-orlando-16xzk4f08za5ecd8",
@@ -226,6 +250,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399918",
+        "url": "https://www.ticketnetwork.com/en/p/8399918",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16xZk4f08ZA5eCd8",
@@ -237,7 +268,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-05-30T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399918"
   },
   {
     "id": "tm-slayyyter-2027-washington-1a4zk4kgkdctfwi",
@@ -286,6 +318,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399919",
+        "url": "https://www.ticketnetwork.com/en/p/8399919",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk4KGkdCTFWi",
@@ -297,7 +336,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-03T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399919"
   },
   {
     "id": "tm-slayyyter-2027-philadelphia-1ayzk44gkdoy8dh",
@@ -346,6 +386,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399920",
+        "url": "https://www.ticketnetwork.com/en/p/8399920",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AYZk44GkdoY8DH",
@@ -357,7 +404,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-05T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399920"
   },
   {
     "id": "tm-slayyyter-2027-boston-vv1avzk4fgkewuh2z",
@@ -406,6 +454,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399921",
+        "url": "https://www.ticketnetwork.com/en/p/8399921",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4fGkewuh2Z",
@@ -417,7 +472,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-07T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399921"
   },
   {
     "id": "tm-slayyyter-2027-boston-vv1avzk4fgkewcl24",
@@ -466,6 +522,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8413701",
+        "url": "https://www.ticketnetwork.com/en/p/8413701",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4fGkewCl24",
@@ -477,7 +540,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-08T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8413701"
   },
   {
     "id": "tm-slayyyter-2027-new-york-g5diz_femci2h",
@@ -526,6 +590,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8319746",
+        "url": "https://www.ticketnetwork.com/en/p/8319746",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_fEMCI2h",
@@ -547,7 +618,8 @@
         "start": "2026-10-16T14:00:00Z",
         "end": "2027-06-22T01:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319746"
   },
   {
     "id": "tm-slayyyter-2027-new-york-g5diz_fem8i2e",
@@ -596,6 +668,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400658",
+        "url": "https://www.ticketnetwork.com/en/p/8400658",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_fEM8I2E",
@@ -612,7 +691,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-23T01:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400658"
   },
   {
     "id": "tm-slayyyter-2027-toronto-1a8zk44gkezmb71",
@@ -721,6 +801,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399943",
+        "url": "https://www.ticketnetwork.com/en/p/8399943",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZk44GkdrcDXT",
@@ -732,7 +819,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-16T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399943"
   },
   {
     "id": "tm-slayyyter-2027-pittsburgh-z7r9jz1aaat4f",
@@ -781,11 +869,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399922",
+        "url": "https://www.ticketnetwork.com/en/p/8399922",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAt4f",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399922"
   },
   {
     "id": "tm-slayyyter-2027-columbus-vv1aazk44gkdbae5h",
@@ -834,6 +930,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399923",
+        "url": "https://www.ticketnetwork.com/en/p/8399923",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZk44Gkdbae5H",
@@ -845,7 +948,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-06-19T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399923"
   },
   {
     "id": "tm-slayyyter-2027-chicago-vv1a7zk4fgkd2xlwc",
@@ -894,6 +998,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399924",
+        "url": "https://www.ticketnetwork.com/en/p/8399924",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4fGkd2xlWC",
@@ -905,7 +1016,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-06-21T22:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399924"
   },
   {
     "id": "tm-slayyyter-2027-milwaukee-vv1a6zk4sgkdlqqsx",
@@ -1007,6 +1119,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8346325",
+        "url": "https://www.ticketnetwork.com/en/p/8346325",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZk4fGkdK1HTE",
@@ -1018,7 +1137,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-06-25T22:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8346325"
   },
   {
     "id": "tm-slayyyter-2027-denver-g5vzz_49kdfmi",
@@ -1067,6 +1187,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399925",
+        "url": "https://www.ticketnetwork.com/en/p/8399925",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_49KdFMi",
@@ -1078,7 +1205,8 @@
         "start": "2026-12-11T17:00:00Z",
         "end": "2027-06-27T23:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399925"
   },
   {
     "id": "tm-slayyyter-2027-seattle-vvg1hz_4pysj3i",
@@ -1127,6 +1255,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399926",
+        "url": "https://www.ticketnetwork.com/en/p/8399926",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_4pYSj3i",
@@ -1138,7 +1273,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-07-01T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399926"
   },
   {
     "id": "tm-slayyyter-2027-vancouver-1aozk4fgkd9qoyz",
@@ -1187,6 +1323,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399945",
+        "url": "https://www.ticketnetwork.com/en/p/8399945",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZk4fGkd9QoYz",
@@ -1198,7 +1341,8 @@
         "start": "2026-12-11T17:00:00Z",
         "end": "2027-07-02T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399945"
   },
   {
     "id": "tm-slayyyter-2027-portland-vvg1hz_43gbtfi",
@@ -1247,6 +1391,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399928",
+        "url": "https://www.ticketnetwork.com/en/p/8399928",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_43gbtfi",
@@ -1258,7 +1409,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-07-04T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399928"
   },
   {
     "id": "tm-slayyyter-2027-oakland-z7r9jz1aaat44",
@@ -1307,11 +1459,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399929",
+        "url": "https://www.ticketnetwork.com/en/p/8399929",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAt44",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399929"
   },
   {
     "id": "tm-slayyyter-2027-san-diego-z7r9jz1aaat4p",
@@ -1360,11 +1520,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399930",
+        "url": "https://www.ticketnetwork.com/en/p/8399930",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAt4p",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399930"
   },
   {
     "id": "tm-slayyyter-2027-inglewood-vv1aazk44gkdq-3x_",
@@ -1413,6 +1581,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399931",
+        "url": "https://www.ticketnetwork.com/en/p/8399931",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZk44GkdQ-3X_",
@@ -1424,7 +1599,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-07-11T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399931"
   },
   {
     "id": "tm-slayyyter-2027-inglewood-vv170z_pgkze9u5v",
@@ -1473,6 +1649,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8416409",
+        "url": "https://www.ticketnetwork.com/en/p/8416409",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_pGkze9U5v",
@@ -1489,7 +1672,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-07-08T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416409"
   },
   {
     "id": "tm-slayyyter-2027-glendale-z7r9jz1aaat49",
@@ -1538,11 +1722,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399932",
+        "url": "https://www.ticketnetwork.com/en/p/8399932",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAt49",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399932"
   },
   {
     "id": "tm-slayyyter-2027-dallas-vvg1yz_43gpnfq",
@@ -1591,6 +1783,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400656",
+        "url": "https://www.ticketnetwork.com/en/p/8400656",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_43GPNFQ",
@@ -1602,7 +1801,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-07-15T22:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400656"
   },
   {
     "id": "tm-slayyyter-2027-austin-g5diz_4kpygod",
@@ -1651,6 +1851,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399915",
+        "url": "https://www.ticketnetwork.com/en/p/8399915",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_4KPYgoD",
@@ -1662,7 +1869,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-07-16T22:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399915"
   },
   {
     "id": "tm-slayyyter-2027-saint-louis-vv1akzk44gkdueqnu",
@@ -1711,6 +1919,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8399936",
+        "url": "https://www.ticketnetwork.com/en/p/8399936",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZk44GkdueqNu",
@@ -1722,7 +1937,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-07-19T22:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399936"
   },
   {
     "id": "tm-slayyyter-2027-dublin-1avoz_9gkbirq0a",
@@ -1771,11 +1987,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8419495",
+        "url": "https://www.ticketnetwork.com/en/p/8419495",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvOZ_9GkBIRq0a",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8419495"
   },
   {
     "id": "tm-slayyyter-2027-manchester-1adjz_9gkdlpupt",
@@ -1824,11 +2048,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8400212",
+        "url": "https://www.ticketnetwork.com/en/p/8400212",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdjZ_9GkDLPUPt",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400212"
   },
   {
     "id": "tm-slayyyter-2027-glasgow-16uzkpav6zagg27f",
@@ -1877,11 +2109,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411971",
+        "url": "https://www.ticketnetwork.com/en/p/8411971",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16UZkpav6ZAGG27F",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411971"
   },
   {
     "id": "tm-slayyyter-2027-london-1ku8vpoiga1pgzk",
@@ -1930,11 +2170,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414505",
+        "url": "https://www.ticketnetwork.com/en/p/8414505",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ku8vPOIGA1PgZk",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414505"
   },
   {
     "id": "tm-slayyyter-2027-dusseldorf-z698xzc2z1koe0kpz",

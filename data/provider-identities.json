@@ -3091,6 +3091,7 @@
     {
       "slug": "slash",
       "ticketmaster_attraction_id": "K8vZ917G0H0",
+      "ticketmaster_also_billed_as": ["K8vZ9179hff"],
       "ticketmaster_artist_url": "https://www.ticketmaster.com/slash-tickets/artist/771959",
       "seatgeek_performer_id": 4525,
       "seatgeek_artist_url": "https://seatgeek.com/slash-tickets",

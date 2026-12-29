@@ -62,7 +62,10 @@ async function loadTour(context, asked, city) {
   let matchedDates = 0;
   let cities = [];
   const data = await loadEmbedPrices(context.env, artist, {
-    pick: (shows) => {
+    pick: (all) => {
+      // Shows known only from SeatGeek ("sg-" ids) never reach an assistant: its
+      // API terms bar giving its materials to AI applications.
+      const shows = all.filter((show) => !String(show.id || "").startsWith("sg-"));
       const matched = city ? shows.filter((show) => showInCity(show, city)) : shows;
       matchedDates = matched.length;
       cities = [...new Set(shows.map((show) => String(show.city || "").trim()).filter(Boolean))];

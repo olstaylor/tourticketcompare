@@ -81,6 +81,8 @@ it — but it writes no source data and publishes no record: it mirrors, at rend
 time, a price the page already shows under the same gate. It does not extend
 group A. See Schema and SEO.
 
+**Shows sold only by SeatGeek (owner decision 2026-12-29).** `seatgeek-cta-sync.yml` may add a date for an artist we already cover when SeatGeek's API marks the show as one it sells for the venue (`is_open`) and a complete Ticketmaster read does not list that date. Every fact is SeatGeek's own, the link is plain, and no price is taken. A row may carry `official_seller: "seatgeek"` only then, or when Ticketmaster's own record links to SeatGeek. These `sg-` rows never reach the AI price lookup: SeatGeek's API terms bar AI applications.
+
 **D. Artist auto-promote (owner-approved 2026-09-23; off by default).**
 `auto-promote.yml` → `scripts/auto-promote.mjs` may create an artist shell and
 promote it in one auto-merged PR, only while the repo variable
@@ -90,7 +92,7 @@ promote it in one auto-merged PR, only while the repo variable
 in the same job, including Ticketmaster classifying it as music and not as a
 tribute act; any failure leaves it a proposal in the
 `automation:roster-candidates` issue, never retried on looser criteria. **Owner requests (owner-approved 2026-09-24):** an artist the owner names in `data/artist-requests.json` is screened with the volume thresholds D3 and D4 relaxed to one upcoming date on either provider — the owner's naming is the judgement they stand in for — and nothing else relaxed: identity (D1), the denylist, collision pattern and music classification (D2), artist-page liveness and the title checks (D5) still hold, and the same daily and weekly caps apply. At most
-1 artist a day and 3 in a rolling week from 2026-12-20 (owner quality checklist 2026-12-19, review 2027-01-15; 2 and 10 from 2026-12-17; earlier caps were 3 and 21, 8 and 56, 6 and 40, and 5 and 20). Shell copy is a template that states
+1 artist a day and 3 in a rolling week from 2026-12-20 (owner quality checklist 2026-12-19, review 2027-01-15; 2 and 10 from 2026-12-17; earlier caps were 3 and 21, 8 and 56, 6 and 40, and 5 and 20). **Major tours sit outside that limit (owner decision 2026-12-29: "we shouldn't be missing major tours like this, regardless of our three a week limit").** The owner lifted the limit; the definition of "major" is the project coordinator's working one: a headline tour with any US stadium date, or with arena and stadium dates scoring 10 or more (arena 1, stadium 2). Such a tour is published as soon as it passes the screen, up to 10 a run, and uses none of the three slots. A US stadium date also stands in for the volume thresholds D3 and D4, as an owner request does. Nothing else is relaxed. Shell copy is a template that states
 only the name and Ticketmaster's verbatim genre — no biography, no invented
 fact. The record is marked `promotion_source: "auto"` and is indexable only
 while it has 3 or more upcoming dates. The job ingests the new artists' dates

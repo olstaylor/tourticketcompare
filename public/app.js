@@ -2111,7 +2111,7 @@ function renderProviderCtaButton(name, href, amount, analytics = {}) {
     cta.dataset.ctaPosition = String(analytics.position);
   }
   text(cta, "span", name, "provider-cta-name");
-  text(cta, "span", general ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date` : analytics.provider === "ticketmaster" ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace", "provider-cta-role");
+  text(cta, "span", general ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date` : analytics.provider === "ticketmaster" ? "Primary seller · may include resale" : analytics.officialSeller ? "Official seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace", "provider-cta-role");
   text(cta, "span", (amount ? ["From", amount].join(" ") : "") || (analytics.provider === "ticketmaster" ? "See tickets" : "Check prices"), `provider-cta-value${amount ? " provider-cta-price" : " provider-cta-check"}`);
   return cta;
 }
@@ -2691,7 +2691,7 @@ function renderShowCard(show, options = {}) {
       const orderArm = providerOrderArm(show.id);
       ctaSpecs.sort((a, b) => providerDisplayRankForArm(a.provider, orderArm) - providerDisplayRankForArm(b.provider, orderArm));
       ctaSpecs.forEach((spec, index) => {
-        ctaGroup.append(renderProviderCtaButton(spec.name, spec.href, spec.priceAmount || "", { ...analyticsBase, provider: spec.provider, orderArm, position: index + 1 }));
+        ctaGroup.append(renderProviderCtaButton(spec.name, spec.href, spec.priceAmount || "", { ...analyticsBase, provider: spec.provider, officialSeller: show.official_seller === spec.provider, orderArm, position: index + 1 }));
       });
       // A date with no matched link on a resale site still offers that site's
       // artist page or search as a generic "Check prices" button. Keep in sync

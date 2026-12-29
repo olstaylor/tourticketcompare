@@ -242,6 +242,7 @@ function blockedSlugSet(artists, allowExistingShells) {
     const slug = slugify(a?.slug);
     if (!slug) continue;
     const unpromotedShell = a?.indexing_status === 'review_required'
+      && !a?.demoted
       && (!Array.isArray(a?.verified_providers) || a.verified_providers.length === 0);
     if (!allowExistingShells || !unpromotedShell) blocked.add(slug);
   }
@@ -387,6 +388,8 @@ function selfTest() {
   ];
   ok('default blocks every existing slug', blockedSlugSet(shellFixtures, false).has('shell-artist') && blockedSlugSet(shellFixtures, false).has('promoted-artist'));
   ok('--allow-existing-shells unblocks unpromoted review_required shells only', !blockedSlugSet(shellFixtures, true).has('shell-artist') && blockedSlugSet(shellFixtures, true).has('promoted-artist'));
+
+  ok('a demoted artist stays blocked', blockedSlugSet([{ slug: 'gone', indexing_status: 'review_required', verified_providers: [], demoted: { reason: 'x' } }], true).has('gone'));
 
   const existing = new Set(['bruno-mars']);
   const sgMatch = { match: { performer_id: 1, api_name: 'New Artist', url: 'https://seatgeek.com/new-artist-tickets', num_upcoming_events: 5, score: 0.7 }, candidates: [] };

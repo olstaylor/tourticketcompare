@@ -326,10 +326,9 @@
       "id": "tm-hazlett-2027-montreal-17g8v0g62kxoauq",
       "ticketmaster_discovery_event_id": "17G8v0G62kxOAuQ",
       "ticketmaster_event_id": "310064F1A280535A",
-      "venue": "Théâtre Beanfield",
       "datetime_iso": "2027-05-05T00:00:00Z",
       "timezone": "America/Toronto",
-      "reason": "Add-on/upsell product, not concert admission (\"The Pre-Show Speakeasy with Hazlett - Add-On\"). Removed on owner approval 2026-11-14 after weekend audit.",
+      "reason": "Add-on/upsell product, not concert admission (\"The Pre-Show Speakeasy with Hazlett - Add-On\"). Removed on owner approval 2026-11-14 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-11-14"
     },
     {
@@ -348,10 +347,9 @@
       "id": "tm-thirty-seconds-to-mars-2027-helsinki-z698xz8kz16v7so3fa",
       "ticketmaster_discovery_event_id": "Z698xZ8KZ16v7so3Fa",
       "ticketmaster_event_id": "1131452209",
-      "venue": "Veikkaus Arena",
       "datetime_iso": "2027-05-24T15:30:00Z",
       "timezone": "Europe/Helsinki",
-      "reason": "Add-on/upsell product, not concert admission (\"Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War | VIP\"). Removed on owner approval 2026-11-14 after weekend audit.",
+      "reason": "Add-on/upsell product, not concert admission (\"Thirty Seconds to Mars Presents A Beautiful Lie vs This Is War | VIP\"). Removed on owner approval 2026-11-14 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-11-14"
     },
     {
@@ -359,10 +357,9 @@
       "id": "tm-brandi-carlile-2027-wolverhampton-g5vhz_8ni4sv1",
       "ticketmaster_discovery_event_id": "G5vHZ_8ni4Sv1",
       "ticketmaster_event_id": "1F00650AAC57304A",
-      "venue": "University of Wolverhampton at The Civic Hall",
       "datetime_iso": "2027-04-11T18:00:00Z",
       "timezone": "Europe/London",
-      "reason": "Add-on/upsell product, not concert admission (\"Brandi Carlile - VIP Soundcheck (does NOT include event ticket)\"). Removed on owner approval 2026-11-14 after weekend audit.",
+      "reason": "Add-on/upsell product, not concert admission (\"Brandi Carlile - VIP Soundcheck (does NOT include event ticket)\"). Removed on owner approval 2026-11-14 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-11-14"
     },
     {
@@ -370,10 +367,9 @@
       "id": "tm-jake-bugg-2027-sheffield-1adfz_ogkmhb1lb",
       "ticketmaster_discovery_event_id": "1AdfZ_oGkmHb1lB",
       "ticketmaster_event_id": "3500651BBC60AAFA",
-      "venue": "Sheffield City Hall Oval Hall",
       "datetime_iso": "2027-02-18T18:30:00Z",
       "timezone": "Europe/London",
-      "reason": "Add-on/upsell product, not concert admission (\"Jake Bugg: Arches Bar Experience\"). Removed on owner approval 2026-11-14 after weekend audit.",
+      "reason": "Add-on/upsell product, not concert admission (\"Jake Bugg: Arches Bar Experience\"). Removed on owner approval 2026-11-14 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-11-14"
     },
     {
@@ -381,10 +377,9 @@
       "id": "tm-mariah-carey-2027-woodstock-1amzk4pgkevlzix",
       "ticketmaster_discovery_event_id": "1AMZk4pGkeVlziX",
       "ticketmaster_event_id": "37006556B4AF8B3E",
-      "venue": "Blenheim Palace",
       "datetime_iso": "2027-07-01T16:00:00Z",
       "timezone": "Europe/London",
-      "reason": "Add-on/upsell product, not concert admission (\"The Orangery - Does not include event ticket - Mariah Carey\"). Removed on owner approval 2026-11-14 after weekend audit.",
+      "reason": "Add-on/upsell product, not concert admission (\"The Orangery - Does not include event ticket - Mariah Carey\"). Removed on owner approval 2026-11-14 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-11-14"
     },
     {
@@ -392,10 +387,9 @@
       "id": "tm-cody-jinks-2027-boise-g5vzz_pk4ma4q",
       "ticketmaster_discovery_event_id": "G5vzZ_pK4MA4q",
       "ticketmaster_event_id": "1E006564D5DC555D",
-      "venue": "Outlaw Field at the Idaho Botanical Garden",
       "datetime_iso": "2027-06-20T01:00:00Z",
       "timezone": "America/Denver",
-      "reason": "Garden Suite hospitality add-on, not concert admission (\"Cody Jinks - Garden Suite\"). Removed on owner approval 2026-11-21 after weekend audit.",
+      "reason": "Garden Suite hospitality add-on, not concert admission (\"Cody Jinks - Garden Suite\"). Removed on owner approval 2026-11-21 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-11-21"
     },
     {
@@ -414,10 +408,9 @@
       "id": "tm-foo-fighters-2027-boston-vv1avzk4mgkehpqrv",
       "ticketmaster_discovery_event_id": "vv1AvZk4MGkeHpQrV",
       "ticketmaster_event_id": "01006577BC59A7B4",
-      "venue": "Fenway Park",
       "datetime_iso": "2027-07-27T21:00:00Z",
       "timezone": "America/New_York",
-      "reason": "Premium package (\"Platinum Tickets\"), not concert admission. Removed on owner approval 2026-12-14 after weekend audit.",
+      "reason": "Premium package (\"Platinum Tickets\"), not concert admission. Removed on owner approval 2026-12-14 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -425,10 +418,9 @@
       "id": "tm-beck-2027-montreal-1kg8vpooga1bhwj",
       "ticketmaster_discovery_event_id": "1kG8vPOOGA1bhWj",
       "ticketmaster_event_id": "310065820A61BF5C",
-      "venue": "Wilfrid-Pelletier",
       "datetime_iso": "2027-04-19T23:30:00Z",
       "timezone": "America/Montreal",
-      "reason": "Premium seating package (\"Sièges platine officiels\"), not concert admission. Removed on owner approval 2026-12-14 after weekend audit.",
+      "reason": "Premium seating package (\"Sièges platine officiels\"), not concert admission. Removed on owner approval 2026-12-14 after weekend audit. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-12-14"
     },
     {
@@ -436,10 +428,9 @@
       "id": "tm-shania-twain-2027-exeter-g5vhz_kjtg0ag",
       "ticketmaster_discovery_event_id": "G5vHZ_KJtg0ag",
       "ticketmaster_event_id": "1F006539A9D64275",
-      "venue": "Powderham Castle",
       "datetime_iso": "2027-06-24T13:00:00Z",
       "timezone": "Europe/London",
-      "reason": "Transport add-on, not concert admission (\"- Transport\"). Removed on owner approval 2026-12-14 after weekend audit. Its indexing key 60c8b214130615f5 stays in the frozen batch record and is retired, not replaced.",
+      "reason": "Transport add-on, not concert admission (\"- Transport\"). Removed on owner approval 2026-12-14 after weekend audit. Its indexing key 60c8b214130615f5 stays in the frozen batch record and is retired, not replaced. Matched by Ticketmaster id only since 2026-12-29: the venue/date key was hiding the real concert on the same night.",
       "deleted_at": "2026-12-14"
     },
     {

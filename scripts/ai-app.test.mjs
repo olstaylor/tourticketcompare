@@ -38,6 +38,8 @@ function show(n, city) {
 
 // 12 dates in Chicago and one in Boston.
 const EVENTS = [...Array.from({ length: 12 }, (_, i) => show(i + 1, "Chicago")), show(13, "Boston")];
+// Known only from SeatGeek: it must never reach an assistant.
+const SEATGEEK_ONLY = { ...show(14, "Norman"), id: "sg-harry-styles-2026-norman-1000014" };
 const price = (event, provider, low_price, source) => ({ event_id: event.id, provider, low_price, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source });
 const ROWS = [
   price(EVENTS[0], "vivid-seats", 182, "vividseats_impact_marketplace_api"),
@@ -61,7 +63,7 @@ const db = {
 
 const assets = new Map();
 for (const file of ["data/catalog.json", "data/artists.json"]) assets.set(`/${file}`, await read(file));
-assets.set("/data/events.json", JSON.stringify(EVENTS));
+assets.set("/data/events.json", JSON.stringify([...EVENTS, SEATGEEK_ONLY]));
 
 const env = (extra = {}) => ({
   AI_APP_ENABLED: "true", DEMAND_DB: db,

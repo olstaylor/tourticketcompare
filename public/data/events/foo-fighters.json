@@ -953,7 +953,7 @@
         "event_id": 19007293,
         "url": "https://seatgeek.com/foo-fighters-tickets/milwaukee-wisconsin-american-family-field-2027-05-11-5-30-pm/concert/19007293",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1044,7 +1044,7 @@
         "event_id": 19007287,
         "url": "https://seatgeek.com/foo-fighters-tickets/kansas-city-missouri-kauffman-stadium-2027-05-14-5-30-pm/concert/19007287",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1134,7 +1134,7 @@
         "event_id": 19007290,
         "url": "https://seatgeek.com/foo-fighters-tickets/minneapolis-minnesota-target-field-2027-05-19-5-30-pm/concert/19007290",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1224,7 +1224,7 @@
         "event_id": 19007289,
         "url": "https://seatgeek.com/foo-fighters-tickets/houston-texas-daikin-park-2027-05-22-5-30-pm/concert/19007289",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1314,7 +1314,7 @@
         "event_id": 19007294,
         "url": "https://seatgeek.com/foo-fighters-tickets/atlanta-georgia-truist-park-2027-05-24-5-30-pm/concert/19007294",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1552,7 +1552,7 @@
         "event_id": 19007305,
         "url": "https://seatgeek.com/foo-fighters-tickets/bangor-maine-maine-savings-amphitheater-2027-07-20-5-pm/concert/19007305",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1635,7 +1635,7 @@
         "event_id": 19007307,
         "url": "https://seatgeek.com/foo-fighters-tickets/moncton-canada-croix-bleue-medavie-stadium-2027-07-22-5-30-pm/concert/19007307",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1795,7 +1795,7 @@
         "event_id": 19007310,
         "url": "https://seatgeek.com/foo-fighters-tickets/missoula-montana-washington-grizzly-stadium-2027-08-12-5-30-pm/concert/19007310",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2227,7 +2227,7 @@
         "event_id": 18778332,
         "url": "https://seatgeek.com/foo-fighters-tickets/portland-oregon-providence-park-2027-08-27-5-30-pm/concert/18778332",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2378,7 +2378,7 @@
         "event_id": 18838709,
         "url": "https://seatgeek.com/foo-fighters-tickets/sandy-utah-america-first-field-2027-08-14-5-30-pm/concert/18838709",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2411,5 +2411,58 @@
     ],
     "genre": "Alternative",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/foo-fighters-2708141730"
+  },
+  {
+    "id": "tm-foo-fighters-2027-boston-z7r9jz1aaanva",
+    "artist_slug": "foo-fighters",
+    "artist_name": "Foo Fighters",
+    "event_name": "Foo Fighters: TAKE COVER TOUR 2027",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "Fenway Park",
+    "datetime_iso": "2027-07-27T21:00:00Z",
+    "tour_name": "TAKE COVER TOUR 2027",
+    "ticketmaster_event_id": "Z7r9jZ1AAANvA",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANvA",
+    "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/boston-massachusetts-fenway-park-2027-07-27-5-pm/concert/19007303",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANvA",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAANvA",
+        "discovery_event_id": "Z7r9jZ1AAANvA",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANvA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19007303,
+        "url": "https://seatgeek.com/foo-fighters-tickets/boston-massachusetts-fenway-park-2027-07-27-5-pm/concert/19007303",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAANvA",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

@@ -40,6 +40,25 @@ function headerlessDesktopChrome(request) {
   return !/^https?:\/\/(www\.)?tourticketcompare\.com(\/|$)/i.test(headers.get("Referer") || "");
 }
 
+// A real person's tap that reaches /api/out with Sec-Fetch-Site "none" or
+// "same-site" (seen on iPhone Safari: new-tab opens, restored tabs, and the
+// request re-sent after a Cloudflare browser check) while the Referer is one of
+// our own pages. A Referer that is itself an /api/out address is the forged
+// pattern the receipt gate already refuses, so it does not count. "cross-site"
+// is never allowed: a page on another origin cannot have one of our pages as
+// its Referer.
+function ownPageNavigation(request) {
+  const fetchSite = (request.headers.get("Sec-Fetch-Site") || "").trim().toLowerCase();
+  if (fetchSite !== "none" && fetchSite !== "same-site") return false;
+  try {
+    const referer = new URL(request.headers.get("Referer") || "");
+    const ours = referer.protocol === "https:" && (referer.hostname === "tourticketcompare.com" || referer.hostname === "www.tourticketcompare.com");
+    return ours && !/^\/api\/out(?:\/|$)/i.test(referer.pathname);
+  } catch (error) {
+    return false;
+  }
+}
+
 export async function onRequest(context) {
   const url = new URL(context.request.url);
   const pathname = normalizePath(url.pathname);
@@ -105,7 +124,7 @@ export async function onRequest(context) {
   // present and not same-origin is refused.
   if (pathname === "/api/out") {
     const fetchSite = context.request.headers.get("Sec-Fetch-Site");
-    if ((fetchSite && fetchSite.trim().toLowerCase() !== "same-origin") || headerlessDesktopChrome(context.request)) {
+    if ((fetchSite && fetchSite.trim().toLowerCase() !== "same-origin" && !ownPageNavigation(context.request)) || headerlessDesktopChrome(context.request)) {
       return new Response("Forbidden.\n", {
         status: 403,
         headers: {

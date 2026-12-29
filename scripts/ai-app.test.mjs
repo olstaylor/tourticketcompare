@@ -107,6 +107,8 @@ assert.equal((await send(null, { method: "GET" })).status, 405);
 // An answer: two database reads, ten dates at most, approved sellers only.
 queries.length = 0;
 const answer = (await call({ artist: SLUG })).body.result.structuredContent;
+// Shows known only from SeatGeek are neither listed nor counted.
+assert.equal(answer.upcomingDates, EVENTS.length);
 assert.equal(queries.length, 2, "one price read and one check read");
 assert.equal(answer.dates.length, AI_APP_MAX_DATES);
 assert.ok(queries.every((q) => !q.bindings.includes(EVENTS[11].id)), "dates not returned are not read");
@@ -121,6 +123,13 @@ assert.match((await call({ artist: SLUG }, { query: "?app=evil\"" })).body.resul
 
 // With a city already given, a cut-off list does not ask for one again.
 assert.match(answer.message, /Ask with a city to narrow\.$/);
+const listedEvents = assets.get("/data/events.json");
+assets.set("/data/events.json", JSON.stringify([SEATGEEK_ONLY]));
+const seatGeekTour = (await call({ artist: SLUG })).body.result.structuredContent;
+assert.equal(seatGeekTour.upcomingDates, 0);
+assert.match(seatGeekTour.message, /^No upcoming /);
+assets.set("/data/events.json", listedEvents);
+
 const many = (await call({ artist: SLUG, city: "Chicago" })).body.result.structuredContent;
 assert.match(many.message, /dates in Chicago\. The rest are on the artist page\.$/);
 

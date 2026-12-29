@@ -60,12 +60,14 @@ async function loadTour(context, asked, city) {
   if (!allowLookup()) throw new Error("lookup rate limit");
 
   let matchedDates = 0;
+  let totalDates = 0;
   let cities = [];
   const data = await loadEmbedPrices(context.env, artist, {
     pick: (all) => {
       // Shows known only from SeatGeek ("sg-" ids) never reach an assistant: its
       // API terms bar giving its materials to AI applications.
       const shows = all.filter((show) => !String(show.id || "").startsWith("sg-"));
+      totalDates = shows.length;
       const matched = city ? shows.filter((show) => showInCity(show, city)) : shows;
       matchedDates = matched.length;
       cities = [...new Set(shows.map((show) => String(show.city || "").trim()).filter(Boolean))];
@@ -73,7 +75,7 @@ async function loadTour(context, asked, city) {
     }
   });
   if (!data) return null;
-  const tour = { ...data, matchedDates, cities };
+  const tour = { ...data, totalDates, matchedDates, cities };
   // Never keep a failed price read, and do not let made-up city names fill the cache.
   const seconds = Math.min(CACHE_SECONDS, Math.floor(((tour.pricesExpireAt ?? Infinity) - Date.now()) / 1000));
   if (cache && matchedDates && seconds > 0 && tour.rows.every((row) => row.checked)) {

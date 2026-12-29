@@ -249,6 +249,11 @@ function blockedSlugSet(artists, allowExistingShells) {
   return blocked;
 }
 
+/** Titles a candidate must not repeat. A re-captured shell never collides with its own. */
+function titlesOfOthers(catalogArtists, slug) {
+  return new Set(catalogArtists.filter((a) => a?.slug !== slug).map((a) => a?.seo_title).filter(Boolean));
+}
+
 async function probeStatus(url) {
   if (!url) return 0;
   try {
@@ -261,7 +266,7 @@ async function probeStatus(url) {
 
 // Fetches what the screen needs for one row: the attraction's upcoming
 // Ticketmaster events (one Discovery call) and both artist pages' status.
-async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, delayMs, requestedNames = new Set(), credentials = null }) {
+async function screenRow(row, sg, tm, tmApiKey, { denylist, catalogArtists, delayMs, requestedNames = new Set(), credentials = null }) {
   let tmEvents = [];
   if (tm && tmApiKey) {
     await sleep(delayMs);
@@ -298,7 +303,7 @@ async function screenRow(row, sg, tm, tmApiKey, { denylist, existingTitles, dela
     tmEvents,
     denylist,
     urlStatus,
-    existingTitles,
+    existingTitles: titlesOfOthers(catalogArtists, row.slug),
     requested: requestedNames.has(normalizeName(row.name)),
     pricedListings,
     medianPrice
@@ -389,6 +394,8 @@ function selfTest() {
   ok('default blocks every existing slug', blockedSlugSet(shellFixtures, false).has('shell-artist') && blockedSlugSet(shellFixtures, false).has('promoted-artist'));
   ok('--allow-existing-shells unblocks unpromoted review_required shells only', !blockedSlugSet(shellFixtures, true).has('shell-artist') && blockedSlugSet(shellFixtures, true).has('promoted-artist'));
 
+  const titled = [{ slug: 'shell', seo_title: 'Shell Tickets' }, { slug: 'other', seo_title: 'Other Tickets' }];
+  ok('a shell does not collide with its own title, only with others', !titlesOfOthers(titled, 'shell').has('Shell Tickets') && titlesOfOthers(titled, 'shell').has('Other Tickets'));
   ok('a demoted artist stays blocked', blockedSlugSet([{ slug: 'gone', indexing_status: 'review_required', verified_providers: [], demoted: { reason: 'x' } }], true).has('gone'));
 
   const existing = new Set(['bruno-mars']);
@@ -452,7 +459,7 @@ async function main() {
   const screenContext = {
     // Fail closed: without the brand-safety denylist no candidate is screened.
     denylist: parseDenylist(await fs.readFile(path.join(root, 'data/artist-denylist.json'), 'utf8')),
-    existingTitles: new Set((catalog.artists || []).map((a) => a?.seo_title).filter(Boolean)),
+    catalogArtists: catalog.artists || [],
     delayMs: args.delayMs,
     requestedNames,
     credentials

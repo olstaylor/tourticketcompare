@@ -61,7 +61,7 @@ const capacity = (event) => Number(event.venue?.capacity) || 0;
 /** Sold by SeatGeek for the venue, or tied by SeatGeek to a Ticketmaster listing. A bare resale listing can be a guess. */
 export const sellsHere = (event) => Boolean(event.is_open);
 export const isConfirmed = (event) => sellsHere(event) || (event.links || []).some((l) => l.provider === "ticketmaster" && l.id);
-const isShow = (event) => !event.date_tbd && !NOT_A_SHOW.test(event.title || "") && !COLLISION_PATTERN.test(event.title || "");
+const isShow = (event) => ["", "normal"].includes(String(event.status || "").toLowerCase()) && !event.date_tbd && !NOT_A_SHOW.test(event.title || "") && !COLLISION_PATTERN.test(event.title || "");
 
 /** Confirmed arena/stadium shows headlined by a covered artist on a date the site has no row for. */
 export function missingShows(sgEvents, { identities, artists, events, now }) {
@@ -70,14 +70,17 @@ export function missingShows(sgEvents, { identities, artists, events, now }) {
   const listed = new Set(events.map((e) => `${e.artist_slug}|${eventLocalDateIso(e)}`));
   const found = new Map();
   for (const event of sgEvents) {
-    const slug = (event.performers || []).filter((p, i) => i === 0 || p.primary).map((p) => slugById.get(p.id)).find(Boolean);
-    if (!slug || !isShow(event) || !isConfirmed(event)) continue;
+    // Every covered co-headliner is checked: one having the date must not hide another lacking it.
+    const slugs = new Set((event.performers || []).filter((p, i) => i === 0 || p.primary).map((p) => slugById.get(p.id)).filter(Boolean));
+    if (!slugs.size || !isShow(event) || !isConfirmed(event)) continue;
     // A SeatGeek-run venue counts at any size: Ticketmaster may never list it.
     if (capacity(event) < ARENA_CAPACITY && !sellsHere(event)) continue;
     if (Date.parse(event.announce_date || 0) > now - GRACE_DAYS * DAY) continue;
-    const key = `${slug}|${localDate(event)}`;
-    if (listed.has(key) || found.has(key)) continue;
-    found.set(key, { event, slug, artist: artists.find((a) => a.slug === slug).name, date: localDate(event), venue: event.venue?.name || "", city: event.venue?.city || "", seller: sellsHere(event) ? "SeatGeek" : "Ticketmaster", stadium: capacity(event) >= STADIUM_CAPACITY });
+    for (const slug of slugs) {
+      const key = `${slug}|${localDate(event)}`;
+      if (listed.has(key) || found.has(key)) continue;
+      found.set(key, { event, slug, artist: artists.find((a) => a.slug === slug).name, date: localDate(event), venue: event.venue?.name || "", city: event.venue?.city || "", seller: sellsHere(event) ? "SeatGeek" : "Ticketmaster", stadium: capacity(event) >= STADIUM_CAPACITY });
+    }
   }
   return [...found.values()].sort((a, b) => a.date.localeCompare(b.date));
 }
@@ -289,6 +292,9 @@ function selfTest() {
   check(missing() === 1, "a stadium show the site lacks is reported");
   check(missing({}, { events: [{ artist_slug: "u2", datetime_iso: "2027-08-20T23:30:00Z", timezone: "America/New_York" }] }) === 0, "a listed date is not reported");
   check(missing({}, { events: [{ artist_slug: "u2", datetime_iso: "2027-08-23T00:30:00Z", timezone: "America/New_York" }] }) === 1, "a different night does not hide it");
+  check(missing({ status: "cancelled" }) === 0 && missing({ status: "cancelled", links: [], is_open: true }) === 0, "a cancelled listing is neither missing nor a candidate");
+  const pair = { identities: [...ctx.identities, { slug: "b", seatgeek_performer_id: 2 }], artists: [...ctx.artists, { slug: "b", name: "B", indexing_status: INDEXABLE_ARTIST_STATUS }], events: [{ artist_slug: "u2", datetime_iso: "2027-08-20T23:30:00Z", timezone: "America/New_York" }] };
+  check(missingShows([show({ performers: [{ id: 1, name: "U2", primary: true }, { id: 2, name: "B", primary: true }] })], { ...ctx, ...pair }).map((m) => m.slug).join() === "b", "a co-headliner without the date is reported even when the first act has it");
   check(missing({ links: [] }) === 0, "a resale-only listing nobody confirms is not reported");
   check(missing({ links: [], is_open: true, venue: { name: "FTL War Memorial", city: "Fort Lauderdale", capacity: 0 } }) === 1, "a show SeatGeek itself sells is reported at any size, on Ticketmaster or not");
   check(missing({ venue: { name: "Club", city: "X", capacity: 900 } }) === 0, "a club show is not a major show");

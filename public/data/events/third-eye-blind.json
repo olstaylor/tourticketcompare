@@ -53,12 +53,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8238778",
+        "url": "https://www.ticketliquidator.com/tickets/8238778/Third-Eye-Blind-tickets-Tue-Dec-29-2026-Hard-Rock-Live-Hard-Rock-Hotel-Casino-Tulsa",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv6Pv",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238778"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238778",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238778/Third-Eye-Blind-tickets-Tue-Dec-29-2026-Hard-Rock-Live-Hard-Rock-Hotel-Casino-Tulsa"
   },
   {
     "id": "tm-third-eye-blind-2027-las-vegas-1avjz_3gkuu8ayz",
@@ -114,12 +122,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8276765",
+        "url": "https://www.ticketliquidator.com/tickets/8276765/Third-Eye-Blind-tickets-Thu-Dec-31-2026-The-Stage-at-Zouk-at-Resorts-World-Las-Vegas",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvjZ_3GkUU8ayz",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8276765"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8276765",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8276765/Third-Eye-Blind-tickets-Thu-Dec-31-2026-The-Stage-at-Zouk-at-Resorts-World-Las-Vegas"
   },
   {
     "id": "tm-third-eye-blind-2027-mountain-view-g5vyz_backkon",
@@ -175,6 +191,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407110",
+        "url": "https://www.ticketliquidator.com/tickets/8407110/Third-Eye-Blind-tickets-Sat-Jun-12-2027-Shoreline-Amphitheatre-CA",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_bacKKOn",
@@ -192,7 +215,8 @@
         "end": "2027-06-06T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407110"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407110",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407110/Third-Eye-Blind-tickets-Sat-Jun-12-2027-Shoreline-Amphitheatre-CA"
   },
   {
     "id": "tm-third-eye-blind-2027-wheatland-g5vyz_b1g0uzv",
@@ -248,6 +272,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407111",
+        "url": "https://www.ticketliquidator.com/tickets/8407111/Third-Eye-Blind-tickets-Sun-Jun-13-2027-Toyota-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b1G0Uzv",
@@ -265,7 +296,8 @@
         "end": "2027-06-07T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407111"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407111",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407111/Third-Eye-Blind-tickets-Sun-Jun-13-2027-Toyota-Amphitheatre"
   },
   {
     "id": "tm-third-eye-blind-2027-hollywood-vvg1iz_b5o2kg0",
@@ -321,6 +353,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407112",
+        "url": "https://www.ticketliquidator.com/tickets/8407112/Third-Eye-Blind-tickets-Tue-Jun-15-2027-Hollywood-Bowl",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_b5O2Kg0",
@@ -338,7 +377,8 @@
         "end": "2027-06-09T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407112"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407112",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407112/Third-Eye-Blind-tickets-Tue-Jun-15-2027-Hollywood-Bowl"
   },
   {
     "id": "tm-third-eye-blind-2027-san-diego-vvg1iz_b50bqkd",
@@ -394,6 +434,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407113",
+        "url": "https://www.ticketliquidator.com/tickets/8407113/Third-Eye-Blind-tickets-Fri-Jun-18-2027-The-Rady-Shell-at-Jacobs-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_b50BQkD",
@@ -411,7 +458,8 @@
         "end": "2027-06-12T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407113"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407113",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407113/Third-Eye-Blind-tickets-Fri-Jun-18-2027-The-Rady-Shell-at-Jacobs-Park"
   },
   {
     "id": "tm-third-eye-blind-2027-west-valley-city-g5vzz_b2c4ti7",
@@ -467,6 +515,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407114",
+        "url": "https://www.ticketliquidator.com/tickets/8407114/Third-Eye-Blind-tickets-Sun-Jun-20-2027-Utah-First-Credit-Union-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_b2C4tI7",
@@ -484,7 +539,8 @@
         "end": "2027-06-14T04:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407114"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407114",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407114/Third-Eye-Blind-tickets-Sun-Jun-20-2027-Utah-First-Credit-Union-Amphitheatre"
   },
   {
     "id": "tm-third-eye-blind-2027-phoenix-1kk8vpotgacfkty",
@@ -540,6 +596,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407115",
+        "url": "https://www.ticketliquidator.com/tickets/8407115/Third-Eye-Blind-tickets-Tue-Jun-22-2027-Talking-Stick-Resort-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kk8vPOtGACfKty",
@@ -557,7 +620,8 @@
         "end": "2027-06-16T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407115"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407115",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407115/Third-Eye-Blind-tickets-Tue-Jun-22-2027-Talking-Stick-Resort-Amphitheatre"
   },
   {
     "id": "tm-third-eye-blind-2027-morrison-z7r9jz1aaauu8",
@@ -613,12 +677,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407116",
+        "url": "https://www.ticketliquidator.com/tickets/8407116/Third-Eye-Blind-tickets-Thu-Jun-24-2027-Red-Rocks-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUu8",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407116"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407116",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407116/Third-Eye-Blind-tickets-Thu-Jun-24-2027-Red-Rocks-Amphitheatre"
   },
   {
     "id": "tm-third-eye-blind-2027-kansas-city-1a-zkpegkdyjsbu",
@@ -739,6 +811,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407118",
+        "url": "https://www.ticketliquidator.com/tickets/8407118/Third-Eye-Blind-tickets-Sun-Jun-27-2027-Mystic-Lake-Amphitheatre-Shakopee",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A-ZkpeGkdo7s2Z",
@@ -761,7 +840,8 @@
         "end": "2027-06-28T01:15:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407118"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407118",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407118/Third-Eye-Blind-tickets-Sun-Jun-27-2027-Mystic-Lake-Amphitheatre-Shakopee"
   },
   {
     "id": "tm-third-eye-blind-2027-grand-rapids-vv1afzkpegkdflkm1",
@@ -817,6 +897,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407119",
+        "url": "https://www.ticketliquidator.com/tickets/8407119/Third-Eye-Blind-tickets-Wed-Jun-30-2027-Acrisure-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpeGkdflkM1",
@@ -834,7 +921,8 @@
         "end": "2027-06-24T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407119"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407119",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407119/Third-Eye-Blind-tickets-Wed-Jun-30-2027-Acrisure-Amphitheater"
   },
   {
     "id": "tm-third-eye-blind-2027-clarkston-vv1koz_bfeg7w_4d",
@@ -890,6 +978,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407120",
+        "url": "https://www.ticketliquidator.com/tickets/8407120/Third-Eye-Blind-tickets-Thu-Jul-1-2027-Pine-Knob-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kOZ_bFeG7W_4D",
@@ -907,7 +1002,8 @@
         "end": "2027-06-25T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407120"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407120",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407120/Third-Eye-Blind-tickets-Thu-Jul-1-2027-Pine-Knob-Music-Theatre"
   },
   {
     "id": "tm-third-eye-blind-2027-tinley-park-vv1a7zkpegkerq7p_",
@@ -963,6 +1059,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407121",
+        "url": "https://www.ticketliquidator.com/tickets/8407121/Third-Eye-Blind-tickets-Fri-Jul-2-2027-Credit-Union-1-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkpeGkeRq7p_",
@@ -985,7 +1088,8 @@
         "end": "2027-07-03T01:15:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407121"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407121",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407121/Third-Eye-Blind-tickets-Fri-Jul-2-2027-Credit-Union-1-Amphitheatre"
   },
   {
     "id": "tm-third-eye-blind-2027-noblesville-vv1aazkpegkeyse4j",
@@ -1041,6 +1145,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407122",
+        "url": "https://www.ticketliquidator.com/tickets/8407122/Third-Eye-Blind-tickets-Sat-Jul-3-2027-Ruoff-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpeGkeYSE4J",
@@ -1058,7 +1169,8 @@
         "end": "2027-06-27T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407122"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407122",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407122/Third-Eye-Blind-tickets-Sat-Jul-3-2027-Ruoff-Music-Center"
   },
   {
     "id": "tm-third-eye-blind-2027-cincinnati-1kaovpotga5gvmm",
@@ -1114,6 +1226,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407123",
+        "url": "https://www.ticketliquidator.com/tickets/8407123/Third-Eye-Blind-tickets-Tue-Jul-6-2027-The-Farmer-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAOvPOtGA5GVMm",
@@ -1126,7 +1245,8 @@
         "end": "2027-06-30T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407123"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407123",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407123/Third-Eye-Blind-tickets-Tue-Jul-6-2027-The-Farmer-Music-Center"
   },
   {
     "id": "tm-third-eye-blind-2027-cuyahoga-falls-vv1aazkp7gkdaq5lm",
@@ -1182,6 +1302,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407124",
+        "url": "https://www.ticketliquidator.com/tickets/8407124/Third-Eye-Blind-tickets-Wed-Jul-7-2027-Blossom-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkp7Gkdaq5LM",
@@ -1204,7 +1331,8 @@
         "end": "2027-07-08T01:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407124"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407124",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407124/Third-Eye-Blind-tickets-Wed-Jul-7-2027-Blossom-Music-Center"
   },
   {
     "id": "tm-third-eye-blind-2027-philadelphia-vv1aovpotgagh69-",
@@ -1325,6 +1453,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407126",
+        "url": "https://www.ticketliquidator.com/tickets/8407126/Third-Eye-Blind-tickets-Sat-Jul-10-2027-Bank-of-New-Hampshire-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpeGkdrVqTi",
@@ -1347,7 +1482,8 @@
         "end": "2027-07-04T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407126"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407126",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407126/Third-Eye-Blind-tickets-Sat-Jul-10-2027-Bank-of-New-Hampshire-Pavilion"
   },
   {
     "id": "tm-third-eye-blind-2027-mansfield-vv1a8vpotgauv66r",
@@ -1403,6 +1539,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407127",
+        "url": "https://www.ticketliquidator.com/tickets/8407127/Third-Eye-Blind-tickets-Sun-Jul-11-2027-Xfinity-Center-MA",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPOtGAuv66r",
@@ -1420,7 +1563,8 @@
         "end": "2027-07-05T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407127"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407127",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407127/Third-Eye-Blind-tickets-Sun-Jul-11-2027-Xfinity-Center-MA"
   },
   {
     "id": "tm-third-eye-blind-2027-wantagh-g5vvz_bcudnse",
@@ -1476,6 +1620,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407128",
+        "url": "https://www.ticketliquidator.com/tickets/8407128/Third-Eye-Blind-tickets-Tue-Jul-13-2027-Northwell-at-Jones-Beach-Theater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bCUDNSE",
@@ -1493,7 +1644,8 @@
         "end": "2027-07-07T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407128"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407128",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407128/Third-Eye-Blind-tickets-Tue-Jul-13-2027-Northwell-at-Jones-Beach-Theater"
   },
   {
     "id": "tm-third-eye-blind-2027-bethel-k7vgf_b2xjskf",
@@ -1549,6 +1701,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407129",
+        "url": "https://www.ticketliquidator.com/tickets/8407129/Third-Eye-Blind-tickets-Wed-Jul-14-2027-Bethel-Woods-Center-For-The-Arts",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_b2xJSkF",
@@ -1566,7 +1725,8 @@
         "end": "2027-07-14T22:15:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407129"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407129",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407129/Third-Eye-Blind-tickets-Wed-Jul-14-2027-Bethel-Woods-Center-For-The-Arts"
   },
   {
     "id": "tm-third-eye-blind-2027-holmdel-vv1aezkpdgkecy1rx",
@@ -1622,6 +1782,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407130",
+        "url": "https://www.ticketliquidator.com/tickets/8407130/Third-Eye-Blind-tickets-Fri-Jul-16-2027-PNC-Bank-Arts-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpdGkecY1rx",
@@ -1644,7 +1811,8 @@
         "end": "2027-07-14T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407130"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407130",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407130/Third-Eye-Blind-tickets-Fri-Jul-16-2027-PNC-Bank-Arts-Center"
   },
   {
     "id": "tm-third-eye-blind-2027-columbia-1a4zkpegkdqdluu",
@@ -1700,6 +1868,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407131",
+        "url": "https://www.ticketliquidator.com/tickets/8407131/Third-Eye-Blind-tickets-Sat-Jul-17-2027-Merriweather-Post-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4ZkpeGkdqdlUu",
@@ -1717,7 +1892,8 @@
         "end": "2027-07-11T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407131"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407131",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407131/Third-Eye-Blind-tickets-Sat-Jul-17-2027-Merriweather-Post-Pavilion"
   },
   {
     "id": "tm-third-eye-blind-2027-raleigh-g5evz_bcqm_wo",
@@ -1773,6 +1949,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407132",
+        "url": "https://www.ticketliquidator.com/tickets/8407132/Third-Eye-Blind-tickets-Sun-Jul-18-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bCqM_wo",
@@ -1790,7 +1973,8 @@
         "end": "2027-07-12T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407132"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407132",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407132/Third-Eye-Blind-tickets-Sun-Jul-18-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
   },
   {
     "id": "tm-third-eye-blind-2027-tampa-vvg1vz_bkkt2zu",
@@ -1846,6 +2030,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407133",
+        "url": "https://www.ticketliquidator.com/tickets/8407133/Third-Eye-Blind-tickets-Tue-Jul-20-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bKKT2ZU",
@@ -1863,7 +2054,8 @@
         "end": "2027-07-14T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407133"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407133",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407133/Third-Eye-Blind-tickets-Tue-Jul-20-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds"
   },
   {
     "id": "tm-third-eye-blind-2027-alpharetta-vvg1zz_b1ni4y2",
@@ -1919,6 +2111,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407134",
+        "url": "https://www.ticketliquidator.com/tickets/8407134/Third-Eye-Blind-tickets-Wed-Jul-21-2027-Ameris-Bank-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_b1nI4y2",
@@ -1936,7 +2135,8 @@
         "end": "2027-07-15T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407134"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407134",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407134/Third-Eye-Blind-tickets-Wed-Jul-21-2027-Ameris-Bank-Amphitheatre"
   },
   {
     "id": "tm-third-eye-blind-2027-the-woodlands-g5diz_b2xuheb",
@@ -1992,6 +2192,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407135",
+        "url": "https://www.ticketliquidator.com/tickets/8407135/Third-Eye-Blind-tickets-Fri-Jul-23-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b2xUheB",
@@ -2004,7 +2211,8 @@
         "end": "2027-06-26T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407135"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407135",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407135/Third-Eye-Blind-tickets-Fri-Jul-23-2027-The-Cynthia-Woods-Mitchell-Pavilion"
   },
   {
     "id": "tm-third-eye-blind-2027-dallas-vvg1yz_b3prsqp",
@@ -2060,6 +2268,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407136",
+        "url": "https://www.ticketliquidator.com/tickets/8407136/Third-Eye-Blind-tickets-Sat-Jul-24-2027-Dos-Equis-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_b3pRSqP",
@@ -2082,7 +2297,8 @@
         "end": "2027-07-25T01:15:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407136"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407136",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407136/Third-Eye-Blind-tickets-Sat-Jul-24-2027-Dos-Equis-Pavilion"
   },
   {
     "id": "tm-third-eye-blind-2027-rogers-g5viz_bcaiplj",
@@ -2138,6 +2354,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407137",
+        "url": "https://www.ticketliquidator.com/tickets/8407137/Third-Eye-Blind-tickets-Sun-Jul-25-2027-Walmart-AMP",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bCaIplJ",
@@ -2155,6 +2378,7 @@
         "end": "2027-07-19T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407137"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407137",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407137/Third-Eye-Blind-tickets-Sun-Jul-25-2027-Walmart-AMP"
   }
 ]

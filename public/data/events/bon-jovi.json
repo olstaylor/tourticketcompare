@@ -65,7 +65,7 @@
         "event_id": "8381239",
         "url": "https://www.ticketliquidator.com/tickets/8381239/Bon-Jovi-tickets-Thu-Mar-4-2027-Marvel-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       }
     },
@@ -137,7 +137,7 @@
         "event_id": "8329063",
         "url": "https://www.ticketliquidator.com/tickets/8329063/Bon-Jovi-tickets-Thu-Jul-15-2027-MetLife-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -238,7 +238,7 @@
         "event_id": "8329064",
         "url": "https://www.ticketliquidator.com/tickets/8329064/Bon-Jovi-tickets-Wed-Jul-21-2027-Soldier-Field",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -340,7 +340,7 @@
         "event_id": "8329065",
         "url": "https://www.ticketliquidator.com/tickets/8329065/Bon-Jovi-tickets-Wed-Jul-28-2027-Gillette-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -580,7 +580,7 @@
         "event_id": "8356991",
         "url": "https://www.ticketliquidator.com/tickets/8356991/Bon-Jovi-tickets-Sat-Oct-2-2027-Notre-Dame-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -669,7 +669,7 @@
         "event_id": "8329073",
         "url": "https://www.ticketliquidator.com/tickets/8329073/Bon-Jovi-tickets-Thu-Jun-24-2027-Hyde-Park-London",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -752,7 +752,7 @@
         "event_id": "8397571",
         "url": "https://www.ticketliquidator.com/tickets/8397571/Bon-Jovi-tickets-Tue-Jun-1-2027-Goffertpark",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -833,7 +833,7 @@
         "event_id": "8397569",
         "url": "https://www.ticketliquidator.com/tickets/8397569/Bon-Jovi-tickets-Fri-Jun-11-2027-Ernst-Happel-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -914,7 +914,7 @@
         "event_id": "8397567",
         "url": "https://www.ticketliquidator.com/tickets/8397567/Bon-Jovi-tickets-Wed-Jun-16-2027-Allianz-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -988,7 +988,7 @@
         "event_id": "8404044",
         "url": "https://www.ticketliquidator.com/tickets/8404044/Bon-Jovi-tickets-Fri-Jun-18-2027-Allianz-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -1076,7 +1076,7 @@
         "event_id": "8397564",
         "url": "https://www.ticketliquidator.com/tickets/8397564/Bon-Jovi-tickets-Sat-Jul-17-2027-Nationals-Park",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1196,7 +1196,7 @@
         "event_id": "8442886",
         "url": "https://www.ticketliquidator.com/tickets/8442886/Bon-Jovi-tickets-Sun-Jun-13-2027-Ernst-Happel-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       }
     },
@@ -1265,6 +1265,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8395157",
+        "url": "https://www.ticketliquidator.com/tickets/8395157/Bon-Jovi-tickets-Sat-Jul-24-2027-Truist-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_99ZSbR9",
@@ -1293,7 +1300,8 @@
         "end": "2027-01-29T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8395157"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8395157",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8395157/Bon-Jovi-tickets-Sat-Jul-24-2027-Truist-Park"
   },
   {
     "id": "tm-bon-jovi-2027-nashville-g5viz_bk7d0nm",
@@ -1349,6 +1357,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8397576",
+        "url": "https://www.ticketliquidator.com/tickets/8397576/Bon-Jovi-tickets-Sat-Jul-31-2027-New-Nissan-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bk7D0nm",
@@ -1378,6 +1393,7 @@
       }
     ],
     "official_seller": "seatgeek",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397576"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397576",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397576/Bon-Jovi-tickets-Sat-Jul-31-2027-New-Nissan-Stadium"
   }
 ]

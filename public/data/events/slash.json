@@ -51,7 +51,7 @@
         "event_id": "107672421",
         "url": "https://www.stubhub.ie/slash-tickets-cardiff-cardiff-castle-30-6-2027/event/107672421",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       }
     },
@@ -118,7 +118,7 @@
         "event_id": "107671960",
         "url": "https://www.stubhub.ie/slash-tickets-scarborough-scarborough-open-air-theatre-1-7-2027/event/107671960",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       }
     },
@@ -242,7 +242,7 @@
         "event_id": "107671961",
         "url": "https://www.stubhub.ie/slash-tickets-belfast-custom-house-square-belfast-4-7-2027/event/107671961",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       }
     },
@@ -308,7 +308,7 @@
         "event_id": "107672422",
         "url": "https://www.stubhub.ie/slash-tickets-halifax-piece-hall-halifax-6-7-2027/event/107672422",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       }
     },
@@ -374,7 +374,7 @@
         "event_id": "107672423",
         "url": "https://www.stubhub.ie/slash-tickets-london-eventim-apollo-7-7-2027/event/107672423",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       }
     },
@@ -522,6 +522,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107672580",
+        "url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-26-2027/event/107672580",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_KGkzB-Pis",
@@ -535,7 +542,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303441",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303441/Slash-tickets-Mon-Apr-26-2027-The-Wiltern"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303441/Slash-tickets-Mon-Apr-26-2027-The-Wiltern",
+    "stubhub_international_url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-26-2027/event/107672580"
   },
   {
     "id": "tm-slash-2027-los-angeles-vv170z_kgkzbhar_",
@@ -598,6 +606,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107672579",
+        "url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-27-2027/event/107672579",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_KGkzBHAR_",
@@ -611,7 +626,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303442",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303442/Slash-tickets-Tue-Apr-27-2027-The-Wiltern"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303442/Slash-tickets-Tue-Apr-27-2027-The-Wiltern",
+    "stubhub_international_url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-27-2027/event/107672579"
   },
   {
     "id": "tm-slash-2027-del-mar-vvg1iz_fkkzbqb",
@@ -1077,6 +1093,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107672578",
+        "url": "https://www.stubhub.ie/slash-boston-tickets-5-10-2027/event/107672578",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_KGkDfKWRm",
@@ -1090,7 +1113,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303455",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303455/Slash-tickets-Mon-May-10-2027-Citizens-House-Of-Blues-Boston"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303455/Slash-tickets-Mon-May-10-2027-Citizens-House-Of-Blues-Boston",
+    "stubhub_international_url": "https://www.stubhub.ie/slash-boston-tickets-5-10-2027/event/107672578"
   },
   {
     "id": "tm-slash-2027-new-york-g5diz_kbsujiv",
@@ -1153,6 +1177,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107672577",
+        "url": "https://www.stubhub.ie/slash-new-york-tickets-5-12-2027/event/107672577",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_KBsuJiv",
@@ -1171,7 +1202,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303489",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303489/Slash-tickets-Wed-May-12-2027-Beacon-Theatre-NY"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303489/Slash-tickets-Wed-May-12-2027-Beacon-Theatre-NY",
+    "stubhub_international_url": "https://www.stubhub.ie/slash-new-york-tickets-5-12-2027/event/107672577"
   },
   {
     "id": "tm-slash-2027-nashville-z7r9jz1aaekbz",
@@ -1365,11 +1397,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107672572",
+        "url": "https://www.stubhub.ie/slash-tickets-dusseldorf-mitsubishi-electric-halle-28-6-2027/event/107672572",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z16voNGy8S",
     "timezone": "Europe/Berlin",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/slash-tickets-dusseldorf-mitsubishi-electric-halle-28-6-2027/event/107672572"
   },
   {
     "id": "sg-slash-2027-norman-18632497",

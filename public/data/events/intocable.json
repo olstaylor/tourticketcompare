@@ -376,7 +376,7 @@
         "event_id": "107682785",
         "url": "https://www.stubhub.ie/intocable-chicago-tickets-2-20-2027/event/107682785",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -555,7 +555,7 @@
         "event_id": "107682782",
         "url": "https://www.stubhub.ie/intocable-fresno-tickets-3-5-2027/event/107682782",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -652,7 +652,7 @@
         "event_id": "107682290",
         "url": "https://www.stubhub.ie/intocable-inglewood-tickets-3-6-2027/event/107682290",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -745,7 +745,7 @@
         "event_id": "107681246",
         "url": "https://www.stubhub.ie/intocable-san-jose-tickets-3-19-2027/event/107681246",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -839,7 +839,7 @@
         "event_id": "107683784",
         "url": "https://www.stubhub.ie/intocable-miami-tickets-6-11-2027/event/107683784",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -932,7 +932,7 @@
         "event_id": "107683516",
         "url": "https://www.stubhub.ie/intocable-sacramento-tickets-8-28-2027/event/107683516",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -1029,7 +1029,7 @@
         "event_id": "107685024",
         "url": "https://www.stubhub.ie/intocable-nashville-tickets-2-27-2027/event/107685024",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -1257,11 +1257,19 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107685045",
+        "url": "https://www.stubhub.ie/intocable-san-diego-tickets-4-2-2027/event/107685045",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8382926",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8382926/Intocable-tickets-Fri-Apr-2-2027-Pechanga-Arena-San-Diego"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8382926/Intocable-tickets-Fri-Apr-2-2027-Pechanga-Arena-San-Diego",
+    "stubhub_international_url": "https://www.stubhub.ie/intocable-san-diego-tickets-4-2-2027/event/107685045"
   }
 ]

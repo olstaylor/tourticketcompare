@@ -205,13 +205,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107686392",
+        "url": "https://www.stubhub.ie/stick-figure-morrison-tickets-6-7-2027/event/107686392",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7-a_",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332810",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8332810/Stick-Figure-tickets-Mon-Jun-7-2027-Red-Rocks-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8332810/Stick-Figure-tickets-Mon-Jun-7-2027-Red-Rocks-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-morrison-tickets-6-7-2027/event/107686392"
   },
   {
     "id": "tm-stick-figure-2027-shakopee-17f8v0g65uxpejg",
@@ -500,6 +508,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107669695",
+        "url": "https://www.stubhub.ie/stick-figure-mansfield-tickets-6-18-2027/event/107669695",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG17Z_5UACj_l",
@@ -518,7 +533,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013346",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013346/Stick-Figure-tickets-Fri-Jun-18-2027-Xfinity-Center-MA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013346/Stick-Figure-tickets-Fri-Jun-18-2027-Xfinity-Center-MA",
+    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-mansfield-tickets-6-18-2027/event/107669695"
   },
   {
     "id": "tm-stick-figure-2027-wantagh-g5vvz_5mkonw_",
@@ -966,6 +982,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107448291",
+        "url": "https://www.stubhub.ie/stick-figure-west-palm-beach-tickets-7-1-2027/event/107448291",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_5MzvC0g",
@@ -979,7 +1002,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013352",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013352/Stick-Figure-tickets-Thu-Jul-1-2027-iTHINK-Financial-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013352/Stick-Figure-tickets-Thu-Jul-1-2027-iTHINK-Financial-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-west-palm-beach-tickets-7-1-2027/event/107448291"
   },
   {
     "id": "tm-stick-figure-2027-tampa-vvg1vz_5s1gad7",

@@ -690,6 +690,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689883",
+        "url": "https://www.stubhub.ie/creed-mountain-view-tickets-6-16-2027/event/107689883",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_boOrNdW",
@@ -713,7 +720,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407155",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407155/Creed-tickets-Wed-Jun-16-2027-Shoreline-Amphitheatre-CA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407155/Creed-tickets-Wed-Jun-16-2027-Shoreline-Amphitheatre-CA",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-mountain-view-tickets-6-16-2027/event/107689883"
   },
   {
     "id": "tm-creed-2027-chula-vista-vvg1iz_bccs08u",
@@ -776,6 +784,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691416",
+        "url": "https://www.stubhub.ie/creed-chula-vista-tickets-6-18-2027/event/107691416",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bCCs08u",
@@ -794,7 +809,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407156",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407156/Creed-tickets-Fri-Jun-18-2027-North-Island-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407156/Creed-tickets-Fri-Jun-18-2027-North-Island-Credit-Union-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-chula-vista-tickets-6-18-2027/event/107691416"
   },
   {
     "id": "tm-creed-2027-san-bernardino-vv1f0z_bge17zd21u",
@@ -938,6 +954,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689930",
+        "url": "https://www.stubhub.ie/creed-phoenix-tickets-6-21-2027/event/107689930",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kk8vP-aGA5SfFV",
@@ -956,7 +979,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407158",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407158/Creed-tickets-Mon-Jun-21-2027-Talking-Stick-Resort-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407158/Creed-tickets-Mon-Jun-21-2027-Talking-Stick-Resort-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-phoenix-tickets-6-21-2027/event/107689930"
   },
   {
     "id": "tm-creed-2027-austin-g5diz_boyu3ya",
@@ -1019,6 +1043,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689884",
+        "url": "https://www.stubhub.ie/creed-austin-tickets-6-24-2027/event/107689884",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_boyU3Ya",
@@ -1037,7 +1068,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407159",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407159/Creed-tickets-Thu-Jun-24-2027-Moody-Center-ATX"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407159/Creed-tickets-Thu-Jun-24-2027-Moody-Center-ATX",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-austin-tickets-6-24-2027/event/107689884"
   },
   {
     "id": "tm-creed-2027-the-woodlands-g5diz_b3-tanp",
@@ -1100,6 +1132,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691433",
+        "url": "https://www.stubhub.ie/creed-the-woodlands-tickets-6-26-2027/event/107691433",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b3-tANp",
@@ -1118,7 +1157,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407160",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407160/Creed-tickets-Sat-Jun-26-2027-The-Cynthia-Woods-Mitchell-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407160/Creed-tickets-Sat-Jun-26-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-the-woodlands-tickets-6-26-2027/event/107691433"
   },
   {
     "id": "tm-creed-2027-dallas-vvg1yz_bkro5m4",
@@ -1181,6 +1221,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689941",
+        "url": "https://www.stubhub.ie/creed-dallas-tickets-6-27-2027/event/107689941",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bKRo5M4",
@@ -1199,7 +1246,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407161",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407161/Creed-tickets-Sun-Jun-27-2027-Dos-Equis-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407161/Creed-tickets-Sun-Jun-27-2027-Dos-Equis-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-dallas-tickets-6-27-2027/event/107689941"
   },
   {
     "id": "tm-creed-2027-birmingham-1aozkpdgke-zdxx",
@@ -1505,6 +1553,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691344",
+        "url": "https://www.stubhub.ie/creed-west-palm-beach-tickets-7-3-2027/event/107691344",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_b3cYtrO",
@@ -1523,7 +1578,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407165",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407165/Creed-tickets-Sat-Jul-3-2027-iTHINK-Financial-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407165/Creed-tickets-Sat-Jul-3-2027-iTHINK-Financial-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-west-palm-beach-tickets-7-3-2027/event/107691344"
   },
   {
     "id": "tm-creed-2027-charlotte-g5evz_b2mmfva",
@@ -1586,6 +1642,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689947",
+        "url": "https://www.stubhub.ie/creed-charlotte-tickets-7-6-2027/event/107689947",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b2mMFvA",
@@ -1604,7 +1667,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407166",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407166/Creed-tickets-Tue-Jul-6-2027-Truliant-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407166/Creed-tickets-Tue-Jul-6-2027-Truliant-Amphitheater",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-charlotte-tickets-7-6-2027/event/107689947"
   },
   {
     "id": "tm-creed-2027-raleigh-g5evz_bcrv_h-",
@@ -2294,6 +2358,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689961",
+        "url": "https://www.stubhub.ie/creed-mansfield-tickets-7-23-2027/event/107689961",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpdGkdpa3yG",
@@ -2312,7 +2383,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407174",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407174/Creed-tickets-Fri-Jul-23-2027-Xfinity-Center-MA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407174/Creed-tickets-Fri-Jul-23-2027-Xfinity-Center-MA",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-mansfield-tickets-7-23-2027/event/107689961"
   },
   {
     "id": "tm-creed-2027-saratoga-springs-k7vgf_b3e-ngm",
@@ -2537,6 +2609,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689888",
+        "url": "https://www.stubhub.ie/creed-holmdel-tickets-7-28-2027/event/107689888",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpdGkeP0aqy",
@@ -2560,7 +2639,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407177",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407177/Creed-tickets-Wed-Jul-28-2027-PNC-Bank-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407177/Creed-tickets-Wed-Jul-28-2027-PNC-Bank-Arts-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/creed-holmdel-tickets-7-28-2027/event/107689888"
   },
   {
     "id": "tm-creed-2027-camden-vv1aovp-fga1t7gw",

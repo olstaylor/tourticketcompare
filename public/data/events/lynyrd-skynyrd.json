@@ -1101,6 +1101,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690243",
+        "url": "https://www.stubhub.ie/lynyrd-skynyrd-fort-worth-tickets-9-9-2027/event/107690243",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bCsQpXh",
@@ -1119,7 +1126,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409813",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409813/Lynyrd-Skynyrd-tickets-Thu-Sep-9-2027-Ariat-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409813/Lynyrd-Skynyrd-tickets-Thu-Sep-9-2027-Ariat-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/lynyrd-skynyrd-fort-worth-tickets-9-9-2027/event/107690243"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-brandon-g5viz_b3r0qpt",
@@ -1425,6 +1433,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693620",
+        "url": "https://www.stubhub.ie/lynyrd-skynyrd-mountain-view-tickets-9-19-2027/event/107693620",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3JGjIK",
@@ -1448,7 +1463,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409818",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409818/Lynyrd-Skynyrd-tickets-Sun-Sep-19-2027-Shoreline-Amphitheatre-CA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409818/Lynyrd-Skynyrd-tickets-Sun-Sep-19-2027-Shoreline-Amphitheatre-CA",
+    "stubhub_international_url": "https://www.stubhub.ie/lynyrd-skynyrd-mountain-view-tickets-9-19-2027/event/107693620"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-bend-vvg1hz_b2igar1",

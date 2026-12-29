@@ -3585,10 +3585,10 @@ function renderArtistPriceMovementHtml(artist, rows, moves, guideHref) {
     const down = moves.filter((move) => move.direction === "down").length;
     parts.push(`${moves.length} of ${priced.length} priced dates changed price (${down} lower, ${moves.length - down} higher).`);
   }
-  if (multi) parts.push(`${multi} of ${priced.length} are priced by two or more sites.`);
+  if (multi) parts.push(`${multi} of ${priced.length} nights have prices from two or more ticket sites.`);
   if (!parts.length) return "";
   const guide = guideHref ? ` ${anchor("Price history by date", guideHref, "text-link")}` : "";
-  return `<section class="nested-panel" aria-labelledby="artistPriceDataTitle"><h2 id="artistPriceDataTitle">Last ${PRICE_MOVE_WINDOW_DAYS} days</h2><p>${escapeHtml(parts.join(" "))}<span class="muted">${escapeHtml(" Same-site listed prices, not a forecast.")}</span>${guide}</p></section>`;
+  return `<section class="nested-panel" aria-labelledby="artistPriceDataTitle"><h2 id="artistPriceDataTitle">Last ${PRICE_MOVE_WINDOW_DAYS} days</h2><p>${escapeHtml(parts.join(" "))}<span class="muted">${escapeHtml(moves.length ? " Each site is compared with its own earlier price. It's not a forecast." : " These are listed prices, not a forecast.")}</span>${guide}</p></section>`;
 }
 
 // Visible links to the Atom feeds (functions/_feeds.js), for fan sites, bots and feed readers.
@@ -7462,10 +7462,10 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   // so on the button itself: on a phone the note under the card is off screen.
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
   const role = general
-    ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
+    ? `Opens ${analytics.checkKind === "page" ? "the artist page" : "a search"}, not this date`
     : primary ? "Primary seller · may include resale" : analytics.officialSeller ? "Official seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
   const roleText = analytics.roleText && !general ? analytics.roleText : analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
-  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.heroLabel ? " provider-cta-hero" : ""}${analytics.lowest ? " provider-cta-win" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}>${analytics.heroLabel ? `<span class="provider-cta-name">${escapeHtml(`View on ${name}`)}</span><span class="sr-only">${escapeHtml(`: ${amount ? "from " : ""}${value}${analytics.dateLabel ? `, ${analytics.dateLabel}` : ""}`)}</span>` : `<span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span>${analytics.lowest ? '<span class="provider-cta-tag">Lowest we can compare</span>' : ""}<span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span>`}</a>`;
+  return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.heroLabel ? " provider-cta-hero" : ""}${analytics.lowest ? " provider-cta-win" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}>${analytics.heroLabel ? `<span class="provider-cta-name">${escapeHtml(`View on ${name}`)}</span><span class="sr-only">${escapeHtml(`: ${amount ? "from " : ""}${value}${analytics.dateLabel ? `, ${analytics.dateLabel}` : ""}`)}</span>` : `<span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span>${analytics.lowest ? '<span class="provider-cta-tag">Lowest comparable price</span>' : ""}<span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span>`}</a>`;
 }
 
 // Copy for a card whose lanes were checked and none had an eligible snapshot.
@@ -8187,7 +8187,7 @@ function nightFeeNoteHtml(row, part = "") {
   if (!claim) return `<p class="night-why"><strong>No cheapest seller named here.</strong> StubHub's ${escapeHtml(amount)} is before fees, and we can't confirm the fees on every other price.</p>`;
   if (claim.provider === STUBHUB_SLUG) {
     return row.comparable.length > 1
-      ? `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec. It still comes out lowest with that allowed for.</p>`
+      ? `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec. Even with that added, it's still the lowest.</p>`
       : `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec.</p>`;
   }
   if (stubhub.price < claim.price) {
@@ -8379,7 +8379,7 @@ function renderNightListHtml(artist, shows, rows, options) {
   const sortable = sortCurrencies.length >= 3 && new Set(sortCurrencies).size === 1;
   const sortHtml = sortable ? '<button type="button" class="night-sort" data-night-sort aria-pressed="false" hidden>Price: low to high</button>' : "";
   const key = anyPrice && groups.length > 1
-    ? `<div class="night-tools"><p class="night-key"><span>Taller bar, higher price.</span>${bestShowId ? ' <span><i aria-hidden="true"></i>Cheapest night</span>' : ""}</p>${sortHtml}</div>`
+    ? `<div class="night-tools"><p class="night-key"><span>Each bar is one night. Taller bars cost more.</span>${bestShowId ? ' <span><i aria-hidden="true"></i>Cheapest night</span>' : ""}</p>${sortHtml}</div>`
     : "";
   const cutNote = cuts.length ? `<p class="night-note">Bars stop at ${escapeHtml(joinNames(cuts))}, so the dearest nights cost more than their bar suggests.</p>` : "";
   return `<section class="night-list" aria-labelledby="artistShowBoard" data-night-list><div class="night-head"><h2 id="artistShowBoard">${groups.length > 1 ? "Every night, by city" : shows.length > 1 ? "Every night" : "Compare sellers"}</h2>${filters}</div>${key}<div class="city-list">${cities}</div><p class="night-note" data-night-empty role="status" hidden></p>${cutNote}${renderMoneyDisclosureHtml({ prices: shows.some(hasApprovedServerPriceSnapshot) })}</section>`;
@@ -9455,7 +9455,7 @@ function renderShowPriceHtml(artist, show, row, { gaugeHtml, dateLabel }) {
   const fee = lane.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST
     ? "Price before fees"
     : lane.provider === "vivid-seats" && !vividNonUsBasis(show.country) ? "Says fees are included" : "Fees not confirmed";
-  const heading = !row.claim ? "One listed price" : row.comparable.length > 1 ? "Lowest price we can compare" : row.lanes.length > 1 ? "The one price we can compare" : "The one price we can show";
+  const heading = !row.claim ? "One listed price" : row.comparable.length > 1 ? "Lowest comparable price" : row.lanes.length > 1 ? "The one price we can compare" : "The one price we can show";
   const why = nightFeeNoteHtml(row, "card");
   return `<section class="cheap show-price" aria-labelledby="eventAnswerTitle"><div><h2 id="eventAnswerTitle">${heading}</h2><p class="cheap-price">${priceFigureHtml(amount)}</p><p>on <strong>${escapeHtml(lane.name)}</strong></p><p class="cheap-basis">${escapeHtml(fee)}. The final total is set at checkout. ${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}</p></div><div class="cheap-act">${gaugeHtml}${button}${why}</div></section>`;
 }
@@ -9490,7 +9490,7 @@ function renderCityNightsHtml(artist, show, route, events, availability) {
       ? (eventLifecycle(night) === EVENT_LIFECYCLE.CANCELLED ? "Cancelled" : eventLifecycle(night) === EVENT_LIFECYCLE.POSTPONED ? "Postponed" : "Being checked")
       : lane ? formatServerPrice(lane.price, lane.currency) : "See sellers";
     const notes = [
-      here ? (id === best ? "This show, cheapest here" : "This show") : id === best ? "Cheapest night here" : "",
+      here ? (id === best ? "This show, cheapest night" : "This show") : id === best ? "Cheapest night" : "",
       lane && lane.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? "before fees" : "",
       venues.size > 1 ? String(night.venue || "").trim() : ""
     ].filter(Boolean);
@@ -9650,7 +9650,7 @@ function renderEventPageBody(route, events, env) {
     route.cityPath ? anchor(`Concerts in ${show.city}`, route.cityPath, "mini-link") : ""
   ].filter(Boolean);
   const presaleHtml = eventPresaleLead ? `<p class="show-presale">${anchor(eventPresaleLead, presalePath(artist.slug), "text-link")}</p>` : "";
-  const linksHtml = `<section class="nested-panel show-links"><h2>Keep looking</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
+  const linksHtml = `<section class="nested-panel show-links"><h2>More dates and places</h2><div class="mini-link-grid">${links.join("")}</div></section>`;
 
   // "What to know": the page's own facts restated as a buyer's checklist, plus
   // links to the guides that cover delivery, scams and cancellations. No door
@@ -9710,7 +9710,7 @@ function renderEventPageBody(route, events, env) {
   const alertHtml = renderEventAlertHtml(artist, show, row, held);
   const folds = [
     collapsedGroupHtml(`Event details${venueFactsHtml ? " and entry rules" : ""}`, `${factsHtml}${venueFactsHtml}`),
-    pricesHtml || answerSentenceHtml ? collapsedGroupHtml("Price notes", `${answerSentenceHtml}${pricesHtml}`) : "",
+    pricesHtml || answerSentenceHtml ? collapsedGroupHtml("Prices and when they were checked", `${answerSentenceHtml}${pricesHtml}`) : "",
     contextHtml ? collapsedGroupHtml("Sale dates and nearby shows", contextHtml) : "",
     collapsedGroupHtml("What to know before you buy", knowHtml)
   ].join("");

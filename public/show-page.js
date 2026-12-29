@@ -34,7 +34,7 @@
   button.removeAttribute("id");
   button.tabIndex = -1;
   var label = button.querySelector(".provider-cta-name");
-  if (label) label.textContent = "View tickets";
+  if (label) label.textContent = "See tickets";
   bar.appendChild(words);
   bar.appendChild(button);
   page.appendChild(bar);

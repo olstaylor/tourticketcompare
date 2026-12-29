@@ -116,7 +116,7 @@ assert(!url.searchParams.has("showId"), "it carries no showId, so it can never p
 assert(url.searchParams.get("ctaLocation") === "event_card_check", "it reports its own cta_location");
 assert(/Check prices/.test(unmatchedCard) && /SeatGeek/.test(unmatchedCard), "it reads Check prices on SeatGeek");
 assert(/not this date/.test(unmatchedCard), "it says it is not this date");
-assert(/provider-cta-general/.test(unmatchedCard) && /Artist page · not this date/.test(unmatchedCard), "the button itself says it opens the artist page, not this date");
+assert(/provider-cta-general/.test(unmatchedCard) && /Opens the artist page, not this date/.test(unmatchedCard), "the button itself says it opens the artist page, not this date");
 assert(!/\$\s?\d|From \d|lowest|cheapest/i.test(unmatchedCard.replace(/data-[a-z-]+="[^"]*"/g, "")), "it makes no price claim");
 assert(unmatchedCard.includes("data-cta-provider=\"seatgeek\"") && unmatchedCard.includes(`data-cta-artist="${withSg.slug}"`), "analytics attributes name the provider and artist");
 
@@ -165,7 +165,7 @@ assert(multiLinks.map((u) => u.searchParams.get("provider")).join() === "seatgee
 for (const link of multiLinks.slice(1)) {
   assert(link.searchParams.get("linkType") === "search" && !link.searchParams.has("showId") && !link.searchParams.has("destinationUrl"), "a search button names no show and carries no destination");
 }
-assert(!multiUnmatched.includes("data-artist-check-note") && /Site search · not this date/.test(multiUnmatched), "a card with matched sellers drops the repeated search sentence: each button already says it is not this date");
+assert(!multiUnmatched.includes("data-artist-check-note") && /Opens a search, not this date/.test(multiUnmatched), "a card with matched sellers drops the repeated search sentence: each button already says it is not this date");
 assert(checkLinks(multiMatched).length === 4 && !/SeatGeek, /.test(multiMatched), "a matched SeatGeek date still gets the four search buttons but not SeatGeek's");
 assert(multiLinks.every((link) => link.pathname === "/api/out"), "every check button goes through /api/out");
 

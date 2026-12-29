@@ -85,7 +85,7 @@
       if (match) shown += 1;
     });
     empty.hidden = shown > 0;
-    empty.textContent = shown ? "" : "No nights match. Try another city or venue.";
+    empty.textContent = shown ? "" : "No nights match. Clear the search, or try another city or venue.";
     if (!fromUser) return;
     try {
       var url = new URL(window.location.href);

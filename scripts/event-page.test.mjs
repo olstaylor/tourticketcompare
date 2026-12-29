@@ -362,7 +362,7 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   // button right under the lead, above the card, with its own cta_location.
   const answer = meta(page.html, /(<section[^>]*aria-labelledby="eventAnswerTitle"[\s\S]*?<\/section>)/);
   assert(answer && mainOf(page.html).indexOf("eventAnswerTitle") < mainOf(page.html).indexOf(`id="eventTicketsTitle"`), "a priced date opens with its cheapest-price answer, above the card");
-  assert(/Lowest price we can compare/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
+  assert(/Lowest comparable price/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
   const sentence = meta(page.html, /(<p class="lead event-price-sentence"[\s\S]*?<\/p>)/);
   assert(sentence && /lowest listed starting price we have is USD\s+182/.test(text(sentence)) && /Vivid Seats/.test(text(sentence)) && /checked .* UTC/.test(text(sentence)) && !/cheapest|save/i.test(text(sentence)), `a priced date states one dated, attributed price in plain words (got ${text(sentence || "").slice(0, 200)})`);
   assert(mainOf(page.html).indexOf("event-price-sentence") > mainOf(page.html).indexOf("eventAnswerTitle"), "the plain price sentence sits under the seller buttons, not above them");
@@ -820,8 +820,8 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
 
   const lone = await read(VIVID_STUBHUB_DE);
   assert(lone.top === "USD 100 on StubHub International (before fees)" && lone.answer.includes("StubHub's price is before fees"), `StubHub is the one comparable seller (got ${lone.top})`);
-  assert(!lone.body.includes("comes out lowest") && lone.answer.includes("The one price we can compare"), "and with nothing to compare it to, it is not called lowest");
-  assert(de.body.includes("comes out lowest"), "with a second comparable seller it is");
+  assert(!lone.body.includes("still the lowest") && lone.answer.includes("The one price we can compare"), "and with nothing to compare it to, it is not called lowest");
+  assert(de.body.includes("still the lowest"), "with a second comparable seller it is");
 
   const only = await read(VIVID_ONLY_DE);
   assert(only.top === "USD 90 on Vivid Seats" && only.button === "vivid-seats" && !only.body.includes(LEFT_OUT), "a date only Vivid Seats prices still shows that price");

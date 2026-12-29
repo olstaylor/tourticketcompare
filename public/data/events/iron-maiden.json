@@ -1,0 +1,952 @@
+[
+  {
+    "id": "tm-iron-maiden-2027-tacoma-vvg1hz_flwrsb3",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Tacoma",
+    "country": "United States Of America",
+    "venue": "Tacoma Dome",
+    "datetime_iso": "2027-04-15T01:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0F00654AF2BF1E92",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-tacoma-washington-04-14-2027/event/0F00654AF2BF1E92",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/tacoma-washington-tacoma-dome-2027-04-14-6-30-pm/concert/18691904",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-tacoma-washington-04-14-2027/event/0F00654AF2BF1E92",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F00654AF2BF1E92",
+        "discovery_event_id": "vvG1HZ_flwRsB3",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-tacoma-washington-04-14-2027/event/0F00654AF2BF1E92",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_flwRsB3",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-08T06:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-10T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-vancouver-1av7z_fgkmwymgw",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Vancouver",
+    "country": "Canada",
+    "venue": "Rogers Arena",
+    "datetime_iso": "2027-04-17T01:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "1100654DFDC2E332",
+    "ticketmaster_url": "https://www.ticketmaster.ca/iron-maiden-run-for-your-lives-vancouver-british-columbia-04-16-2027/event/1100654DFDC2E332",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/vancouver-canada-rogers-arena-2027-04-16-6-30-pm/concert/18691907",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/iron-maiden-run-for-your-lives-vancouver-british-columbia-04-16-2027/event/1100654DFDC2E332",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1100654DFDC2E332",
+        "discovery_event_id": "1Av7Z_fGkMWYmGw",
+        "url": "https://www.ticketmaster.ca/iron-maiden-run-for-your-lives-vancouver-british-columbia-04-16-2027/event/1100654DFDC2E332",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av7Z_fGkMWYmGw",
+    "timezone": "America/Vancouver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-10T06:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-12T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-portland-vvg1hz_fujy6d7",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Moda Center",
+    "datetime_iso": "2027-04-19T01:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0F00654DA6E470C4",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-portland-oregon-04-18-2027/event/0F00654DA6E470C4",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/portland-oregon-moda-center-2027-04-18-6-30-pm/concert/18691903",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-portland-oregon-04-18-2027/event/0F00654DA6E470C4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F00654DA6E470C4",
+        "discovery_event_id": "vvG1HZ_fUJy6d7",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-portland-oregon-04-18-2027/event/0F00654DA6E470C4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_fUJy6d7",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-12T06:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-14T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-wheatland-g5vyz_fs9momi",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Wheatland",
+    "country": "United States Of America",
+    "venue": "Toyota Amphitheatre",
+    "datetime_iso": "2027-04-21T01:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "1C00654CD7DD1BAC",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-wheatland-california-04-20-2027/event/1C00654CD7DD1BAC",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/wheatland-california-toyota-amphitheatre-2027-04-20-6-30-pm/concert/18691906",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-wheatland-california-04-20-2027/event/1C00654CD7DD1BAC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00654CD7DD1BAC",
+        "discovery_event_id": "G5vYZ_fS9Momi",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-wheatland-california-04-20-2027/event/1C00654CD7DD1BAC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_fS9Momi",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-03-24T05:00:00Z"
+      },
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-14T06:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-16T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-chula-vista-vvg1iz_fllobjx",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Chula Vista",
+    "country": "United States Of America",
+    "venue": "North Island Credit Union Amphitheatre",
+    "datetime_iso": "2027-04-23T01:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0A00654ADF83A9BE",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-chula-vista-california-04-22-2027/event/0A00654ADF83A9BE",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/chula-vista-california-north-island-credit-union-amphitheatre-2027-04-22-6-30-pm/concert/18691908",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-chula-vista-california-04-22-2027/event/0A00654ADF83A9BE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A00654ADF83A9BE",
+        "discovery_event_id": "vvG1IZ_flLOBJX",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-chula-vista-california-04-22-2027/event/0A00654ADF83A9BE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_flLOBJX",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-03-26T05:00:00Z"
+      },
+      {
+        "name": "Bullet for My Valentine VIP Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-16T06:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-18T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-san-bernardino-vv170z_fgkwzebhh",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "San Bernardino",
+    "country": "United States Of America",
+    "venue": "Glen Helen Amphitheater",
+    "datetime_iso": "2027-04-25T00:00:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0900654CB80986FC",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-san-bernardino-california-04-24-2027/event/0900654CB80986FC",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/san-bernardino-california-glen-helen-amphitheater-2027-04-24-5-pm/concert/18691905",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-san-bernardino-california-04-24-2027/event/0900654CB80986FC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900654CB80986FC",
+        "discovery_event_id": "vv170Z_fGkwzebhH",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-san-bernardino-california-04-24-2027/event/0900654CB80986FC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv170Z_fGkwzebhH",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Bullet for My Valentine VIP Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-18T06:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-20T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-phoenix-1av0z_fgkwdgup6",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Phoenix",
+    "country": "United States Of America",
+    "venue": "Talking Stick Resort Amphitheatre",
+    "datetime_iso": "2027-04-27T01:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "1900654CBB336947",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-phoenix-arizona-04-26-2027/event/1900654CBB336947",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-04-26-6-30-pm/concert/18691913",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-phoenix-arizona-04-26-2027/event/1900654CBB336947",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900654CBB336947",
+        "discovery_event_id": "1Av0Z_fGkwDGUP6",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-phoenix-arizona-04-26-2027/event/1900654CBB336947",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av0Z_fGkwDGUP6",
+    "timezone": "America/Phoenix",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-03-30T05:00:00Z"
+      },
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-20T06:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-04-22T19:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-dallas-vvg1yz_fsslx_w",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Dallas",
+    "country": "United States Of America",
+    "venue": "Dos Equis Pavilion",
+    "datetime_iso": "2027-04-28T23:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0C00654C737E267D",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-dallas-texas-04-28-2027/event/0C00654C737E267D",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/dallas-texas-dos-equis-pavilion-2027-04-28-8-pm/concert/18691915",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-dallas-texas-04-28-2027/event/0C00654C737E267D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C00654C737E267D",
+        "discovery_event_id": "vvG1YZ_fsSLx_W",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-dallas-texas-04-28-2027/event/0C00654C737E267D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_fsSLx_W",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-04-01T03:00:00Z"
+      },
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-04-22T04:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-04-24T17:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-tampa-vvg1vz_fbeydvl",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Tampa",
+    "country": "United States Of America",
+    "venue": "Benchmark International Arena",
+    "datetime_iso": "2027-05-01T22:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0D00654E82C0305F",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-tampa-florida-05-01-2027/event/0D00654E82C0305F",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/tampa-florida-benchmark-international-arena-2027-05-01-7-pm/concert/18691919",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-tampa-florida-05-01-2027/event/0D00654E82C0305F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D00654E82C0305F",
+        "discovery_event_id": "vvG1VZ_fBeYdvL",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-tampa-florida-05-01-2027/event/0D00654E82C0305F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_fBeYdvL",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-25T03:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-27T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-west-palm-beach-vvg1vz_fsogfnx",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "West Palm Beach",
+    "country": "United States Of America",
+    "venue": "iTHINK Financial Amphitheatre",
+    "datetime_iso": "2027-05-02T22:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0D00654CD13088FE",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-west-palm-beach-florida-05-02-2027/event/0D00654CD13088FE",
+    "seatgeek_url": "https://seatgeek.com/iron-maiden-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-05-02-6-30-pm/concert/18691921",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-west-palm-beach-florida-05-02-2027/event/0D00654CD13088FE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D00654CD13088FE",
+        "discovery_event_id": "vvG1VZ_fSoGFNX",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-west-palm-beach-florida-05-02-2027/event/0D00654CD13088FE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_fSoGFNX",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-05T02:00:00Z"
+      },
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-26T03:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-28T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-atlanta-vvg1zz_funow2g",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Atlanta",
+    "country": "United States Of America",
+    "venue": "SCANA Energy Amphitheatre at Lakewood",
+    "datetime_iso": "2027-05-05T22:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "0E00654DAA47D3CC",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-atlanta-georgia-05-05-2027/event/0E00654DAA47D3CC",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-atlanta-georgia-05-05-2027/event/0E00654DAA47D3CC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00654DAA47D3CC",
+        "discovery_event_id": "vvG1zZ_fUnoW2G",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-atlanta-georgia-05-05-2027/event/0E00654DAA47D3CC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_fUnoW2G",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-08T02:00:00Z"
+      },
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-29T03:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-01T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-raleigh-g5evz_fw_we7j",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Raleigh",
+    "country": "United States Of America",
+    "venue": "Coastal Credit Union Music Park at Walnut Creek",
+    "datetime_iso": "2027-05-07T23:00:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "2D00654C99F67126",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-raleigh-north-carolina-05-07-2027/event/2D00654C99F67126",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-raleigh-north-carolina-05-07-2027/event/2D00654C99F67126",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D00654C99F67126",
+        "discovery_event_id": "G5eVZ_fw_WE7J",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-raleigh-north-carolina-05-07-2027/event/2D00654C99F67126",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_fw_WE7J",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-10T02:00:00Z"
+      },
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-01T03:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-03T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-hartford-g5vvz_fwhd39h",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Hartford",
+    "country": "United States Of America",
+    "venue": "The Meadows Music Theatre",
+    "datetime_iso": "2027-05-09T22:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "1D00654CBCED25DB",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-hartford-connecticut-05-09-2027/event/1D00654CBCED25DB",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-hartford-connecticut-05-09-2027/event/1D00654CBCED25DB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D00654CBCED25DB",
+        "discovery_event_id": "G5vVZ_fwHD39h",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-hartford-connecticut-05-09-2027/event/1D00654CBCED25DB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_fwHD39h",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-12T02:00:00Z"
+      },
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-03T03:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-05T16:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-iron-maiden-2027-belmont-park-1adzz_fgkmnutle",
+    "artist_slug": "iron-maiden",
+    "artist_name": "Iron Maiden",
+    "event_name": "Iron Maiden: Run For Your Lives North American Tour 2027",
+    "city": "Belmont Park",
+    "country": "United States Of America",
+    "venue": "UBS Arena",
+    "datetime_iso": "2027-05-11T22:30:00Z",
+    "tour_name": "Run For Your Lives North American Tour 2027",
+    "ticketmaster_event_id": "3000654DEA369AC2",
+    "ticketmaster_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-belmont-park-new-york-05-11-2027/event/3000654DEA369AC2",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-belmont-park-new-york-05-11-2027/event/3000654DEA369AC2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3000654DEA369AC2",
+        "discovery_event_id": "1AdZZ_fGkMnutle",
+        "url": "https://www.ticketmaster.com/iron-maiden-run-for-your-lives-belmont-park-new-york-05-11-2027/event/3000654DEA369AC2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdZZ_fGkMnutle",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "BFMV VIP Packages Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-05T03:55:00Z"
+      },
+      {
+        "name": "Iron Maiden VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-07T16:00:00Z"
+      }
+    ]
+  }
+]

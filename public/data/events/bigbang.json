@@ -1,0 +1,62 @@
+[
+  {
+    "id": "tm-bigbang-2027-inglewood-vvg1iz_4d3i_ng",
+    "artist_slug": "bigbang",
+    "artist_name": "BIGBANG",
+    "event_name": "BIGBANG 2027 World Tour",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "SoFi Stadium",
+    "datetime_iso": "2027-03-14T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0A00655ED2B19A8C",
+    "ticketmaster_url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
+    "seatgeek_url": "https://seatgeek.com/bigbang-tickets/inglewood-california-sofi-stadium-2027-03-13-7-pm/concert/18742067",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A00655ED2B19A8C",
+        "discovery_event_id": "vvG1IZ_4D3i_nG",
+        "url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_4D3i_nG",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-11-12T18:00:00Z",
+        "end": "2027-03-04T06:00:00Z"
+      }
+    ]
+  }
+]

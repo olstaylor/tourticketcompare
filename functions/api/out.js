@@ -4479,6 +4479,104 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-slayyyter",
     redirectUrl: "https://seatgeek.com/slayyyter-tickets",
     verified: true
+  },
+  "bigbang:ticketmaster": {
+    artistSlug: "bigbang",
+    provider: "ticketmaster",
+    linkId: "tm-artist-bigbang",
+    redirectUrl: "https://www.ticketmaster.com/bigbang-tickets/artist/4624626",
+    verified: true
+  },
+  "bigbang:seatgeek": {
+    artistSlug: "bigbang",
+    provider: "seatgeek",
+    linkId: "sg-artist-bigbang",
+    redirectUrl: "https://seatgeek.com/bigbang-tickets",
+    verified: true
+  },
+  "matchbox-twenty:ticketmaster": {
+    artistSlug: "matchbox-twenty",
+    provider: "ticketmaster",
+    linkId: "tm-artist-matchbox-twenty",
+    redirectUrl: "https://www.ticketmaster.com/matchbox-twenty-tickets/artist/780731",
+    verified: true
+  },
+  "matchbox-twenty:seatgeek": {
+    artistSlug: "matchbox-twenty",
+    provider: "seatgeek",
+    linkId: "sg-artist-matchbox-twenty",
+    redirectUrl: "https://seatgeek.com/matchbox-twenty-tickets",
+    verified: true
+  },
+  "system-of-a-down:ticketmaster": {
+    artistSlug: "system-of-a-down",
+    provider: "ticketmaster",
+    linkId: "tm-artist-system-of-a-down",
+    redirectUrl: "https://www.ticketmaster.com/system-of-a-down-tickets/artist/726146",
+    verified: true
+  },
+  "system-of-a-down:seatgeek": {
+    artistSlug: "system-of-a-down",
+    provider: "seatgeek",
+    linkId: "sg-artist-system-of-a-down",
+    redirectUrl: "https://seatgeek.com/system-of-a-down-tickets",
+    verified: true
+  },
+  "deftones:ticketmaster": {
+    artistSlug: "deftones",
+    provider: "ticketmaster",
+    linkId: "tm-artist-deftones",
+    redirectUrl: "https://www.ticketmaster.com/deftones-tickets/artist/777416",
+    verified: true
+  },
+  "deftones:seatgeek": {
+    artistSlug: "deftones",
+    provider: "seatgeek",
+    linkId: "sg-artist-deftones",
+    redirectUrl: "https://seatgeek.com/deftones-tickets",
+    verified: true
+  },
+  "papa-roach:ticketmaster": {
+    artistSlug: "papa-roach",
+    provider: "ticketmaster",
+    linkId: "tm-artist-papa-roach",
+    redirectUrl: "https://www.ticketmaster.com/papa-roach-tickets/artist/708795",
+    verified: true
+  },
+  "papa-roach:seatgeek": {
+    artistSlug: "papa-roach",
+    provider: "seatgeek",
+    linkId: "sg-artist-papa-roach",
+    redirectUrl: "https://seatgeek.com/papa-roach-tickets",
+    verified: true
+  },
+  "iron-maiden:ticketmaster": {
+    artistSlug: "iron-maiden",
+    provider: "ticketmaster",
+    linkId: "tm-artist-iron-maiden",
+    redirectUrl: "https://www.ticketmaster.com/iron-maiden-tickets/artist/735341",
+    verified: true
+  },
+  "iron-maiden:seatgeek": {
+    artistSlug: "iron-maiden",
+    provider: "seatgeek",
+    linkId: "sg-artist-iron-maiden",
+    redirectUrl: "https://seatgeek.com/iron-maiden-tickets",
+    verified: true
+  },
+  "stick-figure:ticketmaster": {
+    artistSlug: "stick-figure",
+    provider: "ticketmaster",
+    linkId: "tm-artist-stick-figure",
+    redirectUrl: "https://www.ticketmaster.com/stick-figure-tickets/artist/1764984",
+    verified: true
+  },
+  "stick-figure:seatgeek": {
+    artistSlug: "stick-figure",
+    provider: "seatgeek",
+    linkId: "sg-artist-stick-figure",
+    redirectUrl: "https://seatgeek.com/stick-figure-tickets",
+    verified: true
   }
 };
 

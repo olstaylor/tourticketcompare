@@ -108,7 +108,9 @@ A blue map pin means there was not enough information to calculate a score. It i
 
 ## Buyer protection and delivery
 
-SeatGeek's Buyer Guarantee covers tickets arriving in time, providing valid entry and matching the order. Its published terms provide for comparable or better replacements or a refund if these conditions fail. For a cancelled event that is not rescheduled, SeatGeek says it may refund the purchase price or, subject to state law, issue credit. Postponed or rescheduled events generally do not qualify for a refund. Mistaken purchases, changes to your plans and lineup changes are excluded.
+SeatGeek's [Buyer Guarantee](https://seatgeek.com/buyer-guarantee) covers qualified orders where tickets do not arrive in time, provide valid entry or match the order. SeatGeek handles verified issues case by case with comparable or better replacements, a refund or, where applicable law allows, credit. Cancelled events that are not rescheduled qualify for a refund or lawful credit; postponed or rescheduled events generally do not qualify for a refund, subject to the guarantee's exceptions and applicable law.
+
+A change of plans is different from a ticket-validity problem. For selected events, SeatGeek offers a paid [Refundable Tickets add-on](https://support.seatgeek.com/hc/en-us/articles/42793369572115-What-are-Refundable-Tickets-on-SeatGeek) at checkout. If purchased, it allows the entire order to be returned for any reason up to 48 hours before the event starts. The add-on charge is generally non-refundable, and partial returns are not allowed. It cannot be added after purchase; check the terms before paying.
 
 Ticketmaster handles primary and resale orders under event-specific rules. Read the terms attached to the ticket, especially cancellation, postponement and transfer restrictions. A familiar platform name does not make every purchase refundable.
 

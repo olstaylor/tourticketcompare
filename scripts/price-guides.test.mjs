@@ -253,6 +253,8 @@ function env({ withDb, events = EVENTS, dbOptions }) {
     VIVIDSEATS_PRICE_DISPLAY_ENABLED: "true",
     TICKETNETWORK_PUBLIC_ENABLED: "true",
     TICKETNETWORK_PRICE_DISPLAY_ENABLED: "true",
+    STUBHUB_INTERNATIONAL_PUBLIC_ENABLED: "true",
+    STUBHUB_INTERNATIONAL_PRICE_DISPLAY_ENABLED: "true",
     ...(withDb === "failing" ? { DEMAND_DB: failingDb() } : withDb ? { DEMAND_DB: fakeDb(dbOptions) } : {}),
     ASSETS: {
       async fetch(request) {
@@ -918,6 +920,41 @@ for (const guidePath of router.GUIDE_BUY_PATHS) {
   assert(!readOnPopulated && !upcoming.html.includes("artistPastPricesTitle"), "a page with upcoming dates neither reads nor renders the recap");
   const one = await render("/artists/oasis", { withDb: true, events: past, dbOptions: { finalRows: finalRows.slice(0, 1) } });
   assert(!one.html.includes("artistPastPricesTitle"), "a single priced date is not a tour recap");
+}
+
+// By-city ranking: a StubHub row carries "(before fees)" beside its price and a
+// note explains its rank; Def Leppard alone shows the ranking under the
+// cheapest panel, every other guide keeps it below the date tables.
+{
+  const withStubhub = (show) => {
+    const url = `https://www.stubhub.ie/fixture-${show.id}-tickets/event/${show.id.length + 7000000}`;
+    return { ...show, stubhub_international_url: url, provider_links: { ...(show.provider_links || {}), "stubhub-international": { event_id: String(show.id.length + 7000000), url, verified: true, last_verified_at: "2026-08-01", availability_status: "listed" } } };
+  };
+  const cityEvents = [
+    fixtureEvent({ id: "rk-lee-1", city: "Leeds", venue: "First Direct Arena", iso: "2026-09-11T18:00:00Z" }),
+    fixtureEvent({ id: "rk-gla-1", city: "Glasgow", venue: "OVO Hydro", iso: "2026-09-12T18:00:00Z" }),
+    fixtureEvent({ id: "rk-bri-1", city: "Bristol", venue: "Ashton Gate", iso: "2026-09-13T18:00:00Z" }),
+    fixtureEvent({ id: "rk-lon-1", city: "London", venue: "Wembley Stadium", iso: "2026-09-14T18:00:00Z" })
+  ].map(withStubhub);
+  const priceRows = [
+    snapshot("rk-lee-1", "ticketnetwork", 120),
+    snapshot("rk-gla-1", "vivid-seats", 130),
+    snapshot("rk-bri-1", "ticketnetwork", 150),
+    { ...snapshot("rk-lon-1", "stubhub-international", 110), source: "stubhub_international_impact_marketplace_api" }
+  ];
+  const rankOf = (html) => html.indexOf("lowest listed ticket by city");
+  const oasis = await render("/artists/oasis/ticket-prices", { withDb: true, events: cityEvents, dbOptions: { priceRows } });
+  assert(rankOf(oasis.main) > 0, "the by-city ranking renders for the fixture");
+  const rank = oasis.main.slice(rankOf(oasis.main), oasis.main.indexOf("</section>", rankOf(oasis.main)));
+  assert(/GBP\s?110(?:\.00)? \(before fees\)/.test(text(rank)), "a StubHub ranking row says its price is before fees");
+  assert(!/GBP\s?120(?:\.00)? \(before fees\)/.test(text(rank)), "other sellers' rows carry no fee mark");
+  assert(text(rank).includes("ranked as if about 27% higher"), "the ranking explains how StubHub rows are ordered");
+  assert(oasis.main.indexOf("resale prices by date") < rankOf(oasis.main), "by default the ranking stays below the date tables");
+  const leppardEvents = cityEvents.map((show) => ({ ...show, artist_slug: "def-leppard", artist_name: "Def Leppard", event_name: "Def Leppard: Fixture Tour" }));
+  const leppard = await render("/artists/def-leppard/ticket-prices", { withDb: true, events: leppardEvents, dbOptions: { priceRows } });
+  assert(leppard.status === 200 && rankOf(leppard.main) > 0, "the Def Leppard guide renders its ranking");
+  assert(leppard.main.indexOf("Cheapest Def Leppard tickets") < rankOf(leppard.main) && rankOf(leppard.main) < leppard.main.indexOf("resale prices by date"), "Def Leppard's ranking sits under the cheapest panel and above the date tables");
+  assert((leppard.main.match(/lowest listed ticket by city/g) || []).length === 1, "the ranking appears once");
 }
 
 console.log(`price-guides: ${passed} assertions passed.`);

@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "1C00656AE51CD896",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-lincoln-california-04-23-2027/event/1C00656AE51CD896",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-lincoln-the-venue-at-thunder-valley-casino-resort-4-23-2027/production/7881413",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-lincoln-california-04-23-2027/event/1C00656AE51CD896",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7881413,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-lincoln-the-venue-at-thunder-valley-casino-resort-4-23-2027/production/7881413",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -65,7 +65,7 @@
     "ticketmaster_event_id": "20006549A2384BB0",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-birmingham-alabama-05-15-2027/event/20006549A2384BB0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-birmingham-coca-cola-amphitheater-5-15-2027/production/7698097",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-birmingham-alabama-05-15-2027/event/20006549A2384BB0",
     "last_verified_at": null,
@@ -87,11 +87,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698097,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-birmingham-coca-cola-amphitheater-5-15-2027/production/7698097",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -130,7 +130,7 @@
     "ticketmaster_event_id": "2D006547E66BA661",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-charlotte-north-carolina-05-16-2027/event/2D006547E66BA661",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-charlotte-truliant-amphitheater-5-16-2027/production/7697998",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-charlotte-north-carolina-05-16-2027/event/2D006547E66BA661",
     "last_verified_at": null,
@@ -152,11 +152,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7697998,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-charlotte-truliant-amphitheater-5-16-2027/production/7697998",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -200,7 +200,7 @@
     "ticketmaster_event_id": "1B006548AA522F90",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-nashville-tennessee-05-18-2027/event/1B006548AA522F90",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-nashville-bridgestone-arena-5-18-2027/production/7698030",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-nashville-tennessee-05-18-2027/event/1B006548AA522F90",
     "last_verified_at": null,
@@ -222,11 +222,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698030,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-nashville-bridgestone-arena-5-18-2027/production/7698030",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -265,7 +265,7 @@
     "ticketmaster_event_id": "21006547FF39805C",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-kansas-city-missouri-05-20-2027/event/21006547FF39805C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-kansas-city-morton-amphitheater-5-20-2027/production/7698161",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-kansas-city-missouri-05-20-2027/event/21006547FF39805C",
     "last_verified_at": null,
@@ -287,11 +287,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698161,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-kansas-city-morton-amphitheater-5-20-2027/production/7698161",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -330,7 +330,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7abA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7abA",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-22-2027--concerts-pop/production/7697909",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7abA",
     "last_verified_at": null,
@@ -352,11 +352,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7697909,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-22-2027--concerts-pop/production/7697909",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -383,7 +383,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7-vo",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-vo",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-23-2027/production/7729772",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-vo",
     "last_verified_at": null,
@@ -405,11 +405,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7729772,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-23-2027/production/7729772",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -506,7 +506,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7ab8",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-nampa-ford-idaho-center-amphitheater-5-27-2027/production/7698101",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab8",
     "last_verified_at": null,
@@ -528,11 +528,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698101,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-nampa-ford-idaho-center-amphitheater-5-27-2027/production/7698101",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -665,7 +665,7 @@
     "ticketmaster_event_id": "0F006546BAA39373",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-auburn-washington-06-02-2027/event/0F006546BAA39373",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-auburn-white-river-amphitheatre-6-2-2027--concerts-pop/production/7698344",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-auburn-washington-06-02-2027/event/0F006546BAA39373",
     "last_verified_at": null,
@@ -687,11 +687,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698344,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-auburn-white-river-amphitheatre-6-2-2027--concerts-pop/production/7698344",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -730,7 +730,7 @@
     "ticketmaster_event_id": "0F006542C965C9A4",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-ridgefield-washington-06-04-2027/event/0F006542C965C9A4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-ridgefield-cascades-amphitheater-6-4-2027--concerts-pop/production/7698369",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-ridgefield-washington-06-04-2027/event/0F006542C965C9A4",
     "last_verified_at": null,
@@ -752,11 +752,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698369,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-ridgefield-cascades-amphitheater-6-4-2027--concerts-pop/production/7698369",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -795,7 +795,7 @@
     "ticketmaster_event_id": "0F006542C378C0B5",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-bend-oregon-06-05-2027/event/0F006542C378C0B5",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-bend-hayden-homes-amphitheater-6-5-2027--concerts-pop/production/7698388",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-bend-oregon-06-05-2027/event/0F006542C378C0B5",
     "last_verified_at": null,
@@ -817,11 +817,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698388,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-bend-hayden-homes-amphitheater-6-5-2027--concerts-pop/production/7698388",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -860,7 +860,7 @@
     "ticketmaster_event_id": "1C006544C9AAAA81",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-mountain-view-california-06-08-2027/event/1C006544C9AAAA81",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-mountain-view-shoreline-amphitheatre---ca-6-8-2027/production/7698139",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-mountain-view-california-06-08-2027/event/1C006544C9AAAA81",
     "last_verified_at": null,
@@ -882,11 +882,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698139,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-mountain-view-shoreline-amphitheatre---ca-6-8-2027/production/7698139",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -935,7 +935,7 @@
     "ticketmaster_event_id": "0B006547F2588C1C",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-hollywood-california-06-09-2027/event/0B006547F2588C1C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-los-angeles-hollywood-bowl-6-9-2027/production/7698151",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-hollywood-california-06-09-2027/event/0B006547F2588C1C",
     "last_verified_at": null,
@@ -957,11 +957,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698151,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-los-angeles-hollywood-bowl-6-9-2027/production/7698151",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -995,7 +995,7 @@
     "ticketmaster_event_id": "39006547E8309623",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-las-vegas-nevada-06-11-2027/event/39006547E8309623",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-las-vegas-the-colosseum-at-caesars-palace-6-11-2027/production/7698394",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-las-vegas-nevada-06-11-2027/event/39006547E8309623",
     "last_verified_at": null,
@@ -1017,11 +1017,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698394,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-las-vegas-the-colosseum-at-caesars-palace-6-11-2027/production/7698394",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1060,7 +1060,7 @@
     "ticketmaster_event_id": "19006545E178C1A3",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-phoenix-arizona-06-12-2027/event/19006545E178C1A3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-phoenix-talking-stick-resort-amphitheatre-6-12-2027/production/7698079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-phoenix-arizona-06-12-2027/event/19006545E178C1A3",
     "last_verified_at": null,
@@ -1082,11 +1082,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698079,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-phoenix-talking-stick-resort-amphitheatre-6-12-2027/production/7698079",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1125,7 +1125,7 @@
     "ticketmaster_event_id": "1E006546AAC37EAB",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-albuquerque-new-mexico-06-13-2027/event/1E006546AAC37EAB",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-albuquerque-first-financial-credit-union-amphitheater-6-13-2027/production/7698191",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-albuquerque-new-mexico-06-13-2027/event/1E006546AAC37EAB",
     "last_verified_at": null,
@@ -1147,11 +1147,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698191,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-albuquerque-first-financial-credit-union-amphitheater-6-13-2027/production/7698191",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1190,7 +1190,7 @@
     "ticketmaster_event_id": "3A006546B641D6A4",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-austin-texas-06-16-2027/event/3A006546B641D6A4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-austin-moody-center-atx-6-16-2027/production/7698024",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-austin-texas-06-16-2027/event/3A006546B641D6A4",
     "last_verified_at": null,
@@ -1212,11 +1212,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698024,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-austin-moody-center-atx-6-16-2027/production/7698024",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1255,7 +1255,7 @@
     "ticketmaster_event_id": "3A006548F399E027",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-the-woodlands-texas-06-18-2027/event/3A006548F399E027",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-6-18-2027/production/7698032",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-the-woodlands-texas-06-18-2027/event/3A006548F399E027",
     "last_verified_at": null,
@@ -1277,11 +1277,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698032,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-6-18-2027/production/7698032",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1320,7 +1320,7 @@
     "ticketmaster_event_id": "0C006548A91D782A",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-dallas-texas-06-19-2027/event/0C006548A91D782A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-dallas-dos-equis-pavilion-6-19-2027--concerts-pop/production/7698258",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-dallas-texas-06-19-2027/event/0C006548A91D782A",
     "last_verified_at": null,
@@ -1342,11 +1342,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698258,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-dallas-dos-equis-pavilion-6-19-2027--concerts-pop/production/7698258",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1385,7 +1385,7 @@
     "ticketmaster_event_id": "1B006546E530901B",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-rogers-arkansas-06-20-2027/event/1B006546E530901B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-rogers-walmart-amp-6-20-2027/production/7698050",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-rogers-arkansas-06-20-2027/event/1B006546E530901B",
     "last_verified_at": null,
@@ -1407,11 +1407,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698050,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-rogers-walmart-amp-6-20-2027/production/7698050",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1520,7 +1520,7 @@
     "ticketmaster_event_id": "0E006541BCAE39B7",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-alpharetta-georgia-06-25-2027/event/0E006541BCAE39B7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-alpharetta-ameris-bank-amphitheatre-6-25-2027/production/7698135",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-alpharetta-georgia-06-25-2027/event/0E006541BCAE39B7",
     "last_verified_at": null,
@@ -1542,11 +1542,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698135,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-alpharetta-ameris-bank-amphitheatre-6-25-2027/production/7698135",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1643,7 +1643,7 @@
     "ticketmaster_event_id": "0D0065419F1D94A5",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-tampa-florida-06-27-2027/event/0D0065419F1D94A5",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-6-27-2027/production/7698137",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-tampa-florida-06-27-2027/event/0D0065419F1D94A5",
     "last_verified_at": null,
@@ -1665,11 +1665,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698137,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-6-27-2027/production/7698137",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1708,7 +1708,7 @@
     "ticketmaster_event_id": "0D006548EB455F07",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-hollywood-florida-06-30-2027/event/0D006548EB455F07",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-6-30-2027--concerts-pop/production/7698642",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-hollywood-florida-06-30-2027/event/0D006548EB455F07",
     "last_verified_at": null,
@@ -1730,11 +1730,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698642,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-6-30-2027--concerts-pop/production/7698642",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1773,7 +1773,7 @@
     "ticketmaster_event_id": "2D006541B5343B6D",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-wilmington-north-carolina-07-02-2027/event/2D006541B5343B6D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-wilmington-live-oak-bank-pavilion-7-2-2027--concerts-pop/production/7698682",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-wilmington-north-carolina-07-02-2027/event/2D006541B5343B6D",
     "last_verified_at": null,
@@ -1795,11 +1795,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698682,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-wilmington-live-oak-bank-pavilion-7-2-2027--concerts-pop/production/7698682",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1838,7 +1838,7 @@
     "ticketmaster_event_id": "01006545C4D5121B",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-virginia-beach-virginia-07-03-2027/event/01006545C4D5121B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-7-3-2027--concerts-pop/production/7698736",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-virginia-beach-virginia-07-03-2027/event/01006545C4D5121B",
     "last_verified_at": null,
@@ -1860,11 +1860,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698736,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-7-3-2027--concerts-pop/production/7698736",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1903,7 +1903,7 @@
     "ticketmaster_event_id": "1600654988813283",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-burgettstown-pennsylvania-07-07-2027/event/1600654988813283",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-burgettstown-the-pavilion-at-star-lake-7-7-2027--concerts-pop/production/7698756",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-burgettstown-pennsylvania-07-07-2027/event/1600654988813283",
     "last_verified_at": null,
@@ -1925,11 +1925,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698756,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-burgettstown-the-pavilion-at-star-lake-7-7-2027--concerts-pop/production/7698756",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1968,7 +1968,7 @@
     "ticketmaster_event_id": "02006548C927D822",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-holmdel-new-jersey-07-08-2027/event/02006548C927D822",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-holmdel-pnc-bank-arts-center-7-8-2027/production/7698026",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-holmdel-new-jersey-07-08-2027/event/02006548C927D822",
     "last_verified_at": null,
@@ -1990,11 +1990,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698026,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-holmdel-pnc-bank-arts-center-7-8-2027/production/7698026",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2038,7 +2038,7 @@
     "ticketmaster_event_id": "01006546C38C8CA2",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-mansfield-massachusetts-07-10-2027/event/01006546C38C8CA2",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-mansfield-xfinity-center---ma-7-10-2027--concerts-pop/production/7698814",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-mansfield-massachusetts-07-10-2027/event/01006546C38C8CA2",
     "last_verified_at": null,
@@ -2060,11 +2060,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698814,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-mansfield-xfinity-center---ma-7-10-2027--concerts-pop/production/7698814",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2103,7 +2103,7 @@
     "ticketmaster_event_id": "01006548D20B4F61",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-gilford-new-hampshire-07-11-2027/event/01006548D20B4F61",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-gilford-banknh-pavilion-7-11-2027/production/7698167",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-gilford-new-hampshire-07-11-2027/event/01006548D20B4F61",
     "last_verified_at": null,
@@ -2125,11 +2125,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698167,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-gilford-banknh-pavilion-7-11-2027/production/7698167",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2168,7 +2168,7 @@
     "ticketmaster_event_id": "1D00654780D1184E",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-bridgeport-connecticut-07-13-2027/event/1D00654780D1184E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-bridgeport-hartford-healthcare-amphitheater-7-13-2027/production/7698149",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-bridgeport-connecticut-07-13-2027/event/1D00654780D1184E",
     "last_verified_at": null,
@@ -2190,11 +2190,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698149,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-bridgeport-hartford-healthcare-amphitheater-7-13-2027/production/7698149",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2238,7 +2238,7 @@
     "ticketmaster_event_id": "01006541D68FD83E",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-richmond-virginia-07-14-2027/event/01006541D68FD83E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-richmond-allianz-amphitheater-at-riverfront-7-14-2027/production/7698870",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-richmond-virginia-07-14-2027/event/01006541D68FD83E",
     "last_verified_at": null,
@@ -2260,11 +2260,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698870,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-richmond-allianz-amphitheater-at-riverfront-7-14-2027/production/7698870",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2303,7 +2303,7 @@
     "ticketmaster_event_id": "15006549B42B9119",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-columbia-maryland-07-16-2027/event/15006549B42B9119",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-columbia-merriweather-post-pavilion-7-16-2027/production/7698176",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-columbia-maryland-07-16-2027/event/15006549B42B9119",
     "last_verified_at": null,
@@ -2325,11 +2325,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698176,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-columbia-merriweather-post-pavilion-7-16-2027/production/7698176",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2368,7 +2368,7 @@
     "ticketmaster_event_id": "02006541CDABDF32",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-philadelphia-pennsylvania-07-17-2027/event/02006541CDABDF32",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-philadelphia-td-pavilion-at-the-mann-7-17-2027--concerts-pop/production/7698850",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-philadelphia-pennsylvania-07-17-2027/event/02006541CDABDF32",
     "last_verified_at": null,
@@ -2390,11 +2390,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698850,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-philadelphia-td-pavilion-at-the-mann-7-17-2027--concerts-pop/production/7698850",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2433,7 +2433,7 @@
     "ticketmaster_event_id": "1D006546C7194DC4",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-wantagh-new-york-07-18-2027/event/1D006546C7194DC4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-wantagh-northwell-health-at-jones-beach-theater-7-18-2027/production/7698804",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-wantagh-new-york-07-18-2027/event/1D006546C7194DC4",
     "last_verified_at": null,
@@ -2455,11 +2455,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698804,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-wantagh-northwell-health-at-jones-beach-theater-7-18-2027/production/7698804",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2498,7 +2498,7 @@
     "ticketmaster_event_id": "000065469B7D4AF3",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-saratoga-springs-new-york-07-20-2027/event/000065469B7D4AF3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-saratoga-springs-albany-med-health-system-at-saratoga-performing-arts-center-7-20-2027/production/7698860",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-saratoga-springs-new-york-07-20-2027/event/000065469B7D4AF3",
     "last_verified_at": null,
@@ -2520,11 +2520,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698860,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-saratoga-springs-albany-med-health-system-at-saratoga-performing-arts-center-7-20-2027/production/7698860",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2563,7 +2563,7 @@
     "ticketmaster_event_id": "100065498830518F",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-toronto-ontario-07-21-2027/event/100065498830518F",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-toronto-rbc-amphitheatre-7-21-2027--concerts-pop/production/7698866",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-toronto-ontario-07-21-2027/event/100065498830518F",
     "last_verified_at": null,
@@ -2585,11 +2585,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698866,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-toronto-rbc-amphitheatre-7-21-2027--concerts-pop/production/7698866",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2623,7 +2623,7 @@
     "ticketmaster_event_id": "04006546B12196CC",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-tinley-park-illinois-07-23-2027/event/04006546B12196CC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-tinley-park-credit-union-1-amphitheatre-7-23-2027/production/7698081",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-tinley-park-illinois-07-23-2027/event/04006546B12196CC",
     "last_verified_at": null,
@@ -2645,11 +2645,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698081,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-tinley-park-credit-union-1-amphitheatre-7-23-2027/production/7698081",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2688,7 +2688,7 @@
     "ticketmaster_event_id": "08006548CCE871A9",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-clarkston-michigan-07-24-2027/event/08006548CCE871A9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-clarkston-pine-knob-music-theatre-7-24-2027/production/7698133",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-clarkston-michigan-07-24-2027/event/08006548CCE871A9",
     "last_verified_at": null,
@@ -2710,11 +2710,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698133,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-clarkston-pine-knob-music-theatre-7-24-2027/production/7698133",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2818,7 +2818,7 @@
     "ticketmaster_event_id": "05006547C05891D5",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-noblesville-indiana-07-28-2027/event/05006547C05891D5",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-noblesville-ruoff-music-center-7-28-2027/production/7698125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-noblesville-indiana-07-28-2027/event/05006547C05891D5",
     "last_verified_at": null,
@@ -2840,11 +2840,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698125,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-noblesville-ruoff-music-center-7-28-2027/production/7698125",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2948,7 +2948,7 @@
     "ticketmaster_event_id": "21006547DB336D24",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-shakopee-minnesota-07-31-2027/event/21006547DB336D24",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-shakopee-mystic-lake-amphitheater---shakopee-7-31-2027/production/7698189",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-shakopee-minnesota-07-31-2027/event/21006547DB336D24",
     "last_verified_at": null,
@@ -2970,11 +2970,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698189,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-shakopee-mystic-lake-amphitheater---shakopee-7-31-2027/production/7698189",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3078,7 +3078,7 @@
     "ticketmaster_event_id": "1B006546C27D1C5C",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-brandon-mississippi-08-04-2027/event/1B006546C27D1C5C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-brandon-brandon-amphitheater-8-4-2027/production/7698207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-brandon-mississippi-08-04-2027/event/1B006546C27D1C5C",
     "last_verified_at": null,
@@ -3100,11 +3100,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698207,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-brandon-brandon-amphitheater-8-4-2027/production/7698207",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3143,7 +3143,7 @@
     "ticketmaster_event_id": "1B0065469845A4F5",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-orange-beach-alabama-08-05-2027/event/1B0065469845A4F5",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-orange-beach-amphitheater-at-the-wharf-8-5-2027/production/7698077",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-orange-beach-alabama-08-05-2027/event/1B0065469845A4F5",
     "last_verified_at": null,
@@ -3165,11 +3165,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698077,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-orange-beach-amphitheater-at-the-wharf-8-5-2027/production/7698077",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3208,7 +3208,7 @@
     "ticketmaster_event_id": "2D006547E37E9CBB",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-charleston-south-carolina-08-07-2027/event/2D006547E37E9CBB",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/charleston-south-carolina-credit-one-stadium-2027-08-07-7-30-pm/concert/18675186",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-charleston-credit-one-stadium-8-7-2027/production/7698028",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-charleston-south-carolina-08-07-2027/event/2D006547E37E9CBB",
     "last_verified_at": null,
@@ -3230,11 +3230,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698028,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-charleston-credit-one-stadium-8-7-2027/production/7698028",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3273,7 +3273,7 @@
     "ticketmaster_event_id": "2D006541A957F98D",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-raleigh-north-carolina-08-08-2027/event/2D006541A957F98D",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-08-08-7-30-pm/concert/18675188",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-8-8-2027/production/7698872",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-raleigh-north-carolina-08-08-2027/event/2D006541A957F98D",
     "last_verified_at": null,
@@ -3295,11 +3295,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698872,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-8-8-2027/production/7698872",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3338,7 +3338,7 @@
     "ticketmaster_event_id": "05006545D0EB98C3",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-cuyahoga-falls-ohio-08-11-2027/event/05006545D0EB98C3",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-08-11-7-30-pm/concert/18675192",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-cuyahoga-falls-blossom-music-center-8-11-2027/production/7698034",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-cuyahoga-falls-ohio-08-11-2027/event/05006545D0EB98C3",
     "last_verified_at": null,
@@ -3360,11 +3360,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698034,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-cuyahoga-falls-blossom-music-center-8-11-2027/production/7698034",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3408,7 +3408,7 @@
     "ticketmaster_event_id": "08006547E0547BA6",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-grand-rapids-michigan-08-12-2027/event/08006547E0547BA6",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/grand-rapids-michigan-acrisure-amphitheater-2027-08-12-7-30-pm/concert/18675193",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-grand-rapids-acrisure-amphitheater-8-12-2027/production/7698197",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-grand-rapids-michigan-08-12-2027/event/08006547E0547BA6",
     "last_verified_at": null,
@@ -3430,11 +3430,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698197,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-grand-rapids-acrisure-amphitheater-8-12-2027/production/7698197",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3473,7 +3473,7 @@
     "ticketmaster_event_id": "1100657BD49F9CBD",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-calgary-alberta-09-29-2027/event/1100657BD49F9CBD",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/calgary-canada-epcor-centre-2027-09-29-7-30-pm/concert/19019133",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-calgary-scotia-place-9-29-2027/production/7978233",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-calgary-alberta-09-29-2027/event/1100657BD49F9CBD",
     "last_verified_at": null,
@@ -3495,11 +3495,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7978233,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-calgary-scotia-place-9-29-2027/production/7978233",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3533,7 +3533,7 @@
     "ticketmaster_event_id": "1100657872401F89",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-edmonton-alberta-09-30-2027/event/1100657872401F89",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/edmonton-canada-rogers-place-2027-09-30-7-30-pm/concert/19018885",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-edmonton-rogers-place-9-30-2027/production/7973429",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-edmonton-alberta-09-30-2027/event/1100657872401F89",
     "last_verified_at": null,
@@ -3555,11 +3555,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973429,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-edmonton-rogers-place-9-30-2027/production/7973429",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3593,7 +3593,7 @@
     "ticketmaster_event_id": "11006579796E406B",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-saskatoon-saskatchewan-10-02-2027/event/11006579796E406B",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/saskatoon-canada-sasktel-centre-2027-10-02-7-30-pm/concert/19013489",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-saskatoon-sasktel-centre-10-2-2027/production/7973427",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-saskatoon-saskatchewan-10-02-2027/event/11006579796E406B",
     "last_verified_at": null,
@@ -3615,11 +3615,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973427,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-saskatoon-sasktel-centre-10-2-2027/production/7973427",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3658,7 +3658,7 @@
     "ticketmaster_event_id": "1100657E61BD1751",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-winnipeg-manitoba-10-03-2027/event/1100657E61BD1751",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/winnipeg-canada-canada-life-centre-2027-10-03-7-30-pm/concert/19013493",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-winnipeg-canada-life-centre-10-3-2027/production/7973439",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-winnipeg-manitoba-10-03-2027/event/1100657E61BD1751",
     "last_verified_at": null,
@@ -3680,11 +3680,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973439,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-winnipeg-canada-life-centre-10-3-2027/production/7973439",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3718,7 +3718,7 @@
     "ticketmaster_event_id": "1000657990064673",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-london-ontario-10-06-2027/event/1000657990064673",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/london-canada-canada-life-place-2027-10-06-7-30-pm/concert/19013483",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-london-canada-life-place-10-6-2027/production/7973437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-london-ontario-10-06-2027/event/1000657990064673",
     "last_verified_at": null,
@@ -3740,11 +3740,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973437,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-london-canada-life-place-10-6-2027/production/7973437",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3783,7 +3783,7 @@
     "ticketmaster_event_id": "10006575DCACD900",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-hamilton-ontario-10-07-2027/event/10006575DCACD900",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/hamilton-canada-td-coliseum-2027-10-07-7-30-pm/concert/19013512",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-hamilton-td-coliseum-10-7-2027/production/7973425",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-hamilton-ontario-10-07-2027/event/10006575DCACD900",
     "last_verified_at": null,
@@ -3805,11 +3805,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973425,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-hamilton-td-coliseum-10-7-2027/production/7973425",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3848,7 +3848,7 @@
     "ticketmaster_event_id": "31006578A8915DC3",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-montreal-quebec-10-08-2027/event/31006578A8915DC3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-montreal-bell-centre-10-8-2027/production/7973443",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-montreal-quebec-10-08-2027/event/31006578A8915DC3",
     "last_verified_at": null,
@@ -3870,11 +3870,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973443,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-montreal-bell-centre-10-8-2027/production/7973443",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3968,7 +3968,7 @@
     "ticketmaster_event_id": "31006578FAE1A43E",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-moncton-new-brunswick-10-12-2027/event/31006578FAE1A43E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-moncton-avenir-centre-10-12-2027/production/7973435",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-moncton-new-brunswick-10-12-2027/event/31006578FAE1A43E",
     "last_verified_at": null,
@@ -3990,11 +3990,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973435,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-moncton-avenir-centre-10-12-2027/production/7973435",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -4033,7 +4033,7 @@
     "ticketmaster_event_id": "31006581A52C587D",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-halifax-nova-scotia-10-13-2027/event/31006581A52C587D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-halifax-scotiabank-centre-10-13-2027/production/7973433",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-halifax-nova-scotia-10-13-2027/event/31006581A52C587D",
     "last_verified_at": null,
@@ -4055,11 +4055,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7973433,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-halifax-scotiabank-centre-10-13-2027/production/7973433",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -360,6 +360,15 @@ export function classifyWithTriggered(scheduled, triggered, options) {
 }
 
 /**
+ * The issue this run rewrites, from a newest-first list in any state. A closed
+ * report is reused, so it keeps refreshing and reopens under the same number.
+ */
+export function pickRollingIssue(issues) {
+  const reports = issues.filter((issue) => !issue.pull_request && issue.title === ROLLING_ISSUE_TITLE);
+  return reports.find((issue) => issue.state === "open") ?? reports[0];
+}
+
+/**
  * Whether this lane needs its workflow metadata read to be classified fairly.
  *
  * Completed, not merely present: `classifyLane` judges on completed runs, so a
@@ -865,6 +874,14 @@ if (SELF_TEST) {
   assert.equal(classifyWithTriggered([run({ created_at: "2026-09-09T05:00:00Z" })], [run({})], dateOptions).status, "stale");
   assert.equal(classifyWithTriggered([oldPass], [], dateOptions).status, "ok");
 
+  // One report, one issue number. Looking only at open issues left a closed one
+  // frozen and opened a new number at the next failure, so a reader of the old
+  // number (the daily check, on 2026-12-29) saw a report six days old.
+  const report = (number, state) => ({ number, state, title: buildIssuePayload([], { repo: "o/r", now }).title });
+  assert.equal(pickRollingIssue([report(9, "closed"), report(5, "closed")]).number, 9, "the newest report is reused when closed");
+  assert.equal(pickRollingIssue([report(9, "closed"), report(5, "open")]).number, 5, "an open report wins");
+  assert.equal(pickRollingIssue([{ ...report(9, "open"), pull_request: {} }, { number: 8, title: "other" }]), undefined);
+
   console.log(`OK: automation health self-test (${WATCHED_LANES.length} lanes watched)`);
   process.exit(0);
 }
@@ -988,8 +1005,8 @@ if (JSON_OUT) {
 if (DRY_RUN) {
   console.log(payload.body);
 } else {
-  const issues = await github(`/issues?state=open&labels=${encodeURIComponent(ROLLING_ISSUE_LABEL)}&per_page=100`);
-  const existing = issues.find((issue) => !issue.pull_request && issue.title === ROLLING_ISSUE_TITLE);
+  const issues = await github(`/issues?state=all&sort=created&direction=desc&labels=${encodeURIComponent(ROLLING_ISSUE_LABEL)}&per_page=100`);
+  const existing = pickRollingIssue(issues);
   if (existing) {
     await github(`/issues/${existing.number}`, {
       method: "PATCH",

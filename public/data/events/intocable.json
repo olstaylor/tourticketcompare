@@ -804,7 +804,7 @@
         "event_id": 18781154,
         "url": "https://seatgeek.com/intocable-tickets/miami-florida-james-l-knight-center-2027-06-11-8-pm/concert/18781154",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -994,7 +994,7 @@
         "event_id": 18786697,
         "url": "https://seatgeek.com/intocable-tickets/nashville-tennessee-the-pinnacle-nashville-2027-02-27-8-pm/concert/18786697",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1126,5 +1126,110 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8381645/Intocable-tickets-Sat-Mar-20-2027-Fantasy-Springs-Resort-Casino",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381645",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/intocable-2703202000"
+  },
+  {
+    "id": "sg-intocable-2027-thackerville-18869478",
+    "artist_slug": "intocable",
+    "artist_name": "Intocable",
+    "event_name": "Intocable",
+    "city": "Thackerville",
+    "country": "United States Of America",
+    "venue": "Lucas Oil Live at WinStar World Casino and Resort",
+    "datetime_iso": "2027-04-18T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/intocable-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2027-04-17-8-pm/concert/18869478",
+    "vividseats_url": "",
+    "source_type": "seatgeek",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18869478,
+        "url": "https://seatgeek.com/intocable-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2027-04-17-8-pm/concert/18869478",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "official_seller": "seatgeek"
+  },
+  {
+    "id": "axs-intocable-2027-san-diego-1698299",
+    "artist_slug": "intocable",
+    "artist_name": "Intocable",
+    "event_name": "Intocable",
+    "city": "San Diego",
+    "country": "United States Of America",
+    "venue": "Pechanga Arena San Diego",
+    "datetime_iso": "2027-04-03T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/intocable-tickets/san-diego-california-pechanga-arena-san-diego-2027-04-02-8-pm/concert/18786701",
+    "vividseats_url": "",
+    "source_type": "axs",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18786701,
+        "url": "https://seatgeek.com/intocable-tickets/san-diego-california-pechanga-arena-san-diego-2027-04-02-8-pm/concert/18786701",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

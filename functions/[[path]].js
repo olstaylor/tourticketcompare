@@ -6049,6 +6049,9 @@ function enrichEventAsShow(ev) {
     ...(validTicketLimit(ev.ticket_limit) ? { ticket_limit: validTicketLimit(ev.ticket_limit) } : {}),
     ...(ev.legal_age_enforced === true ? { legal_age_enforced: true } : {}),
     seatgeek_url: String(ev.seatgeek_url || "").trim(),
+    // Set only where confirmed: Ticketmaster's own record sends buyers to SeatGeek,
+    // or SeatGeek marks the show as one it sells for the venue.
+    ...(ev.official_seller === "seatgeek" ? { official_seller: "seatgeek" } : {}),
     vividseats_url: String(ev.vividseats_url || "").trim(),
     ticketnetwork_url: String(ev.ticketnetwork_url || "").trim(),
     ticketliquidator_url: String(ev.ticketliquidator_url || "").trim(),
@@ -7441,7 +7444,7 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
   const role = general
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
-    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
+    : primary ? "Primary seller · may include resale" : analytics.officialSeller ? "Official seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
   const roleText = analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
   return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.heroLabel ? " provider-cta-hero" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}>${analytics.heroLabel ? `<span class="provider-cta-name">${escapeHtml(`View on ${name}`)}</span><span class="sr-only">${escapeHtml(`: ${amount ? "from " : ""}${value}${analytics.dateLabel ? `, ${analytics.dateLabel}` : ""}`)}</span>` : `<span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span><span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span>`}</a>`;
 }
@@ -7807,6 +7810,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
           renderProviderCtaButtonHtml(spec.name, spec.href, spec.priceAmount || "", {
             ...analyticsBase,
             provider: spec.provider,
+            officialSeller: show.official_seller === spec.provider,
             orderArm: providerOrderArm(show.id),
             position: index + 1
           })
@@ -10356,7 +10360,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261227a" defer></script>',
+    '<script src="/app.js?v=20261229a" defer></script>',
     '<script src="/shell.js?v=20261222c" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed

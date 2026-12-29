@@ -1014,5 +1014,65 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "genre": "Country"
+  },
+  {
+    "id": "tm-cody-jinks-2027-boise-g5vzz_pk4xa4d",
+    "artist_slug": "cody-jinks",
+    "artist_name": "Cody Jinks",
+    "event_name": "Cody Jinks & The Tonedeaf Hippies: The Working Man Tour",
+    "city": "Boise",
+    "country": "United States Of America",
+    "venue": "Outlaw Field at the Idaho Botanical Garden",
+    "datetime_iso": "2027-06-20T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E006564D5F8557B",
+    "ticketmaster_url": "https://www.ticketmaster.com/cody-jinks-the-tonedeaf-hippies-the-boise-idaho-06-19-2027/event/1E006564D5F8557B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/cody-jinks-the-tonedeaf-hippies-the-boise-idaho-06-19-2027/event/1E006564D5F8557B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006564D5F8557B",
+        "discovery_event_id": "G5vzZ_pK4XA4D",
+        "url": "https://www.ticketmaster.com/cody-jinks-the-tonedeaf-hippies-the-boise-idaho-06-19-2027/event/1E006564D5F8557B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_pK4XA4D",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "IBG Member Discount",
+        "start": "2026-11-11T17:00:00Z",
+        "end": "2027-06-19T04:00:00Z"
+      }
+    ]
   }
 ]

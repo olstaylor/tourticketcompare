@@ -679,7 +679,10 @@ function reviewItem(event, ticketmasterDiscoveryEventId, data, kind, detail, int
 function pendingOnsaleStillOffsale(event, data, now = Date.now()) {
   if (!clean(event.public_onsale_at)) return false;
   if (clean(data?.dates?.status?.code).toLowerCase() !== 'offsale') return false;
-  const at = Date.parse(clean(data?.sales?.public?.startDateTime));
+  const remoteStart = clean(data?.sales?.public?.startDateTime);
+  // Stored as to-be-announced (9999-12-31) and Ticketmaster still gives no time.
+  if (!remoteStart) return clean(event.public_onsale_at).startsWith('9999-');
+  const at = Date.parse(remoteStart);
   return Number.isFinite(at) && at > now;
 }
 
@@ -1109,6 +1112,11 @@ async function runSelfTest() {
   const kinds = (e, r) => computeReviewBlockers(e, r).map((b) => b.kind);
   assert('a pending row still offsale with a future on-sale is not blocked',
     !kinds(pending, remote({ dates: { status: { code: 'offsale' } }, sales: { public: { startDateTime: '2099-02-01T15:00:00Z' } } })).includes('status'));
+  const saleTba = ev({ status: 'announced', public_onsale_at: '9999-12-31T06:00:00Z' });
+  assert('a to-be-announced row with still no on-sale time is not blocked',
+    !kinds(saleTba, remote({ dates: { status: { code: 'offsale' } }, sales: { public: { startTBA: true } } })).includes('status'));
+  assert('a to-be-announced row takes the on-sale time once Ticketmaster gives it',
+    fieldsOf(saleTba, remote({ dates: { status: { code: 'offsale' } }, sales: { public: { startDateTime: '2027-01-29T15:00:00Z' } } })).includes('public_onsale_at'));
   assert('offsale with no future on-sale stays review-only',
     kinds(pending, remote({ dates: { status: { code: 'offsale' } }, sales: { public: { startDateTime: '2020-02-01T15:00:00Z' } } })).includes('status'));
   assert('offsale on a row without public_onsale_at stays review-only',

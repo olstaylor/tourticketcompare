@@ -8591,7 +8591,15 @@ function startingPriceMetaDescription(route, events, env) {
   // the cheapest of the tour: the same date the page's "The soonest" line
   // names. Artist-city and event snippets keep quoting their own date only.
   const row = route.type === "artist" ? rows.find((candidate) => candidate.checked && candidate.lowest) : rows[0];
-  if (!row?.checked || !row.lowest) return "";
+  if (!row?.checked || !row.lowest) {
+    // A multi-date city whose first date has no price can still name its
+    // cheapest priced date, as the page's own "Cheapest" panel does.
+    if (route.type === "artist-city") {
+      return artistCityCheapestSnippetCandidates(route, shows, rows)
+        .find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT) || "";
+    }
+    return "";
+  }
   const isNextDate = row === rows[0];
   const lane = row.lowest;
   const captured = new Date(lane.fetchedAt);

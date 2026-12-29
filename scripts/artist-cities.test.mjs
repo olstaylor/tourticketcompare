@@ -330,6 +330,46 @@ const elsewhere = { city: "Manchester", venue: "AO Arena", datetime_iso: future3
   }
 }
 
+// A long tour's artist page links every one of its city pages (2026-12-29).
+// The by-city lists used to stop at 60 single dates and 40 multi-date runs, so
+// a 62-city tour left two served pages with no link from their artist.
+{
+  const [{ onRequest }, { default: fs }] = await Promise.all([import("../functions/[[path]].js"), import("node:fs/promises")]);
+  const catalog = JSON.parse(await fs.readFile(new URL("../public/data/catalog.json", import.meta.url)));
+  const artist = catalog.artists.find((entry) => entry.slug === "ed-sheeran");
+  const rows = [];
+  const add = (city, day) => rows.push(ev({
+    id: `long-tour-${rows.length}`, artist_slug: artist.slug, artist_name: artist.name, city, venue: `${city} Arena`,
+    datetime_iso: new Date(Date.now() + day * 86_400_000).toISOString(),
+    ticketmaster_event_id: "0000000000000001", ticketmaster_url: "https://www.ticketmaster.co.uk/event/0000000000000001",
+    provider_links: {
+      ticketmaster: { verified: true },
+      "vivid-seats": { verified: true, url: "https://www.vividseats.com/fixture-tickets/production/12345", event_id: 12345 }
+    }
+  }));
+  for (let i = 0; i < 65; i += 1) add(`Single ${i}`, 30 + i);
+  for (let i = 0; i < 45; i += 1) for (let night = 0; night < 3; night += 1) add(`Run ${i}`, 100 + i * 3 + night);
+  const cities = deriveArtistCities(rows, artist.slug).filter((city) => city.hasPublishable);
+  assert(cities.filter((city) => city.indexable).length === 45 && cities.length === 110, "fixture covers 45 runs and 65 single dates");
+  const replacements = new Map([
+    ["/data/catalog.json", { ...catalog, artists: [artist] }],
+    ["/data/artists.json", [{ ...artist, indexing_status: "indexable_with_substantial_content", promotion_source: "manual" }]],
+    ["/data/events.json", rows],
+    [`/data/events/${artist.slug}.json`, rows],
+    ["/data/events/_shards/manifest.json", { count: rows.length, shards: [{ path: "/data/events/_shards/000.json", count: rows.length }] }],
+    ["/data/events/_shards/000.json", rows]
+  ]);
+  const env = { ASSETS: { async fetch(input) {
+    const pathname = new URL(input instanceof Request ? input.url : input).pathname;
+    if (replacements.has(pathname)) return new Response(JSON.stringify(replacements.get(pathname)));
+    try { return new Response(await fs.readFile(new URL(`../public${pathname === "/" ? "/index.html" : pathname}`, import.meta.url))); }
+    catch { return new Response("not found", { status: 404 }); }
+  } } };
+  const html = await (await onRequest({ request: new Request(`https://tourticketcompare.com/artists/${artist.slug}`), env })).text();
+  const unlinked = cities.filter((city) => !html.includes(`href="/artists/${artist.slug}/tickets/${city.slug}"`));
+  assert(unlinked.length === 0, `artist page links every city page on a long tour (missing ${unlinked.map((city) => city.slug).join(", ")})`);
+}
+
 // Speed guard (2026-12-22): a page asks for many artist-city groups from one
 // events array, so a repeat question must not re-read every record.
 {

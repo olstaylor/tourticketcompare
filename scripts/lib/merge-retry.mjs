@@ -59,7 +59,36 @@ export async function createPrWithRetry(create, findExisting, { delaysMs = CREAT
   }
 }
 
+// A re-run force-pushes a branch whose PR is already open, and for a few seconds
+// GitHub still serves that PR with its previous head. On 2026-12-29 auto-promote
+// read the old head 0.3s after its push, waited on the old head's failed check
+// and withheld seven artists whose new head then passed. So the PR is only used
+// once its head is the branch's own tip.
+export const PR_HEAD_DELAYS_MS = Object.freeze([2_000, 5_000, 10_000, 20_000, 30_000]);
+
+export async function prAtBranchTip(readPr, readTip, { delaysMs = PR_HEAD_DELAYS_MS, sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms)), log = console.warn } = {}) {
+  for (let attempt = 0; ; attempt += 1) {
+    const tip = await readTip();
+    const pr = await readPr();
+    if (tip && pr?.head?.sha === tip) return pr;
+    const seen = `PR head ${String(pr?.head?.sha).slice(0, 7)} is not the pushed ${String(tip).slice(0, 7)}`;
+    if (attempt >= delaysMs.length) throw new Error(`${seen} after ${attempt + 1} reads; not merging.`);
+    log(`${seen} yet; reading again in ${delaysMs[attempt] / 1000}s.`);
+    await sleep(delaysMs[attempt]);
+  }
+}
+
 async function selfTest() {
+  {
+    const sleeps = [];
+    const opts = { sleep: async (ms) => sleeps.push(ms), log: () => {} };
+    const heads = ["old", "old", "new"];
+    const pr = await prAtBranchTip(async () => ({ head: { sha: heads.shift() } }), async () => "new", opts);
+    assert.equal(pr.head.sha, "new", "a PR still showing its previous head is read again");
+    assert.deepEqual(sleeps, PR_HEAD_DELAYS_MS.slice(0, 2));
+    await assert.rejects(prAtBranchTip(async () => ({ head: { sha: "old" } }), async () => "new", opts), /not merging/, "a head that never catches up is never used");
+  }
+
   const refusal = (message, status = 405) => new Error(`GitHub API PUT /repos/x/pulls/1/merge ${status}: {"message":"${message}"}`);
   const run = async (outcomes) => {
     const sleeps = [];

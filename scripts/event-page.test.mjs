@@ -172,6 +172,8 @@ const VIVID_LOW_US = fixtureEvent("fixture-vivid-low-us", "2026-11-26T01:00:00Z"
 const VIVID_LOW_DE = fixtureEvent("fixture-vivid-low-de", "2026-11-27T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
 const VIVID_PAIR_DE = fixtureEvent("fixture-vivid-pair-de", "2026-11-28T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
 const VIVID_ONLY_DE = fixtureEvent("fixture-vivid-only-de", "2026-11-29T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+const VIVID_STUBHUB_DE = fixtureEvent("fixture-vivid-stubhub-de", "2026-12-01T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+PRICE_ROWS.push(cacheRow(VIVID_STUBHUB_DE, "vivid-seats", 30, "vividseats_impact_marketplace_api"), cacheRow(VIVID_STUBHUB_DE, "stubhub-international", 100, "stubhub_international_impact_marketplace_api"));
 for (const [event, sellers] of [[VIVID_LOW_US, 3], [VIVID_LOW_DE, 3], [VIVID_PAIR_DE, 2], [VIVID_ONLY_DE, 1]]) {
   for (const [provider, price, source] of [["vivid-seats", 90, "vividseats_impact_marketplace_api"], ["ticketnetwork", 150, "ticketnetwork_impact_marketplace_api"], ["stubhub-international", 110, "stubhub_international_impact_marketplace_api"]].slice(0, sellers)) {
     PRICE_ROWS.push(cacheRow(event, provider, price, source));
@@ -267,7 +269,10 @@ async function render(pathname, events = EVENTS, tmChecks) {
     next: () => new Response("static-asset", { status: 200 })
   });
   const location = response.headers.get("location") || "";
-  return { status: response.status, location: location.replace(ORIGIN, ""), html: await response.text() };
+  const html = await response.text();
+  // style-src 'self' drops inline styles in the browser, so a chart that uses one draws nothing.
+  assert(!/<[a-z][^>]*\sstyle="/i.test(html), `${pathname} carries no inline style`);
+  return { status: response.status, location: location.replace(ORIGIN, ""), html };
 }
 
 const pathOf = (event) => eventPages.eventPath(event);
@@ -783,7 +788,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
 // ─── the top of the page and the card name the same lowest seller ───────────
 
 {
-  const list = [...EVENTS, VIVID_LOW_US, VIVID_LOW_DE, VIVID_PAIR_DE, VIVID_ONLY_DE];
+  const list = [...EVENTS, VIVID_LOW_US, VIVID_LOW_DE, VIVID_PAIR_DE, VIVID_ONLY_DE, VIVID_STUBHUB_DE];
   const read = async (event) => {
     const page = await render(pathOf(event), list);
     const main = mainOf(page.html);
@@ -812,6 +817,11 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   assert(pair.card === "" && pair.top === "USD 150 on TicketNetwork" && pair.button === "ticketnetwork", `with one other priced seller, that seller is named (got ${pair.top}, ${pair.button})`);
   assert(pair.body.includes(LEFT_OUT), "and the page says Vivid Seats is left out");
 
+  const lone = await read(VIVID_STUBHUB_DE);
+  assert(lone.top === "USD 100 on StubHub International (before fees)" && lone.answer.includes("StubHub's price is before fees"), `StubHub is the one comparable seller (got ${lone.top})`);
+  assert(!lone.body.includes("comes out lowest") && lone.answer.includes("The one price we can compare"), "and with nothing to compare it to, it is not called lowest");
+  assert(de.body.includes("comes out lowest"), "with a second comparable seller it is");
+
   const only = await read(VIVID_ONLY_DE);
   assert(only.top === "USD 90 on Vivid Seats" && only.button === "vivid-seats" && !only.body.includes(LEFT_OUT), "a date only Vivid Seats prices still shows that price");
 }
@@ -836,7 +846,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   const page = await render(pathOf(PILOT), list);
   assert(page.status === 200, "a pilot date renders");
   const body = text(mainOf(page.html));
-  assert(body.includes("Listed price range since tracking began"), "a pilot date states how its listed prices have ranged");
+  assert(body.includes("Price history"), "a pilot date states how its listed prices have ranged");
   assert(body.includes("Vivid Seats: USD 150 to USD 210 · 40 days"), "each site's range names the site, the currency and the days it covers");
   assert(!/TicketNetwork: USD 190 to/.test(body), "a site with fewer than 7 tracked days has no range");
   assert(body.includes("not final totals"), "the range is qualified as listed prices, not totals");

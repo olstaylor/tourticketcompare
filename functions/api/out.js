@@ -4381,6 +4381,104 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-alanis-morissette",
     redirectUrl: "https://seatgeek.com/alanis-morissette-tickets",
     verified: true
+  },
+  "boosie-badazz:ticketmaster": {
+    artistSlug: "boosie-badazz",
+    provider: "ticketmaster",
+    linkId: "tm-artist-boosie-badazz",
+    redirectUrl: "https://www.ticketmaster.com/boosie-badazz-tickets/artist/2120080",
+    verified: true
+  },
+  "boosie-badazz:seatgeek": {
+    artistSlug: "boosie-badazz",
+    provider: "seatgeek",
+    linkId: "sg-artist-boosie-badazz",
+    redirectUrl: "https://seatgeek.com/boosie-badazz-tickets",
+    verified: true
+  },
+  "skillet:ticketmaster": {
+    artistSlug: "skillet",
+    provider: "ticketmaster",
+    linkId: "tm-artist-skillet",
+    redirectUrl: "https://www.ticketmaster.com/skillet-tickets/artist/1110729",
+    verified: true
+  },
+  "skillet:seatgeek": {
+    artistSlug: "skillet",
+    provider: "seatgeek",
+    linkId: "sg-artist-skillet",
+    redirectUrl: "https://seatgeek.com/skillet-tickets",
+    verified: true
+  },
+  "creed:ticketmaster": {
+    artistSlug: "creed",
+    provider: "ticketmaster",
+    linkId: "tm-artist-creed",
+    redirectUrl: "https://www.ticketmaster.com/creed-tickets/artist/731454",
+    verified: true
+  },
+  "creed:seatgeek": {
+    artistSlug: "creed",
+    provider: "seatgeek",
+    linkId: "sg-artist-creed",
+    redirectUrl: "https://seatgeek.com/creed-tickets",
+    verified: true
+  },
+  "all-time-low:ticketmaster": {
+    artistSlug: "all-time-low",
+    provider: "ticketmaster",
+    linkId: "tm-artist-all-time-low",
+    redirectUrl: "https://www.ticketmaster.com/all-time-low-tickets/artist/1089760",
+    verified: true
+  },
+  "all-time-low:seatgeek": {
+    artistSlug: "all-time-low",
+    provider: "seatgeek",
+    linkId: "sg-artist-all-time-low",
+    redirectUrl: "https://seatgeek.com/all-time-low-tickets",
+    verified: true
+  },
+  "third-eye-blind:ticketmaster": {
+    artistSlug: "third-eye-blind",
+    provider: "ticketmaster",
+    linkId: "tm-artist-third-eye-blind",
+    redirectUrl: "https://www.ticketmaster.com/third-eye-blind-tickets/artist/783654",
+    verified: true
+  },
+  "third-eye-blind:seatgeek": {
+    artistSlug: "third-eye-blind",
+    provider: "seatgeek",
+    linkId: "sg-artist-third-eye-blind",
+    redirectUrl: "https://seatgeek.com/third-eye-blind-tickets",
+    verified: true
+  },
+  "lynyrd-skynyrd:ticketmaster": {
+    artistSlug: "lynyrd-skynyrd",
+    provider: "ticketmaster",
+    linkId: "tm-artist-lynyrd-skynyrd",
+    redirectUrl: "https://www.ticketmaster.com/lynyrd-skynyrd-tickets/artist/735560",
+    verified: true
+  },
+  "lynyrd-skynyrd:seatgeek": {
+    artistSlug: "lynyrd-skynyrd",
+    provider: "seatgeek",
+    linkId: "sg-artist-lynyrd-skynyrd",
+    redirectUrl: "https://seatgeek.com/lynyrd-skynyrd-tickets",
+    verified: true
+  },
+  "slayyyter:ticketmaster": {
+    artistSlug: "slayyyter",
+    provider: "ticketmaster",
+    linkId: "tm-artist-slayyyter",
+    redirectUrl: "https://www.ticketmaster.com/slayyyter-tickets/artist/2640431",
+    verified: true
+  },
+  "slayyyter:seatgeek": {
+    artistSlug: "slayyyter",
+    provider: "seatgeek",
+    linkId: "sg-artist-slayyyter",
+    redirectUrl: "https://seatgeek.com/slayyyter-tickets",
+    verified: true
   }
 };
 

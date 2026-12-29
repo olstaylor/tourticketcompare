@@ -63,7 +63,7 @@ body .tour-page .night-head h2 { margin: 0; font-size: 1.4rem; font-weight: 750;
 .tour-page .city[open] > summary .chev, .night > details[open] > summary .chev { transform: rotate(90deg); }
 .tour-page .city.closing { background: transparent; }
 .tour-page .city.closing > summary .chev, .night > details.closing > summary .chev { transform: none; }
-.tour-page .city-row { display: grid; grid-template-columns: minmax(0, 1fr) 56px 112px 20px; align-items: center; gap: 10px; min-height: 66px; padding: 6px 0; font-weight: 400; }
+.tour-page .city-row { display: grid; grid-template-columns: minmax(0, 1fr) 52px 96px 20px; align-items: center; gap: 10px; min-height: 66px; padding: 6px 0; font-weight: 400; }
 .tour-page .city-row-plain { grid-template-columns: minmax(0, 1fr) auto 20px; }
 body .tour-page .city-row h3 { margin: 0; font-size: 1.06rem; font-weight: 700; line-height: 1.25; letter-spacing: 0; }
 .city-name small { display: block; line-height: 1.3; }
@@ -71,9 +71,11 @@ body .tour-page .city-row h3 { margin: 0; font-size: 1.06rem; font-weight: 700; 
 .city-span { white-space: nowrap; }
 .city-price { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1.25; }
 .tour-page .city-price small { display: block; }
+/* Chart positions in 2% steps: the CSP blocks inline styles. */
+.at-0 { --at: 0%; } .at-1 { --at: 2%; } .at-2 { --at: 4%; } .at-3 { --at: 6%; } .at-4 { --at: 8%; } .at-5 { --at: 10%; } .at-6 { --at: 12%; } .at-7 { --at: 14%; } .at-8 { --at: 16%; } .at-9 { --at: 18%; } .at-10 { --at: 20%; } .at-11 { --at: 22%; } .at-12 { --at: 24%; } .at-13 { --at: 26%; } .at-14 { --at: 28%; } .at-15 { --at: 30%; } .at-16 { --at: 32%; } .at-17 { --at: 34%; } .at-18 { --at: 36%; } .at-19 { --at: 38%; } .at-20 { --at: 40%; } .at-21 { --at: 42%; } .at-22 { --at: 44%; } .at-23 { --at: 46%; } .at-24 { --at: 48%; } .at-25 { --at: 50%; } .at-26 { --at: 52%; } .at-27 { --at: 54%; } .at-28 { --at: 56%; } .at-29 { --at: 58%; } .at-30 { --at: 60%; } .at-31 { --at: 62%; } .at-32 { --at: 64%; } .at-33 { --at: 66%; } .at-34 { --at: 68%; } .at-35 { --at: 70%; } .at-36 { --at: 72%; } .at-37 { --at: 74%; } .at-38 { --at: 76%; } .at-39 { --at: 78%; } .at-40 { --at: 80%; } .at-41 { --at: 82%; } .at-42 { --at: 84%; } .at-43 { --at: 86%; } .at-44 { --at: 88%; } .at-45 { --at: 90%; } .at-46 { --at: 92%; } .at-47 { --at: 94%; } .at-48 { --at: 96%; } .at-49 { --at: 98%; } .at-50 { --at: 100%; }
 .city-bars { display: flex; align-items: flex-end; gap: 3px; height: 30px; }
 .city-bars-many { gap: 1px; }
-.city-bars i { flex: 1 1 0; min-width: 1px; max-width: 9px; height: calc(var(--h) * 100%); border-radius: 2px 2px 0 0; background: #8fae9d; transform-origin: bottom; }
+.city-bars i { flex: 1 1 0; min-width: 1px; max-width: 9px; height: var(--at); border-radius: 2px 2px 0 0; background: #8fae9d; transform-origin: bottom; }
 .city-bars i.best { background: var(--hot); }
 .city-bars i.none { background: #cfcbc2; }
 .night-list.grow .city-bars i { animation: bar-grow .6s var(--ease) both; }
@@ -195,7 +197,7 @@ body .content-page.tour-page .price-guide-link, body .content-page.tour-page .ar
 .show-page .cheap .night-why { margin: 0; font-size: .9rem; }
 .show-split { display: grid; gap: 28px 56px; margin-top: 30px; }
 .show-split > * { min-width: 0; }
-body .show-page .show-split h2, body .show-page .show-links h2, body .show-page > .nested-panel > h2 { margin: 0 0 12px; font-size: 1.4rem; font-weight: 750; line-height: 1.2; letter-spacing: -.01em; }
+body .show-page .show-split h2, body .show-page > .event-alert > h2, body .show-page .show-links h2, body .show-page > .nested-panel > h2 { margin: 0 0 12px; font-size: 1.4rem; font-weight: 750; line-height: 1.2; letter-spacing: -.01em; }
 .show-page .show-sellers { scroll-margin-top: 80px; }
 .show-page .commission-note { margin: 8px 0 0; font-size: .86rem; color: var(--mut); }
 .show-side { display: grid; gap: 28px; align-content: start; }
@@ -226,6 +228,10 @@ body .show-page .show-split h2, body .show-page .show-links h2, body .show-page 
 .show-page .event-facts dt { color: var(--mut); }
 /* The recorded prices: readings beside the chart where there is room */
 body .content-page.show-page > .nested-panel { display: block; }
+.show-page .price-readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.show-page .price-readings > div { display: block; padding: 8px 10px; }
+.show-page .price-readings dd { font-size: .95rem; overflow-wrap: normal; }
+.show-page .price-readings .price-reading-note { overflow-wrap: break-word; }
 .tour-page :is(.price-chart-unit, .price-chart-y, .price-chart-axis, .price-chart-tip, .price-history-caption, .price-readings dd, .price-readings .price-reading-note) { font-family: inherit; }
 .show-page .price-chart-figure { margin: 0; padding: 14px 16px; border: 1px solid var(--bd); border-radius: 14px; background: #fff; }
 .show-page .price-readings > * { background: var(--pale); }
@@ -249,13 +255,7 @@ body .content-page.show-page > .nested-panel { display: block; }
 .show-page .show-links .mini-link-grid { display: flex; flex-wrap: wrap; gap: 0 22px; }
 body .content-page.show-page .show-links .mini-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; box-shadow: none; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 body .show-page .event-alert { display: block; }
-@media (min-width: 860px) {
-  .show-page .price-chart-figure { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 0 32px; padding: 20px 24px; }
-  .show-page .price-chart-head { grid-column: 1 / -1; }
-  .show-page .price-readings { grid-column: 1; grid-row: 2 / span 8; grid-template-columns: minmax(0, 1fr); align-content: start; margin: 0; }
-  .show-page .price-chart-figure > :is(.price-chart-range, .price-chart-view, .price-chart-note) { grid-column: 2; }
-  .show-page .price-chart-view .price-history-spark { max-height: 300px; }
-}
+@media (min-width: 860px) { body .show-page > .event-alert { display: grid; grid-template-columns: 1fr 1.1fr; gap: 0 56px; align-items: start; padding: 26px 28px; } .show-page > .event-alert > form { grid-column: 2; grid-row: 1 / span 2; margin: 0; } }
 
 /* Phones: the price and its button stay in reach once the top has scrolled away */
 .show-bar { position: fixed; z-index: 20; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--ln); background: #fff; box-shadow: 0 -6px 20px rgba(0, 0, 0, .07); transform: translateY(110%); visibility: hidden; transition: transform .3s var(--ease), visibility 0s .3s; }
@@ -281,3 +281,46 @@ body .show-page .event-alert { display: block; }
   body:has(.cookie-consent) .show-bar { display: none; }
   body:has(.show-bar.on) .ttc-hd { position: static; }
 }
+
+/* The currency code is set small so the figure reads first */
+.tour-page .cur { font-size: .74em; font-weight: 600; letter-spacing: 0; }
+.tour-page .cheap-price .cur { margin-right: 2px; font-size: .42em; font-weight: 700; vertical-align: .72em; }
+
+/* Where to buy: every ticket site the page can open for this artist */
+.where-to-buy { margin-top: 32px; }
+body .tour-page .where-to-buy h2 { margin: 0; font-size: 1.4rem; font-weight: 750; line-height: 1.2; letter-spacing: -.01em; }
+@media (min-width: 860px) {
+  .tour-page .where-to-buy .provider-cta-group { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--ln); }
+  .tour-page .where-to-buy .provider-cta + .provider-cta { border-top: 0; }
+}
+
+/* The price card is a ticket: a perforated line and two notches between the
+   price and the button. */
+.cheap { position: relative; }
+.cheap-act { position: relative; padding-top: 16px; border-top: 2px dashed #b9cdc0; }
+.cheap-act::before, .cheap-act::after { content: ""; position: absolute; top: -11px; width: 20px; height: 20px; border-radius: 50%; background: #fff; }
+.cheap-act::before { left: -26px; }
+.cheap-act::after { right: -26px; }
+.cheap-more { border-top: 0; margin: 0; padding: 0; }
+@media (min-width: 860px) {
+  .cheap-act { align-self: stretch; padding: 0 0 0 40px; border-top: 0; border-left: 2px dashed #b9cdc0; }
+  .cheap-act::before, .cheap-act::after { right: auto; left: -11px; }
+  .cheap-act::before { top: -34px; }
+  .cheap-act::after { top: auto; bottom: -34px; }
+  .cheap { grid-template-columns: 1.1fr 1fr; gap: 14px 32px; }
+}
+
+/* Show page: the price history sits beside the sellers */
+.show-page .show-side > .nested-panel { display: block; }
+body .content-page.show-page > .event-alert { margin-top: 32px; padding: 20px 16px; border-radius: 14px; background: #f6f5f2; }
+
+/* Phones: the price starts higher on the first screen */
+@media (max-width: 620px) {
+  .tour-page .breadcrumbs { margin-top: -14px; }
+  .tour-page .breadcrumbs ol { overflow: hidden; }
+  body .content-page.tour-page h1 { font-size: 1.75rem; }
+  .cheap { margin-top: 14px; }
+}
+.show-page .show-side > .nested-panel > .disclosure-note { margin: 8px 0 0; font-size: .86rem; line-height: 1.45; color: var(--mut); }
+.alt :is(a, div) > span { font-size: .95rem; }
+body main:has(> .tour-page) { padding-bottom: 0; }

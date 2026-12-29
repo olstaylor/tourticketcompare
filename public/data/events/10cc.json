@@ -70,7 +70,7 @@
     "ticketmaster_event_id": "370064EFF2E4344E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-stokeontrent-26-02-2027/event/370064EFF2E4344E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-stoke-on-trent-victoria-hall-2-26-2027/production/7792374",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-stokeontrent-26-02-2027/event/370064EFF2E4344E",
     "last_verified_at": "2026-11-27",
@@ -92,11 +92,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7792374,
+        "url": "https://www.vividseats.com/10cc-tickets-stoke-on-trent-victoria-hall-2-26-2027/production/7792374",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -244,7 +244,7 @@
     "ticketmaster_event_id": "1F0064EF06EEA471",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-leicester-04-03-2027/event/1F0064EF06EEA471",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-leicester-de-montfort-hall-3-4-2027/production/7906263",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-leicester-04-03-2027/event/1F0064EF06EEA471",
     "last_verified_at": "2026-11-27",
@@ -266,11 +266,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7906263,
+        "url": "https://www.vividseats.com/10cc-tickets-leicester-de-montfort-hall-3-4-2027/production/7906263",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1014,7 +1014,7 @@
     "ticketmaster_event_id": "230064EF8B7A0F75",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-in-concert-derby-20-03-2027/event/230064EF8B7A0F75",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-derby-vaillant-live-3-20-2027/production/7918229",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-in-concert-derby-20-03-2027/event/230064EF8B7A0F75",
     "last_verified_at": "2026-11-27",
@@ -1036,11 +1036,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7918229,
+        "url": "https://www.vividseats.com/10cc-tickets-derby-vaillant-live-3-20-2027/production/7918229",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1138,7 +1138,7 @@
     "ticketmaster_event_id": "360064EFF9709AAA",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-perth-23-03-2027/event/360064EFF9709AAA",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-perth-perth-concert-hall-3-23-2027/production/7832657",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-perth-23-03-2027/event/360064EFF9709AAA",
     "last_verified_at": "2026-12-08",
@@ -1160,11 +1160,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7832657,
+        "url": "https://www.vividseats.com/10cc-tickets-perth-perth-concert-hall-3-23-2027/production/7832657",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1328,7 +1328,7 @@
     "ticketmaster_event_id": "37006570884C1312",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-milton-keynes-11-05-2027/event/37006570884C1312",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-milton-keynes-milton-keynes-theatre-5-11-2027/production/7895111",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-milton-keynes-11-05-2027/event/37006570884C1312",
     "last_verified_at": "2026-11-27",
@@ -1350,11 +1350,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7895111,
+        "url": "https://www.vividseats.com/10cc-tickets-milton-keynes-milton-keynes-theatre-5-11-2027/production/7895111",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1386,7 +1386,7 @@
     "ticketmaster_event_id": "350065708C3D1720",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-hull-12-05-2027/event/350065708C3D1720",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-hull-hull-new-theatre-5-12-2027/production/7895131",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-hull-12-05-2027/event/350065708C3D1720",
     "last_verified_at": "2026-11-27",
@@ -1408,11 +1408,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7895131,
+        "url": "https://www.vividseats.com/10cc-tickets-hull-hull-new-theatre-5-12-2027/production/7895131",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1618,7 +1618,7 @@
     "ticketmaster_event_id": "36006570A02E5B7E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-hastings-18-05-2027/event/36006570A02E5B7E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-hastings-white-rock-theatre-5-18-2027/production/7895133",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-hastings-18-05-2027/event/36006570A02E5B7E",
     "last_verified_at": "2026-11-27",
@@ -1640,11 +1640,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7895133,
+        "url": "https://www.vividseats.com/10cc-tickets-hastings-white-rock-theatre-5-18-2027/production/7895133",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1676,7 +1676,7 @@
     "ticketmaster_event_id": "1F006570A1513723",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-carlisle-20-05-2027/event/1F006570A1513723",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-carlisle-the-sands-centre-5-20-2027/production/7895113",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-carlisle-20-05-2027/event/1F006570A1513723",
     "last_verified_at": "2026-11-27",
@@ -1698,11 +1698,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7895113,
+        "url": "https://www.vividseats.com/10cc-tickets-carlisle-the-sands-centre-5-20-2027/production/7895113",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

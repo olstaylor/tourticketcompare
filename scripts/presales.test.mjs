@@ -370,13 +370,21 @@ const text = (html) =>
   const pkgPresale = render([mk("p6", { presales: [vipPresale] })]);
   assert(pkgPresale.includes("Presales open now") && !pkgPresale.includes("VIP package sales") && pkgPresale.includes("has 1 presale listed"), "a VIP package presale stays in the presale list");
 
-  const { presalePageDescription } = await load("functions/[[path]].js");
+  const { presalePageDescription, presalePageTitle } = await load("functions/[[path]].js");
+  const cardOpen = { name: "Cardmember Onsale", start: iso(NOW_MS - 60 * DAY), end: iso(NOW_MS + 320 * DAY) };
+  const farOff = { name: "Fan Club Presale", start: iso(NOW_MS + 300 * DAY), end: iso(NOW_MS + 302 * DAY) };
+  const farYear = new Date(NOW_MS + 300 * DAY).getUTCFullYear();
+  const titled = deriveArtistPresales([mk("t1", { datetime_iso: iso(NOW_MS + 330 * DAY), presales: [pkg, cardOpen, farOff] })], artist.slug);
+  assert(titled.windowCount === 3 && presalePageTitle(artist, titled).includes(`Presale ${farYear}`), "the title takes its year from the next presale, not a sale open since the tour went on sale");
   const descOf = (events) => presalePageDescription(artist, deriveArtistPresales(events, artist.slug));
   const vipPresaleOpen = () => ({ name: "Artist Presale", start: iso(NOW_MS - DAY), end: iso(NOW_MS + DAY) });
   const pkgOnlyDesc = descOf([mk("d1", { presales: [pkg] }), mk("d2", { presales: [pkg] })]);
   assert(!/A presale is open now|\d+ presales? listed/.test(pkgOnlyDesc) && pkgOnlyDesc.includes("No presale is listed"), "meta description does not call a package-only artist's windows presales");
   const mixedDesc = descOf([mk("d3", { presales: [future, pkg] })]);
   assert(!mixedDesc.includes("2 presales") && !mixedDesc.includes("A presale is open now"), "meta description does not count the package or call it open");
+  const longName = { ...artist, slug: "long", name: "A Rather Long Band Name" };
+  const longDesc = presalePageDescription(longName, deriveArtistPresales([mk("d5", { artist_slug: "long", presales: [future] })], "long"));
+  assert(longDesc.length <= 160 && longDesc.includes("opens"), "a long description still says when the next presale opens");
   assert(descOf([mk("d4", { presales: [vipPresaleOpen()] })]).includes("A presale is open now"), "a genuine open presale still reads as open");
 
   const plain = render([mk("p5", { presales: [future] })]);

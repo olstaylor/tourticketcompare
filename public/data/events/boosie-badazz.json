@@ -458,13 +458,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692924",
+        "url": "https://www.stubhub.ie/boosie-badazz-washington-tickets-3-7-2027/event/107692924",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kA8vPOVGAu8Ves",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8413082",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8413082/Boosie-Badazz-tickets-Sun-Mar-7-2027-Capital-One-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8413082/Boosie-Badazz-tickets-Sun-Mar-7-2027-Capital-One-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/boosie-badazz-washington-tickets-3-7-2027/event/107692924"
   },
   {
     "id": "tm-boosie-badazz-2027-new-orleans-g5viz_br92uh0",
@@ -1631,12 +1639,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692923",
+        "url": "https://www.stubhub.ie/boosie-badazz-detroit-tickets-4-25-2027/event/107692923",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kOZ_b8-G7WLAO",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8413102",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8413102/Boosie-Badazz-tickets-Sun-Apr-25-2027-Little-Caesars-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8413102/Boosie-Badazz-tickets-Sun-Apr-25-2027-Little-Caesars-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/boosie-badazz-detroit-tickets-4-25-2027/event/107692923"
   }
 ]

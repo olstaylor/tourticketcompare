@@ -198,6 +198,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691340",
+        "url": "https://www.stubhub.ie/third-eye-blind-mountain-view-tickets-6-12-2027/event/107691340",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_bacKKOn",
@@ -216,7 +223,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407110",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407110/Third-Eye-Blind-tickets-Sat-Jun-12-2027-Shoreline-Amphitheatre-CA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407110/Third-Eye-Blind-tickets-Sat-Jun-12-2027-Shoreline-Amphitheatre-CA",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-mountain-view-tickets-6-12-2027/event/107691340"
   },
   {
     "id": "tm-third-eye-blind-2027-wheatland-g5vyz_b1g0uzv",
@@ -279,6 +287,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691432",
+        "url": "https://www.stubhub.ie/third-eye-blind-wheatland-tickets-6-13-2027/event/107691432",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b1G0Uzv",
@@ -297,7 +312,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407111",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407111/Third-Eye-Blind-tickets-Sun-Jun-13-2027-Toyota-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407111/Third-Eye-Blind-tickets-Sun-Jun-13-2027-Toyota-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-wheatland-tickets-6-13-2027/event/107691432"
   },
   {
     "id": "tm-third-eye-blind-2027-hollywood-vvg1iz_b5o2kg0",
@@ -360,6 +376,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691341",
+        "url": "https://www.stubhub.ie/third-eye-blind-hollywood-tickets-6-15-2027/event/107691341",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_b5O2Kg0",
@@ -378,7 +401,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407112",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407112/Third-Eye-Blind-tickets-Tue-Jun-15-2027-Hollywood-Bowl"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407112/Third-Eye-Blind-tickets-Tue-Jun-15-2027-Hollywood-Bowl",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-hollywood-tickets-6-15-2027/event/107691341"
   },
   {
     "id": "tm-third-eye-blind-2027-san-diego-vvg1iz_b50bqkd",
@@ -603,6 +627,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691415",
+        "url": "https://www.stubhub.ie/third-eye-blind-phoenix-tickets-6-22-2027/event/107691415",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kk8vPOtGACfKty",
@@ -621,7 +652,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407115",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407115/Third-Eye-Blind-tickets-Tue-Jun-22-2027-Talking-Stick-Resort-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407115/Third-Eye-Blind-tickets-Tue-Jun-22-2027-Talking-Stick-Resort-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-phoenix-tickets-6-22-2027/event/107691415"
   },
   {
     "id": "tm-third-eye-blind-2027-morrison-z7r9jz1aaauu8",
@@ -684,13 +716,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690227",
+        "url": "https://www.stubhub.ie/third-eye-blind-morrison-tickets-6-24-2027/event/107690227",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAUu8",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407116",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407116/Third-Eye-Blind-tickets-Thu-Jun-24-2027-Red-Rocks-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407116/Third-Eye-Blind-tickets-Thu-Jun-24-2027-Red-Rocks-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-morrison-tickets-6-24-2027/event/107690227"
   },
   {
     "id": "tm-third-eye-blind-2027-kansas-city-1a-zkpegkdyjsbu",
@@ -1066,6 +1106,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691343",
+        "url": "https://www.stubhub.ie/third-eye-blind-tinley-park-tickets-7-2-2027/event/107691343",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkpeGkeRq7p_",
@@ -1089,7 +1136,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407121",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407121/Third-Eye-Blind-tickets-Fri-Jul-2-2027-Credit-Union-1-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407121/Third-Eye-Blind-tickets-Fri-Jul-2-2027-Credit-Union-1-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-tinley-park-tickets-7-2-2027/event/107691343"
   },
   {
     "id": "tm-third-eye-blind-2027-noblesville-vv1aazkpegkeyse4j",
@@ -1546,6 +1594,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689934",
+        "url": "https://www.stubhub.ie/third-eye-blind-mansfield-tickets-7-11-2027/event/107689934",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPOtGAuv66r",
@@ -1564,7 +1619,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407127",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407127/Third-Eye-Blind-tickets-Sun-Jul-11-2027-Xfinity-Center-MA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407127/Third-Eye-Blind-tickets-Sun-Jul-11-2027-Xfinity-Center-MA",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-mansfield-tickets-7-11-2027/event/107689934"
   },
   {
     "id": "tm-third-eye-blind-2027-wantagh-g5vvz_bcudnse",
@@ -1789,6 +1845,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689886",
+        "url": "https://www.stubhub.ie/third-eye-blind-holmdel-tickets-7-16-2027/event/107689886",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpdGkecY1rx",
@@ -1812,7 +1875,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407130",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407130/Third-Eye-Blind-tickets-Fri-Jul-16-2027-PNC-Bank-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407130/Third-Eye-Blind-tickets-Fri-Jul-16-2027-PNC-Bank-Arts-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-holmdel-tickets-7-16-2027/event/107689886"
   },
   {
     "id": "tm-third-eye-blind-2027-columbia-1a4zkpegkdqdluu",
@@ -2199,6 +2263,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691430",
+        "url": "https://www.stubhub.ie/third-eye-blind-the-woodlands-tickets-7-23-2027/event/107691430",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b2xUheB",
@@ -2212,7 +2283,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407135",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407135/Third-Eye-Blind-tickets-Fri-Jul-23-2027-The-Cynthia-Woods-Mitchell-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407135/Third-Eye-Blind-tickets-Fri-Jul-23-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-the-woodlands-tickets-7-23-2027/event/107691430"
   },
   {
     "id": "tm-third-eye-blind-2027-dallas-vvg1yz_b3prsqp",
@@ -2275,6 +2347,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691417",
+        "url": "https://www.stubhub.ie/third-eye-blind-dallas-tickets-7-24-2027/event/107691417",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_b3pRSqP",
@@ -2298,7 +2377,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407136",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407136/Third-Eye-Blind-tickets-Sat-Jul-24-2027-Dos-Equis-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407136/Third-Eye-Blind-tickets-Sat-Jul-24-2027-Dos-Equis-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/third-eye-blind-dallas-tickets-7-24-2027/event/107691417"
   },
   {
     "id": "tm-third-eye-blind-2027-rogers-g5viz_bcaiplj",

@@ -442,13 +442,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107686387",
+        "url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-22-2027/event/107686387",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7abA",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319998",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319998/Matchbox-Twenty-tickets-Sat-May-22-2027-Red-Rocks-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319998/Matchbox-Twenty-tickets-Sat-May-22-2027-Red-Rocks-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-22-2027/event/107686387"
   },
   {
     "id": "tm-matchbox-twenty-2027-morrison-z7r9jz1aa7-vo",
@@ -511,13 +519,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107686388",
+        "url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-23-2027/event/107686388",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7-vo",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333549",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333549/Matchbox-Twenty-tickets-Sun-May-23-2027-Red-Rocks-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333549/Matchbox-Twenty-tickets-Sun-May-23-2027-Red-Rocks-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-23-2027/event/107686388"
   },
   {
     "id": "tm-matchbox-twenty-2027-west-valley-city-g5vzz_f9arlbt",
@@ -1100,6 +1116,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692919",
+        "url": "https://www.stubhub.ie/matchbox-twenty-mountain-view-tickets-6-8-2027/event/107692919",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_fKannnv",
@@ -1128,7 +1151,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320024",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320024/Matchbox-Twenty-tickets-Tue-Jun-8-2027-Shoreline-Amphitheatre-CA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320024/Matchbox-Twenty-tickets-Tue-Jun-8-2027-Shoreline-Amphitheatre-CA",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-mountain-view-tickets-6-8-2027/event/107692919"
   },
   {
     "id": "tm-matchbox-twenty-2027-hollywood-vvg1iz_flwpfyj",
@@ -1191,6 +1215,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674962",
+        "url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-9-2027/event/107674962",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_fLwpFYj",
@@ -1204,7 +1235,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320027",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320027/Matchbox-Twenty-tickets-Wed-Jun-9-2027-Hollywood-Bowl"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320027/Matchbox-Twenty-tickets-Wed-Jun-9-2027-Hollywood-Bowl",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-9-2027/event/107674962"
   },
   {
     "id": "tm-matchbox-twenty-2027-las-vegas-1ayzk46gkdigabn",
@@ -1267,6 +1299,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674961",
+        "url": "https://www.stubhub.ie/matchbox-twenty-las-vegas-tickets-6-11-2027/event/107674961",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk46GkdIGabN",
@@ -1285,7 +1324,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320028",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320028/Matchbox-Twenty-tickets-Fri-Jun-11-2027-The-Colosseum-At-Caesars-Palace"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320028/Matchbox-Twenty-tickets-Fri-Jun-11-2027-The-Colosseum-At-Caesars-Palace",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-las-vegas-tickets-6-11-2027/event/107674961"
   },
   {
     "id": "tm-matchbox-twenty-2027-phoenix-1a_zk4agkd-rgkn",
@@ -1510,6 +1550,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674213",
+        "url": "https://www.stubhub.ie/matchbox-twenty-austin-tickets-6-16-2027/event/107674213",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fQU8qQ0",
@@ -1528,7 +1575,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320031",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320031/Matchbox-Twenty-tickets-Wed-Jun-16-2027-Moody-Center-ATX"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320031/Matchbox-Twenty-tickets-Wed-Jun-16-2027-Moody-Center-ATX",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-austin-tickets-6-16-2027/event/107674213"
   },
   {
     "id": "tm-matchbox-twenty-2027-the-woodlands-g5diz_fnsjrze",
@@ -1591,6 +1639,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674960",
+        "url": "https://www.stubhub.ie/matchbox-twenty-the-woodlands-tickets-6-18-2027/event/107674960",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fNSJrZE",
@@ -1609,7 +1664,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320032",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320032/Matchbox-Twenty-tickets-Fri-Jun-18-2027-The-Cynthia-Woods-Mitchell-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320032/Matchbox-Twenty-tickets-Fri-Jun-18-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-the-woodlands-tickets-6-18-2027/event/107674960"
   },
   {
     "id": "tm-matchbox-twenty-2027-dallas-vvg1yz_fxt69on",
@@ -1672,6 +1728,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674959",
+        "url": "https://www.stubhub.ie/matchbox-twenty-dallas-tickets-6-19-2027/event/107674959",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_fxt69On",
@@ -1690,7 +1753,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320033",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320033/Matchbox-Twenty-tickets-Sat-Jun-19-2027-Dos-Equis-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320033/Matchbox-Twenty-tickets-Sat-Jun-19-2027-Dos-Equis-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-dallas-tickets-6-19-2027/event/107674959"
   },
   {
     "id": "tm-matchbox-twenty-2027-rogers-g5viz_fhpgazh",
@@ -2156,6 +2220,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674890",
+        "url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-30-2027/event/107674890",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fNlo4H6",
@@ -2174,7 +2245,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320039",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320039/Matchbox-Twenty-tickets-Wed-Jun-30-2027-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320039/Matchbox-Twenty-tickets-Wed-Jun-30-2027-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-30-2027/event/107674890"
   },
   {
     "id": "tm-matchbox-twenty-2027-wilmington-g5evz_fkgudcc",
@@ -2480,6 +2552,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107676307",
+        "url": "https://www.stubhub.ie/matchbox-twenty-holmdel-tickets-7-8-2027/event/107676307",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4FGkdaaWOx",
@@ -2503,7 +2582,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320043",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320043/Matchbox-Twenty-tickets-Thu-Jul-8-2027-PNC-Bank-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320043/Matchbox-Twenty-tickets-Thu-Jul-8-2027-PNC-Bank-Arts-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-holmdel-tickets-7-8-2027/event/107676307"
   },
   {
     "id": "tm-matchbox-twenty-2027-mansfield-vv1avzk4kgkddnfwx",
@@ -2566,6 +2646,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674223",
+        "url": "https://www.stubhub.ie/matchbox-twenty-mansfield-tickets-7-10-2027/event/107674223",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4kGkddNFwx",
@@ -2584,7 +2671,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320046",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320046/Matchbox-Twenty-tickets-Sat-Jul-10-2027-Xfinity-Center-MA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320046/Matchbox-Twenty-tickets-Sat-Jul-10-2027-Xfinity-Center-MA",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-mansfield-tickets-7-10-2027/event/107674223"
   },
   {
     "id": "tm-matchbox-twenty-2027-gilford-vv1avzk4fgkd3evw-",
@@ -3263,6 +3351,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674956",
+        "url": "https://www.stubhub.ie/matchbox-twenty-tinley-park-tickets-7-23-2027/event/107674956",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4kGkesF_hG",
@@ -3281,7 +3376,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320059",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320059/Matchbox-Twenty-tickets-Fri-Jul-23-2027-Credit-Union-1-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320059/Matchbox-Twenty-tickets-Fri-Jul-23-2027-Credit-Union-1-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-tinley-park-tickets-7-23-2027/event/107674956"
   },
   {
     "id": "tm-matchbox-twenty-2027-clarkston-vv1afzk4fgkdgb6kt",

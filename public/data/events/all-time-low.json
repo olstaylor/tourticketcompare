@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107670807",
+        "url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-19-2027/event/107670807",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_KNm2dr5",
@@ -78,7 +85,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294488",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294488/All-Time-Low-tickets-Fri-Feb-19-2027-Radio-City-Music-Hall"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294488/All-Time-Low-tickets-Fri-Feb-19-2027-Radio-City-Music-Hall",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-19-2027/event/107670807"
   },
   {
     "id": "tm-all-time-low-2027-new-york-g5dyz_knmksr2",
@@ -141,6 +149,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107671425",
+        "url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-20-2027/event/107671425",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_KNmKSr2",
@@ -154,7 +169,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8296638",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8296638/All-Time-Low-tickets-Sat-Feb-20-2027-Radio-City-Music-Hall"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8296638/All-Time-Low-tickets-Sat-Feb-20-2027-Radio-City-Music-Hall",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-20-2027/event/107671425"
   },
   {
     "id": "tm-all-time-low-2027-atlanta-vvg1zz_9njvhb1",
@@ -217,13 +233,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689938",
+        "url": "https://www.stubhub.ie/all-time-low-atlanta-tickets-7-11-2027/event/107689938",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9NJvhB1",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404499",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404499/All-Time-Low-tickets-Sun-Jul-11-2027-Coca-Cola-Roxy"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404499/All-Time-Low-tickets-Sun-Jul-11-2027-Coca-Cola-Roxy",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-atlanta-tickets-7-11-2027/event/107689938"
   },
   {
     "id": "tm-all-time-low-2027-charlotte-g5evz_9rzwydu",
@@ -286,13 +310,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689945",
+        "url": "https://www.stubhub.ie/all-time-low-charlotte-tickets-7-13-2027/event/107689945",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_9rzwyDu",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404500",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404500/All-Time-Low-tickets-Tue-Jul-13-2027-Skyla-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404500/All-Time-Low-tickets-Tue-Jul-13-2027-Skyla-Credit-Union-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-charlotte-tickets-7-13-2027/event/107689945"
   },
   {
     "id": "tm-all-time-low-2027-nashville-g5viz_9dlb7ed",
@@ -500,13 +532,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691420",
+        "url": "https://www.stubhub.ie/all-time-low-irving-tickets-7-17-2027/event/107691420",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_b59M6b5",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404502",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404502/All-Time-Low-tickets-Sat-Jul-17-2027-The-Pavilion-at-Toyota-Music-Factory"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404502/All-Time-Low-tickets-Sat-Jul-17-2027-The-Pavilion-at-Toyota-Music-Factory",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-irving-tickets-7-17-2027/event/107691420"
   },
   {
     "id": "tm-all-time-low-2027-phoenix-1fk8vpoxooz7gvg8",
@@ -569,6 +609,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691402",
+        "url": "https://www.stubhub.ie/all-time-low-phoenix-tickets-7-19-2027/event/107691402",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Fk8vPOxoOZ7GvG8",
@@ -582,7 +629,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404503",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404503/All-Time-Low-tickets-Mon-Jul-19-2027-Arizona-Financial-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404503/All-Time-Low-tickets-Mon-Jul-19-2027-Arizona-Financial-Theatre",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-phoenix-tickets-7-19-2027/event/107691402"
   },
   {
     "id": "tm-all-time-low-2027-los-angeles-vv1aazkpegkey5tyw",
@@ -645,13 +693,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689949",
+        "url": "https://www.stubhub.ie/all-time-low-los-angeles-tickets-7-20-2027/event/107689949",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkpeGkey5tYW",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404504",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404504/All-Time-Low-tickets-Tue-Jul-20-2027-Greek-Theatre-Los-Angeles-CA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404504/All-Time-Low-tickets-Tue-Jul-20-2027-Greek-Theatre-Los-Angeles-CA",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-los-angeles-tickets-7-20-2027/event/107689949"
   },
   {
     "id": "tm-all-time-low-2027-san-francisco-z7r9jz1aaamb9",
@@ -990,13 +1046,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691429",
+        "url": "https://www.stubhub.ie/all-time-low-morrison-tickets-7-27-2027/event/107691429",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAz7g",
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404579",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404579/All-Time-Low-tickets-Tue-Jul-27-2027-Red-Rocks-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404579/All-Time-Low-tickets-Tue-Jul-27-2027-Red-Rocks-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-morrison-tickets-7-27-2027/event/107691429"
   },
   {
     "id": "tm-all-time-low-2027-milwaukee-vv1a6zk4vgkd_fyau",
@@ -1331,13 +1395,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689933",
+        "url": "https://www.stubhub.ie/all-time-low-cleveland-tickets-8-4-2027/event/107689933",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzvx",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404728",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404728/All-Time-Low-tickets-Wed-Aug-4-2027-Jacobs-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404728/All-Time-Low-tickets-Wed-Aug-4-2027-Jacobs-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-cleveland-tickets-8-4-2027/event/107689933"
   },
   {
     "id": "tm-all-time-low-2027-uncasville-g5vvz_9hhkkci",
@@ -1469,6 +1541,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691428",
+        "url": "https://www.stubhub.ie/all-time-low-boston-tickets-8-7-2027/event/107691428",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A8vPO_GAG8Mxp",
@@ -1482,7 +1561,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404509",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404509/All-Time-Low-tickets-Sat-Aug-7-2027-Leader-Bank-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404509/All-Time-Low-tickets-Sat-Aug-7-2027-Leader-Bank-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-boston-tickets-8-7-2027/event/107691428"
   },
   {
     "id": "tm-all-time-low-2027-boston-vv1avzkpvgkebv5a7",
@@ -1828,13 +1908,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689954",
+        "url": "https://www.stubhub.ie/all-time-low-baltimore-tickets-8-14-2027/event/107689954",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4ZkpvGkeSagtZ",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404513",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404513/All-Time-Low-tickets-Sat-Aug-14-2027-CFG-Bank-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404513/All-Time-Low-tickets-Sat-Aug-14-2027-CFG-Bank-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-baltimore-tickets-8-14-2027/event/107689954"
   },
   {
     "id": "tm-all-time-low-2027-dublin-16bzkpej6zacc8a8",
@@ -1936,11 +2024,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107691299",
+        "url": "https://www.stubhub.ie/all-time-low-tickets-glasgow-ovo-hydro-arena-glasgow-6-9-2027/event/107691299",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AUZkpdGkdRVQ7o",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-glasgow-ovo-hydro-arena-glasgow-6-9-2027/event/107691299"
   },
   {
     "id": "tm-all-time-low-2027-cardiff-1auzkpdgkdvoui9",
@@ -1989,11 +2085,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107691296",
+        "url": "https://www.stubhub.ie/all-time-low-tickets-cardiff-utilita-arena-cardiff-7-9-2027/event/107691296",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AUZkpdGkdvoUi9",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-cardiff-utilita-arena-cardiff-7-9-2027/event/107691296"
   },
   {
     "id": "tm-all-time-low-2027-birmingham-1anzkp6gkeinowi",
@@ -2042,11 +2146,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107691297",
+        "url": "https://www.stubhub.ie/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027/event/107691297",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ANZkp6GkeINOwI",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027/event/107691297"
   },
   {
     "id": "tm-all-time-low-2027-london-1amzkp6gkei3e72",
@@ -2095,11 +2207,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107691300",
+        "url": "https://www.stubhub.ie/all-time-low-tickets-london-ovo-arena-wembley-10-9-2027/event/107691300",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkp6GkeI3e72",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-london-ovo-arena-wembley-10-9-2027/event/107691300"
   },
   {
     "id": "tm-all-time-low-2027-manchester-1amzkpdgkeiq4yq",
@@ -2162,12 +2282,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691298",
+        "url": "https://www.stubhub.ie/all-time-low-tickets-manchester-co-op-live-11-9-2027/event/107691298",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AMZkpdGkeIQ4Yq",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404515",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404515/All-Time-Low-tickets-Sat-Sep-11-2027-Co-Op-Live"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404515/All-Time-Low-tickets-Sat-Sep-11-2027-Co-Op-Live",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-manchester-co-op-live-11-9-2027/event/107691298"
   }
 ]

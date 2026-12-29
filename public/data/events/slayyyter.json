@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689706",
+        "url": "https://www.stubhub.ie/slayyyter-atlanta-tickets-6-4-2027/event/107689706",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_43p_VDi",
@@ -73,7 +80,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399914",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399914/Slayyyter-tickets-Fri-Jun-4-2027-State-Farm-Arena-GA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399914/Slayyyter-tickets-Fri-Jun-4-2027-State-Farm-Arena-GA",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-atlanta-tickets-6-4-2027/event/107689706"
   },
   {
     "id": "tm-slayyyter-2027-charlotte-g5evz_43mmxzf",
@@ -136,6 +144,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689696",
+        "url": "https://www.stubhub.ie/slayyyter-charlotte-tickets-6-5-2027/event/107689696",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_43MmXZf",
@@ -149,7 +164,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399916",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399916/Slayyyter-tickets-Sat-Jun-5-2027-Spectrum-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399916/Slayyyter-tickets-Sat-Jun-5-2027-Spectrum-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-charlotte-tickets-6-5-2027/event/107689696"
   },
   {
     "id": "tm-slayyyter-2027-tampa-vvg1vz_4kcpxch",
@@ -212,6 +228,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689708",
+        "url": "https://www.stubhub.ie/slayyyter-tampa-tickets-6-8-2027/event/107689708",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_4KcPXCh",
@@ -225,7 +248,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399917",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399917/Slayyyter-tickets-Tue-Jun-8-2027-The-Yuengling-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399917/Slayyyter-tickets-Tue-Jun-8-2027-The-Yuengling-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tampa-tickets-6-8-2027/event/107689708"
   },
   {
     "id": "tm-slayyyter-2027-orlando-16xzk4f08za5ecd8",
@@ -288,6 +312,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690730",
+        "url": "https://www.stubhub.ie/slayyyter-orlando-tickets-6-9-2027/event/107690730",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16xZk4f08ZA5eCd8",
@@ -301,7 +332,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399918",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399918/Slayyyter-tickets-Wed-Jun-9-2027-Addition-Financial-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399918/Slayyyter-tickets-Wed-Jun-9-2027-Addition-Financial-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-orlando-tickets-6-9-2027/event/107690730"
   },
   {
     "id": "tm-slayyyter-2027-washington-1a4zk4kgkdctfwi",
@@ -364,6 +396,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689698",
+        "url": "https://www.stubhub.ie/slayyyter-washington-tickets-6-13-2027/event/107689698",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk4KGkdCTFWi",
@@ -377,7 +416,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399919",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399919/Slayyyter-tickets-Sun-Jun-13-2027-The-Anthem-DC"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399919/Slayyyter-tickets-Sun-Jun-13-2027-The-Anthem-DC",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-washington-tickets-6-13-2027/event/107689698"
   },
   {
     "id": "tm-slayyyter-2027-philadelphia-1ayzk44gkdoy8dh",
@@ -440,6 +480,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690732",
+        "url": "https://www.stubhub.ie/slayyyter-philadelphia-tickets-6-15-2027/event/107690732",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AYZk44GkdoY8DH",
@@ -453,7 +500,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399920",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399920/Slayyyter-tickets-Tue-Jun-15-2027-Xfinity-Mobile-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399920/Slayyyter-tickets-Tue-Jun-15-2027-Xfinity-Mobile-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-philadelphia-tickets-6-15-2027/event/107690732"
   },
   {
     "id": "tm-slayyyter-2027-boston-vv1avzk4fgkewuh2z",
@@ -516,6 +564,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690739",
+        "url": "https://www.stubhub.ie/slayyyter-boston-tickets-6-17-2027/event/107690739",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4fGkewuh2Z",
@@ -529,7 +584,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399921",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399921/Slayyyter-tickets-Thu-Jun-17-2027-Agganis-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399921/Slayyyter-tickets-Thu-Jun-17-2027-Agganis-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-boston-tickets-6-17-2027/event/107690739"
   },
   {
     "id": "tm-slayyyter-2027-boston-vv1avzk4fgkewcl24",
@@ -668,6 +724,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107674888",
+        "url": "https://www.stubhub.ie/slayyyter-new-york-tickets-6-21-2027/event/107674888",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_fEMCI2h",
@@ -691,7 +754,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319746",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319746/Slayyyter-tickets-Mon-Jun-21-2027-Madison-Square-Garden"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319746/Slayyyter-tickets-Mon-Jun-21-2027-Madison-Square-Garden",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-new-york-tickets-6-21-2027/event/107674888"
   },
   {
     "id": "tm-slayyyter-2027-new-york-g5diz_fem8i2e",
@@ -754,6 +818,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690696",
+        "url": "https://www.stubhub.ie/slayyyter-new-york-tickets-6-22-2027/event/107690696",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_fEM8I2E",
@@ -772,7 +843,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400658",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400658/Slayyyter-tickets-Tue-Jun-22-2027-Madison-Square-Garden"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400658/Slayyyter-tickets-Tue-Jun-22-2027-Madison-Square-Garden",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-new-york-tickets-6-22-2027/event/107690696"
   },
   {
     "id": "tm-slayyyter-2027-toronto-1a8zk44gkezmb71",
@@ -895,6 +967,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689697",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-laval-place-bell-6-26-2027/event/107689697",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZk44GkdrcDXT",
@@ -908,7 +987,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399943",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399943/Slayyyter-tickets-Sat-Jun-26-2027-Place-Bell"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399943/Slayyyter-tickets-Sat-Jun-26-2027-Place-Bell",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-laval-place-bell-6-26-2027/event/107689697"
   },
   {
     "id": "tm-slayyyter-2027-pittsburgh-z7r9jz1aaat4f",
@@ -1040,6 +1120,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690740",
+        "url": "https://www.stubhub.ie/slayyyter-columbus-tickets-6-29-2027/event/107690740",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZk44Gkdbae5H",
@@ -1053,7 +1140,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399923",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399923/Slayyyter-tickets-Tue-Jun-29-2027-Value-City-Arena-at-The-Schottenstein-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399923/Slayyyter-tickets-Tue-Jun-29-2027-Value-City-Arena-at-The-Schottenstein-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-columbus-tickets-6-29-2027/event/107690740"
   },
   {
     "id": "tm-slayyyter-2027-chicago-vv1a7zk4fgkd2xlwc",
@@ -1116,6 +1204,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690724",
+        "url": "https://www.stubhub.ie/slayyyter-chicago-tickets-7-1-2027/event/107690724",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4fGkd2xlWC",
@@ -1129,7 +1224,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399924",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399924/Slayyyter-tickets-Thu-Jul-1-2027-United-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399924/Slayyyter-tickets-Thu-Jul-1-2027-United-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-chicago-tickets-7-1-2027/event/107690724"
   },
   {
     "id": "tm-slayyyter-2027-milwaukee-vv1a6zk4sgkdlqqsx",
@@ -1245,6 +1341,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690731",
+        "url": "https://www.stubhub.ie/slayyyter-minneapolis-tickets-7-5-2027/event/107690731",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZk4fGkdK1HTE",
@@ -1258,7 +1361,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8346325",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8346325/Slayyyter-tickets-Mon-Jul-5-2027-The-Armory-Minneapolis"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8346325/Slayyyter-tickets-Mon-Jul-5-2027-The-Armory-Minneapolis",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-minneapolis-tickets-7-5-2027/event/107690731"
   },
   {
     "id": "tm-slayyyter-2027-denver-g5vzz_49kdfmi",
@@ -1321,6 +1425,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690734",
+        "url": "https://www.stubhub.ie/slayyyter-denver-tickets-7-7-2027/event/107690734",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_49KdFMi",
@@ -1334,7 +1445,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399925",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399925/Slayyyter-tickets-Wed-Jul-7-2027-Ball-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399925/Slayyyter-tickets-Wed-Jul-7-2027-Ball-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-denver-tickets-7-7-2027/event/107690734"
   },
   {
     "id": "tm-slayyyter-2027-seattle-vvg1hz_4pysj3i",
@@ -1397,6 +1509,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690727",
+        "url": "https://www.stubhub.ie/slayyyter-seattle-tickets-7-10-2027/event/107690727",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_4pYSj3i",
@@ -1410,7 +1529,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399926",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399926/Slayyyter-tickets-Sat-Jul-10-2027-Wamu-Theater-At-Lumen-Field-Event-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399926/Slayyyter-tickets-Sat-Jul-10-2027-Wamu-Theater-At-Lumen-Field-Event-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-seattle-tickets-7-10-2027/event/107690727"
   },
   {
     "id": "tm-slayyyter-2027-vancouver-1aozk4fgkd9qoyz",
@@ -1473,6 +1593,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689695",
+        "url": "https://www.stubhub.ie/slayyyter-vancouver-tickets-7-11-2027/event/107689695",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZk4fGkd9QoYz",
@@ -1486,7 +1613,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399945",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399945/Slayyyter-tickets-Sun-Jul-11-2027-UBC-Doug-Mitchell-Thunderbird-Sports-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399945/Slayyyter-tickets-Sun-Jul-11-2027-UBC-Doug-Mitchell-Thunderbird-Sports-Centre",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-vancouver-tickets-7-11-2027/event/107689695"
   },
   {
     "id": "tm-slayyyter-2027-portland-vvg1hz_43gbtfi",
@@ -1549,6 +1677,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689711",
+        "url": "https://www.stubhub.ie/slayyyter-portland-tickets-7-13-2027/event/107689711",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_43gbtfi",
@@ -1562,7 +1697,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399928",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399928/Slayyyter-tickets-Tue-Jul-13-2027-Portland-Veterans-Memorial-Coliseum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399928/Slayyyter-tickets-Tue-Jul-13-2027-Portland-Veterans-Memorial-Coliseum",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-portland-tickets-7-13-2027/event/107689711"
   },
   {
     "id": "tm-slayyyter-2027-oakland-z7r9jz1aaat44",
@@ -1625,13 +1761,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691180",
+        "url": "https://www.stubhub.ie/slayyyter-oakland-tickets-7-15-2027/event/107691180",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAt44",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399929",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399929/Slayyyter-tickets-Thu-Jul-15-2027-Oakland-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399929/Slayyyter-tickets-Thu-Jul-15-2027-Oakland-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-oakland-tickets-7-15-2027/event/107691180"
   },
   {
     "id": "tm-slayyyter-2027-san-diego-z7r9jz1aaat4p",
@@ -1763,6 +1907,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690735",
+        "url": "https://www.stubhub.ie/slayyyter-inglewood-tickets-7-20-2027/event/107690735",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZk44GkdQ-3X_",
@@ -1776,7 +1927,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399931",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399931/Slayyyter-tickets-Tue-Jul-20-2027-The-Kia-Forum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399931/Slayyyter-tickets-Tue-Jul-20-2027-The-Kia-Forum",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-inglewood-tickets-7-20-2027/event/107690735"
   },
   {
     "id": "tm-slayyyter-2027-inglewood-vv170z_pgkze9u5v",
@@ -1839,6 +1991,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692437",
+        "url": "https://www.stubhub.ie/slayyyter-inglewood-tickets-7-21-2027/event/107692437",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_pGkze9U5v",
@@ -1857,7 +2016,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8416409",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8416409/Slayyyter-tickets-Wed-Jul-21-2027-The-Kia-Forum"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8416409/Slayyyter-tickets-Wed-Jul-21-2027-The-Kia-Forum",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-inglewood-tickets-7-21-2027/event/107692437"
   },
   {
     "id": "tm-slayyyter-2027-glendale-z7r9jz1aaat49",
@@ -1989,6 +2149,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689709",
+        "url": "https://www.stubhub.ie/slayyyter-dallas-tickets-7-25-2027/event/107689709",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_43GPNFQ",
@@ -2002,7 +2169,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400656",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400656/Slayyyter-tickets-Sun-Jul-25-2027-American-Airlines-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400656/Slayyyter-tickets-Sun-Jul-25-2027-American-Airlines-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-dallas-tickets-7-25-2027/event/107689709"
   },
   {
     "id": "tm-slayyyter-2027-austin-g5diz_4kpygod",
@@ -2065,6 +2233,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689748",
+        "url": "https://www.stubhub.ie/slayyyter-austin-tickets-7-27-2027/event/107689748",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_4KPYgoD",
@@ -2078,7 +2253,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399915",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399915/Slayyyter-tickets-Tue-Jul-27-2027-Moody-Center-ATX"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399915/Slayyyter-tickets-Tue-Jul-27-2027-Moody-Center-ATX",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-austin-tickets-7-27-2027/event/107689748"
   },
   {
     "id": "tm-slayyyter-2027-saint-louis-vv1akzk44gkdueqnu",
@@ -2141,6 +2317,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689739",
+        "url": "https://www.stubhub.ie/slayyyter-saint-louis-tickets-7-29-2027/event/107689739",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZk44GkdueqNu",
@@ -2154,7 +2337,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399936",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399936/Slayyyter-tickets-Thu-Jul-29-2027-Chaifetz-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399936/Slayyyter-tickets-Thu-Jul-29-2027-Chaifetz-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-saint-louis-tickets-7-29-2027/event/107689739"
   },
   {
     "id": "tm-slayyyter-2027-dublin-1avoz_9gkbirq0a",
@@ -2286,13 +2470,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690681",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-manchester-co-op-live-20-9-2027/event/107690681",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdjZ_9GkDLPUPt",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400212",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400212/Slayyyter-tickets-Mon-Sep-20-2027-Co-Op-Live"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400212/Slayyyter-tickets-Mon-Sep-20-2027-Co-Op-Live",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-manchester-co-op-live-20-9-2027/event/107690681"
   },
   {
     "id": "tm-slayyyter-2027-glasgow-16uzkpav6zagg27f",
@@ -2355,13 +2547,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690682",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-glasgow-ovo-hydro-arena-glasgow-21-9-2027/event/107690682",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16UZkpav6ZAGG27F",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411971",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411971/Slayyyter-tickets-Tue-Sep-21-2027-OVO-Hydro"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411971/Slayyyter-tickets-Tue-Sep-21-2027-OVO-Hydro",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-glasgow-ovo-hydro-arena-glasgow-21-9-2027/event/107690682"
   },
   {
     "id": "tm-slayyyter-2027-london-1ku8vpoiga1pgzk",
@@ -2424,13 +2624,21 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690683",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-london-the-o2-arena-24-9-2027/event/107690683",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ku8vPOIGA1PgZk",
     "timezone": "Europe/London",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414505",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8414505/Slayyyter-tickets-Fri-Sep-24-2027-O2-Arena-London"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8414505/Slayyyter-tickets-Fri-Sep-24-2027-O2-Arena-London",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-london-the-o2-arena-24-9-2027/event/107690683"
   },
   {
     "id": "tm-slayyyter-2027-dusseldorf-z698xzc2z1koe0kpz",
@@ -2479,11 +2687,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107690700",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-dusseldorf-mitsubishi-electric-halle-27-9-2027/event/107690700",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1koe0KpZ",
     "timezone": "Europe/Berlin",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-dusseldorf-mitsubishi-electric-halle-27-9-2027/event/107690700"
   },
   {
     "id": "tm-slayyyter-2027-krakow-z698xzqpz16v8xffz9",
@@ -2532,11 +2748,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107690697",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-krakow-tauron-arena-2-10-2027/event/107690697",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZQpZ16v8xffZ9",
     "timezone": "Europe/Warsaw",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-krakow-tauron-arena-2-10-2027/event/107690697"
   },
   {
     "id": "tm-slayyyter-2027-berlin-z698xzc2z1a-0e8t",
@@ -2585,11 +2809,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107690698",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-berlin-uber-arena-4-10-2027/event/107690698",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZC2Z1A-0E8t",
     "timezone": "Europe/Berlin",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-berlin-uber-arena-4-10-2027/event/107690698"
   },
   {
     "id": "tm-slayyyter-2027-assago-zg9rmiynyz17f6",
@@ -2691,10 +2923,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107690703",
+        "url": "https://www.stubhub.ie/slayyyter-tickets-amsterdam-ziggo-dome-12-10-2027/event/107690703",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1k4VuACb",
     "timezone": "Europe/Amsterdam",
-    "status": "on-sale"
+    "status": "on-sale",
+    "stubhub_international_url": "https://www.stubhub.ie/slayyyter-tickets-amsterdam-ziggo-dome-12-10-2027/event/107690703"
   }
 ]

@@ -353,6 +353,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   const guideAlert = guide.main.match(/<section[^>]*id="guideListingAlert"[\s\S]*?<\/section>/)?.[0] || "";
   assert(/Email me if Lizzy McAlpine \(London, [^)]*Sep 18, 2026\) tickets drop/.test(text(guideAlert)), "the guide offers an alert for the soonest priced date, named with city and date");
   assert(guideAlert.includes('data-price-alert-interest="lizzy-mcalpine"') && guideAlert.includes('data-event-id="') && !/cheapest|save/i.test(text(guideAlert)), "the guide alert posts to the existing handler and makes no price claim");
+  assert(guide.main.includes('href="#guideListingAlert">'), "the top of the guide links down to the alert box");
   // Dec 2026 design: only the cheapest night sits above the list; the guide and
   // city report links follow it.
   assert(artist.html.indexOf(answer.split(" The soonest:")[0]) > artist.html.indexOf('id="artistShowBoard"'), "the guide's answer sits straight after the night list");

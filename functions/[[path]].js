@@ -4629,9 +4629,10 @@ function renderPriceGuideBody(route, events, env) {
     artist.name
   )} tickets</h2><ul class="guide-link-list"><li>${anchor(`${artist.name} tickets and tour dates`, artistHref)}</li>${cityLinks}${postLinks}${guideLinks}</ul></section>`;
 
+  const guideAlertHtml = renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" });
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${cityPickerHtml}${tablesHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" })}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${movesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${collapsedGroupHtml("Missing prices, quoting these figures and more", `${missingPricesHtml}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${alertJumpHtml(guideAlertHtml, "guideListing")}${cityPickerHtml}${tablesHtml}${guideAlertHtml}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${movesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${collapsedGroupHtml("Missing prices, quoting these figures and more", `${missingPricesHtml}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`
@@ -7721,7 +7722,7 @@ function renderPriceHistoryPanelHtml(artistSlug, showId) {
 // history panel on first open (public/price-history.js sets its artist, event
 // and input id). Rendering it inside every card cost ~1.3 KB and ten elements
 // per card — 116 KB on an 84-date board — for a form almost nobody opens.
-const PRICE_ALERT_INTEREST_TEMPLATE = `<template id="price-alert-interest-template"><form class="price-alert-interest" method="post" action="/api/signup" data-price-alert-interest="" data-event-id=""><p class="muted">Want an email when this price drops? Enter your email and a link to confirm is sent first. You'll get price-drop emails for this show only, at most 2 a week, and can unsubscribe any time.</p><div class="price-alert-interest-row"><label class="sr-only" for="price-alert-email">Email address</label><input type="email" id="price-alert-email" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-secondary" type="submit">Email me price drops</button></div><div class="price-alert-target" data-alert-target hidden><label for="price-alert-target">Only when it falls to or below (<span data-alert-target-currency></span>, optional)</label><input type="number" id="price-alert-target" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div><div class="name-fields"><label class="sr-only" for="price-alert-name-first">First name (optional)</label><input type="text" id="price-alert-name-first" name="firstName" maxlength="60" autocomplete="given-name" placeholder="First name (optional)" /><label class="sr-only" for="price-alert-name-last">Last name (optional)</label><input type="text" id="price-alert-name-last" name="lastName" maxlength="60" autocomplete="family-name" placeholder="Last name (optional)" /></div><p class="disclosure-note" data-alert-interest-status aria-live="polite"></p></form></template>`;
+const PRICE_ALERT_INTEREST_TEMPLATE = `<template id="price-alert-interest-template"><form class="price-alert-interest" method="post" action="/api/signup" data-price-alert-interest="" data-event-id=""><p class="muted">Price-drop emails for this show only, at most 2 a week. You confirm by email first and can unsubscribe any time.</p><div class="price-alert-interest-row"><label class="sr-only" for="price-alert-email">Email address</label><input type="email" id="price-alert-email" name="email" required placeholder="Your email address" autocomplete="email" /><input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" /><button class="button button-secondary" type="submit">Email me price drops</button></div><details class="alert-more"><summary>More options (optional)</summary><div class="price-alert-target" data-alert-target hidden><label for="price-alert-target">Only when it falls to or below (<span data-alert-target-currency></span>, optional)</label><input type="number" id="price-alert-target" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div><div class="name-fields"><label class="sr-only" for="price-alert-name-first">First name (optional)</label><input type="text" id="price-alert-name-first" name="firstName" maxlength="60" autocomplete="given-name" placeholder="First name (optional)" /><label class="sr-only" for="price-alert-name-last">Last name (optional)</label><input type="text" id="price-alert-name-last" name="lastName" maxlength="60" autocomplete="family-name" placeholder="Last name (optional)" /></div></details><p class="disclosure-note" data-alert-interest-status aria-live="polite"></p></form></template>`;
 
 // The line a held date shows in place of its ticket buttons. Each states only
 // what the stored Ticketmaster status says. Keep in sync with
@@ -9267,7 +9268,7 @@ function renderEventAlertHtml(artist, show, row, held, opts = {}) {
   const currency = currencies.length === 1 ? currencies[0] : "";
   const pfx = opts.idPrefix || "event";
   const target = currency
-    ? `<div class="price-alert-target"><label for="${pfx}AlertTarget">Only when it falls to or below (${escapeHtml(currency)}, optional)</label><input type="number" id="${pfx}AlertTarget" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div>`
+    ? `<details class="alert-more"><summary>Set a target price (optional)</summary><div class="price-alert-target"><label for="${pfx}AlertTarget">Only when it falls to or below (${escapeHtml(currency)})</label><input type="number" id="${pfx}AlertTarget" name="target" min="5" step="1" inputmode="decimal" placeholder="e.g. 150" /></div></details>`
     : "";
   const heading = opts.heading || "Get an email if the price drops";
   const intro = opts.intro || "Watch this date. A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time.";
@@ -9297,6 +9298,12 @@ function renderNextShowAlertHtml(artist, rows, showsById, { nowMs = Date.now(), 
     heading: `Email me if ${artist.name} ${place ? `(${place}) ` : ""}tickets drop`,
     intro: "A link to confirm is sent first, then at most 2 emails a week for this show. Unsubscribe any time."
   });
+}
+
+// A one-line link from the top price answer to the alert box further down, so
+// a phone visitor knows it exists. Nothing when the page has no box.
+function alertJumpHtml(alertHtml, idPrefix) {
+  return alertHtml ? `<p class="alert-jump"><a class="text-link" href="#${idPrefix}Alert">Email me if the next show's price drops</a></p>` : "";
 }
 
 // One event: the facts, the same show card every board renders (so the same
@@ -10064,11 +10071,12 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const presaleLinkHtml = shows.length
       ? renderArtistPresaleLinkHtml(artist, presalesForShows(deriveArtistPresales(events, artist.slug), cityShowIds))
       : "";
+    const cityAlertHtml = renderNextShowAlertHtml(artist, priceAnswer.rows, new Map(shows.map((show) => [String(show.id || ""), show])), { idPrefix: "cityListing" });
     return `<main id="mainContent"><section class="content-page artist-city-page" aria-labelledby="artistCityTitle">${renderBreadcrumbHtml(
       route
     )}<h1 id="artistCityTitle">${escapeHtml(artist.name)} Tickets in ${escapeHtml(
       artistCity.label
-    )}</h1>${presaleLinkHtml}${cheapestHtml}${priceAnswerHtml}${renderShowBoardServerHtml(
+    )}</h1>${presaleLinkHtml}${cheapestHtml}${alertJumpHtml(cityAlertHtml, "cityListing")}${priceAnswerHtml}${renderShowBoardServerHtml(
       shows,
       seatGeekAvailable,
       true,
@@ -10082,7 +10090,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
       eventPageLinker(route.events || events, [artist]),
       [],
       Boolean(priceAnswerHtml && priceAnswerHtml.includes(PRICE_BOARD_FEE_SENTENCE))
-    )}${renderNextShowAlertHtml(artist, priceAnswer.rows, new Map(shows.map((show) => [String(show.id || ""), show])), { idPrefix: "cityListing" })}<p class="disclosure-note">Guides: ${anchor("compare SeatGeek and Ticketmaster", "/guides/seatgeek-vs-ticketmaster", "text-link")} · ${anchor("compare SeatGeek and Vivid Seats", "/guides/vivid-seats-vs-seatgeek", "text-link")}.</p>${renderArtistCityAnswerSummary(artist, artistCity, { datesTabled })}${priceGuideHtml}${relatedLinksHtml}${collapsedGroupHtml(
+    )}${cityAlertHtml}<p class="disclosure-note">Guides: ${anchor("compare SeatGeek and Ticketmaster", "/guides/seatgeek-vs-ticketmaster", "text-link")} · ${anchor("compare SeatGeek and Vivid Seats", "/guides/vivid-seats-vs-seatgeek", "text-link")}.</p>${renderArtistCityAnswerSummary(artist, artistCity, { datesTabled })}${priceGuideHtml}${relatedLinksHtml}${collapsedGroupHtml(
       "How prices and links work, and useful links",
       `${renderArtistTicketHelpHtml(artistTicketHelp())}<section class="nested-panel"><h2>Useful links</h2><div class="mini-link-grid">${anchor(
       `All ${artist.name} tickets and dates`,
@@ -10702,8 +10710,8 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // stylesheet still stays render-blocking and in its original cascade order;
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
-      '<link rel="stylesheet" href="/styles.css?v=20261227a" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261227a" />'
+      '<link rel="stylesheet" href="/styles.css?v=20261229a" />',
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261229a" />'
     );
     next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
     next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');

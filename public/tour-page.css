@@ -279,7 +279,7 @@ body .show-page .event-alert { display: block; }
 .page-more[open] :is(#eventFactsTitle, #eventKnowTitle) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 /* Phones: one fixed strip at a time, so the page keeps the room */
 @media (max-width: 859px) {
-  body:has(.cookie-consent) .show-bar { display: none; }
+  body:has(.cookie-consent:not([hidden])) .show-bar { display: none; }
   body:has(.show-bar.on) .ttc-hd { position: static; }
 }
 

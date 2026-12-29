@@ -891,4 +891,8 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
 assert(classifyPageType(pathOf(PRICED)) === "event", "analytics classifies an event page as its own page type");
 assert(classifyPageType("/events") === "other", "the bare prefix is not an event page");
 
+// The cookie banner is hidden, not removed, once answered: the phone price bar
+// must come back then.
+assert((await fs.readFile(path.join(root, "public/tour-page.css"), "utf8")).includes("body:has(.cookie-consent:not([hidden])) .show-bar"), "only a visible cookie banner hides the phone price bar");
+
 console.log(`event-page: ${passed} checks passed`);

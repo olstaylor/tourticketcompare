@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329616",
+        "url": "https://www.ticketliquidator.com/tickets/8329616/System-of-a-Down-tickets-Sat-Jun-5-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_fHdsHBp",
@@ -65,7 +72,8 @@
         "end": "2027-06-01T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329616"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329616",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329616/System-of-a-Down-tickets-Sat-Jun-5-2027-Rose-Bowl-Stadium-Pasadena"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qcapgz",
@@ -121,6 +129,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8338959",
+        "url": "https://www.ticketliquidator.com/tickets/8338959/System-of-a-Down-tickets-Sun-Jun-6-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_4QcapGz",
@@ -133,7 +148,8 @@
         "end": "2027-06-01T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8338959"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8338959",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8338959/System-of-a-Down-tickets-Sun-Jun-6-2027-Rose-Bowl-Stadium-Pasadena"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qc5juv",
@@ -189,6 +205,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8339326",
+        "url": "https://www.ticketliquidator.com/tickets/8339326/System-of-a-Down-tickets-Thu-Jun-10-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_4Qc5Juv",
@@ -201,7 +224,8 @@
         "end": "2027-06-06T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8339326"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8339326",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8339326/System-of-a-Down-tickets-Thu-Jun-10-2027-Rose-Bowl-Stadium-Pasadena"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qccku2",
@@ -257,6 +281,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8342819",
+        "url": "https://www.ticketliquidator.com/tickets/8342819/System-of-a-Down-tickets-Sat-Jun-12-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_4QcCku2",
@@ -269,6 +300,7 @@
         "end": "2027-06-08T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342819"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342819",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342819/System-of-a-Down-tickets-Sat-Jun-12-2027-Rose-Bowl-Stadium-Pasadena"
   }
 ]

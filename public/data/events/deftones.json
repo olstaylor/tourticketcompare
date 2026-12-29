@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367269",
+        "url": "https://www.ticketliquidator.com/tickets/8367269/Deftones-tickets-Wed-May-5-2027-Dos-Equis-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_pOjf4P4",
@@ -65,7 +72,8 @@
         "end": "2027-04-28T04:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367269"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367269",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367269/Deftones-tickets-Wed-May-5-2027-Dos-Equis-Pavilion"
   },
   {
     "id": "tm-deftones-2027-san-antonio-g5diz_p9wbnqa",
@@ -121,6 +129,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367270",
+        "url": "https://www.ticketliquidator.com/tickets/8367270/Deftones-tickets-Thu-May-6-2027-Frost-Bank-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_p9WBNQa",
@@ -133,7 +148,8 @@
         "end": "2027-04-29T04:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367270"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367270",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367270/Deftones-tickets-Thu-May-6-2027-Frost-Bank-Center"
   },
   {
     "id": "tm-deftones-2027-the-woodlands-g5diz_pp2vhky",
@@ -189,6 +205,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367271",
+        "url": "https://www.ticketliquidator.com/tickets/8367271/Deftones-tickets-Sat-May-8-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_pp2VHky",
@@ -201,7 +224,8 @@
         "end": "2027-05-01T04:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367271"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367271",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367271/Deftones-tickets-Sat-May-8-2027-The-Cynthia-Woods-Mitchell-Pavilion"
   },
   {
     "id": "tm-deftones-2027-albuquerque-g5vzz_ppeinsj",
@@ -257,6 +281,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367272",
+        "url": "https://www.ticketliquidator.com/tickets/8367272/Deftones-tickets-Mon-May-10-2027-First-Financial-Credit-Union-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_ppEiNsJ",
@@ -269,7 +300,8 @@
         "end": "2027-05-03T05:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367272"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367272",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367272/Deftones-tickets-Mon-May-10-2027-First-Financial-Credit-Union-Amphitheater"
   },
   {
     "id": "tm-deftones-2027-phoenix-1a_zk4pgkexsuym",
@@ -325,6 +357,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367273",
+        "url": "https://www.ticketliquidator.com/tickets/8367273/Deftones-tickets-Wed-May-12-2027-Talking-Stick-Resort-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4PGkeXSUyM",
@@ -337,7 +376,8 @@
         "end": "2027-05-05T06:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367273"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367273",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367273/Deftones-tickets-Wed-May-12-2027-Talking-Stick-Resort-Amphitheatre"
   },
   {
     "id": "tm-deftones-2027-wheatland-g5vyz_poagxh_",
@@ -393,6 +433,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367274",
+        "url": "https://www.ticketliquidator.com/tickets/8367274/Deftones-tickets-Sun-May-16-2027-Toyota-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_poaGXH_",
@@ -405,7 +452,8 @@
         "end": "2027-05-09T06:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367274"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367274",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367274/Deftones-tickets-Sun-May-16-2027-Toyota-Amphitheatre"
   },
   {
     "id": "tm-deftones-2027-hollywood-vvg1iz_penmg6y",
@@ -461,6 +509,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367275",
+        "url": "https://www.ticketliquidator.com/tickets/8367275/Deftones-tickets-Tue-May-18-2027-Hollywood-Bowl",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_pEnMg6y",
@@ -478,7 +533,8 @@
         "end": "2027-05-11T06:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367275"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367275",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367275/Deftones-tickets-Tue-May-18-2027-Hollywood-Bowl"
   },
   {
     "id": "tm-deftones-2027-hollywood-vvg1iz_9d2v7ij",
@@ -534,6 +590,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8376521",
+        "url": "https://www.ticketliquidator.com/tickets/8376521/Deftones-tickets-Wed-May-19-2027-Hollywood-Bowl",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_9d2v7IJ",
@@ -551,7 +614,8 @@
         "end": "2027-05-11T06:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376521"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376521",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376521/Deftones-tickets-Wed-May-19-2027-Hollywood-Bowl"
   },
   {
     "id": "tm-deftones-2027-concord-g5vyz_poavmx7",
@@ -607,6 +671,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367276",
+        "url": "https://www.ticketliquidator.com/tickets/8367276/Deftones-tickets-Wed-May-26-2027-Toyota-Pavilion-At-Concord",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_poaVmX7",
@@ -619,7 +690,8 @@
         "end": "2027-05-19T06:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367276"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367276",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367276/Deftones-tickets-Wed-May-26-2027-Toyota-Pavilion-At-Concord"
   },
   {
     "id": "tm-deftones-2027-auburn-vvg1hz_pp22vor",
@@ -675,6 +747,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367277",
+        "url": "https://www.ticketliquidator.com/tickets/8367277/Deftones-tickets-Fri-May-28-2027-White-River-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_pp22Vor",
@@ -687,7 +766,8 @@
         "end": "2027-05-21T06:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367277"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367277",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367277/Deftones-tickets-Fri-May-28-2027-White-River-Amphitheatre"
   },
   {
     "id": "tm-deftones-2027-ridgefield-vvg1hz_pkr1dlz",
@@ -743,6 +823,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367278",
+        "url": "https://www.ticketliquidator.com/tickets/8367278/Deftones-tickets-Sat-May-29-2027-Cascades-Amphitheater-WA",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_pKR1Dlz",
@@ -755,7 +842,8 @@
         "end": "2027-05-22T06:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367278"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367278",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367278/Deftones-tickets-Sat-May-29-2027-Cascades-Amphitheater-WA"
   },
   {
     "id": "tm-deftones-2027-kansas-city-1a-zk4jgkd3aoqo",
@@ -876,6 +964,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367281",
+        "url": "https://www.ticketliquidator.com/tickets/8367281/Deftones-tickets-Thu-Jun-3-2027-Hollywood-Casino-Amphitheatre-MO",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvP_bGACDI2f",
@@ -888,7 +983,8 @@
         "end": "2027-05-27T04:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367281"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367281",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367281/Deftones-tickets-Thu-Jun-3-2027-Hollywood-Casino-Amphitheatre-MO"
   },
   {
     "id": "tm-deftones-2027-atlanta-vvg1zz_p_e6zq2",
@@ -944,6 +1040,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367282",
+        "url": "https://www.ticketliquidator.com/tickets/8367282/Deftones-tickets-Sat-Jun-5-2027-SCANA-Energy-Amphitheatre-at-Lakewood",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_p_e6zq2",
@@ -956,7 +1059,8 @@
         "end": "2027-05-29T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367282"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367282",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367282/Deftones-tickets-Sat-Jun-5-2027-SCANA-Energy-Amphitheatre-at-Lakewood"
   },
   {
     "id": "tm-deftones-2027-charlotte-g5evz_ppmdn2x",
@@ -1012,6 +1116,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367283",
+        "url": "https://www.ticketliquidator.com/tickets/8367283/Deftones-tickets-Sun-Jun-6-2027-Truliant-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_ppmDn2x",
@@ -1024,7 +1135,8 @@
         "end": "2027-05-30T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367283"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367283",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367283/Deftones-tickets-Sun-Jun-6-2027-Truliant-Amphitheater"
   },
   {
     "id": "tm-deftones-2027-clarkston-vv17oz_pgkrgglug",
@@ -1080,6 +1192,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367291",
+        "url": "https://www.ticketliquidator.com/tickets/8367291/Deftones-tickets-Tue-Jun-8-2027-Pine-Knob-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17OZ_pGkRgglug",
@@ -1092,7 +1211,8 @@
         "end": "2027-06-01T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367291"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367291",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367291/Deftones-tickets-Tue-Jun-8-2027-Pine-Knob-Music-Theatre"
   },
   {
     "id": "tm-deftones-2027-noblesville-vv1kfz_pf-g7vd7_",
@@ -1148,6 +1268,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367292",
+        "url": "https://www.ticketliquidator.com/tickets/8367292/Deftones-tickets-Wed-Jun-9-2027-Ruoff-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_pf-G7Vd7_",
@@ -1160,7 +1287,8 @@
         "end": "2027-06-02T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367292"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367292",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367292/Deftones-tickets-Wed-Jun-9-2027-Ruoff-Music-Center"
   },
   {
     "id": "tm-deftones-2027-cincinnati-16vbz_ppog7gf37",
@@ -1216,6 +1344,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367298",
+        "url": "https://www.ticketliquidator.com/tickets/8367298/Deftones-tickets-Fri-Jun-11-2027-The-Farmer-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vbZ_ppoG7gf37",
@@ -1228,7 +1363,8 @@
         "end": "2027-06-04T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367298"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367298",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367298/Deftones-tickets-Fri-Jun-11-2027-The-Farmer-Music-Center"
   },
   {
     "id": "tm-deftones-2027-bristow-1a4zk4jgkegzufs",
@@ -1284,6 +1420,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367299",
+        "url": "https://www.ticketliquidator.com/tickets/8367299/Deftones-tickets-Sat-Jun-12-2027-Jiffy-Lube-Live",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk4JGkegZUFS",
@@ -1296,7 +1439,8 @@
         "end": "2027-06-05T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367299"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367299",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367299/Deftones-tickets-Sat-Jun-12-2027-Jiffy-Lube-Live"
   },
   {
     "id": "tm-deftones-2027-virginia-beach-vv1avzk4pgkdnggvx",
@@ -1352,6 +1496,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367300",
+        "url": "https://www.ticketliquidator.com/tickets/8367300/Deftones-tickets-Mon-Jun-14-2027-Veterans-United-Home-Loans-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4PGkdNggVX",
@@ -1364,7 +1515,8 @@
         "end": "2027-06-07T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367300"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367300",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367300/Deftones-tickets-Mon-Jun-14-2027-Veterans-United-Home-Loans-Amphitheater"
   },
   {
     "id": "tm-deftones-2027-camden-vv1aezk4jgkdlfxhp",
@@ -1420,6 +1572,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367301",
+        "url": "https://www.ticketliquidator.com/tickets/8367301/Deftones-tickets-Tue-Jun-15-2027-Freedom-Mortgage-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4JGkdlFxhP",
@@ -1432,7 +1591,8 @@
         "end": "2027-06-08T03:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367301"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367301",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367301/Deftones-tickets-Tue-Jun-15-2027-Freedom-Mortgage-Pavilion"
   },
   {
     "id": "tm-deftones-2027-forest-hills-z7r9jz1aaaf8z",
@@ -1488,12 +1648,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8367302",
+        "url": "https://www.ticketliquidator.com/tickets/8367302/Deftones-tickets-Thu-Jun-17-2027-Forest-Hills-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAF8Z",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367302"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367302",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367302/Deftones-tickets-Thu-Jun-17-2027-Forest-Hills-Stadium"
   },
   {
     "id": "tm-deftones-2027-forest-hills-z7r9jz1aaaf3f",
@@ -1549,12 +1717,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8376574",
+        "url": "https://www.ticketliquidator.com/tickets/8376574/Deftones-tickets-Fri-Jun-18-2027-Forest-Hills-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAf3F",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376574"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376574",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376574/Deftones-tickets-Fri-Jun-18-2027-Forest-Hills-Stadium"
   },
   {
     "id": "tm-deftones-2027-toronto-1a8zk4pgkdu8li-",

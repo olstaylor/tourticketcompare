@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325879",
+        "url": "https://www.ticketliquidator.com/tickets/8325879/Iron-Maiden-tickets-Wed-Apr-14-2027-Tacoma-Dome",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_flwRsB3",
@@ -70,7 +77,8 @@
         "end": "2027-04-10T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325879"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325879",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325879/Iron-Maiden-tickets-Wed-Apr-14-2027-Tacoma-Dome"
   },
   {
     "id": "tm-iron-maiden-2027-vancouver-1av7z_fgkmwymgw",
@@ -126,6 +134,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325881",
+        "url": "https://www.ticketliquidator.com/tickets/8325881/Iron-Maiden-tickets-Fri-Apr-16-2027-Rogers-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av7Z_fGkMWYmGw",
@@ -143,7 +158,8 @@
         "end": "2027-04-12T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325881"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325881",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325881/Iron-Maiden-tickets-Fri-Apr-16-2027-Rogers-Arena"
   },
   {
     "id": "tm-iron-maiden-2027-portland-vvg1hz_fujy6d7",
@@ -199,6 +215,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325883",
+        "url": "https://www.ticketliquidator.com/tickets/8325883/Iron-Maiden-tickets-Sun-Apr-18-2027-Moda-Center-at-the-Rose-Quarter",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_fUJy6d7",
@@ -216,7 +239,8 @@
         "end": "2027-04-14T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325883"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325883",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325883/Iron-Maiden-tickets-Sun-Apr-18-2027-Moda-Center-at-the-Rose-Quarter"
   },
   {
     "id": "tm-iron-maiden-2027-wheatland-g5vyz_fs9momi",
@@ -272,6 +296,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325884",
+        "url": "https://www.ticketliquidator.com/tickets/8325884/Iron-Maiden-tickets-Tue-Apr-20-2027-Toyota-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_fS9Momi",
@@ -294,7 +325,8 @@
         "end": "2027-04-16T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325884"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325884",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325884/Iron-Maiden-tickets-Tue-Apr-20-2027-Toyota-Amphitheatre"
   },
   {
     "id": "tm-iron-maiden-2027-chula-vista-vvg1iz_fllobjx",
@@ -350,6 +382,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325885",
+        "url": "https://www.ticketliquidator.com/tickets/8325885/Iron-Maiden-tickets-Thu-Apr-22-2027-North-Island-Credit-Union-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_flLOBJX",
@@ -372,7 +411,8 @@
         "end": "2027-04-18T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325885"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325885",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325885/Iron-Maiden-tickets-Thu-Apr-22-2027-North-Island-Credit-Union-Amphitheatre"
   },
   {
     "id": "tm-iron-maiden-2027-san-bernardino-vv170z_fgkwzebhh",
@@ -428,6 +468,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325886",
+        "url": "https://www.ticketliquidator.com/tickets/8325886/Iron-Maiden-tickets-Sat-Apr-24-2027-Glen-Helen-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_fGkwzebhH",
@@ -445,7 +492,8 @@
         "end": "2027-04-20T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325886"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325886",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325886/Iron-Maiden-tickets-Sat-Apr-24-2027-Glen-Helen-Amphitheater"
   },
   {
     "id": "tm-iron-maiden-2027-phoenix-1av0z_fgkwdgup6",
@@ -501,6 +549,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325887",
+        "url": "https://www.ticketliquidator.com/tickets/8325887/Iron-Maiden-tickets-Mon-Apr-26-2027-Talking-Stick-Resort-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_fGkwDGUP6",
@@ -523,7 +578,8 @@
         "end": "2027-04-22T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325887"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325887",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325887/Iron-Maiden-tickets-Mon-Apr-26-2027-Talking-Stick-Resort-Amphitheatre"
   },
   {
     "id": "tm-iron-maiden-2027-dallas-vvg1yz_fsslx_w",
@@ -579,6 +635,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325888",
+        "url": "https://www.ticketliquidator.com/tickets/8325888/Iron-Maiden-tickets-Wed-Apr-28-2027-Dos-Equis-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_fsSLx_W",
@@ -601,7 +664,8 @@
         "end": "2027-04-24T17:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325888"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325888",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325888/Iron-Maiden-tickets-Wed-Apr-28-2027-Dos-Equis-Pavilion"
   },
   {
     "id": "tm-iron-maiden-2027-tampa-vvg1vz_fbeydvl",
@@ -657,6 +721,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325889",
+        "url": "https://www.ticketliquidator.com/tickets/8325889/Iron-Maiden-tickets-Sat-May-1-2027-Benchmark-International-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fBeYdvL",
@@ -674,7 +745,8 @@
         "end": "2027-04-27T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325889"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325889",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325889/Iron-Maiden-tickets-Sat-May-1-2027-Benchmark-International-Arena"
   },
   {
     "id": "tm-iron-maiden-2027-west-palm-beach-vvg1vz_fsogfnx",
@@ -730,6 +802,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325890",
+        "url": "https://www.ticketliquidator.com/tickets/8325890/Iron-Maiden-tickets-Sun-May-2-2027-iTHINK-Financial-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fSoGFNX",
@@ -752,7 +831,8 @@
         "end": "2027-04-28T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325890"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325890",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325890/Iron-Maiden-tickets-Sun-May-2-2027-iTHINK-Financial-Amphitheatre"
   },
   {
     "id": "tm-iron-maiden-2027-atlanta-vvg1zz_funow2g",
@@ -808,6 +888,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325891",
+        "url": "https://www.ticketliquidator.com/tickets/8325891/Iron-Maiden-tickets-Wed-May-5-2027-SCANA-Energy-Amphitheatre-at-Lakewood",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_fUnoW2G",
@@ -830,7 +917,8 @@
         "end": "2027-05-01T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325891"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325891",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325891/Iron-Maiden-tickets-Wed-May-5-2027-SCANA-Energy-Amphitheatre-at-Lakewood"
   },
   {
     "id": "tm-iron-maiden-2027-raleigh-g5evz_fw_we7j",
@@ -886,6 +974,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325892",
+        "url": "https://www.ticketliquidator.com/tickets/8325892/Iron-Maiden-tickets-Fri-May-7-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fw_WE7J",
@@ -908,7 +1003,8 @@
         "end": "2027-05-03T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325892"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325892",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325892/Iron-Maiden-tickets-Fri-May-7-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
   },
   {
     "id": "tm-iron-maiden-2027-hartford-g5vvz_fwhd39h",
@@ -964,6 +1060,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325893",
+        "url": "https://www.ticketliquidator.com/tickets/8325893/Iron-Maiden-tickets-Sun-May-9-2027-The-Meadows-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_fwHD39h",
@@ -986,7 +1089,8 @@
         "end": "2027-05-05T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325893"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325893",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325893/Iron-Maiden-tickets-Sun-May-9-2027-The-Meadows-Music-Theatre"
   },
   {
     "id": "tm-iron-maiden-2027-belmont-park-1adzz_fgkmnutle",
@@ -1042,6 +1146,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8325894",
+        "url": "https://www.ticketliquidator.com/tickets/8325894/Iron-Maiden-tickets-Tue-May-11-2027-UBS-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdZZ_fGkMnutle",
@@ -1059,6 +1170,7 @@
         "end": "2027-05-07T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325894"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8325894",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8325894/Iron-Maiden-tickets-Tue-May-11-2027-UBS-Arena"
   }
 ]

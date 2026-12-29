@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407148",
+        "url": "https://www.ticketliquidator.com/tickets/8407148/Creed-tickets-Wed-Jun-2-2027-KFC-Yum-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1avbZ_b39apZdCkA",
@@ -70,7 +77,8 @@
         "end": "2027-05-29T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407148"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407148",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407148/Creed-tickets-Wed-Jun-2-2027-KFC-Yum-Center"
   },
   {
     "id": "tm-creed-2027-grand-rapids-vv1koz_b8kg7zq2g",
@@ -126,6 +134,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407149",
+        "url": "https://www.ticketliquidator.com/tickets/8407149/Creed-tickets-Fri-Jun-4-2027-Acrisure-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kOZ_b8kG7zq2G",
@@ -143,7 +158,8 @@
         "end": "2027-05-31T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407149"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407149",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407149/Creed-tickets-Fri-Jun-4-2027-Acrisure-Amphitheater"
   },
   {
     "id": "tm-creed-2027-cuyahoga-falls-vv1aazkp7gkdjnrpw",
@@ -199,6 +215,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407150",
+        "url": "https://www.ticketliquidator.com/tickets/8407150/Creed-tickets-Sat-Jun-5-2027-Blossom-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkp7GkdJNrPw",
@@ -221,7 +244,8 @@
         "end": "2027-06-03T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407150"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407150",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407150/Creed-tickets-Sat-Jun-5-2027-Blossom-Music-Center"
   },
   {
     "id": "tm-creed-2027-maryland-heights-vv1kbz_b3pg7mmpt",
@@ -277,6 +301,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407151",
+        "url": "https://www.ticketliquidator.com/tickets/8407151/Creed-tickets-Tue-Jun-8-2027-Hollywood-Casino-Amphitheatre-MO",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kbZ_b3pG7mMpt",
@@ -294,7 +325,8 @@
         "end": "2027-06-04T17:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407151"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407151",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407151/Creed-tickets-Tue-Jun-8-2027-Hollywood-Casino-Amphitheatre-MO"
   },
   {
     "id": "tm-creed-2027-kansas-city-1a-zkp7gkd7n-ot",
@@ -415,12 +447,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407234",
+        "url": "https://www.ticketliquidator.com/tickets/8407234/Creed-tickets-Fri-Jun-11-2027-Fiddlers-Green-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAU3b",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407234"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407234",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407234/Creed-tickets-Fri-Jun-11-2027-Fiddlers-Green-Amphitheatre"
   },
   {
     "id": "tm-creed-2027-west-valley-city-g5vzz_bg5irx4",
@@ -476,6 +516,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407153",
+        "url": "https://www.ticketliquidator.com/tickets/8407153/Creed-tickets-Sun-Jun-13-2027-Utah-First-Credit-Union-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bG5iRx4",
@@ -493,7 +540,8 @@
         "end": "2027-06-09T18:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407153"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407153",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407153/Creed-tickets-Sun-Jun-13-2027-Utah-First-Credit-Union-Amphitheatre"
   },
   {
     "id": "tm-creed-2027-wheatland-g5vyz_buoasgw",
@@ -549,6 +597,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407154",
+        "url": "https://www.ticketliquidator.com/tickets/8407154/Creed-tickets-Tue-Jun-15-2027-Toyota-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_buoASgW",
@@ -571,7 +626,8 @@
         "end": "2027-06-13T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407154"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407154",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407154/Creed-tickets-Tue-Jun-15-2027-Toyota-Amphitheatre"
   },
   {
     "id": "tm-creed-2027-mountain-view-g5vyz_boorndw",
@@ -627,6 +683,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407155",
+        "url": "https://www.ticketliquidator.com/tickets/8407155/Creed-tickets-Wed-Jun-16-2027-Shoreline-Amphitheatre-CA",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_boOrNdW",
@@ -649,7 +712,8 @@
         "end": "2027-06-15T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407155"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407155",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407155/Creed-tickets-Wed-Jun-16-2027-Shoreline-Amphitheatre-CA"
   },
   {
     "id": "tm-creed-2027-chula-vista-vvg1iz_bccs08u",
@@ -705,6 +769,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407156",
+        "url": "https://www.ticketliquidator.com/tickets/8407156/Creed-tickets-Fri-Jun-18-2027-North-Island-Credit-Union-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_bCCs08u",
@@ -722,7 +793,8 @@
         "end": "2027-06-14T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407156"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407156",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407156/Creed-tickets-Fri-Jun-18-2027-North-Island-Credit-Union-Amphitheatre"
   },
   {
     "id": "tm-creed-2027-san-bernardino-vv1f0z_bge17zd21u",
@@ -778,6 +850,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407157",
+        "url": "https://www.ticketliquidator.com/tickets/8407157/Creed-tickets-Sat-Jun-19-2027-Glen-Helen-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1F0Z_bGe17Zd21u",
@@ -795,7 +874,8 @@
         "end": "2027-06-15T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407157"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407157",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407157/Creed-tickets-Sat-Jun-19-2027-Glen-Helen-Amphitheater"
   },
   {
     "id": "tm-creed-2027-phoenix-1kk8vp-aga5sffv",
@@ -851,6 +931,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407158",
+        "url": "https://www.ticketliquidator.com/tickets/8407158/Creed-tickets-Mon-Jun-21-2027-Talking-Stick-Resort-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kk8vP-aGA5SfFV",
@@ -868,7 +955,8 @@
         "end": "2027-06-17T19:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407158"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407158",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407158/Creed-tickets-Mon-Jun-21-2027-Talking-Stick-Resort-Amphitheatre"
   },
   {
     "id": "tm-creed-2027-austin-g5diz_boyu3ya",
@@ -924,6 +1012,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407159",
+        "url": "https://www.ticketliquidator.com/tickets/8407159/Creed-tickets-Thu-Jun-24-2027-Moody-Center-ATX",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_boyU3Ya",
@@ -941,7 +1036,8 @@
         "end": "2027-06-20T17:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407159"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407159",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407159/Creed-tickets-Thu-Jun-24-2027-Moody-Center-ATX"
   },
   {
     "id": "tm-creed-2027-the-woodlands-g5diz_b3-tanp",
@@ -997,6 +1093,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407160",
+        "url": "https://www.ticketliquidator.com/tickets/8407160/Creed-tickets-Sat-Jun-26-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_b3-tANp",
@@ -1014,7 +1117,8 @@
         "end": "2027-06-22T17:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407160"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407160",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407160/Creed-tickets-Sat-Jun-26-2027-The-Cynthia-Woods-Mitchell-Pavilion"
   },
   {
     "id": "tm-creed-2027-dallas-vvg1yz_bkro5m4",
@@ -1070,6 +1174,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407161",
+        "url": "https://www.ticketliquidator.com/tickets/8407161/Creed-tickets-Sun-Jun-27-2027-Dos-Equis-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bKRo5M4",
@@ -1087,7 +1198,8 @@
         "end": "2027-06-23T17:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407161"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407161",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407161/Creed-tickets-Sun-Jun-27-2027-Dos-Equis-Pavilion"
   },
   {
     "id": "tm-creed-2027-birmingham-1aozkpdgke-zdxx",
@@ -1143,6 +1255,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407162",
+        "url": "https://www.ticketliquidator.com/tickets/8407162/Creed-tickets-Tue-Jun-29-2027-Coca-Cola-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGke-zdXX",
@@ -1160,7 +1279,8 @@
         "end": "2027-06-25T17:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407162"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407162",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407162/Creed-tickets-Tue-Jun-29-2027-Coca-Cola-Amphitheater"
   },
   {
     "id": "tm-creed-2027-atlanta-vvg1zz_bka9lnv",
@@ -1216,6 +1336,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407163",
+        "url": "https://www.ticketliquidator.com/tickets/8407163/Creed-tickets-Wed-Jun-30-2027-SCANA-Energy-Amphitheatre-at-Lakewood",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_bKA9lNV",
@@ -1233,7 +1360,8 @@
         "end": "2027-06-26T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407163"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407163",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407163/Creed-tickets-Wed-Jun-30-2027-SCANA-Energy-Amphitheatre-at-Lakewood"
   },
   {
     "id": "tm-creed-2027-tampa-vvg1vz_b2l86fk",
@@ -1289,6 +1417,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407164",
+        "url": "https://www.ticketliquidator.com/tickets/8407164/Creed-tickets-Fri-Jul-2-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_b2l86fk",
@@ -1306,7 +1441,8 @@
         "end": "2027-06-28T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407164"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407164",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407164/Creed-tickets-Fri-Jul-2-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds"
   },
   {
     "id": "tm-creed-2027-west-palm-beach-vvg1vz_b3cytro",
@@ -1362,6 +1498,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407165",
+        "url": "https://www.ticketliquidator.com/tickets/8407165/Creed-tickets-Sat-Jul-3-2027-iTHINK-Financial-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_b3cYtrO",
@@ -1379,7 +1522,8 @@
         "end": "2027-06-29T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407165"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407165",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407165/Creed-tickets-Sat-Jul-3-2027-iTHINK-Financial-Amphitheatre"
   },
   {
     "id": "tm-creed-2027-charlotte-g5evz_b2mmfva",
@@ -1435,6 +1579,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407166",
+        "url": "https://www.ticketliquidator.com/tickets/8407166/Creed-tickets-Tue-Jul-6-2027-Truliant-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b2mMFvA",
@@ -1452,7 +1603,8 @@
         "end": "2027-07-02T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407166"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407166",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407166/Creed-tickets-Tue-Jul-6-2027-Truliant-Amphitheater"
   },
   {
     "id": "tm-creed-2027-raleigh-g5evz_bcrv_h-",
@@ -1508,6 +1660,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407167",
+        "url": "https://www.ticketliquidator.com/tickets/8407167/Creed-tickets-Wed-Jul-7-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bCrV_H-",
@@ -1525,7 +1684,8 @@
         "end": "2027-07-03T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407167"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407167",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407167/Creed-tickets-Wed-Jul-7-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
   },
   {
     "id": "tm-creed-2027-virginia-beach-vv1a8vp-fvu38v8",
@@ -1581,6 +1741,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407168",
+        "url": "https://www.ticketliquidator.com/tickets/8407168/Creed-tickets-Fri-Jul-9-2027-Veterans-United-Home-Loans-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1a8vP-FvU38v8",
@@ -1598,7 +1765,8 @@
         "end": "2027-07-05T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407168"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407168",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407168/Creed-tickets-Fri-Jul-9-2027-Veterans-United-Home-Loans-Amphitheater"
   },
   {
     "id": "tm-creed-2027-bristow-1a4zkpdgketnk4d",
@@ -1654,6 +1822,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407169",
+        "url": "https://www.ticketliquidator.com/tickets/8407169/Creed-tickets-Sat-Jul-10-2027-Jiffy-Lube-Live",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4ZkpdGketNk4D",
@@ -1671,7 +1846,8 @@
         "end": "2027-07-06T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407169"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407169",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407169/Creed-tickets-Sat-Jul-10-2027-Jiffy-Lube-Live"
   },
   {
     "id": "tm-creed-2027-clarkston-vv1afzkpdgkdl4fhj",
@@ -1727,6 +1903,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407170",
+        "url": "https://www.ticketliquidator.com/tickets/8407170/Creed-tickets-Tue-Jul-13-2027-Pine-Knob-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkpdGkdl4FHj",
@@ -1744,7 +1927,8 @@
         "end": "2027-07-09T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407170"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407170",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407170/Creed-tickets-Tue-Jul-13-2027-Pine-Knob-Music-Theatre"
   },
   {
     "id": "tm-creed-2027-toronto-1a8zkp7gkeg1b53",
@@ -1860,6 +2044,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407171",
+        "url": "https://www.ticketliquidator.com/tickets/8407171/Creed-tickets-Sun-Jul-18-2027-Darien-Lake-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7v17_b3_G7DIvc",
@@ -1877,7 +2068,8 @@
         "end": "2027-07-14T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407171"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407171",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407171/Creed-tickets-Sun-Jul-18-2027-Darien-Lake-Amphitheater"
   },
   {
     "id": "tm-creed-2027-burgettstown-1apzkp7gkdpts3r",
@@ -1933,6 +2125,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407172",
+        "url": "https://www.ticketliquidator.com/tickets/8407172/Creed-tickets-Tue-Jul-20-2027-The-Pavilion-At-Star-Lake",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdPTs3r",
@@ -1950,7 +2149,8 @@
         "end": "2027-07-16T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407172"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407172",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407172/Creed-tickets-Tue-Jul-20-2027-The-Pavilion-At-Star-Lake"
   },
   {
     "id": "tm-creed-2027-wantagh-g5vvz_bcbpkbv",
@@ -2006,6 +2206,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407173",
+        "url": "https://www.ticketliquidator.com/tickets/8407173/Creed-tickets-Wed-Jul-21-2027-Northwell-at-Jones-Beach-Theater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bCBpKBV",
@@ -2023,7 +2230,8 @@
         "end": "2027-07-17T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407173"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407173",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407173/Creed-tickets-Wed-Jul-21-2027-Northwell-at-Jones-Beach-Theater"
   },
   {
     "id": "tm-creed-2027-mansfield-vv1avzkpdgkdpa3yg",
@@ -2079,6 +2287,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407174",
+        "url": "https://www.ticketliquidator.com/tickets/8407174/Creed-tickets-Fri-Jul-23-2027-Xfinity-Center-MA",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkpdGkdpa3yG",
@@ -2096,7 +2311,8 @@
         "end": "2027-07-19T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407174"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407174",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407174/Creed-tickets-Fri-Jul-23-2027-Xfinity-Center-MA"
   },
   {
     "id": "tm-creed-2027-saratoga-springs-k7vgf_b3e-ngm",
@@ -2152,6 +2368,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407175",
+        "url": "https://www.ticketliquidator.com/tickets/8407175/Creed-tickets-Sun-Jul-25-2027-Albany-Med-Health-System-at-SPAC",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_b3E-nGM",
@@ -2169,7 +2392,8 @@
         "end": "2027-07-21T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407175"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407175",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407175/Creed-tickets-Sun-Jul-25-2027-Albany-Med-Health-System-at-SPAC"
   },
   {
     "id": "tm-creed-2027-hartford-g5vvz_b24naoz",
@@ -2225,6 +2449,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407176",
+        "url": "https://www.ticketliquidator.com/tickets/8407176/Creed-tickets-Tue-Jul-27-2027-The-Meadows-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_b24NAoZ",
@@ -2242,7 +2473,8 @@
         "end": "2027-07-23T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407176"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407176",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407176/Creed-tickets-Tue-Jul-27-2027-The-Meadows-Music-Theatre"
   },
   {
     "id": "tm-creed-2027-holmdel-vv1aezkpdgkep0aqy",
@@ -2298,6 +2530,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407177",
+        "url": "https://www.ticketliquidator.com/tickets/8407177/Creed-tickets-Wed-Jul-28-2027-PNC-Bank-Arts-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpdGkeP0aqy",
@@ -2320,7 +2559,8 @@
         "end": "2027-07-26T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407177"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407177",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407177/Creed-tickets-Wed-Jul-28-2027-PNC-Bank-Arts-Center"
   },
   {
     "id": "tm-creed-2027-camden-vv1aovp-fga1t7gw",
@@ -2376,6 +2616,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407178",
+        "url": "https://www.ticketliquidator.com/tickets/8407178/Creed-tickets-Fri-Jul-30-2027-Freedom-Mortgage-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AOvP-FGA1T7gW",
@@ -2393,7 +2640,8 @@
         "end": "2027-07-26T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407178"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407178",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407178/Creed-tickets-Fri-Jul-30-2027-Freedom-Mortgage-Pavilion"
   },
   {
     "id": "tm-creed-2027-hershey-vv1aezkp7gkd5wcgc",
@@ -2449,6 +2697,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407179",
+        "url": "https://www.ticketliquidator.com/tickets/8407179/Creed-tickets-Sat-Jul-31-2027-Hersheypark-Stadium",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkp7Gkd5wcgC",
@@ -2466,7 +2721,8 @@
         "end": "2027-07-27T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407179"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407179",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407179/Creed-tickets-Sat-Jul-31-2027-Hersheypark-Stadium"
   },
   {
     "id": "tm-creed-2027-cincinnati-1apzkpvgkdkmn2w",
@@ -2522,6 +2778,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407180",
+        "url": "https://www.ticketliquidator.com/tickets/8407180/Creed-tickets-Tue-Aug-17-2027-The-Farmer-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpvGkdKmn2W",
@@ -2534,7 +2797,8 @@
         "end": "2027-08-13T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407180"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407180",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407180/Creed-tickets-Tue-Aug-17-2027-The-Farmer-Music-Center"
   },
   {
     "id": "tm-creed-2027-milwaukee-vv1a6zkp70xoyzeg8",
@@ -2655,6 +2919,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8407182",
+        "url": "https://www.ticketliquidator.com/tickets/8407182/Creed-tickets-Fri-Aug-20-2027-Ruoff-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_bGeG7VTtz",
@@ -2672,6 +2943,7 @@
         "end": "2027-08-16T16:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407182"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407182",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407182/Creed-tickets-Fri-Aug-20-2027-Ruoff-Music-Center"
   }
 ]

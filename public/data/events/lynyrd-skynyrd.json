@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8295415",
+        "url": "https://www.ticketliquidator.com/tickets/8295415/Lynyrd-Skynyrd-tickets-Fri-Feb-19-2027-Hard-Rock-Live-At-Etess-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkfzGkeVdmTC",
@@ -65,7 +72,8 @@
         "end": "2027-02-13T00:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295415"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295415",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8295415/Lynyrd-Skynyrd-tickets-Fri-Feb-19-2027-Hard-Rock-Live-At-Etess-Arena"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-bethlehem-vv16ezkfzj3zag1vea",
@@ -121,6 +129,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8295418",
+        "url": "https://www.ticketliquidator.com/tickets/8295418/Lynyrd-Skynyrd-tickets-Sat-Feb-20-2027-Wind-Creek-Event-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16eZkfzJ3ZAG1veA",
@@ -133,7 +148,8 @@
         "end": "2027-02-14T00:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295418"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295418",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8295418/Lynyrd-Skynyrd-tickets-Sat-Feb-20-2027-Wind-Creek-Event-Center"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-beaver-dam-z7r9jz1aaa0vj",
@@ -189,12 +205,20 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8386184",
+        "url": "https://www.ticketliquidator.com/tickets/8386184/Lynyrd-Skynyrd-tickets-Fri-Apr-16-2027-Beaver-Dam-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA0vJ",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386184"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386184",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8386184/Lynyrd-Skynyrd-tickets-Fri-Apr-16-2027-Beaver-Dam-Amphitheater"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-columbus-vv1kv8vpj0gacznwg",
@@ -250,6 +274,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398002",
+        "url": "https://www.ticketliquidator.com/tickets/8398002/Lynyrd-Skynyrd-tickets-Wed-Jul-28-2027-Celeste-Center-at-Ohio-Expo-Center-State-Fair",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kv8vPj0GACZnwg",
@@ -262,7 +293,8 @@
         "end": "2027-07-21T21:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398002"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398002",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398002/Lynyrd-Skynyrd-tickets-Wed-Jul-28-2027-Celeste-Center-at-Ohio-Expo-Center-State-Fair"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-syracuse-k7vgf_bkvuutv",
@@ -318,6 +350,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409802",
+        "url": "https://www.ticketliquidator.com/tickets/8409802/Lynyrd-Skynyrd-tickets-Fri-Aug-20-2027-Empower-Federal-Credit-Union-Amphitheater-at-Lakeview",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_bKvuuTv",
@@ -335,7 +374,8 @@
         "end": "2027-08-14T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409802"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409802",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409802/Lynyrd-Skynyrd-tickets-Fri-Aug-20-2027-Empower-Federal-Credit-Union-Amphitheater-at-Lakeview"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-darien-center-k7vgf_bgcz-70",
@@ -391,6 +431,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409803",
+        "url": "https://www.ticketliquidator.com/tickets/8409803/Lynyrd-Skynyrd-tickets-Sat-Aug-21-2027-Darien-Lake-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_bGcz-70",
@@ -413,7 +460,8 @@
         "end": "2027-08-21T22:30:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409803"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409803",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409803/Lynyrd-Skynyrd-tickets-Sat-Aug-21-2027-Darien-Lake-Amphitheater"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-cuyahoga-falls-vv1aazkpdgkdvsxgc",
@@ -469,6 +517,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409804",
+        "url": "https://www.ticketliquidator.com/tickets/8409804/Lynyrd-Skynyrd-tickets-Sun-Aug-22-2027-Blossom-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkdVsXGC",
@@ -491,7 +546,8 @@
         "end": "2027-08-23T00:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409804"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409804",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409804/Lynyrd-Skynyrd-tickets-Sun-Aug-22-2027-Blossom-Music-Center"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-burgettstown-1apzkp7gkdg1xkn",
@@ -547,6 +603,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409805",
+        "url": "https://www.ticketliquidator.com/tickets/8409805/Lynyrd-Skynyrd-tickets-Fri-Aug-27-2027-The-Pavilion-At-Star-Lake",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdG1XKn",
@@ -564,7 +627,8 @@
         "end": "2027-08-21T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409805"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409805",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409805/Lynyrd-Skynyrd-tickets-Fri-Aug-27-2027-The-Pavilion-At-Star-Lake"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-virginia-beach-vv1avzkp7gkeg_h9b",
@@ -620,6 +684,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409807",
+        "url": "https://www.ticketliquidator.com/tickets/8409807/Lynyrd-Skynyrd-tickets-Sat-Aug-28-2027-Veterans-United-Home-Loans-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkp7Gkeg_H9B",
@@ -642,7 +713,8 @@
         "end": "2027-08-29T00:30:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409807"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409807",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409807/Lynyrd-Skynyrd-tickets-Sat-Aug-28-2027-Veterans-United-Home-Loans-Amphitheater"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-raleigh-g5evz_bkmmu9-",
@@ -698,6 +770,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409808",
+        "url": "https://www.ticketliquidator.com/tickets/8409808/Lynyrd-Skynyrd-tickets-Sun-Aug-29-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bKmmu9-",
@@ -715,7 +794,8 @@
         "end": "2027-08-23T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409808"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409808",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409808/Lynyrd-Skynyrd-tickets-Sun-Aug-29-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-franklin-g5viz_b2mp9gt",
@@ -771,6 +851,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409809",
+        "url": "https://www.ticketliquidator.com/tickets/8409809/Lynyrd-Skynyrd-tickets-Fri-Sep-3-2027-FirstBank-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b2MP9gt",
@@ -788,7 +875,8 @@
         "end": "2027-08-28T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409809"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409809",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409809/Lynyrd-Skynyrd-tickets-Fri-Sep-3-2027-FirstBank-Amphitheater"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-orange-beach-g5viz_b3kbuwp",
@@ -844,6 +932,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409810",
+        "url": "https://www.ticketliquidator.com/tickets/8409810/Lynyrd-Skynyrd-tickets-Sat-Sep-4-2027-The-Wharf-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b3kBUwp",
@@ -861,7 +956,8 @@
         "end": "2027-08-29T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409810"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409810",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409810/Lynyrd-Skynyrd-tickets-Sat-Sep-4-2027-The-Wharf-Amphitheatre"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-birmingham-1aozkpdgkdj4pss",
@@ -917,6 +1013,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409811",
+        "url": "https://www.ticketliquidator.com/tickets/8409811/Lynyrd-Skynyrd-tickets-Sun-Sep-5-2027-Coca-Cola-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGkdj4PSs",
@@ -934,7 +1037,8 @@
         "end": "2027-08-30T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409811"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409811",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409811/Lynyrd-Skynyrd-tickets-Sun-Sep-5-2027-Coca-Cola-Amphitheater"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-fort-worth-vvg1yz_bcsqpxh",
@@ -990,6 +1094,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409813",
+        "url": "https://www.ticketliquidator.com/tickets/8409813/Lynyrd-Skynyrd-tickets-Thu-Sep-9-2027-Ariat-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bCsQpXh",
@@ -1007,7 +1118,8 @@
         "end": "2027-09-03T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409813"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409813",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409813/Lynyrd-Skynyrd-tickets-Thu-Sep-9-2027-Ariat-Arena"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-brandon-g5viz_b3r0qpt",
@@ -1063,6 +1175,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409814",
+        "url": "https://www.ticketliquidator.com/tickets/8409814/Lynyrd-Skynyrd-tickets-Fri-Sep-10-2027-Brandon-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b3r0qpt",
@@ -1080,7 +1199,8 @@
         "end": "2027-09-04T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409814"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409814",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409814/Lynyrd-Skynyrd-tickets-Fri-Sep-10-2027-Brandon-Amphitheater"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-long-beach-vvg1iz_bk4d0zg",
@@ -1136,6 +1256,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409816",
+        "url": "https://www.ticketliquidator.com/tickets/8409816/Lynyrd-Skynyrd-tickets-Thu-Sep-16-2027-FM-Bank-Amphitheater-of-Long-Beach",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_bK4D0zg",
@@ -1153,7 +1280,8 @@
         "end": "2027-09-10T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409816"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409816",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409816/Lynyrd-Skynyrd-tickets-Thu-Sep-16-2027-FM-Bank-Amphitheater-of-Long-Beach"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-wheatland-g5vyz_b3b0nom",
@@ -1209,6 +1337,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409817",
+        "url": "https://www.ticketliquidator.com/tickets/8409817/Lynyrd-Skynyrd-tickets-Fri-Sep-17-2027-Toyota-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3b0nOM",
@@ -1226,7 +1361,8 @@
         "end": "2027-09-09T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409817"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409817",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409817/Lynyrd-Skynyrd-tickets-Fri-Sep-17-2027-Toyota-Amphitheatre"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-mountain-view-g5vyz_b3jgjik",
@@ -1282,6 +1418,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409818",
+        "url": "https://www.ticketliquidator.com/tickets/8409818/Lynyrd-Skynyrd-tickets-Sun-Sep-19-2027-Shoreline-Amphitheatre-CA",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3JGjIK",
@@ -1304,7 +1447,8 @@
         "end": "2027-09-19T21:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409818"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409818",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409818/Lynyrd-Skynyrd-tickets-Sun-Sep-19-2027-Shoreline-Amphitheatre-CA"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-bend-vvg1hz_b2igar1",
@@ -1360,6 +1504,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409819",
+        "url": "https://www.ticketliquidator.com/tickets/8409819/Lynyrd-Skynyrd-tickets-Fri-Sep-24-2027-Hayden-Homes-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b2iGaR1",
@@ -1377,7 +1528,8 @@
         "end": "2027-09-18T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409819"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409819",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409819/Lynyrd-Skynyrd-tickets-Fri-Sep-24-2027-Hayden-Homes-Amphitheater"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-ridgefield-vvg1hz_b2pqy9o",
@@ -1433,6 +1585,13 @@
         "verified": true,
         "last_verified_at": "2026-12-29",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409820",
+        "url": "https://www.ticketliquidator.com/tickets/8409820/Lynyrd-Skynyrd-tickets-Sat-Sep-25-2027-Cascades-Amphitheater-WA",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b2PQy9o",
@@ -1450,6 +1609,7 @@
         "end": "2027-09-19T05:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409820"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409820",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409820/Lynyrd-Skynyrd-tickets-Sat-Sep-25-2027-Cascades-Amphitheater-WA"
   }
 ]

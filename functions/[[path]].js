@@ -3490,12 +3490,13 @@ function renderArtistTicketCitiesHtml(events, artist, lowestByShowId = new Map()
   // without being given the prominence of a page that can rank. That
   // distinction is preserved verbatim here — only the surrounding section
   // wrapper moved, into the consolidated location panel below.
+  // Neither list is capped: every page here is served, and this section is its
+  // link from the artist, so a cap orphans the tail of a long tour.
   const runs = cities.filter((city) => city.indexable);
   const singles = cities.filter((city) => !city.indexable);
 
   const runsHtml = runs.length
     ? `<p>Cities with more than one date:</p><ul class="guide-link-list">${runs
-        .slice(0, 40)
         .map(
           (city) =>
             `<li>${anchor(
@@ -3509,7 +3510,6 @@ function renderArtistTicketCitiesHtml(events, artist, lowestByShowId = new Map()
     : "";
   const singlesHtml = singles.length
     ? `<p class="muted">Single dates${runs.length ? " elsewhere" : ""}: ${singles
-        .slice(0, 60)
         .map((city) => anchor(city.label, `/artists/${artist.slug}/tickets/${city.slug}`))
         .join(", ")}.</p>`
     : "";
@@ -6365,8 +6365,14 @@ function presalePlural(count, one, many) {
 }
 
 function presalePageYear(presales, nowMs = Date.now()) {
-  // Use the next window that has not ended; an open window counts as "now".
-  const first = presales.windows.find((window) => !(window.endMs < nowMs)) || presales.windows[0];
+  // The next presale names the year; one that opened recently counts as "now".
+  // Packages and card allocations open since the tour went on sale only decide
+  // it when nothing else is listed (Bon Jovi read "Presale 2026" for Jan 2027).
+  const live = presales.windows.filter((window) => !(window.endMs < nowMs));
+  const first =
+    live.find((window) => !presaleWindowIsPackage(window.name) && nowMs - window.startMs <= PRESALE_PAGE_FRESH_DAYS * 86400000) ||
+    live[0] ||
+    presales.windows[0];
   if (!first) return "";
   const ms = Math.max(first.startMs, nowMs);
   try {
@@ -6376,7 +6382,7 @@ function presalePageYear(presales, nowMs = Date.now()) {
   }
 }
 
-function presalePageTitle(artist, presales) {
+export function presalePageTitle(artist, presales) {
   const year = presalePageYear(presales);
   const lead = presales.windowCount ? `${artist.name} Presale ${year}` : `${artist.name} Presale`;
   return fitTitleToBudget([
@@ -6409,6 +6415,7 @@ export function presalePageDescription(artist, presales) {
       ? [`${artist.name} presale times. ${nextLine.trim()} ${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for every upcoming date, plus the public on-sale.`]
       : []),
     `${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for ${artist.name}'s upcoming dates.${nextLine} Times for every date, plus the public on-sale.`,
+    ...(next ? [`${artist.name} presale: ${next.name} opens ${presaleTimeLabel(next.startMs, presaleWindowZone(next))}. Every presale and public on-sale time by date, from Ticketmaster.`] : []),
     `${artist.name} presale times from Ticketmaster for every upcoming date, plus the public on-sale.`
   );
 }

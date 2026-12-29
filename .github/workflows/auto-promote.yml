@@ -126,8 +126,11 @@ jobs:
           if [ "$FORECAST_OK" = true ]; then node scripts/report-roster-forecast.mjs --fresh-first artifacts/auto/forecast.json artifacts/auto/names.txt || true; fi
           # Then major tours on SeatGeek's US schedule without a page (owner decision 2026-12-29):
           # the forecast only reads recent Ticketmaster announcements, so an older or oddly listed
-          # stadium tour never reached the screen. Non-fatal on failure.
-          node scripts/check-major-shows.mjs --tours artifacts/auto/major-tours.json --merge artifacts/auto/names.txt || true
+          # stadium tour never reached the screen. A failure still lets the rest of the list publish,
+          # then turns the run red at the end ("Fail when major tours were not read").
+          MAJORS_OK=true
+          node scripts/check-major-shows.mjs --tours artifacts/auto/major-tours.json --merge artifacts/auto/names.txt || MAJORS_OK=false
+          echo "majors_ok=$MAJORS_OK" >> "$GITHUB_OUTPUT"
           if [ "$FORECAST_OK" != true ] && [ ! -s artifacts/auto/names.txt ]; then echo "forecast failed and there are no open requests" >&2; exit 1; fi
           if [ ! -s artifacts/auto/names.txt ]; then echo "count=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           node scripts/propose-onboarding-batch.mjs --names-file artifacts/auto/names.txt --limit 40 --allow-existing-shells --output artifacts/auto/manifest.json
@@ -230,4 +233,11 @@ jobs:
         if: always() && steps.switch.outputs.on == 'true' && steps.promote.outputs.forecast_ok == 'false'
         run: |
           echo "::error::The roster forecast failed; only owner requests were screened this run." >&2
+          exit 1
+
+      # Skipping this list silently cost System Of A Down and BIGBANG a day on 2026-12-29.
+      - name: Fail when major tours were not read
+        if: always() && steps.switch.outputs.on == 'true' && steps.promote.outputs.majors_ok == 'false'
+        run: |
+          echo "::error::SeatGeek's US schedule could not be read, so major tours without a page were not all screened this run." >&2
           exit 1

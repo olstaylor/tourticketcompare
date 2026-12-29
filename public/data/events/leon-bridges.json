@@ -3033,7 +3033,7 @@
     "ticketmaster_event_id": "3600656D786B1C3E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/leon-bridges-london-18-06-2027/event/3600656D786B1C3E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-london-eventim-apollo-6-18-2027/production/7879420",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/leon-bridges-london-18-06-2027/event/3600656D786B1C3E",
     "last_verified_at": "2026-11-20",
@@ -3055,11 +3055,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7879420,
+        "url": "https://www.vividseats.com/leon-bridges-tickets-london-eventim-apollo-6-18-2027/production/7879420",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3100,7 +3100,7 @@
     "ticketmaster_event_id": "3E006569F0FB9F7E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/leon-bridges-birmingham-22-06-2027/event/3E006569F0FB9F7E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-birmingham-o2-academy---birmingham-6-22-2027/production/7880368",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/leon-bridges-birmingham-22-06-2027/event/3E006569F0FB9F7E",
     "last_verified_at": "2026-11-20",
@@ -3122,11 +3122,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7880368,
+        "url": "https://www.vividseats.com/leon-bridges-tickets-birmingham-o2-academy---birmingham-6-22-2027/production/7880368",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

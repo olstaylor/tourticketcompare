@@ -7776,7 +7776,6 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
           renderProviderCtaButtonHtml(spec.name, spec.href, spec.priceAmount || "", {
             ...analyticsBase,
             provider: spec.provider,
-            officialSeller: show.official_seller === spec.provider,
             orderArm: providerOrderArm(show.id),
             position: index + 1
           })

@@ -2691,7 +2691,7 @@ function renderShowCard(show, options = {}) {
       const orderArm = providerOrderArm(show.id);
       ctaSpecs.sort((a, b) => providerDisplayRankForArm(a.provider, orderArm) - providerDisplayRankForArm(b.provider, orderArm));
       ctaSpecs.forEach((spec, index) => {
-        ctaGroup.append(renderProviderCtaButton(spec.name, spec.href, spec.priceAmount || "", { ...analyticsBase, provider: spec.provider, officialSeller: show.official_seller === spec.provider, orderArm, position: index + 1 }));
+        ctaGroup.append(renderProviderCtaButton(spec.name, spec.href, spec.priceAmount || "", { ...analyticsBase, provider: spec.provider, officialSeller: show.official_seller === spec.provider && !publicOnsalePending(show), orderArm, position: index + 1 }));
       });
       // A date with no matched link on a resale site still offers that site's
       // artist page or search as a generic "Check prices" button. Keep in sync

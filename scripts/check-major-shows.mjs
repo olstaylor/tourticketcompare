@@ -55,7 +55,8 @@ export const GRACE_DAYS = 2;
 const NOT_A_SHOW =
   /\b(parking|deposit|upgrade|vip|meet (?:&|and) greet|merch(?:andise)?|no ticket|not include|down payment|suite|shuttle|(?:\d|two|three|four)[- ]day|pass(?:es)?|festival|fest)\b/i;
 
-const lead = (event) => event.performers?.[0] || {};
+/** The top-billed act plus any co-headliner SeatGeek marks as primary. */
+const headliners = (event) => (event.performers || []).filter((p, i) => i === 0 || p.primary);
 const localDate = (event) => String(event.datetime_local || "").slice(0, 10);
 const capacity = (event) => Number(event.venue?.capacity) || 0;
 /** Sold by SeatGeek for the venue, or tied by SeatGeek to a Ticketmaster listing. A bare resale listing can be a guess. */
@@ -71,7 +72,7 @@ export function missingShows(sgEvents, { identities, artists, events, now }) {
   const found = new Map();
   for (const event of sgEvents) {
     // Every covered co-headliner is checked: one having the date must not hide another lacking it.
-    const slugs = new Set((event.performers || []).filter((p, i) => i === 0 || p.primary).map((p) => slugById.get(p.id)).filter(Boolean));
+    const slugs = new Set(headliners(event).map((p) => slugById.get(p.id)).filter(Boolean));
     if (!slugs.size || !isShow(event) || !isConfirmed(event)) continue;
     // A SeatGeek-run venue counts at any size: Ticketmaster may never list it.
     if (capacity(event) < ARENA_CAPACITY && !sellsHere(event)) continue;
@@ -94,17 +95,19 @@ export function majorTours(sgEvents, { identities, artists, denylist }) {
   const acts = new Map();
   const seen = new Set();
   for (const event of sgEvents) {
-    const act = lead(event);
-    if (!act.id || !isShow(event) || !isConfirmed(event) || capacity(event) < ARENA_CAPACITY) continue;
-    if (coveredIds.has(act.id) || coveredNames.has(normalizeName(act.name)) || denied.has(normalizeName(act.name)) || COLLISION_PATTERN.test(act.name)) continue;
-    const key = `${act.id}|${localDate(event)}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
+    if (!isShow(event) || !isConfirmed(event) || capacity(event) < ARENA_CAPACITY) continue;
     const stadium = capacity(event) >= STADIUM_CAPACITY && /\b(stadium|field|park|dome|superdome|bowl|coliseum|speedway)\b/i.test(event.venue.name) && !/music park|amphitheat/i.test(event.venue.name) && Number(event.score) >= STADIUM_MIN_SCORE;
-    const row = acts.get(act.id) || { seatgeek_performer_id: act.id, name: act.name, stadiums: 0, arenas: 0 };
-    row[stadium ? "stadiums" : "arenas"] += 1;
-    if (stadium) row.stadium_date ||= localDate(event);
-    acts.set(act.id, row);
+    // Each co-headliner on its own: a covered act on the bill must not hide an uncovered one.
+    for (const act of headliners(event)) {
+      if (!act.id || coveredIds.has(act.id) || coveredNames.has(normalizeName(act.name)) || denied.has(normalizeName(act.name)) || COLLISION_PATTERN.test(act.name)) continue;
+      const key = `${act.id}|${localDate(event)}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const row = acts.get(act.id) || { seatgeek_performer_id: act.id, name: act.name, stadiums: 0, arenas: 0 };
+      row[stadium ? "stadiums" : "arenas"] += 1;
+      if (stadium) row.stadium_date ||= localDate(event);
+      acts.set(act.id, row);
+    }
   }
   return [...acts.values()]
     .map((row) => ({ ...row, score: row.stadiums * 2 + row.arenas }))
@@ -310,6 +313,7 @@ function selfTest() {
   check(tours(Array.from({ length: 10 }, (_, i) => act(2, "Creed", i))) === "Creed" && tours(Array.from({ length: 9 }, (_, i) => act(2, "Creed", i))) === "", "ten arena dates make a major tour, nine do not");
   const bowl = { name: "Rose Bowl Stadium", city: "Pasadena", capacity: 92542 };
   check(tours([act(3, "SOAD", 1, { venue: bowl })]) === "SOAD", "one headline stadium date is enough");
+  check(tours([act(1, "U2", 1, { venue: bowl, performers: [{ id: 1, name: "U2", primary: true }, { id: 4, name: "Co Act", primary: true }, { id: 5, name: "Opener" }] })]) === "Co Act", "an uncovered co-headliner counts beside a covered act, an opener does not");
   check(tours([act(3, "Side Stage", 1, { venue: { name: "Petco Park", city: "San Diego", capacity: 40222 }, score: 0.43 })]) === "", "a ballpark side stage is not a stadium date");
   check(tours([act(1, "U2", 1, { venue: bowl }), act(9, "Denied Act", 2, { venue: bowl }), act(8, "Any Festival", 3, { title: "Any Festival", venue: bowl })]) === "", "covered, denied and festival names are left out");
   check(mergeNames([{ name: "Creed" }, { name: "Asked" }], "Other\tK1\nAsked\tK2\trequested\n") === "Creed\nAsked\tK2\trequested\nOther\tK1\n", "major tours lead the list and keep an existing line");

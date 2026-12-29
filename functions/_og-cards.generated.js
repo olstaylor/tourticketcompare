@@ -43,7 +43,6 @@ export const OG_CARDS = {
   "/artists/atmosphere": {"url":"/og/artists-atmosphere.png","alt":"Tickets & tour dates: Atmosphere"},
   "/artists/atmosphere/ticket-prices": {"url":"/og/artists-atmosphere-ticket-prices.png","alt":"Ticket prices: Atmosphere"},
   "/artists/backstreet-boys": {"url":"/og/artists-backstreet-boys.png","alt":"Tickets & tour dates: Backstreet Boys"},
-  "/artists/backstreet-boys/presale": {"url":"/og/artists-backstreet-boys-presale.png","alt":"Presale: Backstreet Boys"},
   "/artists/backstreet-boys/ticket-prices": {"url":"/og/artists-backstreet-boys-ticket-prices.png","alt":"Ticket prices: Backstreet Boys"},
   "/artists/backstreet-boys/tickets/amsterdam-netherlands": {"url":"/og/artists-backstreet-boys-tickets-amsterdam-netherlands.png","alt":"Tickets: Backstreet Boys in Amsterdam"},
   "/artists/backstreet-boys/tickets/ciudad-de-m-xico-mexico": {"url":"/og/artists-backstreet-boys-tickets-ciudad-de-m-xico-mexico.png","alt":"Tickets: Backstreet Boys in Ciudad de México"},

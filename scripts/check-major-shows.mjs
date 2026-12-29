@@ -39,7 +39,7 @@ const DAY = 86400000;
 const HORIZON_DAYS = 400;
 const WINDOW_DAYS = 5;
 const PAGE = 500;
-const PARALLEL = 4;
+const PARALLEL = 2;
 
 // SeatGeek gives real capacities, so no guessing from the venue's name.
 export const ARENA_CAPACITY = 8000;
@@ -132,15 +132,24 @@ export function mergeNames(tours, text) {
   return `${[...front, ...lines.filter((line) => !taken.has(key(line)))].join("\n")}\n`;
 }
 
+/** How long to wait before asking SeatGeek again; 0 gives up. A 429 needs its minute to pass, anything else a moment. */
+export function retryDelayMs(status, retryAfter, attempt) {
+  const steps = status === 429 ? [15, 30, 60, 60, 60] : [2, 4, 6];
+  if (attempt >= steps.length) return 0;
+  const asked = status === 429 ? Number(retryAfter) || 0 : 0;
+  return Math.min(120, Math.max(steps[attempt], asked)) * 1000;
+}
+
 async function sgGet(params) {
   const query = new URLSearchParams({ ...params, client_id: process.env.SEATGEEK_CLIENT_ID });
   if (process.env.SEATGEEK_CLIENT_SECRET) query.set("client_secret", process.env.SEATGEEK_CLIENT_SECRET);
   for (let attempt = 0; ; attempt += 1) {
     const res = await fetch(`https://api.seatgeek.com/2/events?${query}`, { signal: AbortSignal.timeout(40000) }).catch(() => null);
     if (res?.ok) return res.json();
+    const wait = retryDelayMs(res?.status, res?.headers.get("retry-after"), attempt);
     // Never the URL: it carries the key.
-    if (attempt === 3) throw new Error(`SeatGeek answered ${res?.status || "nothing"}`);
-    await new Promise((r) => setTimeout(r, 2000 * (attempt + 1)));
+    if (!wait) throw new Error(`SeatGeek answered ${res?.status || "nothing"}`);
+    await new Promise((r) => setTimeout(r, wait));
   }
 }
 
@@ -292,6 +301,7 @@ function selfTest() {
   const show = (over = {}) => ({ title: "U2", datetime_local: "2027-08-20T19:30:00", date_tbd: false, is_open: false, score: 0.7, announce_date: "2026-11-23T00:00:00", performers: [{ id: 1, name: "U2", primary: true }], venue: { name: "M&T Bank Stadium", city: "Baltimore", capacity: 71008 }, links: [{ provider: "ticketmaster", id: "15" }], ...over });
   const ctx = { identities: [{ slug: "u2", seatgeek_performer_id: 1 }], artists: [{ slug: "u2", name: "U2", indexing_status: INDEXABLE_ARTIST_STATUS }], events: [], denylist: { names: ["Denied Act"] }, now };
   const missing = (over, more = {}) => missingShows([show(over)], { ...ctx, ...more }).length;
+  check(retryDelayMs(429, null, 0) === 15000 && retryDelayMs(429, "90", 0) === 90000 && retryDelayMs(429, "9999", 0) === 120000 && retryDelayMs(429, null, 5) === 0 && retryDelayMs(500, null, 0) === 2000 && retryDelayMs(undefined, null, 3) === 0, "a rate limit is waited out, within bounds");
   check(missing() === 1, "a stadium show the site lacks is reported");
   check(missing({}, { events: [{ artist_slug: "u2", datetime_iso: "2027-08-20T23:30:00Z", timezone: "America/New_York" }] }) === 0, "a listed date is not reported");
   check(missing({}, { events: [{ artist_slug: "u2", datetime_iso: "2027-08-23T00:30:00Z", timezone: "America/New_York" }] }) === 1, "a different night does not hide it");

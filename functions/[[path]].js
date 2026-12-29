@@ -3489,12 +3489,13 @@ function renderArtistTicketCitiesHtml(events, artist, lowestByShowId = new Map()
   // without being given the prominence of a page that can rank. That
   // distinction is preserved verbatim here — only the surrounding section
   // wrapper moved, into the consolidated location panel below.
+  // Neither list is capped: every page here is served, and this section is its
+  // link from the artist, so a cap orphans the tail of a long tour.
   const runs = cities.filter((city) => city.indexable);
   const singles = cities.filter((city) => !city.indexable);
 
   const runsHtml = runs.length
     ? `<p>Cities with more than one date:</p><ul class="guide-link-list">${runs
-        .slice(0, 40)
         .map(
           (city) =>
             `<li>${anchor(
@@ -3508,7 +3509,6 @@ function renderArtistTicketCitiesHtml(events, artist, lowestByShowId = new Map()
     : "";
   const singlesHtml = singles.length
     ? `<p class="muted">Single dates${runs.length ? " elsewhere" : ""}: ${singles
-        .slice(0, 60)
         .map((city) => anchor(city.label, `/artists/${artist.slug}/tickets/${city.slug}`))
         .join(", ")}.</p>`
     : "";

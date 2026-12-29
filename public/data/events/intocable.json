@@ -1140,7 +1140,7 @@
     "ticketmaster_event_id": "",
     "ticketmaster_url": "",
     "seatgeek_url": "https://seatgeek.com/intocable-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2027-04-17-8-pm/concert/18869478",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/intocable-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-4-17-2027/production/7945708",
     "source_type": "seatgeek",
     "source_url": "",
     "last_verified_at": null,
@@ -1162,11 +1162,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7945708,
+        "url": "https://www.vividseats.com/intocable-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-4-17-2027/production/7945708",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1193,7 +1193,7 @@
     "ticketmaster_event_id": "",
     "ticketmaster_url": "",
     "seatgeek_url": "https://seatgeek.com/intocable-tickets/san-diego-california-pechanga-arena-san-diego-2027-04-02-8-pm/concert/18786701",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/intocable-tickets-san-diego-pechanga-arena-4-2-2027/production/7883862",
     "source_type": "axs",
     "source_url": "",
     "last_verified_at": null,
@@ -1215,11 +1215,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7883862,
+        "url": "https://www.vividseats.com/intocable-tickets-san-diego-pechanga-arena-4-2-2027/production/7883862",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

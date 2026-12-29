@@ -1835,7 +1835,7 @@
     "ticketmaster_event_id": "1F00650783581DBC",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/brandi-carlile-wolverhampton-11-04-2027/event/1F00650783581DBC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/brandi-carlile-tickets-wolverhampton-university-of-wolverhampton-at-the-civic-hall-4-11-2027--concerts-rock/production/7418173",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/brandi-carlile-wolverhampton-11-04-2027/event/1F00650783581DBC",
     "last_verified_at": null,
@@ -1857,11 +1857,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7418173,
+        "url": "https://www.vividseats.com/brandi-carlile-tickets-wolverhampton-university-of-wolverhampton-at-the-civic-hall-4-11-2027--concerts-rock/production/7418173",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

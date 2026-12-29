@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "0E00655496674EEC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-atlanta-georgia-06-04-2027/event/0E00655496674EEC",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/atlanta-georgia-state-farm-arena-1-2027-06-04-8-pm/concert/19007323",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-atlanta-state-farm-arena-6-4-2027--concerts-pop/production/7962201",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-atlanta-georgia-06-04-2027/event/0E00655496674EEC",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962201,
+        "url": "https://www.vividseats.com/slayyyter-tickets-atlanta-state-farm-arena-6-4-2027--concerts-pop/production/7962201",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -72,7 +72,7 @@
     "ticketmaster_event_id": "2D006554B7BBE014",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-charlotte-north-carolina-06-05-2027/event/2D006554B7BBE014",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/charlotte-north-carolina-spectrum-center-charlotte-2027-06-05-8-pm/concert/19007324",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-charlotte-spectrum-center-6-5-2027--concerts-pop/production/7962205",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-charlotte-north-carolina-06-05-2027/event/2D006554B7BBE014",
     "last_verified_at": null,
@@ -94,11 +94,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962205,
+        "url": "https://www.vividseats.com/slayyyter-tickets-charlotte-spectrum-center-6-5-2027--concerts-pop/production/7962205",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -132,7 +132,7 @@
     "ticketmaster_event_id": "0D006554ED97E39B",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-tampa-florida-06-08-2027/event/0D006554ED97E39B",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/tampa-florida-yuengling-center-2027-06-08-8-pm/concert/19007326",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-tampa-yuengling-center-6-8-2027--concerts-pop/production/7962209",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-tampa-florida-06-08-2027/event/0D006554ED97E39B",
     "last_verified_at": null,
@@ -154,11 +154,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962209,
+        "url": "https://www.vividseats.com/slayyyter-tickets-tampa-yuengling-center-6-8-2027--concerts-pop/production/7962209",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -192,7 +192,7 @@
     "ticketmaster_event_id": "22006554910A1D2F",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-orlando-florida-06-09-2027/event/22006554910A1D2F",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/orlando-florida-addition-financial-arena-2027-06-09-8-pm/concert/19007325",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-orlando-addition-financial-arena-6-9-2027--concerts-pop/production/7962213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-orlando-florida-06-09-2027/event/22006554910A1D2F",
     "last_verified_at": null,
@@ -214,11 +214,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962213,
+        "url": "https://www.vividseats.com/slayyyter-tickets-orlando-addition-financial-arena-6-9-2027--concerts-pop/production/7962213",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -252,7 +252,7 @@
     "ticketmaster_event_id": "15006553CEFC8F6C",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-washington-district-of-columbia-06-13-2027/event/15006553CEFC8F6C",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/washington-district-of-columbia-the-anthem-dc-2027-06-13-8-pm/concert/19007327",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-washington-dc-the-anthem-6-13-2027--concerts-pop/production/7962219",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-washington-district-of-columbia-06-13-2027/event/15006553CEFC8F6C",
     "last_verified_at": null,
@@ -274,11 +274,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962219,
+        "url": "https://www.vividseats.com/slayyyter-tickets-washington-dc-the-anthem-6-13-2027--concerts-pop/production/7962219",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -312,7 +312,7 @@
     "ticketmaster_event_id": "30006555D1C10EFC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-philadelphia-pennsylvania-06-15-2027/event/30006555D1C10EFC",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/philadelphia-pennsylvania-xfinity-mobile-arena-2027-06-15-8-pm/concert/19007328",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-philadelphia-xfinity-mobile-arena-6-15-2027--concerts-pop/production/7962225",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-philadelphia-pennsylvania-06-15-2027/event/30006555D1C10EFC",
     "last_verified_at": null,
@@ -334,11 +334,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962225,
+        "url": "https://www.vividseats.com/slayyyter-tickets-philadelphia-xfinity-mobile-arena-6-15-2027--concerts-pop/production/7962225",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -372,7 +372,7 @@
     "ticketmaster_event_id": "01006554B235B3C0",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-boston-massachusetts-06-17-2027/event/01006554B235B3C0",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/boston-massachusetts-agganis-arena-2027-06-17-8-pm/concert/19007335",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-boston-agganis-arena-6-17-2027--concerts-pop/production/7962229",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-boston-massachusetts-06-17-2027/event/01006554B235B3C0",
     "last_verified_at": null,
@@ -394,11 +394,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962229,
+        "url": "https://www.vividseats.com/slayyyter-tickets-boston-agganis-arena-6-17-2027--concerts-pop/production/7962229",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -432,7 +432,7 @@
     "ticketmaster_event_id": "01006554B23AB3D5",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-boston-massachusetts-06-18-2027/event/01006554B23AB3D5",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/boston-massachusetts-agganis-arena-2027-06-18-8-pm/concert/19045375",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-boston-agganis-arena-6-18-2027/production/8008151",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-boston-massachusetts-06-18-2027/event/01006554B23AB3D5",
     "last_verified_at": null,
@@ -454,11 +454,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8008151,
+        "url": "https://www.vividseats.com/slayyyter-tickets-boston-agganis-arena-6-18-2027/production/8008151",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -492,7 +492,7 @@
     "ticketmaster_event_id": "3B006549F73A83DB",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-new-york-new-york-06-21-2027/event/3B006549F73A83DB",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/new-york-new-york-madison-square-garden-2027-06-21-8-pm/concert/18674638",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-new-york-madison-square-garden-6-21-2027/production/7696173",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-new-york-new-york-06-21-2027/event/3B006549F73A83DB",
     "last_verified_at": null,
@@ -514,11 +514,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7696173,
+        "url": "https://www.vividseats.com/slayyyter-tickets-new-york-madison-square-garden-6-21-2027/production/7696173",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -562,7 +562,7 @@
     "ticketmaster_event_id": "3B006549F74283E7",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-new-york-new-york-06-22-2027/event/3B006549F74283E7",
     "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/new-york-new-york-madison-square-garden-2027-06-22-8-pm/concert/19007336",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-new-york-madison-square-garden-6-22-2027--concerts-pop/production/7962233",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-new-york-new-york-06-22-2027/event/3B006549F74283E7",
     "last_verified_at": null,
@@ -584,11 +584,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962233,
+        "url": "https://www.vividseats.com/slayyyter-tickets-new-york-madison-square-garden-6-22-2027--concerts-pop/production/7962233",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -627,7 +627,7 @@
     "ticketmaster_event_id": "10006555B8BBA10A",
     "ticketmaster_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-toronto-ontario-06-25-2027/event/10006555B8BBA10A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-toronto-scotiabank-arena-6-25-2027--concerts-pop/production/7962289",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-toronto-ontario-06-25-2027/event/10006555B8BBA10A",
     "last_verified_at": null,
@@ -649,11 +649,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962289,
+        "url": "https://www.vividseats.com/slayyyter-tickets-toronto-scotiabank-arena-6-25-2027--concerts-pop/production/7962289",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -687,7 +687,7 @@
     "ticketmaster_event_id": "31006555DEB7BFBF",
     "ticketmaster_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-laval-quebec-06-26-2027/event/31006555DEB7BFBF",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-laval-place-bell-6-26-2027--concerts-pop/production/7962291",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-laval-quebec-06-26-2027/event/31006555DEB7BFBF",
     "last_verified_at": null,
@@ -709,11 +709,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962291,
+        "url": "https://www.vividseats.com/slayyyter-tickets-laval-place-bell-6-26-2027--concerts-pop/production/7962291",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -747,7 +747,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAt4f",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt4f",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-pittsburgh-petersen-events-center-6-28-2027--concerts-pop/production/7962425",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt4f",
     "last_verified_at": null,
@@ -769,11 +769,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962425,
+        "url": "https://www.vividseats.com/slayyyter-tickets-pittsburgh-petersen-events-center-6-28-2027--concerts-pop/production/7962425",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -800,7 +800,7 @@
     "ticketmaster_event_id": "05006555D82422FC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-columbus-ohio-06-29-2027/event/05006555D82422FC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-columbus-value-city-arena-at-schottenstein-center-6-29-2027--concerts-pop/production/7962237",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-columbus-ohio-06-29-2027/event/05006555D82422FC",
     "last_verified_at": null,
@@ -822,11 +822,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962237,
+        "url": "https://www.vividseats.com/slayyyter-tickets-columbus-value-city-arena-at-schottenstein-center-6-29-2027--concerts-pop/production/7962237",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -973,7 +973,7 @@
     "ticketmaster_event_id": "06006554D32BCFE7",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-minneapolis-minnesota-07-05-2027/event/06006554D32BCFE7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-minneapolis-armory---minneapolis-7-5-2027/production/7769198",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-minneapolis-minnesota-07-05-2027/event/06006554D32BCFE7",
     "last_verified_at": null,
@@ -995,11 +995,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7769198,
+        "url": "https://www.vividseats.com/slayyyter-tickets-minneapolis-armory---minneapolis-7-5-2027/production/7769198",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1033,7 +1033,7 @@
     "ticketmaster_event_id": "1E006555D30C8DEC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-denver-colorado-07-07-2027/event/1E006555D30C8DEC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-denver-ball-arena-7-7-2027--concerts-pop/production/7962267",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-denver-colorado-07-07-2027/event/1E006555D30C8DEC",
     "last_verified_at": null,
@@ -1055,11 +1055,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962267,
+        "url": "https://www.vividseats.com/slayyyter-tickets-denver-ball-arena-7-7-2027--concerts-pop/production/7962267",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1093,7 +1093,7 @@
     "ticketmaster_event_id": "0F006555B0CDC4AC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-seattle-washington-07-10-2027/event/0F006555B0CDC4AC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-seattle-wamu-theater---seattle-7-10-2027--concerts-pop/production/7962275",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-seattle-washington-07-10-2027/event/0F006555B0CDC4AC",
     "last_verified_at": null,
@@ -1115,11 +1115,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962275,
+        "url": "https://www.vividseats.com/slayyyter-tickets-seattle-wamu-theater---seattle-7-10-2027--concerts-pop/production/7962275",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1153,7 +1153,7 @@
     "ticketmaster_event_id": "11006554D7691C38",
     "ticketmaster_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-vancouver-british-columbia-07-11-2027/event/11006554D7691C38",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-vancouver-doug-mitchell-thunderbird-sports-centre-7-11-2027--concerts-pop/production/7962295",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-vancouver-british-columbia-07-11-2027/event/11006554D7691C38",
     "last_verified_at": null,
@@ -1175,11 +1175,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962295,
+        "url": "https://www.vividseats.com/slayyyter-tickets-vancouver-doug-mitchell-thunderbird-sports-centre-7-11-2027--concerts-pop/production/7962295",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1213,7 +1213,7 @@
     "ticketmaster_event_id": "0F006554B562952C",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-portland-oregon-07-13-2027/event/0F006554B562952C",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-portland-veterans-memorial-coliseum---portland-7-13-2027--concerts-pop/production/7962277",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-portland-oregon-07-13-2027/event/0F006554B562952C",
     "last_verified_at": null,
@@ -1235,11 +1235,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962277,
+        "url": "https://www.vividseats.com/slayyyter-tickets-portland-veterans-memorial-coliseum---portland-7-13-2027--concerts-pop/production/7962277",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1273,7 +1273,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAt44",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt44",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-oakland-oakland-arena-7-15-2027--concerts-pop/production/7962482",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt44",
     "last_verified_at": null,
@@ -1295,11 +1295,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962482,
+        "url": "https://www.vividseats.com/slayyyter-tickets-oakland-oakland-arena-7-15-2027--concerts-pop/production/7962482",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1379,7 +1379,7 @@
     "ticketmaster_event_id": "09006555DA852F99",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-20-2027/event/09006555DA852F99",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-inglewood-kia-forum-7-20-2027--concerts-pop/production/7962281",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-20-2027/event/09006555DA852F99",
     "last_verified_at": null,
@@ -1401,11 +1401,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962281,
+        "url": "https://www.vividseats.com/slayyyter-tickets-inglewood-kia-forum-7-20-2027--concerts-pop/production/7962281",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1439,7 +1439,7 @@
     "ticketmaster_event_id": "0900656E025F62C1",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-21-2027/event/0900656E025F62C1",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-inglewood-kia-forum-7-21-2027/production/8026753",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-21-2027/event/0900656E025F62C1",
     "last_verified_at": null,
@@ -1461,11 +1461,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8026753,
+        "url": "https://www.vividseats.com/slayyyter-tickets-inglewood-kia-forum-7-21-2027/production/8026753",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1504,7 +1504,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAt49",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt49",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-glendale-desert-diamond-arena-7-23-2027--concerts-pop/production/7962574",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAt49",
     "last_verified_at": null,
@@ -1526,11 +1526,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962574,
+        "url": "https://www.vividseats.com/slayyyter-tickets-glendale-desert-diamond-arena-7-23-2027--concerts-pop/production/7962574",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1557,7 +1557,7 @@
     "ticketmaster_event_id": "0C0065548C96321A",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-dallas-texas-07-25-2027/event/0C0065548C96321A",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-dallas-american-airlines-center---tx-7-25-2027--concerts-pop/production/7962197",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-dallas-texas-07-25-2027/event/0C0065548C96321A",
     "last_verified_at": null,
@@ -1579,11 +1579,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962197,
+        "url": "https://www.vividseats.com/slayyyter-tickets-dallas-american-airlines-center---tx-7-25-2027--concerts-pop/production/7962197",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1617,7 +1617,7 @@
     "ticketmaster_event_id": "3A006554E5C3547B",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-austin-texas-07-27-2027/event/3A006554E5C3547B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-austin-moody-center-atx-7-27-2027--concerts-pop/production/7962283",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-austin-texas-07-27-2027/event/3A006554E5C3547B",
     "last_verified_at": null,
@@ -1639,11 +1639,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962283,
+        "url": "https://www.vividseats.com/slayyyter-tickets-austin-moody-center-atx-7-27-2027--concerts-pop/production/7962283",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1790,7 +1790,7 @@
     "ticketmaster_event_id": "3700657EDF976969",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/slayyyter-manchester-20-09-2027/event/3700657EDF976969",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-manchester-co-op-live-9-20-2027--concerts-pop/production/7962313",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/slayyyter-manchester-20-09-2027/event/3700657EDF976969",
     "last_verified_at": null,
@@ -1812,11 +1812,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962313,
+        "url": "https://www.vividseats.com/slayyyter-tickets-manchester-co-op-live-9-20-2027--concerts-pop/production/7962313",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1843,7 +1843,7 @@
     "ticketmaster_event_id": "36006589047BBE37",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/slayyyter-wort-man-in-the-world-glasgow-21-09-2027/event/36006589047BBE37",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-glasgow-ovo-hydro-9-21-2027--concerts-pop/production/7962327",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/slayyyter-wort-man-in-the-world-glasgow-21-09-2027/event/36006589047BBE37",
     "last_verified_at": null,
@@ -1865,11 +1865,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962327,
+        "url": "https://www.vividseats.com/slayyyter-tickets-glasgow-ovo-hydro-9-21-2027--concerts-pop/production/7962327",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1896,7 +1896,7 @@
     "ticketmaster_event_id": "350065828A975006",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/slayyyter-london-24-09-2027/event/350065828A975006",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-london-the-o2---london-9-24-2027--concerts-pop/production/7962331",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/slayyyter-london-24-09-2027/event/350065828A975006",
     "last_verified_at": null,
@@ -1918,11 +1918,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962331,
+        "url": "https://www.vividseats.com/slayyyter-tickets-london-the-o2---london-9-24-2027--concerts-pop/production/7962331",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1949,7 +1949,7 @@
     "ticketmaster_event_id": "442913580",
     "ticketmaster_url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-tickets/442913580?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-dusseldorf-mitsubishi-electric-halle-9-27-2027--concerts-pop/production/7962347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-tickets/442913580?language=en-us",
     "last_verified_at": null,
@@ -1971,11 +1971,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962347,
+        "url": "https://www.vividseats.com/slayyyter-tickets-dusseldorf-mitsubishi-electric-halle-9-27-2027--concerts-pop/production/7962347",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2055,7 +2055,7 @@
     "ticketmaster_event_id": "21927429",
     "ticketmaster_url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-tickets/21927429?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-berlin-uber-arena-10-4-2027--concerts-pop/production/7962367",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/slayyyter-wort-man-in-the-world-tour-tickets/21927429?language=en-us",
     "last_verified_at": null,
@@ -2077,11 +2077,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962367,
+        "url": "https://www.vividseats.com/slayyyter-tickets-berlin-uber-arena-10-4-2027--concerts-pop/production/7962367",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

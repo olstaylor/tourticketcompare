@@ -2425,7 +2425,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAANvA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANvA",
     "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/boston-massachusetts-fenway-park-2027-07-27-5-pm/concert/19007303",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-boston-fenway-park-7-27-2027--concerts-rock/production/7962241",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANvA",
     "last_verified_at": null,
@@ -2447,11 +2447,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962241,
+        "url": "https://www.vividseats.com/foo-fighters-tickets-boston-fenway-park-7-27-2027--concerts-rock/production/7962241",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

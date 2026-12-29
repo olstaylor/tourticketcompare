@@ -8481,6 +8481,33 @@ function runSnippetCandidates(artistName, city, rows, soonestDate, priceTail) {
   ];
 }
 
+// A multi-date artist-city snippet that leads with the date its own "Cheapest"
+// panel names: date, site, currency, capture time and fee caveat, one currency,
+// at least two priced dates. Returns no candidates (so the soonest-date text is
+// used) when no date can be named cheapest.
+function artistCityCheapestSnippetCandidates(route, shows, rows) {
+  if (!Array.isArray(rows) || rows.length < 2) return [];
+  const pick = cheapestAcrossDates(rows)[0];
+  if (!pick) return [];
+  const range = runDateRange(rows);
+  const captured = new Date(pick.lane.fetchedAt);
+  const city = route.artistCity?.label;
+  const date = formatShortDateServer(pick.row.datetimeISO, pick.row.timezone);
+  if (!range || !city || !date || !Number.isFinite(captured.getTime())) return [];
+  const amount = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(pick.lane.price);
+  const money = `${pick.currency === "USD" ? "US$" : `${pick.currency} `}${amount}`;
+  const suffix = beforeFeesSuffix(pick.lane.provider);
+  const tail = `${money} at ${pick.lane.name}${suffix}; checked ${captured.toISOString().slice(0, 16).replace("T", " ")} UTC.${suffix ? "" : " Check fees."}`;
+  const cheapest = date.replace(/, \d{4}$/, "");
+  const name = route.artist.name;
+  return [
+    `${name} tickets in ${city}: ${rows.length} dates, ${range}. Cheapest ${cheapest}: ${tail}`,
+    `${name} ${city}: ${rows.length} dates, ${range}. Cheapest ${cheapest}: ${tail}`,
+    `${name} tickets in ${city}: cheapest listed date ${date}, ${tail}`,
+    `${name} ${city} \u00b7 cheapest ${date}: ${tail}`
+  ];
+}
+
 // A city page's snippet quotes one show: the soonest in the city with a listed
 // price a seller may be named for (row.claim, from pickLowestListed). One date,
 // one site, one capture time, never a city-wide minimum. StubHub's figure
@@ -8622,6 +8649,11 @@ function startingPriceMetaDescription(route, events, env) {
     : [
         // A multi-date city says so: count and venue-local range lead, then the
         // soonest date's own price, still one date, one site, one capture time.
+        // The page's own "Cheapest" panel names the lowest date, so a multi-date
+        // city's snippet names it too (cheapestAcrossDates: one currency, two or
+        // more priced dates, unknown-fee guard), ahead of the soonest-date text,
+        // which stays as the fallback when no date can be named cheapest.
+        ...(route.type === "artist-city" ? artistCityCheapestSnippetCandidates(route, shows, rows) : []),
         ...(route.type === "artist-city" && rows.length >= 2 && rows[0] === row
           ? runSnippetCandidates(route.artist.name, city, rows, date, `${startingPrice.replace(/^Starting/, "starting")} listed at ${lane.name}${beforeFeesSuffix(lane.provider)}; checked ${checked}. Check fees.`)
           : []),

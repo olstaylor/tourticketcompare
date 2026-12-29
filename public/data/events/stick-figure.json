@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "190064BCBA4B728D",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-phoenix-arizona-06-03-2027/event/190064BCBA4B728D",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-03-6-30-pm/concert/18280805",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-phoenix-talking-stick-resort-amphitheatre-6-3-2027/production/7105760",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-phoenix-arizona-06-03-2027/event/190064BCBA4B728D",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105760,
+        "url": "https://www.vividseats.com/stick-figure-tickets-phoenix-talking-stick-resort-amphitheatre-6-3-2027/production/7105760",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -125,7 +125,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7-a_",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-a_",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/morrison-colorado-red-rocks-amphitheatre-2027-06-07-6-pm/concert/18706514",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-morrison-red-rocks-amphitheatre-6-7-2027--concerts-reggae/production/7727491",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-a_",
     "last_verified_at": null,
@@ -147,11 +147,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7727491,
+        "url": "https://www.vividseats.com/stick-figure-tickets-morrison-red-rocks-amphitheatre-6-7-2027--concerts-reggae/production/7727491",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -178,7 +178,7 @@
     "ticketmaster_event_id": "210064BDA25829B5",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-shakopee-minnesota-06-09-2027/event/210064BDA25829B5",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/shakopee-minnesota-mystic-lake-amphitheater-2027-06-09-6-30-pm/concert/18280808",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-shakopee-mystic-lake-amphitheater---shakopee-6-9-2027/production/7105939",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-shakopee-minnesota-06-09-2027/event/210064BDA25829B5",
     "last_verified_at": null,
@@ -200,11 +200,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105939,
+        "url": "https://www.vividseats.com/stick-figure-tickets-shakopee-mystic-lake-amphitheater---shakopee-6-9-2027/production/7105939",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -243,7 +243,7 @@
     "ticketmaster_event_id": "080064BBAA797AE2",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-grand-rapids-michigan-06-11-2027/event/080064BBAA797AE2",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/grand-rapids-michigan-acrisure-amphitheater-2027-06-11-6-30-pm/concert/18280807",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-grand-rapids-acrisure-amphitheater-6-11-2027/production/7105854",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-grand-rapids-michigan-06-11-2027/event/080064BBAA797AE2",
     "last_verified_at": null,
@@ -265,11 +265,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105854,
+        "url": "https://www.vividseats.com/stick-figure-tickets-grand-rapids-acrisure-amphitheater-6-11-2027/production/7105854",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -303,7 +303,7 @@
     "ticketmaster_event_id": "0000654EF4A87392",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-bethel-new-york-06-13-2027/event/0000654EF4A87392",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/bethel-new-york-bethel-woods-center-for-the-arts-2027-06-13-6-30-pm/concert/18702935",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-bethel-bethel-woods-center-for-the-arts-6-13-2027--concerts-reggae/production/7728328",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-bethel-new-york-06-13-2027/event/0000654EF4A87392",
     "last_verified_at": null,
@@ -325,11 +325,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7728328,
+        "url": "https://www.vividseats.com/stick-figure-tickets-bethel-bethel-woods-center-for-the-arts-6-13-2027--concerts-reggae/production/7728328",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -356,7 +356,7 @@
     "ticketmaster_event_id": "010064BD8539C66B",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-mansfield-massachusetts-06-18-2027/event/010064BD8539C66B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-mansfield-xfinity-center---ma-6-18-2027/production/7105793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-mansfield-massachusetts-06-18-2027/event/010064BD8539C66B",
     "last_verified_at": null,
@@ -378,11 +378,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105793,
+        "url": "https://www.vividseats.com/stick-figure-tickets-mansfield-xfinity-center---ma-6-18-2027/production/7105793",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -421,7 +421,7 @@
     "ticketmaster_event_id": "1D0064BB86463F59",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wantagh-new-york-06-20-2027/event/1D0064BB86463F59",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-06-20-6-30-pm/concert/18280810",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-wantagh-northwell-health-at-jones-beach-theater-6-20-2027/production/7105862",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wantagh-new-york-06-20-2027/event/1D0064BB86463F59",
     "last_verified_at": null,
@@ -443,11 +443,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105862,
+        "url": "https://www.vividseats.com/stick-figure-tickets-wantagh-northwell-health-at-jones-beach-theater-6-20-2027/production/7105862",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -481,7 +481,7 @@
     "ticketmaster_event_id": "010064BB923FC484",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-gilford-new-hampshire-06-22-2027/event/010064BB923FC484",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/gilford-new-hampshire-banknh-pavilion-2027-06-22-6-30-pm/concert/18280817",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-gilford-banknh-pavilion-6-22-2027/production/7105833",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-gilford-new-hampshire-06-22-2027/event/010064BB923FC484",
     "last_verified_at": null,
@@ -503,11 +503,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105833,
+        "url": "https://www.vividseats.com/stick-figure-tickets-gilford-banknh-pavilion-6-22-2027/production/7105833",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -541,7 +541,7 @@
     "ticketmaster_event_id": "150064BE309EB0E8",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-bristow-virginia-06-24-2027/event/150064BE309EB0E8",
     "seatgeek_url": "https://seatgeek.com/stick-figure-tickets/bristow-virginia-jiffy-lube-live-2027-06-24-6-30-pm/concert/18280818",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-bristow-jiffy-lube-live-6-24-2027/production/7105731",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-bristow-virginia-06-24-2027/event/150064BE309EB0E8",
     "last_verified_at": null,
@@ -563,11 +563,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105731,
+        "url": "https://www.vividseats.com/stick-figure-tickets-bristow-jiffy-lube-live-6-24-2027/production/7105731",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -606,7 +606,7 @@
     "ticketmaster_event_id": "010064BCC8DAAADC",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-virginia-beach-virginia-06-26-2027/event/010064BCC8DAAADC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-6-26-2027/production/7105767",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-virginia-beach-virginia-06-26-2027/event/010064BCC8DAAADC",
     "last_verified_at": null,
@@ -628,11 +628,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105767,
+        "url": "https://www.vividseats.com/stick-figure-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-6-26-2027/production/7105767",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -666,7 +666,7 @@
     "ticketmaster_event_id": "2D0064BCE8EC2938",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-charlotte-north-carolina-06-29-2027/event/2D0064BCE8EC2938",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-charlotte-truliant-amphitheater-6-29-2027/production/7105771",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-charlotte-north-carolina-06-29-2027/event/2D0064BCE8EC2938",
     "last_verified_at": null,
@@ -688,11 +688,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105771,
+        "url": "https://www.vividseats.com/stick-figure-tickets-charlotte-truliant-amphitheater-6-29-2027/production/7105771",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -726,7 +726,7 @@
     "ticketmaster_event_id": "0D0064BDF804E935",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-west-palm-beach-florida-07-01-2027/event/0D0064BDF804E935",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-west-palm-beach-ithink-financial-amphitheatre-7-1-2027/production/7105733",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-west-palm-beach-florida-07-01-2027/event/0D0064BDF804E935",
     "last_verified_at": null,
@@ -748,11 +748,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105733,
+        "url": "https://www.vividseats.com/stick-figure-tickets-west-palm-beach-ithink-financial-amphitheatre-7-1-2027/production/7105733",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -786,7 +786,7 @@
     "ticketmaster_event_id": "0D0064BCCAD49EC4",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-tampa-florida-07-03-2027/event/0D0064BCCAD49EC4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-7-3-2027/production/7105743",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-tampa-florida-07-03-2027/event/0D0064BCCAD49EC4",
     "last_verified_at": null,
@@ -808,11 +808,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105743,
+        "url": "https://www.vividseats.com/stick-figure-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-7-3-2027/production/7105743",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -916,7 +916,7 @@
     "ticketmaster_event_id": "0A0064BBC846ABA9",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-chula-vista-california-07-10-2027/event/0A0064BBC846ABA9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-chula-vista-north-island-credit-union-amphitheatre-7-10-2027/production/7105860",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-chula-vista-california-07-10-2027/event/0A0064BBC846ABA9",
     "last_verified_at": null,
@@ -938,11 +938,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105860,
+        "url": "https://www.vividseats.com/stick-figure-tickets-chula-vista-north-island-credit-union-amphitheatre-7-10-2027/production/7105860",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -976,7 +976,7 @@
     "ticketmaster_event_id": "0B0064BCA5B25534",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-long-beach-california-07-13-2027/event/0B0064BCA5B25534",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-long-beach-long-beach-amphitheater-7-13-2027/production/7105902",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-long-beach-california-07-13-2027/event/0B0064BCA5B25534",
     "last_verified_at": null,
@@ -998,11 +998,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105902,
+        "url": "https://www.vividseats.com/stick-figure-tickets-long-beach-long-beach-amphitheater-7-13-2027/production/7105902",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1036,7 +1036,7 @@
     "ticketmaster_event_id": "1C0064BA425B96DB",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wheatland-california-07-15-2027/event/1C0064BA425B96DB",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-wheatland-toyota-amphitheatre-7-15-2027--concerts-reggae/production/7105864",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wheatland-california-07-15-2027/event/1C0064BA425B96DB",
     "last_verified_at": null,
@@ -1058,11 +1058,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105864,
+        "url": "https://www.vividseats.com/stick-figure-tickets-wheatland-toyota-amphitheatre-7-15-2027--concerts-reggae/production/7105864",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1096,7 +1096,7 @@
     "ticketmaster_event_id": "0F0064BC18539F07",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-george-washington-07-17-2027/event/0F0064BC18539F07",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-george-gorge-amphitheatre-7-17-2027/production/7105856",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-george-washington-07-17-2027/event/0F0064BC18539F07",
     "last_verified_at": null,
@@ -1118,11 +1118,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105856,
+        "url": "https://www.vividseats.com/stick-figure-tickets-george-gorge-amphitheatre-7-17-2027/production/7105856",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

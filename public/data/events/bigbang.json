@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "0A00655ED2B19A8C",
     "ticketmaster_url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
     "seatgeek_url": "https://seatgeek.com/bigbang-tickets/inglewood-california-sofi-stadium-2027-03-13-7-pm/concert/18742067",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bigbang-tickets-inglewood-sofi-stadium-3-13-2027/production/7802209",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7802209,
+        "url": "https://www.vividseats.com/bigbang-tickets-inglewood-sofi-stadium-3-13-2027/production/7802209",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

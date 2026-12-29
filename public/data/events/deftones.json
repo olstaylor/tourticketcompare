@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "0C0065681C515955",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-dallas-texas-05-05-2027/event/0C0065681C515955",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/dallas-texas-dos-equis-pavilion-2027-05-05-7-pm/concert/18760666",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-dallas-dos-equis-pavilion-5-5-2027/production/7861671",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-dallas-texas-05-05-2027/event/0C0065681C515955",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861671,
+        "url": "https://www.vividseats.com/deftones-tickets-dallas-dos-equis-pavilion-5-5-2027/production/7861671",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -72,7 +72,7 @@
     "ticketmaster_event_id": "3A006565FDEA3689",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-san-antonio-texas-05-06-2027/event/3A006565FDEA3689",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/san-antonio-texas-frost-bank-center-2027-05-06-7-pm/concert/18760665",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-san-antonio-frost-bank-center-5-6-2027--concerts-rock/production/7861799",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-san-antonio-texas-05-06-2027/event/3A006565FDEA3689",
     "last_verified_at": null,
@@ -94,11 +94,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861799,
+        "url": "https://www.vividseats.com/deftones-tickets-san-antonio-frost-bank-center-5-6-2027--concerts-rock/production/7861799",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -132,7 +132,7 @@
     "ticketmaster_event_id": "3A0065658FD3C1B9",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-the-woodlands-texas-05-08-2027/event/3A0065658FD3C1B9",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-05-08-7-pm/concert/18760667",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-5-8-2027/production/7861725",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-the-woodlands-texas-05-08-2027/event/3A0065658FD3C1B9",
     "last_verified_at": null,
@@ -154,11 +154,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861725,
+        "url": "https://www.vividseats.com/deftones-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-5-8-2027/production/7861725",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -192,7 +192,7 @@
     "ticketmaster_event_id": "1E006565A7B23C66",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-albuquerque-new-mexico-05-10-2027/event/1E006565A7B23C66",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-05-10-7-pm/concert/18760668",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-albuquerque-first-financial-credit-union-amphitheater-5-10-2027/production/7836128",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-albuquerque-new-mexico-05-10-2027/event/1E006565A7B23C66",
     "last_verified_at": null,
@@ -214,11 +214,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7836128,
+        "url": "https://www.vividseats.com/deftones-tickets-albuquerque-first-financial-credit-union-amphitheater-5-10-2027/production/7836128",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -252,7 +252,7 @@
     "ticketmaster_event_id": "19006565BECF6E77",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-phoenix-arizona-05-12-2027/event/19006565BECF6E77",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-05-12-7-pm/concert/18760669",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-phoenix-talking-stick-resort-amphitheatre-5-12-2027/production/7861741",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-phoenix-arizona-05-12-2027/event/19006565BECF6E77",
     "last_verified_at": null,
@@ -274,11 +274,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861741,
+        "url": "https://www.vividseats.com/deftones-tickets-phoenix-talking-stick-resort-amphitheatre-5-12-2027/production/7861741",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -312,7 +312,7 @@
     "ticketmaster_event_id": "1C0065644933EF19",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-wheatland-california-05-16-2027/event/1C0065644933EF19",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/wheatland-california-toyota-amphitheatre-2027-05-16-7-pm/concert/18760670",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-wheatland-toyota-amphitheatre-5-16-2027/production/7861747",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-wheatland-california-05-16-2027/event/1C0065644933EF19",
     "last_verified_at": null,
@@ -334,11 +334,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861747,
+        "url": "https://www.vividseats.com/deftones-tickets-wheatland-toyota-amphitheatre-5-16-2027/production/7861747",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -372,7 +372,7 @@
     "ticketmaster_event_id": "0B006569EADF51F9",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-18-2027/event/0B006569EADF51F9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-18-2027/production/7861777",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-18-2027/event/0B006569EADF51F9",
     "last_verified_at": null,
@@ -394,11 +394,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861777,
+        "url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-18-2027/production/7861777",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -437,7 +437,7 @@
     "ticketmaster_event_id": "0B006570CF044A26",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-19-2027/production/7889074",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26",
     "last_verified_at": null,
@@ -459,11 +459,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7889074,
+        "url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-19-2027/production/7889074",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -502,7 +502,7 @@
     "ticketmaster_event_id": "1C00656449D2EF84",
     "ticketmaster_url": "https://www.ticketmaster.com/live-105-presents-deftones-north-american-concord-california-05-26-2027/event/1C00656449D2EF84",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/concord-california-toyota-pavilion-at-concord-2027-05-26-7-pm/concert/18760672",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-concord-toyota-pavilion-at-concord-5-26-2027/production/7861789",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/live-105-presents-deftones-north-american-concord-california-05-26-2027/event/1C00656449D2EF84",
     "last_verified_at": null,
@@ -524,11 +524,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861789,
+        "url": "https://www.vividseats.com/deftones-tickets-concord-toyota-pavilion-at-concord-5-26-2027/production/7861789",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -562,7 +562,7 @@
     "ticketmaster_event_id": "0F0065658F3F445E",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-auburn-washington-05-28-2027/event/0F0065658F3F445E",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/auburn-washington-white-river-amphitheatre-2027-05-28-7-pm/concert/18760677",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-auburn-white-river-amphitheatre-5-28-2027/production/7861713",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-auburn-washington-05-28-2027/event/0F0065658F3F445E",
     "last_verified_at": null,
@@ -584,11 +584,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861713,
+        "url": "https://www.vividseats.com/deftones-tickets-auburn-white-river-amphitheatre-5-28-2027/production/7861713",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -622,7 +622,7 @@
     "ticketmaster_event_id": "0F006564EF2BBAF8",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-ridgefield-washington-05-29-2027/event/0F006564EF2BBAF8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-ridgefield-cascades-amphitheater-5-29-2027/production/7861715",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-ridgefield-washington-05-29-2027/event/0F006564EF2BBAF8",
     "last_verified_at": null,
@@ -644,11 +644,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861715,
+        "url": "https://www.vividseats.com/deftones-tickets-ridgefield-cascades-amphitheater-5-29-2027/production/7861715",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -682,7 +682,7 @@
     "ticketmaster_event_id": "21006566D2151751",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-kansas-city-missouri-06-02-2027/event/21006566D2151751",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-kansas-city-morton-amphitheater-6-2-2027--concerts-rock/production/7861821",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-kansas-city-missouri-06-02-2027/event/21006566D2151751",
     "last_verified_at": null,
@@ -704,11 +704,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861821,
+        "url": "https://www.vividseats.com/deftones-tickets-kansas-city-morton-amphitheater-6-2-2027--concerts-rock/production/7861821",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -867,7 +867,7 @@
     "ticketmaster_event_id": "2D006565AEEEA3E2",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-charlotte-north-carolina-06-06-2027/event/2D006565AEEEA3E2",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-charlotte-truliant-amphitheater-6-6-2027--concerts-rock/production/7861831",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-charlotte-north-carolina-06-06-2027/event/2D006565AEEEA3E2",
     "last_verified_at": null,
@@ -889,11 +889,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861831,
+        "url": "https://www.vividseats.com/deftones-tickets-charlotte-truliant-amphitheater-6-6-2027--concerts-rock/production/7861831",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -927,7 +927,7 @@
     "ticketmaster_event_id": "0800656BF5D6B375",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-clarkston-michigan-06-08-2027/event/0800656BF5D6B375",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-clarkston-pine-knob-music-theatre-6-8-2027--concerts-rock/production/7861839",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-clarkston-michigan-06-08-2027/event/0800656BF5D6B375",
     "last_verified_at": null,
@@ -949,11 +949,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861839,
+        "url": "https://www.vividseats.com/deftones-tickets-clarkston-pine-knob-music-theatre-6-8-2027--concerts-rock/production/7861839",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -987,7 +987,7 @@
     "ticketmaster_event_id": "0500656521D03119",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-noblesville-indiana-06-09-2027/event/0500656521D03119",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-noblesville-ruoff-music-center-6-9-2027--concerts-rock/production/7861841",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-noblesville-indiana-06-09-2027/event/0500656521D03119",
     "last_verified_at": null,
@@ -1009,11 +1009,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861841,
+        "url": "https://www.vividseats.com/deftones-tickets-noblesville-ruoff-music-center-6-9-2027--concerts-rock/production/7861841",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1047,7 +1047,7 @@
     "ticketmaster_event_id": "1600656591D54484",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-cincinnati-ohio-06-11-2027/event/1600656591D54484",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-cincinnati-the-farmer-music-center-6-11-2027--concerts-rock/production/7861843",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-cincinnati-ohio-06-11-2027/event/1600656591D54484",
     "last_verified_at": null,
@@ -1069,11 +1069,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861843,
+        "url": "https://www.vividseats.com/deftones-tickets-cincinnati-the-farmer-music-center-6-11-2027--concerts-rock/production/7861843",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1107,7 +1107,7 @@
     "ticketmaster_event_id": "15006566B5036233",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-bristow-virginia-06-12-2027/event/15006566B5036233",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-bristow-jiffy-lube-live-6-12-2027/production/7861533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-bristow-virginia-06-12-2027/event/15006566B5036233",
     "last_verified_at": null,
@@ -1129,11 +1129,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861533,
+        "url": "https://www.vividseats.com/deftones-tickets-bristow-jiffy-lube-live-6-12-2027/production/7861533",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1167,7 +1167,7 @@
     "ticketmaster_event_id": "01006565E3D75D3E",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-virginia-beach-virginia-06-14-2027/event/01006565E3D75D3E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-6-14-2027/production/7861717",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-virginia-beach-virginia-06-14-2027/event/01006565E3D75D3E",
     "last_verified_at": null,
@@ -1189,11 +1189,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861717,
+        "url": "https://www.vividseats.com/deftones-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-6-14-2027/production/7861717",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1227,7 +1227,7 @@
     "ticketmaster_event_id": "02006566EB2226E5",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-camden-new-jersey-06-15-2027/event/02006566EB2226E5",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-camden-freedom-mortgage-pavilion-6-15-2027--concerts-rock/production/7861845",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-camden-new-jersey-06-15-2027/event/02006566EB2226E5",
     "last_verified_at": null,
@@ -1249,11 +1249,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861845,
+        "url": "https://www.vividseats.com/deftones-tickets-camden-freedom-mortgage-pavilion-6-15-2027--concerts-rock/production/7861845",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1287,7 +1287,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAF8Z",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAF8Z",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-forest-hills-forest-hills-stadium-at-west-side-tennis-club-6-17-2027--concerts-rock/production/7861861",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAF8Z",
     "last_verified_at": null,
@@ -1309,11 +1309,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861861,
+        "url": "https://www.vividseats.com/deftones-tickets-forest-hills-forest-hills-stadium-at-west-side-tennis-club-6-17-2027--concerts-rock/production/7861861",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1340,7 +1340,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAf3F",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf3F",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-forest-hills-forest-hills-stadium-at-west-side-tennis-club-6-18-2027/production/7887451",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf3F",
     "last_verified_at": null,
@@ -1362,11 +1362,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7887451,
+        "url": "https://www.vividseats.com/deftones-tickets-forest-hills-forest-hills-stadium-at-west-side-tennis-club-6-18-2027/production/7887451",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1393,7 +1393,7 @@
     "ticketmaster_event_id": "10006565F641FB21",
     "ticketmaster_url": "https://www.ticketmaster.ca/deftones-north-american-tour-2027-toronto-ontario-06-20-2027/event/10006565F641FB21",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-toronto-rbc-amphitheatre-6-20-2027/production/7861719",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/deftones-north-american-tour-2027-toronto-ontario-06-20-2027/event/10006565F641FB21",
     "last_verified_at": null,
@@ -1415,11 +1415,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861719,
+        "url": "https://www.vividseats.com/deftones-tickets-toronto-rbc-amphitheatre-6-20-2027/production/7861719",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

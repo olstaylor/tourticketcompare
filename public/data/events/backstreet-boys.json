@@ -102,7 +102,7 @@
     "ticketmaster_event_id": "170064FFDAFD8BF9",
     "ticketmaster_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-27-2026/event/170064FFDAFD8BF9",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-27-2026/production/7458998",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-27-2026/event/170064FFDAFD8BF9",
     "last_verified_at": "2026-12-21",
@@ -124,11 +124,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7458998,
-        "url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-27-2026/production/7458998",
-        "verified": true,
-        "last_verified_at": "2026-12-26",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -217,7 +217,7 @@
         "event_id": 7411798,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-31-2026/production/7411798",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -307,7 +307,7 @@
         "event_id": 7411796,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-1-1-2027/production/7411796",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -397,7 +397,7 @@
         "event_id": 7411804,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-1-2-2027/production/7411804",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -487,7 +487,7 @@
         "event_id": 7642086,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-12-2027/production/7642086",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -563,7 +563,7 @@
         "event_id": 7642084,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-13-2027/production/7642084",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -639,7 +639,7 @@
         "event_id": 7653663,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-14-2027/production/7653663",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -715,7 +715,7 @@
         "event_id": 7642088,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-19-2027/production/7642088",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -791,7 +791,7 @@
         "event_id": 7642104,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-20-2027/production/7642104",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -867,7 +867,7 @@
         "event_id": 7653779,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-21-2027/production/7653779",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -943,7 +943,7 @@
         "event_id": 7664274,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-26-2027--concerts-pop/production/7664274",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1019,7 +1019,7 @@
         "event_id": 7664276,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-27-2027--concerts-pop/production/7664276",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1095,7 +1095,7 @@
         "event_id": 7664850,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-2-28-2027/production/7664850",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1171,7 +1171,7 @@
         "event_id": 7679208,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-3-5-2027--concerts-pop/production/7679208",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1247,7 +1247,7 @@
         "event_id": 7679214,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-3-6-2027--concerts-pop/production/7679214",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1323,7 +1323,7 @@
         "event_id": 7696341,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-toronto-rogers-centre-3-7-2027--concerts-pop/production/7696341",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1389,7 +1389,7 @@
         "event_id": 7721612,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-12-29-2026/production/7721612",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1479,7 +1479,7 @@
         "event_id": 7939391,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-8-2027/production/7939391",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1557,7 +1557,7 @@
         "event_id": 7942981,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-9-2027--concerts-pop/production/7942981",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1635,7 +1635,7 @@
         "event_id": 7942983,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-11-2027--concerts-pop/production/7942983",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1713,7 +1713,7 @@
         "event_id": 7942985,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-12-2027--concerts-pop/production/7942985",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2099,7 +2099,7 @@
         "event_id": 7945567,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-23-2027/production/7945567",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2180,7 +2180,7 @@
         "event_id": 7945632,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-30-2027/production/7945632",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2261,7 +2261,7 @@
         "event_id": 7945634,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-7-31-2027/production/7945634",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2518,7 +2518,7 @@
         "event_id": 7951997,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-13-2027--concerts-pop/production/7951997",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2596,7 +2596,7 @@
         "event_id": 7951895,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-15-2027/production/7951895",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2674,7 +2674,7 @@
         "event_id": 7951999,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-16-2027--concerts-pop/production/7951999",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2752,7 +2752,7 @@
         "event_id": 7952001,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-18-2027--concerts-pop/production/7952001",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2830,7 +2830,7 @@
         "event_id": 7979371,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-19-2027--concerts-pop/production/7979371",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2908,7 +2908,7 @@
         "event_id": 7979375,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-6-20-2027--concerts-pop/production/7979375",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3132,7 +3132,7 @@
         "event_id": 7961923,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-24-2027/production/7961923",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3213,7 +3213,7 @@
         "event_id": 7961925,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-munich-allianz-arena-8-1-2027/production/7961925",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3375,7 +3375,7 @@
         "event_id": 7979139,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-hamburg-volksparkstadion-7-25-2027/production/7979139",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3456,7 +3456,7 @@
         "event_id": 7979401,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-4-2027--concerts-pop/production/7979401",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3534,7 +3534,7 @@
         "event_id": 7979405,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-6-2027--concerts-pop/production/7979405",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3604,7 +3604,7 @@
         "event_id": 7979407,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-7-2027--concerts-pop/production/7979407",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3682,7 +3682,7 @@
         "event_id": 7979395,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-8-2027--concerts-pop/production/7979395",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3760,7 +3760,7 @@
         "event_id": 7980670,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-10-2027/production/7980670",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3838,7 +3838,7 @@
         "event_id": 8023759,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-11-2027--concerts-pop/production/8023759",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -3916,7 +3916,7 @@
         "event_id": 7983867,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-13-2027--concerts-pop/production/7983867",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4066,7 +4066,7 @@
         "event_id": 8007472,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-14-2027--concerts-pop/production/8007472",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4144,7 +4144,7 @@
         "event_id": 8007474,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-15-2027--concerts-pop/production/8007474",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -4222,7 +4222,7 @@
         "event_id": 8006201,
         "url": "https://www.vividseats.com/backstreet-boys-tickets-london-the-o2---london-8-17-2027/production/8006201",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "stubhub": {

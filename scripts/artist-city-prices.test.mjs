@@ -897,7 +897,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   // 2026-11-07: most visitors are in the US and Canada, so when the cheapest
   // date is elsewhere the panel also names the cheapest US/Canada date.
   {
-    const panelOf = (main) => (main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/) || [])[0] || "";
+    const panelOf = (main) => (main.match(/<section class="cheap"[\s\S]*?<\/section>/) || [])[0] || "";
     const showIdsOf = (panel) => [...panel.replace(/&amp;/g, "&").matchAll(/showId=([^&"]+)/g)].map((m) => decodeURIComponent(m[1]));
     const basePanel = panelOf(page.main);
     assert(!/US and Canada/.test(basePanel), "an all-US board needs no regional line");
@@ -905,21 +905,22 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     const abroad = EVENTS.map((event) => (String(event.id) === cheapestId ? { ...event, country: "United Kingdom" } : event));
     const regionalPanel = panelOf((await render(artistPath, { events: abroad })).main);
     const ids = showIdsOf(regionalPanel);
-    assert(/Cheapest listed price of \d+ priced dates\./.test(text(regionalPanel)) && /Cheapest in the US and Canada: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
-    assert(ids.length === 2 && ids[0] === cheapestId && ids[1] !== cheapestId, `each line is its own date's tracked button (got ${ids})`);
-    assert(regionalPanel.replace(/&amp;/g, "&").split("ctaLocation=artist_cheapest").length === 3, "both lines keep the artist_cheapest location");
+    assert(/Lowest of \d+ priced nights on the sites we check\./.test(text(regionalPanel)) && /US and Canada: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
+    assert(ids.length === 1 && ids[0] === cheapestId, `the one tracked button is the cheapest night's own (got ${ids})`);
+    const regionalAnchor = regionalPanel.match(/<li><a href="#(show-[^"]+)"/)?.[1];
+    assert(regionalAnchor && regionalPanel.split("ctaLocation=artist_cheapest").length === 2, "the regional line opens its own night in the list");
   }
-  const mainWithoutCheapest = page.main.replace(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/, "");
+  const mainWithoutCheapest = page.main.replace(/<section class="cheap"[\s\S]*?<\/section>/, "");
   assert(!page.main.includes("artistNextDatesTitle"), "the artist page no longer repeats the first dates in a preview table above its board (owner decision 2026-12-21)");
-  assert(page.main.includes('id="artistShowBoard"') && page.main.includes('href="#artistShowBoard"'), "the date board and its jump link remain");
+  assert(page.main.includes('id="artistShowBoard"') && page.main.includes("data-night-list"), "the list of every night remains");
   assert(mainWithoutCheapest.includes("provider-cta"), "the date cards keep their tracked buttons");
   assert(page.main.includes("About prices, seller order"), "the priced artist page keeps the money disclosure");
   const unpriced = await render(artistPath, { withDb: false });
-  assert(unpriced.main.includes('href="#artistShowBoard"') && !unpriced.main.includes('provider-cta-priced'), "an outage keeps the date selector without inventing prices");
+  assert(unpriced.main.includes("data-night-list") && !unpriced.main.includes('provider-cta-priced'), "an outage keeps the date selector without inventing prices");
   assert(!unpriced.main.includes("Fees not confirmed"), "an outage prints no fee caveat for prices it does not show");
   assert(unpriced.robots === page.robots && page.html.includes(`rel="canonical" href="${ORIGIN}${artistPath}"`), "pricing does not change artist SEO policy");
   const empty = await render(artistPath, { events: [] });
-  assert(!empty.main.includes('href="#artistShowBoard"') && !empty.main.includes('money-disclosure'), "an empty board has neither a jump nor ranking disclosure");
+  assert(!empty.main.includes("data-night-list") && !empty.main.includes('money-disclosure'), "an empty board has neither a night list nor ranking disclosure");
 }
 
 // ── the homepage shows the next dates' prices (revenue-per-visitor test 2) ──

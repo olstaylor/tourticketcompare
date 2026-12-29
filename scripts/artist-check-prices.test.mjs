@@ -92,10 +92,10 @@ async function render(pathname, events, runtime = {}) {
     next: () => new Response("static-asset", { status: 200 })
   });
   const html = await response.text();
-  return { status: response.status, html, board: (html.match(/<section class="section-grid show-board"[\s\S]*?<\/section>/) || [""])[0] };
+  return { status: response.status, html, board: (html.match(/<section class="night-list"[\s\S]*?<\/section>/) || [""])[0] };
 }
 
-const cards = (board) => board.split('<article class="info-card show-card').slice(1).map((part) => part.split("</article>")[0]);
+const cards = (board) => board.split('<article class="night').slice(1).map((part) => part.split("</article>")[0]);
 const checkLinks = (html) => [...html.matchAll(/<a class="provider-cta[^"]*"[^>]*href="([^"]*)"[^>]*data-cta-location="event_card_check"/g)].map((m) => m[1].replace(/&amp;/g, "&"));
 
 // One date with no matched SeatGeek link, one with a matched link.
@@ -125,8 +125,6 @@ assert(checkLinks(matchedCard).length === 0, "a date with a matched SeatGeek lin
 assert(/showId=fixture-matched-event/.test(matchedCard.replace(/&amp;/g, "&")), "the matched date keeps its own event-level link");
 assert(!/not this date/.test(matchedCard), "the matched date shows no artist-page note");
 
-// The board carries the link for the client re-render.
-assert(/data-artist-checks="[^"]*artistSlug=/.test(page.board.replace(/&amp;/g, "&")), "the board publishes the verified link for hydration");
 
 // Without SeatGeek configured the button never renders (it would be refused).
 const unconfigured = await render(`/artists/${withSg.slug}`, [UNMATCHED], { IMPACT_SEATGEEK_ACCOUNT_SID: "", IMPACT_SEATGEEK_AUTH_TOKEN: "", IMPACT_SEATGEEK_CAMPAIGN_ID: "" });
@@ -160,8 +158,7 @@ for (const link of multiLinks.slice(1)) {
 }
 assert(!multiUnmatched.includes("data-artist-check-note") && /Site search · not this date/.test(multiUnmatched), "a card with matched sellers drops the repeated search sentence: each button already says it is not this date");
 assert(checkLinks(multiMatched).length === 4 && !/SeatGeek, /.test(multiMatched), "a matched SeatGeek date still gets the four search buttons but not SeatGeek's");
-const published = JSON.parse((multi.board.match(/data-artist-checks="([^"]*)"/)[1]).replace(/&quot;/g, '"').replace(/&amp;/g, "&"));
-assert(published.length === 5 && published.every((check) => check.href.startsWith("/api/out?")), "the board publishes all five links for hydration");
+assert(multiLinks.every((link) => link.pathname === "/api/out"), "every check button goes through /api/out");
 
 // /api/out builds the search destination itself and wraps it with Impact.
 const outEnv = { ...MARKETPLACE_ENV, ASSETS: { fetch: async (req) => new URL(req.url).pathname === "/data/artists.json" ? Response.json(artistList) : new Response("nf", { status: 404 }) } };

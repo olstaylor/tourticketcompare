@@ -390,9 +390,24 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   assert(!/fees are added at checkout/.test(html), "shared copy does not invent missing fee treatment");
 }
 
-// The "Lowest listed" line is qualified, and never appears on an incomplete comparison.
+// The artist page's closed night rows name the same lowest seller as the full
+// cards, and give no figure where the cards name none.
 {
   const { html } = await render(`/artists/${ARTIST.slug}`, fakeDb());
+  const row = (id) => text(/<summary class="night-row">([\s\S]*?)<\/summary>/.exec(card(html, id))?.[1]);
+  assert(/Vivid Seats USD\s+182$/.test(row(PRICED.id)), `the row names the lower of two sellers (got ${row(PRICED.id)})`);
+  assert(/StubHub International USD\s+150 before fees$/.test(row(SH_LOW.id)), `a StubHub row says before fees (got ${row(SH_LOW.id)})`);
+  assert(/Vivid Seats USD\s+240$/.test(row(SH_NOT_LOW.id)), `StubHub's smaller before-fee figure is not the row's price (got ${row(SH_NOT_LOW.id)})`);
+  assert(text(card(html, SH_NOT_LOW.id)).includes("Why not StubHub at USD 200? That price is before fees"), "and the open night says why");
+  assert(/sellers with a price Compare$/.test(row(MIXED_CCY.id)), `two currencies give no figure (got ${row(MIXED_CCY.id)})`);
+  assert(!/\d/.test(row(CHECKED.id).replace(/^\w+, \w+ \d+(?:, \d+)?/, "")) && /See sellers$/.test(row(CHECKED.id)), `no fresh price gives no figure (got ${row(CHECKED.id)})`);
+  const fees = text(card(html, PRICED.id));
+  assert(fees.includes("Resale, says fees are included") && fees.includes("Resale, fees not confirmed"), "each priced seller states its fee basis");
+}
+
+// The "Lowest listed" line is qualified, and never appears on an incomplete comparison.
+{
+  const { html } = await render(`/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`, fakeDb());
   const low = (id) => /<p class="provider-cta-lowest">([\s\S]*?)<\/p>/.exec(card(html, id))?.[1] || "";
   const priced = text(low(PRICED.id));
   assert(/Lowest listed: USD\s+182 on Vivid Seats/.test(priced), "two fresh same-currency prices name the lower one");

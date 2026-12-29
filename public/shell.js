@@ -367,6 +367,7 @@
   // posts and the compare hub: after the first panel (short answer, ticket
   // routes or hero), so the links sit in the first screens on mobile.
   var sellingSoonAnchor = SELLING_SOON_PATHS.indexOf(sellingSoonPath) === -1 ? null : (
+    document.querySelector("#mainContent .tour-page > .night-list") ||
     document.querySelector("#mainContent .artist-page > .show-board") ||
     // Homepage: after the "Next dates" panels, not under the hero. The box
     // arrives after an API call (~2-3 s on a slow phone); inserting it above
@@ -437,9 +438,9 @@
   }
   // "My shows" (public/my-shows.js): save buttons on artist-page show cards and
   // the /my-shows list. Loaded only where one of them exists.
-  if (document.querySelector("[data-my-shows]") || (/^\/artists\//.test(window.location.pathname) && document.querySelector("article.show-card[data-event-id]"))) {
+  if (document.querySelector("[data-my-shows]") || (/^\/artists\//.test(window.location.pathname) && document.querySelector("article.show-card[data-event-id], article.night[data-event-id]"))) {
     var mine = document.createElement("script");
-    mine.src = "/my-shows.js?v=20261222a";
+    mine.src = "/my-shows.js?v=20261229a";
     mine.defer = true;
     document.body.appendChild(mine);
   }

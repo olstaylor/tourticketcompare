@@ -104,6 +104,7 @@ export const STEPS = [
   { id: "test:face-values",                       lane: "quick",  run: "npm run test:face-values" },
   { id: "test:artist-check-prices",               lane: "quick",  run: "npm run test:artist-check-prices" },
   { id: "test:price-notes",                       lane: "quick",  run: "npm run test:price-notes" },
+  { id: "test:tour-nights",                       lane: "quick",  run: "npm run test:tour-nights" },
   { id: "test:price-disclosure-fields",            lane: "quick",  run: "npm run test:price-disclosure-fields" },
   { id: "test:price-wording",                     lane: "quick",  run: "npm run test:price-wording" },
   { id: "test:provider-order",                    lane: "quick",  run: "npm run test:provider-order" },

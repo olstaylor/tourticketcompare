@@ -51,7 +51,7 @@
   var m = window.location.pathname.match(/^\/artists\/([a-z0-9-]+)/);
   if (m) {
     var artistSlug = m[1];
-    document.querySelectorAll("article.show-card[data-event-id]").forEach(function (card) {
+    document.querySelectorAll("article.show-card[data-event-id], article.night[data-event-id]").forEach(function (card) {
       var id = card.getAttribute("data-event-id");
       var actions = card.querySelector(".show-card-actions");
       if (!id || !actions || actions.querySelector("[data-save-show]")) return;

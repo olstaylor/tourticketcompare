@@ -252,6 +252,7 @@ async function selfTest() {
         if (value === 'x') status = 503; else body = {sha: integrated ? (process.env.MOCK_ADVANCED_AFTER_WRITE ? 'd' : 'c').repeat(40) : value.repeat(40)};
       } else if (path.includes('/pulls?')) body = [pr];
       else if (path.endsWith('/pulls/1')) body = pr;
+      else if (method === 'GET' && path.includes('/git/ref/heads/')) body = {object: {sha: (process.env.MOCK_CHANGED_PR === 'head' ? 'd' : 'c').repeat(40)}};
       else if (path.includes('/git/commits/')) body = {sha: '${"c".repeat(40)}', parents: [{sha: (process.env.MOCK_BAD_PARENT ? 'b' : 'a').repeat(40)}]};
       else if (path.includes('/compare/')) body = {status: process.env.MOCK_ADVANCED_AFTER_WRITE ? 'ahead' : 'diverged', merge_base_commit: {sha: (process.env.MOCK_ADVANCED_AFTER_WRITE ? 'c' : 'a').repeat(40)}};
       else if (path.includes('/check-runs?')) body = {check_runs: [{status: 'completed', conclusion: 'success'}]};
@@ -370,6 +371,7 @@ async function selfTest() {
         else if (path.endsWith('/commits/main')) body = {sha: (merged ? head : phase).repeat(40)};
         else if (path.includes('/pulls?')) body = [pr];
         else if (path.endsWith('/pulls/1')) body = pr;
+        else if (method === 'GET' && path.includes('/git/ref/heads/')) body = {object: {sha: head.repeat(40)}};
         else if (path.includes('/check-runs?')) { body = {check_runs: [{status: 'completed', conclusion: 'success'}]}; if (head === 'c') phase = process.env.MOCK_MOVE || 'b'; }
         else if (path.includes('/actions/runs?')) body = {workflow_runs: []};
         else if (method === 'GET' && path.includes('/git/commits/' + 'c'.repeat(40))) body = {sha: 'c'.repeat(40), message: 'stamps', parents: [{sha: 'a'.repeat(40)}]};

@@ -550,8 +550,8 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   );
   assert(!/(?:[$£€]\s?|\b(?:USD|CAD|AUD|GBP|EUR)\s+)\d/.test(page.title), "no currency figure appears in the title");
   // Two sites priced the next date, so the snippet names the cheaper one.
-  assert(page.description.includes("starting from US$182.00 listed at Vivid Seats"), `the snippet answers with the next date's cheapest listed price (got ${page.description})`);
-  assert(/: 3 dates, Sep 10\u201314, 2026\. Sep 10: /.test(page.description), `a multi-date city states its count and venue-local range, then names the date the price belongs to (got ${page.description})`);
+  assert(page.description.includes("Cheapest Sep 10: US$182.00 at Vivid Seats"), `the snippet names the cheapest listed date, site and price (got ${page.description})`);
+  assert(/: 3 dates, Sep 10\u201314, 2026\. Cheapest Sep 10: /.test(page.description), `a multi-date city states its count and venue-local range, then names the date the price belongs to (got ${page.description})`);
   assert(/Sep 10: /.test(page.description), "the snippet identifies the venue-local show date");
   assert(page.description.includes("checked 2026-08-09 09:00 UTC. Check fees."), "the snippet carries capture time and a fee caveat");
   for (const pattern of [/<meta property="og:description" content="([^"]*)"/, /<meta name="twitter:description" content="([^"]*)"/]) {
@@ -568,9 +568,15 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(offers >= 0 && faqQuestions >= 0, "structured data still parses");
 
   const cheaperLater = await render(RUN_PATH, { priceRows: PRICE_ROWS.map((row) => row.event_id === RUN_B.id ? { ...row, low_price: 99 } : row) });
-  assert(cheaperLater.description.includes("US$182.00") && !cheaperLater.description.includes("US$99.00"), "a cheaper later date never becomes a city-wide starting price");
+  assert(
+    new RegExp(`Cheapest Sep 1[23]: US\\$99\\.00 at `).test(cheaperLater.description) && !cheaperLater.description.includes("US$182.00"),
+    `a cheaper later date leads the snippet, with its own date and site (got ${cheaperLater.description})`
+  );
+  assert(!/starting from US\$99\.00|Starting from US\$99\.00/.test(cheaperLater.description), "a cheaper date is never quoted as a bare 'starting from' price");
   const noNextPrice = await render(RUN_PATH, { priceRows: PRICE_ROWS.filter((row) => row.event_id !== RUN_A.id) });
-  assert(!/Starting from|Cheapest listed/.test(noNextPrice.description), "a missing price on the next date does not borrow another date's price");
+  assert(!/Starting from|Cheapest listed/.test(noNextPrice.description), "a missing price on the next date is never quoted as a starting price");
+  const firstUnpriced = await render(RUN_PATH, { priceRows: [...PRICE_ROWS.filter((row) => row.event_id !== RUN_A.id), { event_id: RUN_C.id, provider: "vivid-seats", low_price: 200, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source: "vividseats_impact_marketplace_api" }] });
+  assert(/Cheapest Sep 14: US\$200\.00 at Vivid Seats/.test(firstUnpriced.description) && !/Sep 10: /.test(firstUnpriced.description), `with the first date unpriced and two later dates priced, the snippet names the cheapest priced date (got ${firstUnpriced.description})`);
   const mixed = await render(RUN_PATH, { priceRows: PRICE_ROWS.map((row) => row.event_id === RUN_A.id && row.provider === "ticketnetwork" ? { ...row, currency: "CAD" } : row) });
   assert(!/Starting from|Cheapest listed/.test(mixed.description), "conflicting same-event currencies suppress the snippet price");
   const expired = await render(RUN_PATH, { priceRows: PRICE_ROWS.map((row) => ({ ...row, expires_at: "2026-08-01T00:00:00Z" })) });

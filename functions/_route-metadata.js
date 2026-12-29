@@ -339,7 +339,7 @@ export const TRUST_ROUTES = {
     description:
       "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.",
     indexable: true,
-    lastmod: "2026-12-26"
+    lastmod: "2026-12-29"
   },
   "/compare-concert-ticket-prices": {
     title: "Compare Artist Ticket Prices by Show | Tour Ticket Compare",
@@ -355,7 +355,7 @@ export const TRUST_ROUTES = {
       "Browse major artist pages with verified ticket links where available and practical buying guidance on what to check before checkout.",
     indexable: true,
     breadcrumb: [{ name: "Artists", path: "/artists" }],
-    lastmod: "2026-12-26"
+    lastmod: "2026-12-29"
   },
   "/guides": {
     title: "Concert Ticket Buying Guides | Tour Ticket Compare",

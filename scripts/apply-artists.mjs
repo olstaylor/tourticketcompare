@@ -329,7 +329,9 @@ function buildEvent(row, verificationStatus = "needs_recheck", now = Date.now())
     ticketmaster_url: tmUrl,
     seatgeek_url: clean(row.seatgeek_url),
     vividseats_url: clean(row.vividseats_url),
-    source_type: "ticketmaster",
+    // A show only SeatGeek sells has no Ticketmaster identity. The AI price
+    // lookup leaves these rows out: SeatGeek's API terms bar AI applications.
+    source_type: !tmEventId && !tmDiscoveryEventId && clean(row.seatgeek_url) ? "seatgeek" : "ticketmaster",
     source_url: tmUrl,
     last_verified_at: null,
     // Explicit publishability state read by the runtime CTA/redirect gates
@@ -355,6 +357,9 @@ function buildEvent(row, verificationStatus = "needs_recheck", now = Date.now())
   if (tmDiscoveryEventId) {
     event.ticketmaster_discovery_event_id = tmDiscoveryEventId;
   }
+  // Both sources of a SeatGeek link here confirm it as the seller: Ticketmaster's own
+  // record pointing there, or SeatGeek's is_open flag (check-major-shows.mjs).
+  if (!tmUrl && clean(row.seatgeek_url)) event.official_seller = "seatgeek";
   if (timezone) event.timezone = timezone;
   if (status) event.status = status;
   const publicOnsaleAt = clean(row.public_onsale_at);
@@ -572,6 +577,10 @@ function runSelfTest() {
   assert("built event stores Discovery id top-level", event.ticketmaster_discovery_event_id === "vv1AAZkOVGkdF4IwR");
   assert("built event stores Discovery id in provider metadata", event.provider_links.ticketmaster.discovery_event_id === "vv1AAZkOVGkdF4IwR");
   assert("built event source_type is ticketmaster", event.source_type === "ticketmaster");
+  const sgUrl = "https://seatgeek.com/slash-tickets/x/concert/18632497";
+  assert("a row with only a SeatGeek link is sourced to SeatGeek", buildEvent({ ...goodRow, seatgeek_url: sgUrl }).source_type === "seatgeek");
+  assert("SeatGeek is named the official seller only when Ticketmaster has no link of its own", buildEvent({ ...goodRow, ticketmaster_url: "", seatgeek_url: sgUrl }).official_seller === "seatgeek" && !("official_seller" in buildEvent({ ...goodRow, ticketmaster_url: "https://www.ticketmaster.com/event/E1", seatgeek_url: sgUrl })));
+  assert("a Ticketmaster-listed show SeatGeek sells stays sourced to Ticketmaster", buildEvent({ ...goodRow, seatgeek_url: sgUrl, ticketmaster_discovery_event_id: "vv1" }).source_type === "ticketmaster");
   assert("built event blanks event_name when the row has none", event.event_name === "");
   assert(
     "built event carries the row's API listing title verbatim as event_name",

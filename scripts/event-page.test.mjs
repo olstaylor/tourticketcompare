@@ -816,6 +816,19 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   assert(only.top === "USD 90 on Vivid Seats" && only.button === "vivid-seats" && !only.body.includes(LEFT_OUT), "a date only Vivid Seats prices still shows that price");
 }
 
+// ─── the venue's own seller is named as the official one ────────────────────
+
+{
+  const OFFICIAL = fixtureEvent("fixture-official-seatgeek", "2026-11-30T01:00:00Z", { official_seller: "seatgeek" }, { ticketmaster: false });
+  const list = [...EVENTS, OFFICIAL];
+  for (const target of [pathOf(OFFICIAL), `/artists/${ARTIST.slug}`]) {
+    const cardHtml = card((await render(target, list)).html, OFFICIAL.id);
+    assert(/SeatGeek Official seller, may include resale/.test(text(cardHtml)), `SeatGeek is named the official seller on ${target}`);
+    assert(!/(?:StubHub International|TicketNetwork|Vivid Seats) Official seller/.test(text(cardHtml)), "and no other site is");
+  }
+  assert(!/Official seller/.test(text(card((await render(pathOf(PRICED), list)).html, PRICED.id))), "a date without that record names none");
+}
+
 // ─── richer-page pilot ──────────────────────────────────────────────────────
 
 {

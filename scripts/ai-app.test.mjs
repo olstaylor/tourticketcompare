@@ -38,6 +38,8 @@ function show(n, city) {
 
 // 12 dates in Chicago and one in Boston.
 const EVENTS = [...Array.from({ length: 12 }, (_, i) => show(i + 1, "Chicago")), show(13, "Boston")];
+// Known only from SeatGeek: it must never reach an assistant.
+const SEATGEEK_ONLY = { ...show(14, "Norman"), id: "sg-harry-styles-2026-norman-1000014" };
 const price = (event, provider, low_price, source) => ({ event_id: event.id, provider, low_price, currency: "USD", verified_at: "2026-08-09T09:00:00Z", expires_at: "2026-08-10T09:00:00Z", source });
 const ROWS = [
   price(EVENTS[0], "vivid-seats", 182, "vividseats_impact_marketplace_api"),
@@ -61,7 +63,7 @@ const db = {
 
 const assets = new Map();
 for (const file of ["data/catalog.json", "data/artists.json"]) assets.set(`/${file}`, await read(file));
-assets.set("/data/events.json", JSON.stringify(EVENTS));
+assets.set("/data/events.json", JSON.stringify([...EVENTS, SEATGEEK_ONLY]));
 
 const env = (extra = {}) => ({
   AI_APP_ENABLED: "true", DEMAND_DB: db,
@@ -105,6 +107,8 @@ assert.equal((await send(null, { method: "GET" })).status, 405);
 // An answer: two database reads, ten dates at most, approved sellers only.
 queries.length = 0;
 const answer = (await call({ artist: SLUG })).body.result.structuredContent;
+// Shows known only from SeatGeek are neither listed nor counted.
+assert.equal(answer.upcomingDates, EVENTS.length);
 assert.equal(queries.length, 2, "one price read and one check read");
 assert.equal(answer.dates.length, AI_APP_MAX_DATES);
 assert.ok(queries.every((q) => !q.bindings.includes(EVENTS[11].id)), "dates not returned are not read");
@@ -119,6 +123,13 @@ assert.match((await call({ artist: SLUG }, { query: "?app=evil\"" })).body.resul
 
 // With a city already given, a cut-off list does not ask for one again.
 assert.match(answer.message, /Ask with a city to narrow\.$/);
+const listedEvents = assets.get("/data/events.json");
+assets.set("/data/events.json", JSON.stringify([SEATGEEK_ONLY]));
+const seatGeekTour = (await call({ artist: SLUG })).body.result.structuredContent;
+assert.equal(seatGeekTour.upcomingDates, 0);
+assert.match(seatGeekTour.message, /^No upcoming /);
+assets.set("/data/events.json", listedEvents);
+
 const many = (await call({ artist: SLUG, city: "Chicago" })).body.result.structuredContent;
 assert.match(many.message, /dates in Chicago\. The rest are on the artist page\.$/);
 

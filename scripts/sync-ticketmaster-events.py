@@ -97,6 +97,10 @@ THROTTLE_BREAKER_AFTER = 3
 # `onsale` (owner-approved 2026-10-09; existing rows already keep their links
 # when they are rescheduled).
 PROPOSABLE_STATUS_CODES = {"onsale", "rescheduled", ""}
+# The value Ticketmaster itself sends for "public on-sale to be announced". The
+# pages print it as exactly that (publicOnsaleLabel) and the on-sale calendar
+# ignores it; the nightly field sync replaces it once a real time is published.
+PUBLIC_ONSALE_TBA = "9999-12-31T06:00:00Z"
 # A rescheduled date further out than this is treated as a placeholder.
 RESCHEDULED_MAX_DAYS = 450
 
@@ -125,13 +129,20 @@ PREMIUM_LISTING_NAME_RE = re.compile(r"\b(?:venue premium|premium priced seat(?:
 # A listing that says the event ticket is not included ("Charli xcx | Vinyl
 # Room Upgrade (TICKET NOT INCLUDED)") is by its own words not admission to the
 # concert. Mirrors TICKET_NOT_INCLUDED_RE in functions/_event-pages.js.
-TICKET_NOT_INCLUDED_RE = re.compile(r"\bticket not included\b|\bdoes not include\b[^|()]{0,40}\bticket\b|\badd-on\b|\bvip sound ?check\b", re.IGNORECASE)
+TICKET_NOT_INCLUDED_RE = re.compile(r"\bticket not included\b|\bdoes(?: not|n['\u2019]?t) include\b[^|()]{0,40}\bticket\b|\badd-on\b|\bvip sound ?check\b", re.IGNORECASE)
 
 # A named listening event does not establish a live performance by the artist.
 LISTENING_EVENT_RE = re.compile(r"\blistening\s+(?:experience|party|session)\b", re.IGNORECASE)
 
 PLACEHOLDER_MARKERS = ("localhost", "example.com", "placeholder", "replace-me", "tbd")
 AFFILIATE_WRAPPER_HOSTS = {"ticketmaster.evyy.net"}
+# Some venues sell through SeatGeek, not Ticketmaster (AT&T Stadium, M&T Bank
+# Stadium, Nissan Stadium, Delta Center). Ticketmaster still lists those shows
+# but points at the SeatGeek event page, sometimes inside an email-security
+# wrapper. Owner decision 2026-12-29: cover shows sold only through SeatGeek.
+SEATGEEK_HOSTS = {"seatgeek.com", "www.seatgeek.com"}
+SEATGEEK_EVENT_PATH_RE = re.compile(r"/concert/\d+$")
+URLDEFENSE_RE = re.compile(r"^https://urldefense\.com/v3/__(https?):/{1,2}(.+?)__;", re.IGNORECASE)
 
 # Stable machine-readable withhold reason codes. Each key is emitted by exactly
 # one call site in classify_event() (the self-test enforces that the catalogue
@@ -310,6 +321,25 @@ def resolve_ticketmaster_url(raw_url):
         "url_resolution_status": "wrapper_resolved",
         "parsed": resolved,
     }
+
+
+def seatgeek_seller_url(resolved_url):
+    """The clean SeatGeek event URL when Ticketmaster's own record for a show
+    sends buyers to SeatGeek, else "". Only the event page itself counts
+    (.../concert/<id>, the same shape the runtime link gate requires); query
+    and fragment are dropped so no tracking parameter is ever stored."""
+    raw = (resolved_url or "").strip()
+    wrapped = URLDEFENSE_RE.match(raw)
+    if wrapped:
+        raw = f"{wrapped.group(1).lower()}://{wrapped.group(2)}"
+    try:
+        parsed = urllib.parse.urlparse(raw)
+    except ValueError:
+        return ""
+    path = parsed.path.rstrip("/")
+    if parsed.scheme.lower() != "https" or (parsed.hostname or "").lower() not in SEATGEEK_HOSTS:
+        return ""
+    return f"https://seatgeek.com{path}" if SEATGEEK_EVENT_PATH_RE.search(path) else ""
 
 
 def storefront_event_id_from_url(parsed_url):
@@ -609,19 +639,35 @@ def rescheduled_too_far(datetime_iso, now_iso):
 def pending_public_onsale(tm_event, status_code, now_iso):
     """The verbatim public on-sale time when an `offsale` date has one in the
     future, else "". Such a date is proposable (auto-ingest PR 5): it is shown
-    with no ticket button until that time. Anything else that is not on sale
-    (cancelled, postponed, offsale with no future public sale) stays withheld."""
+    with no ticket button until that time. A date with a presale ahead but its
+    public time still to be announced (Bon Jovi, Truist Park, Dec 2026) carries
+    Ticketmaster's own to-be-announced value. Anything else that is not on sale
+    (cancelled, postponed, offsale with no future sale) stays withheld."""
     if status_code != "offsale":
         return ""
     raw = str(((tm_event.get("sales") or {}).get("public") or {}).get("startDateTime") or "").strip()
     try:
-        start = datetime.fromisoformat(raw.replace("Z", "+00:00"))
         now = datetime.fromisoformat(now_iso.replace("Z", "+00:00"))
+        if not raw:
+            return PUBLIC_ONSALE_TBA if presale_still_ahead(tm_event, now) else ""
+        start = datetime.fromisoformat(raw.replace("Z", "+00:00"))
     except ValueError:
         return ""
     if start.tzinfo is None:
         return ""
     return raw if start > now else ""
+
+
+def presale_still_ahead(tm_event, now):
+    """True when any of the date's own presale windows opens after `now`."""
+    for window in presale_windows(tm_event):
+        try:
+            start = datetime.fromisoformat(window["start"].replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if start.tzinfo is not None and start > now:
+            return True
+    return False
 
 
 def presale_windows(tm_event):
@@ -705,6 +751,7 @@ def classify_event(tm_event, *, attraction_id, allowed_hosts, existing_event_ids
     resolved_parsed = resolution["parsed"]
     resolved_url_host_allowed = False
     storefront_event_id = ""
+    seatgeek_url = seatgeek_seller_url(resolved_url)
     if url_resolution_status == "missing_url":
         withhold("missing_url", "missing ticketmaster url")
     elif url_resolution_status == "malformed_raw_url":
@@ -714,7 +761,7 @@ def classify_event(tm_event, *, attraction_id, allowed_hosts, existing_event_ids
     elif url_resolution_status == "wrapper_malformed_destination":
         withhold("wrapper_malformed_destination", "ticketmaster.evyy.net wrapper u= destination is malformed")
 
-    if resolved_parsed:
+    if resolved_parsed and not seatgeek_url:
         if resolved_parsed.scheme.lower() != "https":
             withhold("url_not_https", "resolved ticketmaster url is not HTTPS")
         resolved_url_host_allowed = bool(resolved_url_host) and host_allowed(resolved_url_host, allowed_hosts)
@@ -849,7 +896,9 @@ def classify_event(tm_event, *, attraction_id, allowed_hosts, existing_event_ids
         # The resolved storefront URL a downstream write-to-PR step would
         # publish (direct URL as-is, or the unwrapped affiliate destination).
         # Empty when the URL is missing/malformed — such rows are withheld.
-        "ticketmaster_url": resolved_url,
+        "ticketmaster_url": "" if seatgeek_url else resolved_url,
+        # Set only when Ticketmaster's record names SeatGeek as the seller.
+        "seatgeek_url": seatgeek_url,
         "raw_url_host": raw_url_host,
         "resolved_url_host": resolved_url_host,
         "url_resolution_status": url_resolution_status,
@@ -980,6 +1029,11 @@ def fetch_discovery_events(api_key, base, attraction_id, timeout_ms, fetch_page=
 # ─── Reporting ───────────────────────────────────────────────────────────────
 
 
+def attraction_ids(entry):
+    """The registry's verified attraction id, then any verified second billings."""
+    return [entry["ticketmaster_attraction_id"], *(entry.get("ticketmaster_also_billed_as") or [])]
+
+
 def build_artist_report(entry, artist, events_by_slug, allowed_hosts, api_key, base, timeout_ms,
                         tombstones_by_slug=None):
     slug = entry["slug"]
@@ -1013,16 +1067,24 @@ def build_artist_report(entry, artist, events_by_slug, allowed_hosts, api_key, b
         )
         return report
 
-    tm_events, fetch_warning = fetch_discovery_events(
-        api_key, base, entry["ticketmaster_attraction_id"], timeout_ms
-    )
-    if tm_events is None:
-        report["live_lookup"] = "failed"
-        report["warnings"].append(f"{fetch_warning} No files were written.")
-        return report
+    # Ticketmaster files some of an act's tours under a second billing ("Slash
+    # Feat. Myles Kennedy And The Conspirators"): every listed id is read, and
+    # each date must still name the id it was found under.
+    tm_events = []
+    billed_under = {}
+    for attraction_id in attraction_ids(entry):
+        found, fetch_warning = fetch_discovery_events(api_key, base, attraction_id, timeout_ms)
+        if found is None:
+            report["live_lookup"] = "failed"
+            report["warnings"].append(f"{fetch_warning} No files were written.")
+            return report
+        if fetch_warning:
+            report["warnings"].append(fetch_warning)
+        for tm_event in found:
+            if tm_event.get("id") not in billed_under:
+                billed_under[tm_event.get("id")] = attraction_id
+                tm_events.append(tm_event)
     report["live_lookup"] = "ok"
-    if fetch_warning:
-        report["warnings"].append(fetch_warning)
 
     existing = events_by_slug.get(slug, [])
     existing_event_ids = set()
@@ -1073,7 +1135,7 @@ def build_artist_report(entry, artist, events_by_slug, allowed_hosts, api_key, b
     for tm_event in tm_events:
         row = classify_event(
             tm_event,
-            attraction_id=entry["ticketmaster_attraction_id"],
+            attraction_id=billed_under[tm_event.get("id")],
             allowed_hosts=allowed_hosts,
             existing_event_ids=existing_event_ids,
             existing_venue_keys=existing_venue_keys,
@@ -1578,6 +1640,31 @@ def self_test():
     check("offsale with a future public on-sale is proposable", "status_not_onsale" not in codes_for(
         make_event(dates=offsale, sales={"public": {"startDateTime": "2026-07-01T09:00:00Z"}})))
     check("offsale with no public on-sale stays withheld", "status_not_onsale" in codes_for(make_event(dates=offsale)))
+    tba_sale = {"public": {"startTBA": True}, "presales": [
+        {"name": "Fan Club Presale", "startDateTime": "2026-07-01T13:00:00Z", "endDateTime": "2026-07-03T03:00:00Z"}]}
+    presale_only = classify(make_event(dates=offsale, sales=tba_sale))
+    check("offsale with a presale ahead and its public time to be announced is proposed as TBA",
+          presale_only["disposition"] == "proposed" and presale_only["public_onsale_at"] == PUBLIC_ONSALE_TBA)
+    check("offsale whose only presale has passed stays withheld", "status_not_onsale" in codes_for(
+        make_event(dates=offsale, sales={"presales": [{"name": "P", "startDateTime": "2026-01-01T13:00:00Z"}]})))
+    sg_url = "https://seatgeek.com/u2-tickets/arlington-texas-at-t-stadium-2027-09-27-7-30-pm/concert/18744739"
+    wrap = lambda url: "https://ticketmaster.evyy.net/c/1/2/3?u=" + urllib.parse.quote(url, safe="") + "&utm_medium=affiliate"
+    for label, url in (
+        ("direct", sg_url), ("wrapped", wrap(sg_url)),
+        ("email-security wrapped", wrap(f"https://urldefense.com/v3/__{sg_url}__;!!Ge!pD$")),
+        ("email-security wrapped, single slash", wrap(f"https://urldefense.com/v3/__{sg_url.replace('//', '/', 1)}__;!!Ge!pD$")),
+        ("with a query", sg_url + "?aid=1#x"),
+    ):
+        sg_row = classify(make_event(url=url))
+        check(f"a show Ticketmaster sends to SeatGeek ({label}) is proposed with the clean SeatGeek link and no Ticketmaster link",
+              sg_row["disposition"] == "proposed" and sg_row["seatgeek_url"] == sg_url and sg_row["ticketmaster_url"] == "")
+    for url in ("https://seatgeek.com/u2-tickets", "http://seatgeek.com/x/concert/1", "https://seatgeek.com.evil.test/x/concert/1",
+                f"https://urldefense.com/v3/__https://evil.test/x/concert/1__;!!Ge!pD$"):
+        check(f"'{url}' is not taken as a SeatGeek seller link",
+              classify(make_event(url=url))["disposition"] == "withheld" and classify(make_event(url=url))["seatgeek_url"] == "")
+    check("a normal Ticketmaster row carries no SeatGeek link", classify(make_event())["seatgeek_url"] == "")
+    check("picnic add-on that doesn't include a ticket is withheld", "travel_package_listing" in codes_for(
+        make_event(name="Fine Foods Picnics-Doesn't Include Event Ticket- RAYE")))
     check("offsale whose public on-sale already passed stays withheld", "status_not_onsale" in codes_for(
         make_event(dates=offsale, sales={"public": {"startDateTime": "2026-01-01T09:00:00Z"}})))
     check("a far-off rescheduled placeholder date stays withheld", rescheduled_too_far("2029-05-22T19:00:00Z", "2026-10-09T00:00:00Z"))
@@ -1588,6 +1675,9 @@ def self_test():
         make_event(dates={**offsale, "status": {"code": "postponed"}}, sales={"public": {"startDateTime": "2026-07-01T09:00:00Z"}})))
     check("pending public on-sale is carried verbatim", pending_public_onsale(
         {"sales": {"public": {"startDateTime": "2026-07-01T09:00:00Z"}}}, "offsale", "2026-06-10T00:00:00Z") == "2026-07-01T09:00:00Z")
+    check("a second billing is read after the main attraction id",
+          attraction_ids({"ticketmaster_attraction_id": "K1", "ticketmaster_also_billed_as": ["K2"]}) == ["K1", "K2"]
+          and attraction_ids({"ticketmaster_attraction_id": "K1"}) == ["K1"])
     presale_row = classify(make_event(sales={"presales": [
         {"name": "Artist Presale", "startDateTime": "2026-06-20T14:00:00Z", "endDateTime": "2026-06-21T03:00:00Z",
          "description": "Use code SECRET", "url": "https://example.com/p"}, "junk"]}))

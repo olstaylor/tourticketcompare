@@ -47,6 +47,12 @@ export const SLOW_PER_WEEK = 3;
 // least this much, counting an arena date as 1 and a stadium date as 2 (just_announced_demand in
 // the roster forecast). So ten arenas, or five stadiums. Theatre and club dates count nothing.
 export const BIG_TOUR_MIN_DEMAND = 10;
+// Owner decision 2026-12-29: "we shouldn't be missing major tours like this, regardless of our
+// three a week limit". Big tours (above, or a headline US stadium date, or arena/stadium dates worth
+// the same score on SeatGeek's schedule: check-major-shows.mjs) neither wait for a slot nor use one.
+// Every other check still applies. This bound only keeps one run inside its time budget; the rest go
+// the next day.
+export const MAJOR_PER_RUN = 10;
 const caps = (today) => (today >= SLOW_FROM ? [SLOW_PER_DAY, SLOW_PER_WEEK] : [MAX_PER_DAY, MAX_PER_WEEK]);
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 160;
@@ -105,7 +111,7 @@ export function shellProblems(record, catalog) {
 /** How many more auto promotions today's run may make (1/day, 3/rolling week from 2026-12-20; 2/day, 10/rolling week, owner decision 2026-12-15; was 3/21 from 2026-11-21, 12/84 from 2026-11-06). */
 export function remainingQuota(artists, today) {
   const since = (days) => new Date(Date.parse(`${today}T00:00:00Z`) - days * 86400000).toISOString().slice(0, 10);
-  const auto = artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at);
+  const auto = artists.filter((a) => a.promotion_source === "auto" && a.auto_promoted_at && !a.auto_promoted_major);
   const day = auto.filter((a) => a.auto_promoted_at >= today).length;
   const week = auto.filter((a) => a.auto_promoted_at > since(7)).length;
   const [perDay, perWeek] = caps(today);
@@ -181,8 +187,13 @@ export async function attachTourNews(rows, fetchImpl) {
 
 const isRequested = (row) => Boolean(row?.screen?.requested || row?.requested);
 
-/** Marks rows the roster forecast lists as a big new tour. Matched on the Ticketmaster id, so a namesake never counts. */
-export function markBigTours(rows, forecast) {
+/**
+ * Marks rows the roster forecast lists as a big new tour, or SeatGeek's US schedule shows as a major
+ * one. Matched on provider ids, so a namesake never counts.
+ */
+export function markBigTours(rows, forecast, majorTours = null) {
+  const major = new Set((majorTours?.tours || []).map((t) => Number(t.seatgeek_performer_id)).filter(Boolean));
+  for (const row of rows) if (major.has(Number(row.seatgeek?.performer_id))) row.big_tour = true;
   const big = new Set((forecast?.candidates?.rows || [])
     .filter((r) => r.ticketmaster_attraction_id && Number(r.just_announced_demand) >= BIG_TOUR_MIN_DEMAND)
     .map((r) => r.ticketmaster_attraction_id));
@@ -193,7 +204,7 @@ export function markBigTours(rows, forecast) {
  * Eligible rows in the order the cap is spent; every other row keeps its place after.
  * Since 2026-12-27 (review 14 Jan): big new tours first, then owner requests in queue order
  * (data/artist-requests.json), then everyone else. Big tours and the rest go by commercial
- * score, ties by slug. The cap and every screen are the same for all three.
+ * score, ties by slug. Every screen is the same for all three; the cap binds only the last two.
  */
 function eligibleInOrder(rows) {
   const eligible = rows.filter((r) => !r.exclusion && r.screen?.eligible);
@@ -223,28 +234,40 @@ export function planRun(manifest, data, today, recaptured = new Map(), { paused 
   const tryPromote = (row) => {
     const recapture = recaptureProblems(row, recaptured.get(row.slug));
     if (recapture.length) { held.push({ slug: row.slug, reasons: recapture }); return false; }
+    // A major tour may finish a shell someone started and never promoted; its written copy is kept.
+    const started = data.artists.find((a) => a.slug === row.slug);
+    const reuse = Boolean(started && row.big_tour && started.indexing_status === "review_required" && !started.promotion_source && !started.demoted);
     const shell = shellRecords(row, row.screen.seo_title);
     const problems = shellProblems(shell.catalogArtist, data.catalog);
-    if (data.artists.some((a) => a.slug === row.slug)) problems.push("slug already in artists.json");
+    if (started && !reuse) problems.push("slug already in artists.json");
     if (problems.length) { held.push({ slug: row.slug, reasons: problems }); return false; }
-    data.artists.push(shell.artist);
-    data.catalog.artists.push(shell.catalogArtist);
-    if (row.ticketmaster) data.catalog.ticket_links.push(shell.tmLink);
+    if (!reuse) {
+      data.artists.push(shell.artist);
+      data.catalog.artists.push(shell.catalogArtist);
+      if (row.ticketmaster) data.catalog.ticket_links.push(shell.tmLink);
+    }
     const evaluation = evaluateCandidate(row, { ...data, today });
     if (!evaluation.ok) {
-      data.artists.pop();
-      data.catalog.artists.pop();
-      if (row.ticketmaster) data.catalog.ticket_links.pop();
+      if (!reuse) {
+        data.artists.pop();
+        data.catalog.artists.pop();
+        if (row.ticketmaster) data.catalog.ticket_links.pop();
+      }
       held.push({ slug: row.slug, reasons: evaluation.reasons });
       return false;
     }
     const applied = applyPlans([evaluation.plan], { ...data, provenanceNote: autoProvenance(today) });
     data.outSource = applied.outSource;
-    Object.assign(evaluation.plan.artist, { promotion_source: "auto", auto_promoted_at: today });
+    Object.assign(evaluation.plan.artist, { promotion_source: "auto", auto_promoted_at: today, ...(row.big_tour ? { auto_promoted_major: true } : {}) });
     promoted.push({ slug: row.slug, name: row.name, score: commercialScore(row), seo_title: row.screen.seo_title, providers: evaluation.plan.providers });
     return true;
   };
   const queue = eligibleInOrder(rows);
+  const major = queue.filter((row) => row.big_tour);
+  queue.splice(0, major.length);
+  let room = paused ? 0 : MAJOR_PER_RUN;
+  while (room > 0 && major.length) if (tryPromote(major.shift())) room -= 1;
+  for (const row of major) held.push({ slug: row.slug, score: commercialScore(row), reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "major tour, next run"] });
   while (quota > 0 && queue.length) if (tryPromote(queue.shift())) quota -= 1;
   for (const row of queue) {
     held.push({ slug: row.slug, score: commercialScore(row), reasons: [paused ? "auto-promote paused (AUTO_PROMOTE_PAUSED)" : "daily/weekly cap reached"] });
@@ -287,9 +310,10 @@ async function main(argv) {
   };
   const today = new Date().toISOString().slice(0, 10);
   const data = { artists, catalog, registry, outSource, allowedHosts };
-  if (arg("--forecast")) {
-    // A failed forecast only loses the big-tour marks; requests are still screened.
-    markBigTours(manifest.artists || [], await fs.readFile(arg("--forecast"), "utf8").then(JSON.parse).catch(() => null));
+  if (arg("--forecast") || arg("--major-tours")) {
+    // A failed forecast or SeatGeek read only loses its big-tour marks; requests are still screened.
+    const optional = (file) => (file ? fs.readFile(file, "utf8").then(JSON.parse).catch(() => null) : null);
+    markBigTours(manifest.artists || [], await optional(arg("--forecast")), await optional(arg("--major-tours")));
     console.log(`big new tours: ${(manifest.artists || []).filter((r) => r.big_tour).map((r) => r.slug).join(", ") || "none"}`);
   }
   const newsHits = await attachTourNews(manifest.artists || []);
@@ -397,7 +421,33 @@ async function selfTest() {
   markBigTours([arena, namesake], forecastOf("K1", BIG_TOUR_MIN_DEMAND));
   check(arena.big_tour === true && !namesake.big_tour, "a run at the bar is a big tour, matched on the Ticketmaster id");
   const bigFirst = planRun({ artists: [asked, big, arena] }, data(), "2026-12-28", recap(asked, big, arena));
-  check(bigFirst.promoted.map((p) => p.slug).join() === "arena" && bigFirst.held.map((h) => h.slug).join() === "asked,big", "a big new tour takes the day's slot, then requests, then the rest");
+  check(bigFirst.promoted.map((p) => p.slug).join() === "arena,asked" && bigFirst.held.map((h) => h.slug).join() === "big", "a big tour goes live and leaves the day's slot for a request");
+  const fullWeek = data();
+  fullWeek.artists.push(...slowWeek);
+  const exempt = planRun({ artists: [asked, arena] }, fullWeek, "2026-12-23", recap(asked, arena));
+  check(exempt.promoted.map((p) => p.slug).join() === "arena" && /cap reached/.test(exempt.held[0]?.reasons[0]), "a big tour goes live in a week whose three slots are used; everyone else waits");
+  check(fullWeek.artists.at(-1).auto_promoted_major === true && remainingQuota(fullWeek.artists.slice(1), "2026-12-24") === 1, "a big tour is marked and never counts toward the three");
+  check(planRun({ artists: [arena] }, data(), "2026-12-28", recap(arena), { paused: true }).promoted.length === 0, "a pause stops big tours too");
+  const brokenBig = planRun({ artists: [{ ...arena, screen: { eligible: false, reasons: ["D6: no listed price on our seller feeds"] } }] }, data(), "2026-12-28", recap(arena));
+  check(!brokenBig.promoted.length && /D6/.test(brokenBig.held[0].reasons[0]), "a big tour that fails a check is still held");
+  const crowd = Array.from({ length: MAJOR_PER_RUN + 1 }, (_, i) => ({ ...scored(`major-${i}`, { priced_listings: 5, median_price: 90, qualifying: 12, us_uk: 12 }), big_tour: true }));
+  const crowded = planRun({ artists: crowd }, data(), "2026-12-28", recap(...crowd));
+  check(crowded.promoted.length === MAJOR_PER_RUN && /next run/.test(crowded.held[0]?.reasons[0]), "one run takes at most MAJOR_PER_RUN");
+  const withShell = (row, over = {}) => {
+    const d = data();
+    const shell = shellRecords(row, "Kept Title");
+    d.artists.push({ ...shell.artist, ...over });
+    d.catalog.artists.push(shell.catalogArtist);
+    d.catalog.ticket_links.push(shell.tmLink);
+    return d;
+  };
+  const kept = withShell(arena);
+  const finished = planRun({ artists: [arena] }, kept, "2026-12-28", recap(arena));
+  check(finished.promoted.length === 1 && kept.catalog.artists.filter((a) => a.slug === "arena").map((a) => a.seo_title).join() === "Kept Title", "a big tour finishes an existing shell and keeps its copy");
+  check(!planRun({ artists: [arena] }, withShell(arena, { demoted: { reason: "x" } }), "2026-12-28", recap(arena)).promoted.length, "a demoted artist never comes back by itself");
+  const viaSeatGeek = row("via-seatgeek", { seatgeek: { performer_id: 510 } });
+  markBigTours([viaSeatGeek], null, { tours: [{ seatgeek_performer_id: 510, name: "Creed" }] });
+  check(viaSeatGeek.big_tour === true, "a tour SeatGeek's schedule shows as major is marked by performer id");
   const newsy = scored("newsy", { priced_listings: 30, median_price: 150, qualifying: 10, us_uk: 0 });
   newsy.tour_news_sources = 2;
   check(commercialScore(newsy) === 1125 && commercialScore(asked) === Number.MAX_SAFE_INTEGER, "news adds 25% per feed (cap 75%) and never outranks an owner request");

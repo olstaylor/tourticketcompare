@@ -6034,6 +6034,9 @@ function enrichEventAsShow(ev) {
     ...(validTicketLimit(ev.ticket_limit) ? { ticket_limit: validTicketLimit(ev.ticket_limit) } : {}),
     ...(ev.legal_age_enforced === true ? { legal_age_enforced: true } : {}),
     seatgeek_url: String(ev.seatgeek_url || "").trim(),
+    // Set only where confirmed: Ticketmaster's own record sends buyers to SeatGeek,
+    // or SeatGeek marks the show as one it sells for the venue.
+    ...(ev.official_seller === "seatgeek" ? { official_seller: "seatgeek" } : {}),
     vividseats_url: String(ev.vividseats_url || "").trim(),
     ticketnetwork_url: String(ev.ticketnetwork_url || "").trim(),
     ticketliquidator_url: String(ev.ticketliquidator_url || "").trim(),
@@ -7426,7 +7429,7 @@ function renderProviderCtaButtonHtml(name, href, amount, analytics = {}) {
   const general = analytics.checkKind === "page" || analytics.checkKind === "search";
   const role = general
     ? `${analytics.checkKind === "page" ? "Artist page" : "Site search"} · not this date`
-    : primary ? "Primary seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
+    : primary ? "Primary seller · may include resale" : analytics.officialSeller ? "Official seller · may include resale" : analytics.provider === "seatgeek" ? "Marketplace · check ticket type" : amount && STUBHUB_FEE_TEST && analytics.provider === STUBHUB_SLUG ? `Resale marketplace · ${STUBHUB_BEFORE_FEES}` : "Resale marketplace";
   const roleText = analytics.roleText && !general ? analytics.roleText : analytics.dateLabel && !general ? `${role} · ${analytics.dateLabel}` : role;
   return `<a class="provider-cta${amount ? " provider-cta-priced" : ""}${primary ? " provider-cta-primary" : ""}${general ? " provider-cta-general" : ""}${analytics.heroLabel ? " provider-cta-hero" : ""}${analytics.lowest ? " provider-cta-win" : ""}" href="${escapeAttr(trackedHref)}" target="_blank" rel="${escapeAttr(outboundCtaRel(trackedHref) || "noopener")}"${dataAttrs}>${analytics.heroLabel ? `<span class="provider-cta-name">${escapeHtml(`View on ${name}`)}</span><span class="sr-only">${escapeHtml(`: ${amount ? "from " : ""}${value}${analytics.dateLabel ? `, ${analytics.dateLabel}` : ""}`)}</span>` : `<span class="provider-cta-name">${escapeHtml(name)}</span><span class="provider-cta-role">${escapeHtml(roleText)}</span>${analytics.lowest ? '<span class="provider-cta-tag">Lowest we can compare</span>' : ""}<span class="${valueClass}">${amount ? "From " : ""}${escapeHtml(value)}</span>`}</a>`;
 }
@@ -7792,6 +7795,7 @@ function renderShowCardServerHtml(show, seatGeekAvailable = false, isIndexableAr
           renderProviderCtaButtonHtml(spec.name, spec.href, spec.priceAmount || "", {
             ...analyticsBase,
             provider: spec.provider,
+            officialSeller: show.official_seller === spec.provider,
             orderArm: providerOrderArm(show.id),
             position: index + 1
           })
@@ -8116,6 +8120,9 @@ const NIGHT_CHEVRON = '<svg class="chev" viewBox="0 0 20 20" fill="none" stroke=
 // is stated as not confirmed. Buttons with no price keep their usual role line.
 function sellerFeeText(spec, show) {
   if (spec.provider === "ticketmaster") return "Primary seller, may include resale";
+  // The site the venue sells through, where confirmed. Before the general sale
+  // the page says these links are resale, so the label waits for it.
+  if (show?.official_seller && show.official_seller === spec.provider && !publicOnsalePending(show)) return `Official seller, ${spec.priceAmount ? "fees not confirmed" : "may include resale"}`;
   if (!spec.priceAmount) return "";
   if (spec.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST) return "Resale, price before fees";
   if (spec.provider === "vivid-seats" && !vividNonUsBasis(show?.country)) return "Resale, says fees are included";
@@ -8742,6 +8749,33 @@ function runSnippetCandidates(artistName, city, rows, soonestDate, priceTail) {
   ];
 }
 
+// A multi-date artist-city snippet that leads with the date its own "Cheapest"
+// panel names: date, site, currency, capture time and fee caveat, one currency,
+// at least two priced dates. Returns no candidates (so the soonest-date text is
+// used) when no date can be named cheapest.
+function artistCityCheapestSnippetCandidates(route, shows, rows) {
+  if (!Array.isArray(rows) || rows.length < 2) return [];
+  const pick = cheapestAcrossDates(rows)[0];
+  if (!pick) return [];
+  const range = runDateRange(rows);
+  const captured = new Date(pick.lane.fetchedAt);
+  const city = route.artistCity?.label;
+  const date = formatShortDateServer(pick.row.datetimeISO, pick.row.timezone);
+  if (!range || !city || !date || !Number.isFinite(captured.getTime())) return [];
+  const amount = new Intl.NumberFormat("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(pick.lane.price);
+  const money = `${pick.currency === "USD" ? "US$" : `${pick.currency} `}${amount}`;
+  const suffix = beforeFeesSuffix(pick.lane.provider);
+  const tail = `${money} at ${pick.lane.name}${suffix}; checked ${captured.toISOString().slice(0, 16).replace("T", " ")} UTC.${suffix ? "" : " Check fees."}`;
+  const cheapest = date.replace(/, \d{4}$/, "");
+  const name = route.artist.name;
+  return [
+    `${name} tickets in ${city}: ${rows.length} dates, ${range}. Cheapest ${cheapest}: ${tail}`,
+    `${name} ${city}: ${rows.length} dates, ${range}. Cheapest ${cheapest}: ${tail}`,
+    `${name} tickets in ${city}: cheapest listed date ${date}, ${tail}`,
+    `${name} ${city} \u00b7 cheapest ${date}: ${tail}`
+  ];
+}
+
 // A city page's snippet quotes one show: the soonest in the city with a listed
 // price a seller may be named for (row.claim, from pickLowestListed). One date,
 // one site, one capture time, never a city-wide minimum. StubHub's figure
@@ -8826,7 +8860,15 @@ function startingPriceMetaDescription(route, events, env) {
   // the cheapest of the tour: the same date the page's "The soonest" line
   // names. Artist-city and event snippets keep quoting their own date only.
   const row = route.type === "artist" ? rows.find((candidate) => candidate.checked && candidate.lowest) : rows[0];
-  if (!row?.checked || !row.lowest) return "";
+  if (!row?.checked || !row.lowest) {
+    // A multi-date city whose first date has no price can still name its
+    // cheapest priced date, as the page's own "Cheapest" panel does.
+    if (route.type === "artist-city") {
+      return artistCityCheapestSnippetCandidates(route, shows, rows)
+        .find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT) || "";
+    }
+    return "";
+  }
   const isNextDate = row === rows[0];
   const lane = row.lowest;
   const captured = new Date(lane.fetchedAt);
@@ -8884,6 +8926,11 @@ function startingPriceMetaDescription(route, events, env) {
     : [
         // A multi-date city says so: count and venue-local range lead, then the
         // soonest date's own price, still one date, one site, one capture time.
+        // The page's own "Cheapest" panel names the lowest date, so a multi-date
+        // city's snippet names it too (cheapestAcrossDates: one currency, two or
+        // more priced dates, unknown-fee guard), ahead of the soonest-date text,
+        // which stays as the fallback when no date can be named cheapest.
+        ...(route.type === "artist-city" ? artistCityCheapestSnippetCandidates(route, shows, rows) : []),
         ...(route.type === "artist-city" && rows.length >= 2 && rows[0] === row
           ? runSnippetCandidates(route.artist.name, city, rows, date, `${startingPrice.replace(/^Starting/, "starting")} listed at ${lane.name}${beforeFeesSuffix(lane.provider)}; checked ${checked}. Check fees.`)
           : []),
@@ -10634,7 +10681,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   );
   next = next.replace(/\s*<link rel="preload" as="fetch" href="\/data\/catalog\.json" crossorigin \/>/, "");
   next = next.replace(
-    '<script src="/app.js?v=20261227a" defer></script>',
+    '<script src="/app.js?v=20261229a" defer></script>',
     '<script src="/shell.js?v=20261229a" defer></script>'
   );
   // Feed autodiscovery, so a reader pointed at any blog page finds the feed

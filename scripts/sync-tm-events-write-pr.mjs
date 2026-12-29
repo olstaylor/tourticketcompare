@@ -213,7 +213,9 @@ function buildCsvRow(reportRow, slug, artistName) {
     ticketmaster_discovery_event_id: discoveryId,
     ticketmaster_url: clean(reportRow.ticketmaster_url),
     seatgeek_event_id: "",
-    seatgeek_url: "",
+    // Only when Ticketmaster's own record sends buyers to SeatGeek (the venue's
+    // seller); the nightly SeatGeek verifier confirms it before a button shows.
+    seatgeek_url: clean(reportRow.seatgeek_url),
     vividseats_event_id: "",
     vividseats_url: "",
     // Verbatim Discovery public on-sale time, only on an offsale date whose
@@ -587,6 +589,8 @@ function selfTest() {
   assert("buildCsvRow fills tour_name from title", buildCsvRow({ ...longRow, event_name: "RAYE: Some Tour" }, "raye", "RAYE").tour_name === "Some Tour");
   assert("buildCsvRow carries the resolved storefront url", csvRow.ticketmaster_url === longRow.ticketmaster_url);
   assert("buildCsvRow blanks marketplace columns", csvRow.seatgeek_url === "" && csvRow.vividseats_url === "");
+  const sgSeller = "https://seatgeek.com/u2-tickets/x/concert/18744739";
+  assert("buildCsvRow carries a SeatGeek seller link when Ticketmaster's record names one", buildCsvRow({ ...longRow, ticketmaster_url: "", seatgeek_url: sgSeller }, "raye", "RAYE").seatgeek_url === sgSeller);
   assert("buildCsvRow carries the Discovery venue timezone verbatim", csvRow.timezone === longRow.timezone);
   assert("a row with no Discovery timezone is still written (blank, never invented)", buildCsvRow({ ...longRow, timezone: "" }, "raye", "RAYE").timezone === "");
   assert("a non-IANA timezone value imposes no preservation contract", buildCsvRow({ ...longRow, timezone: "BST" }, "raye", "RAYE").timezone === "BST");

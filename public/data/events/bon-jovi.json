@@ -109,7 +109,7 @@
         "event_id": 18696568,
         "url": "https://seatgeek.com/bon-jovi-tickets/east-rutherford-new-jersey-metlife-stadium-2027-07-15-6-30-pm/concert/18696568",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -210,7 +210,7 @@
         "event_id": 18696570,
         "url": "https://seatgeek.com/bon-jovi-tickets/chicago-illinois-soldier-field-2027-07-21-6-30-pm/concert/18696570",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -312,7 +312,7 @@
         "event_id": 18696567,
         "url": "https://seatgeek.com/bon-jovi-tickets/foxborough-massachusetts-gillette-stadium-2027-07-28-7-pm/concert/18696567",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1210,5 +1210,158 @@
     "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-tickets-vienna-ernst-happel-stadium-13-6-2027/event/107689999",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8442886",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8442886/Bon-Jovi-tickets-Sun-Jun-13-2027-Ernst-Happel-Stadium"
+  },
+  {
+    "id": "tm-bon-jovi-2027-atlanta-vvg1zz_99zsbr9",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi: Forever Tour",
+    "city": "Atlanta",
+    "country": "United States Of America",
+    "venue": "Truist Park",
+    "datetime_iso": "2027-07-24T23:00:00Z",
+    "tour_name": "Forever Tour",
+    "ticketmaster_event_id": "0E006575C0CD8BD7",
+    "ticketmaster_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-atlanta-georgia-07-24-2027/event/0E006575C0CD8BD7",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-atlanta-georgia-07-24-2027/event/0E006575C0CD8BD7",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E006575C0CD8BD7",
+        "discovery_event_id": "vvG1zZ_99ZSbR9",
+        "url": "https://www.ticketmaster.com/bon-jovi-forever-tour-atlanta-georgia-07-24-2027/event/0E006575C0CD8BD7",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_99ZSbR9",
+    "timezone": "America/New_York",
+    "status": "announced",
+    "public_onsale_at": "9999-12-31T06:00:00Z",
+    "presales": [
+      {
+        "name": "Fan Club Presale",
+        "start": "2027-01-27T13:00:00Z",
+        "end": "2027-01-29T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Presale",
+        "start": "2027-01-27T13:00:00Z",
+        "end": "2027-01-29T03:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2027-01-27T15:00:00Z",
+        "end": "2027-01-29T03:00:00Z"
+      },
+      {
+        "name": "Live Nation/SiriusXM Presale",
+        "start": "2027-01-28T15:00:00Z",
+        "end": "2027-01-29T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-bon-jovi-2027-nashville-g5viz_bk7d0nm",
+    "artist_slug": "bon-jovi",
+    "artist_name": "Bon Jovi",
+    "event_name": "Bon Jovi: Forever Tour",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "Nissan Stadium",
+    "datetime_iso": "2027-07-31T23:30:00Z",
+    "tour_name": "Forever Tour",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/bon-jovi-tickets/nashville-tennessee-nissan-stadium-2027-07-31-6-30-pm/concert/18867397",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": "G5viZ_bk7D0nm",
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18867397,
+        "url": "https://seatgeek.com/bon-jovi-tickets/nashville-tennessee-nissan-stadium-2027-07-31-6-30-pm/concert/18867397",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_bk7D0nm",
+    "timezone": "America/Chicago",
+    "status": "announced",
+    "public_onsale_at": "2027-01-29T16:00:00Z",
+    "presales": [
+      {
+        "name": "Fan Club Presale",
+        "start": "2027-01-27T14:00:00Z",
+        "end": "2027-01-29T04:00:00Z"
+      },
+      {
+        "name": "Artist Presale",
+        "start": "2027-01-27T16:00:00Z",
+        "end": "2027-01-29T04:00:00Z"
+      },
+      {
+        "name": "Live Nation Presale",
+        "start": "2027-01-28T16:00:00Z",
+        "end": "2027-01-29T04:00:00Z"
+      },
+      {
+        "name": "Sirius XM Presale",
+        "start": "2027-01-28T16:00:00Z",
+        "end": "2027-01-29T04:00:00Z"
+      }
+    ],
+    "official_seller": "seatgeek"
   }
 ]

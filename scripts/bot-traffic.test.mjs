@@ -154,6 +154,39 @@ test('/api/out refuses requests whose Sec-Fetch-Site is present and not same-ori
   assert.equal(analytics.reached, true);
 });
 
+test('/api/out lets through "none" and "same-site" taps from our own pages, and nothing else non-same-origin', async () => {
+  const run = async (headers) => {
+    let reached = false;
+    const response = await middleware({
+      request: new Request('https://tourticketcompare.com/api/out?provider=seatgeek&showId=x', { headers }),
+      env: {},
+      next: async () => { reached = true; return new Response('redirect'); }
+    });
+    return { response, reached };
+  };
+  const page = 'https://tourticketcompare.com/artists/test-artist';
+  // Real iPhone taps: new tab, restored tab, re-sent after a browser check.
+  for (const site of ['none', 'same-site', ' None ']) {
+    assert.equal((await run({ 'Sec-Fetch-Site': site, Referer: page })).reached, true, site);
+  }
+  assert.equal((await run({ 'Sec-Fetch-Site': 'none', Referer: 'https://www.tourticketcompare.com/artists/a' })).reached, true);
+  // Still refused: no Referer (the November crawler), someone else's page,
+  // cross-site, a non-https or lookalike host, and the forged /api/out Referer.
+  for (const headers of [
+    { 'Sec-Fetch-Site': 'none' },
+    { 'Sec-Fetch-Site': 'none', Referer: 'https://example.com/artists/a' },
+    { 'Sec-Fetch-Site': 'cross-site', Referer: page },
+    { 'Sec-Fetch-Site': 'none', Referer: 'http://tourticketcompare.com/artists/a' },
+    { 'Sec-Fetch-Site': 'none', Referer: 'https://tourticketcompare.com.evil.test/artists/a' },
+    { 'Sec-Fetch-Site': 'none', Referer: 'https://tourticketcompare.com/api/out?x=1' },
+    { 'Sec-Fetch-Site': 'none', Referer: 'not a url' }
+  ]) {
+    const { response, reached } = await run(headers);
+    assert.equal(response.status, 403, JSON.stringify(headers));
+    assert.equal(reached, false, JSON.stringify(headers));
+  }
+});
+
 test('/api/out refuses Chrome that sends no Sec-Fetch-Site, but not real visitors or crawlers', async () => {
   const chrome = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36';
   const run = async (headers) => {

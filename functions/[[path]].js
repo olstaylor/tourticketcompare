@@ -11349,7 +11349,9 @@ async function renderRequest(context) {
           displayableMarketplacePriceLanes(env)
         ).catch(() => new Map())
       : null;
-    const pricedShows = await attachApprovedMarketplacePrices([...priceCandidates, ...nearbyNights], env);
+    // Joined only now: the history reads above were for this one date.
+    priceCandidates = [...priceCandidates, ...nearbyNights];
+    const pricedShows = await attachApprovedMarketplacePrices(priceCandidates, env);
     // A failed cache read says nothing about any date's price (attachApprovedMarketplacePrices
     // marks it). On the this-week page that must not read as "no priced date".
     if (route.type === "this-week-tickets" && pricedShows.some((show) => show?.priceQueryFailed)) weekPriceReadFailed = true;

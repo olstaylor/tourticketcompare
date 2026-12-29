@@ -8115,6 +8115,14 @@ function renderShowBoardServerHtml(shows, seatGeekAvailable = false, isIndexable
 
 const NIGHT_CHEVRON = '<svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7.5 4.5 5.5 5.5-5.5 5.5"/></svg>';
 
+// A chart position from 0 to 1 as one of the 2% step classes in tour-page.css.
+// The site's Content-Security-Policy blocks inline styles. Only a true 0 or 1
+// gets an end step.
+function chartStepClass(value) {
+  const step = value <= 0 ? 0 : value >= 1 ? 50 : Math.min(49, Math.max(1, Math.round(value * 50)));
+  return `at-${step}`;
+}
+
 // What each seller's button says about its price. Only StubHub and Vivid Seats
 // (US and Canada) have a fee basis the site has checked; every other seller's
 // is stated as not confirmed. Buttons with no price keep their usual role line.
@@ -8139,7 +8147,7 @@ function nightFeeNoteHtml(row) {
   const claim = row.claim;
   if (!claim) return `<p class="night-why"><strong>No cheapest seller named here.</strong> StubHub's ${escapeHtml(amount)} is before fees, and we can't confirm the fees on every other price.</p>`;
   if (claim.provider === STUBHUB_SLUG) {
-    return row.lanes.length > 1
+    return row.comparable.length > 1
       ? `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec. It still comes out lowest with that allowed for.</p>`
       : `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec.</p>`;
   }
@@ -8294,7 +8302,7 @@ function renderNightListHtml(artist, shows, rows, options) {
     const bars = anyPrice
       ? `<span class="city-bars${group.shows.length > 10 ? " city-bars-many" : ""}" aria-hidden="true">${group.shows.map((show, index) => {
           const height = scale.height(groupRows[index]);
-          return `<i class="${height ? (String(show.id || "") === bestShowId ? "best" : "") : "none"}" style="--h:${(height || 0.06).toFixed(3)}"></i>`;
+          return `<i class="${height ? (String(show.id || "") === bestShowId ? "best" : "") : "none"} ${chartStepClass(height || 0.06)}"></i>`;
         }).join("")}</span>`
       : "";
     const priced = group.shows.some((show) => !eventLifecycleHeld(show) && hasApprovedServerPriceSnapshot(show));
@@ -9387,7 +9395,7 @@ function renderPriceGaugeHtml(lane, range) {
       : position <= 0.2
         ? `Close to its ${days}-day low`
         : `Between its ${days}-day low and high`;
-  return `<div class="gauge" data-price-gauge><p><strong>${escapeHtml(words)}</strong></p><div class="gauge-track" aria-hidden="true"><i style="--at:${(position * 100).toFixed(1)}%"></i></div><p class="gauge-ends"><span>Low ${escapeHtml(formatServerPrice(low, lane.currency))}</span><span>High ${escapeHtml(formatServerPrice(high, lane.currency))}</span></p><p class="cheap-basis">${escapeHtml(`${lane.name}'s own listed price since ${formatObservationDate(`${firstDay}T00:00:00Z`)}${beforeFeesSuffix(lane.provider)}`)}</p></div>`;
+  return `<div class="gauge" data-price-gauge><p><strong>${escapeHtml(words)}</strong></p><div class="gauge-track" aria-hidden="true"><i class="${chartStepClass(position)}"></i></div><p class="gauge-ends"><span>Low ${escapeHtml(formatServerPrice(low, lane.currency))}</span><span>High ${escapeHtml(formatServerPrice(high, lane.currency))}</span></p><p class="cheap-basis">${escapeHtml(`${lane.name}'s own listed price since ${formatObservationDate(`${firstDay}T00:00:00Z`)}${beforeFeesSuffix(lane.provider)}`)}</p></div>`;
 }
 
 // The top of a show page: the lowest price that can be compared, its seller and
@@ -9408,7 +9416,7 @@ function renderShowPriceHtml(artist, show, row, { gaugeHtml, dateLabel }) {
   const fee = lane.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST
     ? "Price before fees"
     : lane.provider === "vivid-seats" && !vividNonUsBasis(show.country) ? "Says fees are included" : "Fees not confirmed";
-  const heading = !row.claim ? "One listed price" : row.comparable.length > 1 ? "Lowest price we can compare" : "The one price we can show";
+  const heading = !row.claim ? "One listed price" : row.comparable.length > 1 ? "Lowest price we can compare" : row.lanes.length > 1 ? "The one price we can compare" : "The one price we can show";
   const why = nightFeeNoteHtml(row);
   return `<section class="cheap show-price" aria-labelledby="eventAnswerTitle"><div><h2 id="eventAnswerTitle">${heading}</h2><p class="cheap-price">${escapeHtml(amount)}</p><p>on <strong>${escapeHtml(lane.name)}</strong></p><p class="cheap-basis">${escapeHtml(fee)}. The final total is set at checkout. ${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}</p></div><div class="cheap-act">${gaugeHtml}${button}${why}</div></section>`;
 }
@@ -10722,12 +10730,12 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   }
   // The artist page's city and night list has its own stylesheet and script.
   if (next.includes("data-night-list")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261229a" /></head>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261229b" /></head>');
     next = next.replace("</body>", '<script src="/tour-page.js?v=20261229a" defer></script></body>');
   }
   // The show page shares that stylesheet and has a small script for its price bar.
   if (next.includes("data-show-page")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261229a" /></head>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261229b" /></head>');
     next = next.replace("</body>", '<script src="/show-page.js?v=20261229a" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,

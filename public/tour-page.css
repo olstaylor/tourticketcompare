@@ -71,9 +71,11 @@ body .tour-page .city-row h3 { margin: 0; font-size: 1.06rem; font-weight: 700; 
 .city-span { white-space: nowrap; }
 .city-price { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1.25; }
 .tour-page .city-price small { display: block; }
+/* Chart positions in 2% steps: the CSP blocks inline styles. */
+.at-0 { --at: 0%; } .at-1 { --at: 2%; } .at-2 { --at: 4%; } .at-3 { --at: 6%; } .at-4 { --at: 8%; } .at-5 { --at: 10%; } .at-6 { --at: 12%; } .at-7 { --at: 14%; } .at-8 { --at: 16%; } .at-9 { --at: 18%; } .at-10 { --at: 20%; } .at-11 { --at: 22%; } .at-12 { --at: 24%; } .at-13 { --at: 26%; } .at-14 { --at: 28%; } .at-15 { --at: 30%; } .at-16 { --at: 32%; } .at-17 { --at: 34%; } .at-18 { --at: 36%; } .at-19 { --at: 38%; } .at-20 { --at: 40%; } .at-21 { --at: 42%; } .at-22 { --at: 44%; } .at-23 { --at: 46%; } .at-24 { --at: 48%; } .at-25 { --at: 50%; } .at-26 { --at: 52%; } .at-27 { --at: 54%; } .at-28 { --at: 56%; } .at-29 { --at: 58%; } .at-30 { --at: 60%; } .at-31 { --at: 62%; } .at-32 { --at: 64%; } .at-33 { --at: 66%; } .at-34 { --at: 68%; } .at-35 { --at: 70%; } .at-36 { --at: 72%; } .at-37 { --at: 74%; } .at-38 { --at: 76%; } .at-39 { --at: 78%; } .at-40 { --at: 80%; } .at-41 { --at: 82%; } .at-42 { --at: 84%; } .at-43 { --at: 86%; } .at-44 { --at: 88%; } .at-45 { --at: 90%; } .at-46 { --at: 92%; } .at-47 { --at: 94%; } .at-48 { --at: 96%; } .at-49 { --at: 98%; } .at-50 { --at: 100%; }
 .city-bars { display: flex; align-items: flex-end; gap: 3px; height: 30px; }
 .city-bars-many { gap: 1px; }
-.city-bars i { flex: 1 1 0; min-width: 1px; max-width: 9px; height: calc(var(--h) * 100%); border-radius: 2px 2px 0 0; background: #8fae9d; transform-origin: bottom; }
+.city-bars i { flex: 1 1 0; min-width: 1px; max-width: 9px; height: var(--at); border-radius: 2px 2px 0 0; background: #8fae9d; transform-origin: bottom; }
 .city-bars i.best { background: var(--hot); }
 .city-bars i.none { background: #cfcbc2; }
 .night-list.grow .city-bars i { animation: bar-grow .6s var(--ease) both; }

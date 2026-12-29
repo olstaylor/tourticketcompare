@@ -173,7 +173,7 @@
     "vividseats_url": "https://www.vividseats.com/nickelback-tickets-allentown-ppl-center-2-8-2027/production/7678907",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-allentown-pennsylvania-02-08-2027/event/3000654789193741",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-29",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -226,11 +226,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8314931",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8314931/Nickelback-tickets-Mon-Feb-8-2027-PPL-Center",
     "presales": [
-      {
-        "name": "Verizon Shine Select Seats",
-        "start": "2026-10-16T14:00:00Z",
-        "end": "2026-12-29T03:00:00Z"
-      },
       {
         "name": "VIP Packages Public Onsale",
         "start": "2026-10-16T14:00:00Z",

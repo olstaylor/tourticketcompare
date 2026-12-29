@@ -1511,7 +1511,7 @@
     "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-senatobia-heindl-center-for-performing-arts-4-17-2027/production/7846616",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4FU",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-29",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1562,7 +1562,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398516",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398516/Travis-Tritt-tickets-Sat-Apr-17-2027-Heindl-Center-for-the-Performing-Arts-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398516/Travis-Tritt-tickets-Sat-Apr-17-2027-Heindl-Center-for-the-Performing-Arts-Center",
+    "genre": "Country"
   },
   {
     "id": "tm-travis-tritt-2027-mount-vernon-z7r9jz1aaa3gz",
@@ -1580,7 +1581,7 @@
     "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-mount-vernon-new-barn-theatre-5-28-2027/production/7846792",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3Gz",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-29",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1631,7 +1632,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8364717",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8364717/Travis-Tritt-tickets-Fri-May-28-2027-New-Barn-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8364717/Travis-Tritt-tickets-Fri-May-28-2027-New-Barn-Theatre",
+    "genre": "Country"
   },
   {
     "id": "tm-travis-tritt-2027-mount-vernon-z7r9jz1aak4fm",
@@ -1649,7 +1651,7 @@
     "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-mount-vernon-new-barn-theatre-5-29-2027/production/7851112",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4FM",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-29",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1700,7 +1702,8 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8364746",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8364746/Travis-Tritt-tickets-Sat-May-29-2027-New-Barn-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8364746/Travis-Tritt-tickets-Sat-May-29-2027-New-Barn-Theatre",
+    "genre": "Country"
   },
   {
     "id": "tm-travis-tritt-2027-lampe-z7r9jz1aaa3uz",
@@ -1718,7 +1721,7 @@
     "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-lampe-black-oak-mountain-amphitheater-6-4-2027--concerts-country-and-folk/production/7844189",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3uZ",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-29",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1753,6 +1756,7 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA3uZ",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Country"
   }
 ]

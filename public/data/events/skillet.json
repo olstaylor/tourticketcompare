@@ -1,0 +1,1385 @@
+[
+  {
+    "id": "tm-skillet-2027-shipshewana-z7r9jz1aaeeoo",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet",
+    "city": "Shipshewana",
+    "country": "United States Of America",
+    "venue": "Blue Gate Performing Arts Center",
+    "datetime_iso": "2027-02-05T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAeeOO",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeOO",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/shipshewana-indiana-blue-gate-performing-arts-center-2027-02-04-7-30-pm/concert/18621735",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeOO",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAeeOO",
+        "discovery_event_id": "Z7r9jZ1AAeeOO",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeOO",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAeeOO",
+    "timezone": "America/Indiana/Indianapolis",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-new-philadelphia-z7r9jz1aa7nan",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet",
+    "city": "New Philadelphia",
+    "country": "United States Of America",
+    "venue": "Performing Arts Center at Kent State Tuscarawas",
+    "datetime_iso": "2027-02-07T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA7NAN",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NAN",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/new-philadelphia-ohio-performing-arts-center-at-kent-state-tuscarawas-2027-02-06-7-30-pm/concert/18744682",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NAN",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA7NAN",
+        "discovery_event_id": "Z7r9jZ1AA7NAN",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NAN",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA7NAN",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-louisville-1apzkpvgkdw0gfm",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Heal The Hurt",
+    "city": "Louisville",
+    "country": "United States Of America",
+    "venue": "The Louisville Palace",
+    "datetime_iso": "2027-03-12T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "16006581F290C537",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-louisville-kentucky-03-11-2027/event/16006581F290C537",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/louisville-kentucky-louisville-palace-2027-03-11-7-pm/concert/19039019",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-louisville-kentucky-03-11-2027/event/16006581F290C537",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006581F290C537",
+        "discovery_event_id": "1ApZkpvGkdw0GfM",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-louisville-kentucky-03-11-2027/event/16006581F290C537",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpvGkdw0GfM",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-02-12T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-05T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-chicago-z7r9jz1aaazz9",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet w/ Pop Evil",
+    "city": "Chicago",
+    "country": "United States Of America",
+    "venue": "Riviera Theatre- IL",
+    "datetime_iso": "2027-03-13T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzZ9",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ9",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/chicago-illinois-riviera-theatre-chicago-2027-03-12-7-pm/concert/19044678",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ9",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzZ9",
+        "discovery_event_id": "Z7r9jZ1AAAzZ9",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ9",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-tulsa-z7r9jz1aaazzb",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet w/ Pop Evil",
+    "city": "Tulsa",
+    "country": "United States Of America",
+    "venue": "Tulsa Theater",
+    "datetime_iso": "2027-03-15T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzZb",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZb",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/tulsa-oklahoma-tulsa-theater-2027-03-14-7-pm/concert/19037075",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZb",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzZb",
+        "discovery_event_id": "Z7r9jZ1AAAzZb",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZb",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZb",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-park-city-vv1akzkpvgkdg95nk",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour",
+    "city": "Park City",
+    "country": "United States Of America",
+    "venue": "Heartland Credit Union Arena",
+    "datetime_iso": "2027-03-16T00:00:00Z",
+    "tour_name": "After The Storm Tour",
+    "ticketmaster_event_id": "06006581CC5CB8D3",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-park-city-kansas-03-15-2027/event/06006581CC5CB8D3",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/park-city-kansas-heartland-credit-union-arena-2027-03-15-7-pm/concert/19038712",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-park-city-kansas-03-15-2027/event/06006581CC5CB8D3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "06006581CC5CB8D3",
+        "discovery_event_id": "vv1AkZkpvGkdG95NK",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-park-city-kansas-03-15-2027/event/06006581CC5CB8D3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AkZkpvGkdG95NK",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-03-09T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-west-des-moines-z7r9jz1aaazz_",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet w/ Pop Evil",
+    "city": "West Des Moines",
+    "country": "United States Of America",
+    "venue": "Val Air Ballroom",
+    "datetime_iso": "2027-03-18T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzZ_",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ_",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/west-des-moines-iowa-val-air-ballroom-2027-03-17-7-30-pm/concert/19044677",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ_",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzZ_",
+        "discovery_event_id": "Z7r9jZ1AAAzZ_",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ_",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ_",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-mankato-vv1akzkpegkdd15li",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet: After The Storm Tour",
+    "city": "Mankato",
+    "country": "United States Of America",
+    "venue": "Mayo Clinic Health System Event Center",
+    "datetime_iso": "2027-03-20T00:00:00Z",
+    "tour_name": "After The Storm Tour",
+    "ticketmaster_event_id": "06006582C328BAEC",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-mankato-minnesota-03-19-2027/event/06006582C328BAEC",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/mankato-minnesota-mayo-clinic-health-system-event-center-2027-03-19-7-pm/concert/19040123",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-mankato-minnesota-03-19-2027/event/06006582C328BAEC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "06006582C328BAEC",
+        "discovery_event_id": "vv1AkZkpeGkdd15li",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-mankato-minnesota-03-19-2027/event/06006582C328BAEC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AkZkpeGkdd15li",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-03-13T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-la-crosse-vv17jz_9gkmwu7dh",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour",
+    "city": "La Crosse",
+    "country": "United States Of America",
+    "venue": "La Crosse Center",
+    "datetime_iso": "2027-03-21T00:00:00Z",
+    "tour_name": "After The Storm Tour",
+    "ticketmaster_event_id": "0700657BB2D84EDB",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-la-crosse-wisconsin-03-20-2027/event/0700657BB2D84EDB",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/la-crosse-wisconsin-la-crosse-center-2027-03-20-7-pm/concert/19038105",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-la-crosse-wisconsin-03-20-2027/event/0700657BB2D84EDB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0700657BB2D84EDB",
+        "discovery_event_id": "vv17jZ_9GkmwU7Dh",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-la-crosse-wisconsin-03-20-2027/event/0700657BB2D84EDB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17jZ_9GkmwU7Dh",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-03-14T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-green-bay-z7r9jz1aaazzo",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet w/ Pop Evil",
+    "city": "Green Bay",
+    "country": "United States Of America",
+    "venue": "EPIC Event Center",
+    "datetime_iso": "2027-03-22T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzZO",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZO",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/green-bay-wisconsin-epic-event-center-green-bay-2027-03-21-7-pm/concert/19042834",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZO",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzZO",
+        "discovery_event_id": "Z7r9jZ1AAAzZO",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZO",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZO",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-east-moline-z7r9jz1aaazz-",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet w/ Pop Evil",
+    "city": "East Moline",
+    "country": "United States Of America",
+    "venue": "The Rust Belt",
+    "datetime_iso": "2027-03-25T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzZ-",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ-",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ-",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzZ-",
+        "discovery_event_id": "Z7r9jZ1AAAzZ-",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ-",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ-",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-cincinnati-1avbz_9gkbjj0dl",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet: After The Storm Tour",
+    "city": "Cincinnati",
+    "country": "United States Of America",
+    "venue": "The Andrew J Brady Music Center",
+    "datetime_iso": "2027-03-26T23:30:00Z",
+    "tour_name": "After The Storm Tour",
+    "ticketmaster_event_id": "1600657EA6724EEB",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-cincinnati-ohio-03-26-2027/event/1600657EA6724EEB",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-cincinnati-ohio-03-26-2027/event/1600657EA6724EEB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600657EA6724EEB",
+        "discovery_event_id": "1AvbZ_9GkBJj0Dl",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-cincinnati-ohio-03-26-2027/event/1600657EA6724EEB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_9GkBJj0Dl",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-05T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-indianapolis-vv1aazkpdgkewj-up",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Indianapolis",
+    "country": "United States Of America",
+    "venue": "Old National Centre",
+    "datetime_iso": "2027-03-27T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "05006583BD721365",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-indianapolis-indiana-03-27-2027/event/05006583BD721365",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-indianapolis-indiana-03-27-2027/event/05006583BD721365",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "05006583BD721365",
+        "discovery_event_id": "vv1AAZkpdGkeWj-uP",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-indianapolis-indiana-03-27-2027/event/05006583BD721365",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AAZkpdGkeWj-uP",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-21T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-cleveland-z7r9jz1aaazzx",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet w/ Pop Evil",
+    "city": "Cleveland",
+    "country": "United States Of America",
+    "venue": "Agora Theatre",
+    "datetime_iso": "2027-03-29T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzZx",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZx",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZx",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzZx",
+        "discovery_event_id": "Z7r9jZ1AAAzZx",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZx",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZx",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-johnstown-1apzkpdgkdp-qia",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Johnstown",
+    "country": "United States Of America",
+    "venue": "1st SUMMIT ARENA at Cambria County War Memorial",
+    "datetime_iso": "2027-03-31T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "16006583E585DA05",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-johnstown-pennsylvania-03-31-2027/event/16006583E585DA05",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-johnstown-pennsylvania-03-31-2027/event/16006583E585DA05",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006583E585DA05",
+        "discovery_event_id": "1ApZkpdGkdP-qIA",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-johnstown-pennsylvania-03-31-2027/event/16006583E585DA05",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpdGkdP-qIA",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T05:00:00Z",
+        "end": "2027-03-25T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-rochester-k7vgf_b5-in6g",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Rochester",
+    "country": "United States Of America",
+    "venue": "Kodak Center",
+    "datetime_iso": "2027-04-03T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "00006582E1A231F5",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-rochester-new-york-04-02-2027/event/00006582E1A231F5",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-rochester-new-york-04-02-2027/event/00006582E1A231F5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "00006582E1A231F5",
+        "discovery_event_id": "k7vGF_b5-IN6g",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-rochester-new-york-04-02-2027/event/00006582E1A231F5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7vGF_b5-IN6g",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-reading-vv1aezkpvgkduflua",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Reading",
+    "country": "United States Of America",
+    "venue": "The Santander Arena",
+    "datetime_iso": "2027-04-03T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "02006581CD22BD89",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-reading-pennsylvania-04-03-2027/event/02006581CD22BD89",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-reading-pennsylvania-04-03-2027/event/02006581CD22BD89",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006581CD22BD89",
+        "discovery_event_id": "vv1AeZkpvGkduFlUa",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-reading-pennsylvania-04-03-2027/event/02006581CD22BD89",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZkpvGkduFlUa",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-28T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-portland-vv177z_9gkddrn4z",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "State Theatre",
+    "datetime_iso": "2027-04-06T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0100657EC3BEA578",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-portland-maine-04-06-2027/event/0100657EC3BEA578",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-portland-maine-04-06-2027/event/0100657EC3BEA578",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100657EC3BEA578",
+        "discovery_event_id": "vv177Z_9GkDdRn4z",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-portland-maine-04-06-2027/event/0100657EC3BEA578",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_9GkDdRn4z",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-03-31T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-new-haven-z7r9jz1aaazzn",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet w/ Pop Evil",
+    "city": "New Haven",
+    "country": "United States Of America",
+    "venue": "College Street Music Hall",
+    "datetime_iso": "2027-04-07T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAzZN",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZN",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZN",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAzZN",
+        "discovery_event_id": "Z7r9jZ1AAAzZN",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZN",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZN",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-nashville-g5viz_bkdgnmv",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "The Truth",
+    "datetime_iso": "2027-04-10T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006581BB32AB81",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-nashville-tennessee-04-09-2027/event/1B006581BB32AB81",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-nashville-tennessee-04-09-2027/event/1B006581BB32AB81",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006581BB32AB81",
+        "discovery_event_id": "G5viZ_bkDGnmv",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-nashville-tennessee-04-09-2027/event/1B006581BB32AB81",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_bkDGnmv",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-03-10T04:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-04-03T03:00:00Z"
+      },
+      {
+        "name": "Ticketmaster Holiday Promo",
+        "start": "2026-12-14T16:00:00Z",
+        "end": "2027-01-01T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-spartanburg-g5evz_901-mig",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour",
+    "city": "Spartanburg",
+    "country": "United States Of America",
+    "venue": "The Hall at Spartanburg Memorial Auditorium",
+    "datetime_iso": "2027-04-10T23:00:00Z",
+    "tour_name": "After The Storm Tour",
+    "ticketmaster_event_id": "2D0065790A877B35",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-spartanburg-south-carolina-04-10-2027/event/2D0065790A877B35",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-spartanburg-south-carolina-04-10-2027/event/2D0065790A877B35",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D0065790A877B35",
+        "discovery_event_id": "G5eVZ_901-Mig",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-spartanburg-south-carolina-04-10-2027/event/2D0065790A877B35",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_901-Mig",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-04T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-birmingham-1aozkpdgkdhp4wx",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Birmingham",
+    "country": "United States Of America",
+    "venue": "Avondale Brewing Co.",
+    "datetime_iso": "2027-04-14T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "20006583DB955CBE",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-birmingham-alabama-04-14-2027/event/20006583DB955CBE",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-birmingham-alabama-04-14-2027/event/20006583DB955CBE",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "20006583DB955CBE",
+        "discovery_event_id": "1AOZkpdGkdhP4wX",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-birmingham-alabama-04-14-2027/event/20006583DB955CBE",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AOZkpdGkdhP4wX",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-11T16:00:00Z",
+        "end": "2027-04-08T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-skillet-2027-dothan-z7r9jz1aaam3b",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After the Storm Tour",
+    "city": "Dothan",
+    "country": "United States Of America",
+    "venue": "Dothan Civic Center",
+    "datetime_iso": "2027-04-17T00:00:00Z",
+    "tour_name": "After the Storm Tour",
+    "ticketmaster_event_id": "Z7r9jZ1AAAM3b",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM3b",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM3b",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAM3b",
+        "discovery_event_id": "Z7r9jZ1AAAM3b",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM3b",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAM3b",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-skillet-2027-atlanta-vvg1zz_9ykicnn",
+    "artist_slug": "skillet",
+    "artist_name": "Skillet",
+    "event_name": "Skillet - After The Storm Tour with Pop Evil and Autumn Kings",
+    "city": "Atlanta",
+    "country": "United States Of America",
+    "venue": "Tabernacle Presented by iTHINK Financial",
+    "datetime_iso": "2027-04-18T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E00657C06A0E8EA",
+    "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-atlanta-georgia-04-18-2027/event/0E00657C06A0E8EA",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-atlanta-georgia-04-18-2027/event/0E00657C06A0E8EA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00657C06A0E8EA",
+        "discovery_event_id": "vvG1zZ_9YkICNn",
+        "url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-atlanta-georgia-04-18-2027/event/0E00657C06A0E8EA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_9YkICNn",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-12T02:00:00Z"
+      },
+      {
+        "name": "T-Mobile® Concert Perks",
+        "start": "2026-12-11T15:00:00Z",
+        "end": "2027-04-16T02:00:00Z"
+      }
+    ]
+  }
+]

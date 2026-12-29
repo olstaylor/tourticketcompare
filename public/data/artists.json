@@ -4145,5 +4145,110 @@
     "last_verified_at": "2026-12-27",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-12-27"
+  },
+  {
+    "slug": "boosie-badazz",
+    "name": "Boosie BadAzz",
+    "short_description": "Hip-Hop/Rap act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "skillet",
+    "name": "Skillet",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "creed",
+    "name": "Creed",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "all-time-low",
+    "name": "All Time Low",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "third-eye-blind",
+    "name": "Third Eye Blind",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "lynyrd-skynyrd",
+    "name": "Lynyrd Skynyrd",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "slayyyter",
+    "name": "Slayyyter",
+    "short_description": "Pop act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
   }
 ]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-29",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3091,7 +3091,9 @@
     {
       "slug": "slash",
       "ticketmaster_attraction_id": "K8vZ917G0H0",
-      "ticketmaster_also_billed_as": ["K8vZ9179hff"],
+      "ticketmaster_also_billed_as": [
+        "K8vZ9179hff"
+      ],
       "ticketmaster_artist_url": "https://www.ticketmaster.com/slash-tickets/artist/771959",
       "seatgeek_performer_id": 4525,
       "seatgeek_artist_url": "https://seatgeek.com/slash-tickets",
@@ -3341,6 +3343,83 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-12-27 (sanctioned path D): SeatGeek performer 160 and Ticketmaster attraction K8vZ9171K37 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "boosie-badazz",
+      "ticketmaster_attraction_id": "K8vZ917pkB0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/boosie-badazz-tickets/artist/2120080",
+      "seatgeek_performer_id": 246198,
+      "seatgeek_artist_url": "https://seatgeek.com/boosie-badazz-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 246198 and Ticketmaster attraction K8vZ917pkB0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "skillet",
+      "ticketmaster_attraction_id": "K8vZ917GdF7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/skillet-tickets/artist/1110729",
+      "seatgeek_performer_id": 1636,
+      "seatgeek_artist_url": "https://seatgeek.com/skillet-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 1636 and Ticketmaster attraction K8vZ917GdF7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "creed",
+      "ticketmaster_attraction_id": "K8vZ9171buf",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/creed-tickets/artist/731454",
+      "seatgeek_performer_id": 510,
+      "seatgeek_artist_url": "https://seatgeek.com/creed-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 510 and Ticketmaster attraction K8vZ9171buf captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "all-time-low",
+      "ticketmaster_attraction_id": "K8vZ917G5gV",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/all-time-low-tickets/artist/1089760",
+      "seatgeek_performer_id": 179,
+      "seatgeek_artist_url": "https://seatgeek.com/all-time-low-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 179 and Ticketmaster attraction K8vZ917G5gV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "third-eye-blind",
+      "ticketmaster_attraction_id": "K8vZ91719Ef",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/third-eye-blind-tickets/artist/783654",
+      "seatgeek_performer_id": 1896,
+      "seatgeek_artist_url": "https://seatgeek.com/third-eye-blind-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 1896 and Ticketmaster attraction K8vZ91719Ef captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "lynyrd-skynyrd",
+      "ticketmaster_attraction_id": "K8vZ9171287",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/lynyrd-skynyrd-tickets/artist/735560",
+      "seatgeek_performer_id": 53,
+      "seatgeek_artist_url": "https://seatgeek.com/lynyrd-skynyrd-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 53 and Ticketmaster attraction K8vZ9171287 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "slayyyter",
+      "ticketmaster_attraction_id": "K8vZ917bAof",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/slayyyter-tickets/artist/2640431",
+      "seatgeek_performer_id": 703016,
+      "seatgeek_artist_url": "https://seatgeek.com/slayyyter-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 703016 and Ticketmaster attraction K8vZ917bAof captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

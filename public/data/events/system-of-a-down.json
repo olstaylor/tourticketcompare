@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329616",
+        "url": "https://www.ticketnetwork.com/en/p/8329616",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_fHdsHBp",
@@ -57,7 +64,8 @@
         "start": "2026-10-26T17:00:00Z",
         "end": "2027-06-01T19:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329616"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qcapgz",
@@ -106,6 +114,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8338959",
+        "url": "https://www.ticketnetwork.com/en/p/8338959",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_4QcapGz",
@@ -117,7 +132,8 @@
         "start": "2026-10-26T17:00:00Z",
         "end": "2027-06-01T19:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8338959"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qc5juv",
@@ -166,6 +182,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8339326",
+        "url": "https://www.ticketnetwork.com/en/p/8339326",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_4Qc5Juv",
@@ -177,7 +200,8 @@
         "start": "2026-10-26T17:00:00Z",
         "end": "2027-06-06T19:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8339326"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qccku2",
@@ -226,6 +250,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8342819",
+        "url": "https://www.ticketnetwork.com/en/p/8342819",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_4QcCku2",
@@ -237,6 +268,7 @@
         "start": "2026-10-27T19:00:00Z",
         "end": "2027-06-08T19:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342819"
   }
 ]

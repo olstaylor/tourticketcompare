@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8374607",
+        "url": "https://www.ticketnetwork.com/en/p/8374607",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_plP6uxp",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8374607"
   },
   {
     "id": "tm-matchbox-twenty-2027-birmingham-1aozk4agkexc7my",
@@ -99,6 +107,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320007",
+        "url": "https://www.ticketnetwork.com/en/p/8320007",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZk4aGkexC7mY",
@@ -115,7 +130,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-05-09T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320007"
   },
   {
     "id": "tm-matchbox-twenty-2027-charlotte-g5evz_fljqb_-",
@@ -164,6 +180,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320008",
+        "url": "https://www.ticketnetwork.com/en/p/8320008",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fLJQB_-",
@@ -185,7 +208,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-05-13T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320008"
   },
   {
     "id": "tm-matchbox-twenty-2027-nashville-g5viz_fxnfxx8",
@@ -234,6 +258,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320009",
+        "url": "https://www.ticketnetwork.com/en/p/8320009",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_fxnfxX8",
@@ -250,7 +281,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-05-12T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320009"
   },
   {
     "id": "tm-matchbox-twenty-2027-kansas-city-1a-zk46gkdtcbvj",
@@ -364,11 +396,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8319998",
+        "url": "https://www.ticketnetwork.com/en/p/8319998",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7abA",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319998"
   },
   {
     "id": "tm-matchbox-twenty-2027-morrison-z7r9jz1aa7-vo",
@@ -417,11 +457,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8333549",
+        "url": "https://www.ticketnetwork.com/en/p/8333549",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7-vo",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333549"
   },
   {
     "id": "tm-matchbox-twenty-2027-west-valley-city-g5vzz_f9arlbt",
@@ -470,6 +518,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320012",
+        "url": "https://www.ticketnetwork.com/en/p/8320012",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_f9Arlbt",
@@ -491,7 +546,8 @@
         "start": "2026-10-23T16:00:00Z",
         "end": "2027-05-23T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320012"
   },
   {
     "id": "tm-matchbox-twenty-2027-nampa-z7r9jz1aa7ab8",
@@ -540,11 +596,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320013",
+        "url": "https://www.ticketnetwork.com/en/p/8320013",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7ab8",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320013"
   },
   {
     "id": "tm-matchbox-twenty-2027-airway-heights-z7r9jz1aa7abf",
@@ -646,11 +710,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320071",
+        "url": "https://www.ticketnetwork.com/en/p/8320071",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7abO",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320071"
   },
   {
     "id": "tm-matchbox-twenty-2027-auburn-vvg1hz_fqbiyus",
@@ -699,6 +771,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320015",
+        "url": "https://www.ticketnetwork.com/en/p/8320015",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_fQBIyuS",
@@ -715,7 +794,8 @@
         "start": "2026-10-23T17:00:00Z",
         "end": "2027-05-27T06:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320015"
   },
   {
     "id": "tm-matchbox-twenty-2027-ridgefield-vvg1hz_f5a_jj0",
@@ -764,6 +844,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320016",
+        "url": "https://www.ticketnetwork.com/en/p/8320016",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_f5a_jJ0",
@@ -780,7 +867,8 @@
         "start": "2026-10-23T17:00:00Z",
         "end": "2027-05-29T06:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320016"
   },
   {
     "id": "tm-matchbox-twenty-2027-bend-vvg1hz_f5drgeg",
@@ -829,6 +917,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320021",
+        "url": "https://www.ticketnetwork.com/en/p/8320021",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_f5drGeg",
@@ -845,7 +940,8 @@
         "start": "2026-10-23T17:00:00Z",
         "end": "2027-05-30T06:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320021"
   },
   {
     "id": "tm-matchbox-twenty-2027-mountain-view-g5vyz_fkannnv",
@@ -894,6 +990,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320024",
+        "url": "https://www.ticketnetwork.com/en/p/8320024",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_fKannnv",
@@ -920,7 +1023,8 @@
         "start": "2026-12-09T23:00:00Z",
         "end": "2027-06-02T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320024"
   },
   {
     "id": "tm-matchbox-twenty-2027-hollywood-vvg1iz_flwpfyj",
@@ -969,6 +1073,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320027",
+        "url": "https://www.ticketnetwork.com/en/p/8320027",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_fLwpFYj",
@@ -980,7 +1091,8 @@
         "start": "2026-10-23T17:00:00Z",
         "end": "2027-06-03T06:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320027"
   },
   {
     "id": "tm-matchbox-twenty-2027-las-vegas-1ayzk46gkdigabn",
@@ -1029,6 +1141,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320028",
+        "url": "https://www.ticketnetwork.com/en/p/8320028",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZk46GkdIGabN",
@@ -1045,7 +1164,8 @@
         "start": "2026-10-23T17:00:00Z",
         "end": "2027-06-05T06:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320028"
   },
   {
     "id": "tm-matchbox-twenty-2027-phoenix-1a_zk4agkd-rgkn",
@@ -1094,6 +1214,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320029",
+        "url": "https://www.ticketnetwork.com/en/p/8320029",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4AGkd-rGkN",
@@ -1110,7 +1237,8 @@
         "start": "2026-10-23T17:00:00Z",
         "end": "2027-06-06T06:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320029"
   },
   {
     "id": "tm-matchbox-twenty-2027-albuquerque-g5vzz_fqnymbl",
@@ -1159,6 +1287,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320030",
+        "url": "https://www.ticketnetwork.com/en/p/8320030",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_fQnYMBl",
@@ -1175,7 +1310,8 @@
         "start": "2026-10-23T16:00:00Z",
         "end": "2027-06-07T05:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320030"
   },
   {
     "id": "tm-matchbox-twenty-2027-austin-g5diz_fqu8qq0",
@@ -1224,6 +1360,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320031",
+        "url": "https://www.ticketnetwork.com/en/p/8320031",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fQU8qQ0",
@@ -1240,7 +1383,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-06-10T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320031"
   },
   {
     "id": "tm-matchbox-twenty-2027-the-woodlands-g5diz_fnsjrze",
@@ -1289,6 +1433,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320032",
+        "url": "https://www.ticketnetwork.com/en/p/8320032",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_fNSJrZE",
@@ -1305,7 +1456,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-06-12T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320032"
   },
   {
     "id": "tm-matchbox-twenty-2027-dallas-vvg1yz_fxt69on",
@@ -1354,6 +1506,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320033",
+        "url": "https://www.ticketnetwork.com/en/p/8320033",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_fxt69On",
@@ -1370,7 +1529,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-06-13T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320033"
   },
   {
     "id": "tm-matchbox-twenty-2027-rogers-g5viz_fhpgazh",
@@ -1419,6 +1579,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320034",
+        "url": "https://www.ticketnetwork.com/en/p/8320034",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_fhPGaZh",
@@ -1440,7 +1607,8 @@
         "start": "2026-12-10T15:00:00Z",
         "end": "2027-06-14T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320034"
   },
   {
     "id": "tm-matchbox-twenty-2027-maryland-heights-vv1akzk46gkdrit1p",
@@ -1489,6 +1657,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320035",
+        "url": "https://www.ticketnetwork.com/en/p/8320035",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZk46GkdriT1p",
@@ -1505,7 +1680,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-06-17T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320035"
   },
   {
     "id": "tm-matchbox-twenty-2027-alpharetta-vvg1zz_fkhlnjm",
@@ -1554,6 +1730,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320036",
+        "url": "https://www.ticketnetwork.com/en/p/8320036",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_fkHlNJM",
@@ -1575,7 +1758,8 @@
         "start": "2026-12-10T17:00:00Z",
         "end": "2027-06-19T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320036"
   },
   {
     "id": "tm-matchbox-twenty-2027-saint-augustine-z7r9jz1aa7ab-",
@@ -1624,11 +1808,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8319999",
+        "url": "https://www.ticketnetwork.com/en/p/8319999",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7ab-",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319999"
   },
   {
     "id": "tm-matchbox-twenty-2027-tampa-vvg1vz_fkl6_3p",
@@ -1677,6 +1869,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320038",
+        "url": "https://www.ticketnetwork.com/en/p/8320038",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fkL6_3P",
@@ -1693,7 +1892,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-06-21T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320038"
   },
   {
     "id": "tm-matchbox-twenty-2027-hollywood-vvg1vz_fnlo4h6",
@@ -1742,6 +1942,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320039",
+        "url": "https://www.ticketnetwork.com/en/p/8320039",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_fNlo4H6",
@@ -1758,7 +1965,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-06-24T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320039"
   },
   {
     "id": "tm-matchbox-twenty-2027-wilmington-g5evz_fkgudcc",
@@ -1807,6 +2015,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320040",
+        "url": "https://www.ticketnetwork.com/en/p/8320040",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fkgudcc",
@@ -1823,7 +2038,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-06-26T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320040"
   },
   {
     "id": "tm-matchbox-twenty-2027-virginia-beach-vv1avzk4agkd7gofh",
@@ -1872,6 +2088,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320041",
+        "url": "https://www.ticketnetwork.com/en/p/8320041",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4AGkd7goFh",
@@ -1888,7 +2111,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-06-27T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320041"
   },
   {
     "id": "tm-matchbox-twenty-2027-burgettstown-15vbz_fjfok1d",
@@ -1937,6 +2161,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320042",
+        "url": "https://www.ticketnetwork.com/en/p/8320042",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "15vbZ_fJFOK1d",
@@ -1953,7 +2184,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-01T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320042"
   },
   {
     "id": "tm-matchbox-twenty-2027-holmdel-vv1aezk4fgkdaawox",
@@ -2002,6 +2234,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320043",
+        "url": "https://www.ticketnetwork.com/en/p/8320043",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4FGkdaaWOx",
@@ -2023,7 +2262,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-05T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320043"
   },
   {
     "id": "tm-matchbox-twenty-2027-mansfield-vv1avzk4kgkddnfwx",
@@ -2072,6 +2312,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320046",
+        "url": "https://www.ticketnetwork.com/en/p/8320046",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4kGkddNFwx",
@@ -2088,7 +2335,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-04T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320046"
   },
   {
     "id": "tm-matchbox-twenty-2027-gilford-vv1avzk4fgkd3evw-",
@@ -2137,6 +2385,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320049",
+        "url": "https://www.ticketnetwork.com/en/p/8320049",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4FGkd3eVW-",
@@ -2153,7 +2408,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-05T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320049"
   },
   {
     "id": "tm-matchbox-twenty-2027-bridgeport-g5vvz_frzvo-c",
@@ -2202,6 +2458,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320051",
+        "url": "https://www.ticketnetwork.com/en/p/8320051",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_frZVo-C",
@@ -2223,7 +2486,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-07-14T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320051"
   },
   {
     "id": "tm-matchbox-twenty-2027-richmond-vv1avzk4vgkdpnwox",
@@ -2272,6 +2536,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320052",
+        "url": "https://www.ticketnetwork.com/en/p/8320052",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4vGkdpNWOX",
@@ -2288,7 +2559,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-08T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320052"
   },
   {
     "id": "tm-matchbox-twenty-2027-columbia-1a4zk4agkev1y7_",
@@ -2337,6 +2609,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320053",
+        "url": "https://www.ticketnetwork.com/en/p/8320053",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A4Zk4aGkeV1y7_",
@@ -2353,7 +2632,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-10T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320053"
   },
   {
     "id": "tm-matchbox-twenty-2027-philadelphia-vv1aezk4vgkdunwhw",
@@ -2467,6 +2747,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320055",
+        "url": "https://www.ticketnetwork.com/en/p/8320055",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_fh6kfM7",
@@ -2483,7 +2770,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-12T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320055"
   },
   {
     "id": "tm-matchbox-twenty-2027-saratoga-springs-k7vgf_fqhlfls",
@@ -2532,6 +2820,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320056",
+        "url": "https://www.ticketnetwork.com/en/p/8320056",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_fQhLflS",
@@ -2548,7 +2843,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-14T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320056"
   },
   {
     "id": "tm-matchbox-twenty-2027-toronto-117zvp3boyfbv8",
@@ -2657,6 +2953,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320059",
+        "url": "https://www.ticketnetwork.com/en/p/8320059",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4kGkesF_hG",
@@ -2673,7 +2976,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-07-17T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320059"
   },
   {
     "id": "tm-matchbox-twenty-2027-clarkston-vv1afzk4fgkdgb6kt",
@@ -2722,6 +3026,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320060",
+        "url": "https://www.ticketnetwork.com/en/p/8320060",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZk4FGkdGB6kt",
@@ -2738,7 +3049,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-18T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320060"
   },
   {
     "id": "tm-matchbox-twenty-2027-cincinnati-1avbz_4gkrpabks",
@@ -2787,6 +3099,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8356992",
+        "url": "https://www.ticketnetwork.com/en/p/8356992",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_4GkRpAbKs",
@@ -2803,7 +3122,8 @@
         "start": "2026-12-14T19:00:00Z",
         "end": "2027-07-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8356992"
   },
   {
     "id": "tm-matchbox-twenty-2027-noblesville-vv1aazk46gkdzpa64",
@@ -2852,6 +3172,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320061",
+        "url": "https://www.ticketnetwork.com/en/p/8320061",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZk46GkdZpa64",
@@ -2868,7 +3195,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-22T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320061"
   },
   {
     "id": "tm-matchbox-twenty-2027-council-bluffs-vv1akzk4kgkdzqcj6",
@@ -2917,6 +3245,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320062",
+        "url": "https://www.ticketnetwork.com/en/p/8320062",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZk4kGkdZqCj6",
@@ -2933,7 +3268,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-07-24T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320062"
   },
   {
     "id": "tm-matchbox-twenty-2027-shakopee-1a-zk46gkdhguv0",
@@ -2982,6 +3318,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320063",
+        "url": "https://www.ticketnetwork.com/en/p/8320063",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A-Zk46GkdhGUV0",
@@ -2998,7 +3341,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-07-25T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320063"
   },
   {
     "id": "tm-matchbox-twenty-2027-milwaukee-vv1fjz_fxf_dzd5af",
@@ -3112,6 +3456,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320065",
+        "url": "https://www.ticketnetwork.com/en/p/8320065",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_fheLosj",
@@ -3128,7 +3479,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-07-29T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320065"
   },
   {
     "id": "tm-matchbox-twenty-2027-orange-beach-g5viz_fqboqkg",
@@ -3177,6 +3529,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320066",
+        "url": "https://www.ticketnetwork.com/en/p/8320066",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_fQboQKg",
@@ -3193,7 +3552,8 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-07-30T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320066"
   },
   {
     "id": "tm-matchbox-twenty-2027-charleston-g5evz_flnltwd",
@@ -3242,6 +3602,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320067",
+        "url": "https://www.ticketnetwork.com/en/p/8320067",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fLNLtwD",
@@ -3258,7 +3625,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-08-01T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320067"
   },
   {
     "id": "tm-matchbox-twenty-2027-raleigh-g5evz_fkt4tju",
@@ -3307,6 +3675,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320068",
+        "url": "https://www.ticketnetwork.com/en/p/8320068",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_fkt4TJu",
@@ -3323,7 +3698,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-08-02T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320068"
   },
   {
     "id": "tm-matchbox-twenty-2027-cuyahoga-falls-vv1aazk4agkd8bynd",
@@ -3372,6 +3748,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320069",
+        "url": "https://www.ticketnetwork.com/en/p/8320069",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZk4AGkd8ByNd",
@@ -3393,7 +3776,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-08-08T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320069"
   },
   {
     "id": "tm-matchbox-twenty-2027-grand-rapids-vv1afzk46gkdo46mj",
@@ -3442,6 +3826,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8320070",
+        "url": "https://www.ticketnetwork.com/en/p/8320070",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZk46GkdO46mJ",
@@ -3458,7 +3849,8 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-08-06T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320070"
   },
   {
     "id": "tm-matchbox-twenty-2027-calgary-1av7z_9gkrfeyww",
@@ -3507,6 +3899,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402407",
+        "url": "https://www.ticketnetwork.com/en/p/8402407",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av7Z_9GkRfEywW",
@@ -3518,7 +3917,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-22T05:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402407"
   },
   {
     "id": "tm-matchbox-twenty-2027-edmonton-1av7z_9-w8vzd8a1",
@@ -3567,6 +3967,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402408",
+        "url": "https://www.ticketnetwork.com/en/p/8402408",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1av7Z_9-w8vZd8a1",
@@ -3578,7 +3985,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-23T05:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402408"
   },
   {
     "id": "tm-matchbox-twenty-2027-saskatoon-16ozk4yrpza2av6g",
@@ -3627,6 +4035,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402410",
+        "url": "https://www.ticketnetwork.com/en/p/8402410",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16oZk4yrpZA2Av6G",
@@ -3643,7 +4058,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-25T05:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402410"
   },
   {
     "id": "tm-matchbox-twenty-2027-winnipeg-1av7z_9gky-roqo",
@@ -3692,6 +4108,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402415",
+        "url": "https://www.ticketnetwork.com/en/p/8402415",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av7Z_9Gky-Roqo",
@@ -3703,7 +4126,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-09-26T04:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402415"
   },
   {
     "id": "tm-matchbox-twenty-2027-london-15vzz_9j8v0_s",
@@ -3882,6 +4306,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402414",
+        "url": "https://www.ticketnetwork.com/en/p/8402414",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZk4zGkeI04Md",
@@ -3893,7 +4324,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-10-01T03:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402414"
   },
   {
     "id": "tm-matchbox-twenty-2027-kanata-1kg8vpqmga2lvtf",
@@ -4002,6 +4434,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402412",
+        "url": "https://www.ticketnetwork.com/en/p/8402412",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZk4zGkdBzQ8X",
@@ -4018,7 +4457,8 @@
         "start": "2026-12-11T14:00:00Z",
         "end": "2027-10-05T02:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402412"
   },
   {
     "id": "tm-matchbox-twenty-2027-halifax-1aszkpvgkep5a-w",
@@ -4067,6 +4507,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8402411",
+        "url": "https://www.ticketnetwork.com/en/p/8402411",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AsZkpvGkeP5A-W",
@@ -4083,6 +4530,7 @@
         "start": "2026-12-11T14:00:00Z",
         "end": "2027-10-06T02:55:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402411"
   }
 ]

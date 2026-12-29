@@ -432,6 +432,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303474",
+        "url": "https://www.ticketnetwork.com/en/p/8303474",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4vGkexBGeS",
@@ -443,7 +450,8 @@
         "start": "2026-10-09T17:59:00Z",
         "end": "2027-04-24T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303474"
   },
   {
     "id": "tm-slash-2027-los-angeles-vv170z_kgkzb-pis",
@@ -492,6 +500,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303441",
+        "url": "https://www.ticketnetwork.com/en/p/8303441",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_KGkzB-Pis",
@@ -503,7 +518,8 @@
         "start": "2026-10-09T17:00:00Z",
         "end": "2027-03-27T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303441"
   },
   {
     "id": "tm-slash-2027-los-angeles-vv170z_kgkzbhar_",
@@ -552,6 +568,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303442",
+        "url": "https://www.ticketnetwork.com/en/p/8303442",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_KGkzBHAR_",
@@ -563,7 +586,8 @@
         "start": "2026-10-09T17:00:00Z",
         "end": "2027-03-26T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303442"
   },
   {
     "id": "tm-slash-2027-del-mar-vvg1iz_fkkzbqb",
@@ -612,6 +636,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303484",
+        "url": "https://www.ticketnetwork.com/en/p/8303484",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_fkKZbQB",
@@ -623,7 +654,8 @@
         "start": "2026-10-09T17:00:00Z",
         "end": "2027-04-02T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303484"
   },
   {
     "id": "tm-slash-2027-denver-g5vzz_fkmpyjd",
@@ -672,6 +704,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303447",
+        "url": "https://www.ticketnetwork.com/en/p/8303447",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_fkmpyJd",
@@ -683,7 +722,8 @@
         "start": "2026-10-09T16:00:00Z",
         "end": "2027-04-19T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303447"
   },
   {
     "id": "tm-slash-2027-kansas-city-z7r9jz1aae90u",
@@ -732,11 +772,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303486",
+        "url": "https://www.ticketnetwork.com/en/p/8303486",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe90U",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303486"
   },
   {
     "id": "tm-slash-2027-west-des-moines-z7r9jz1aae9_u",
@@ -785,11 +833,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303487",
+        "url": "https://www.ticketnetwork.com/en/p/8303487",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAe9_U",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303487"
   },
   {
     "id": "tm-slash-2027-windsor-1f7zvp884kz7uugc",
@@ -951,6 +1007,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303455",
+        "url": "https://www.ticketnetwork.com/en/p/8303455",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_KGkDfKWRm",
@@ -962,7 +1025,8 @@
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-04-10T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303455"
   },
   {
     "id": "tm-slash-2027-new-york-g5diz_kbsujiv",
@@ -1011,6 +1075,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303489",
+        "url": "https://www.ticketnetwork.com/en/p/8303489",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_KBsuJiv",
@@ -1027,7 +1098,8 @@
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-05-13T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303489"
   },
   {
     "id": "tm-slash-2027-nashville-z7r9jz1aaekbz",
@@ -1076,11 +1148,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303460",
+        "url": "https://www.ticketnetwork.com/en/p/8303460",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeKbZ",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303460"
   },
   {
     "id": "tm-slash-2027-saint-louis-1kf8vp88ga1okpo",
@@ -1129,6 +1209,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303490",
+        "url": "https://www.ticketnetwork.com/en/p/8303490",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kF8vP88GA1OkpO",
@@ -1140,7 +1227,8 @@
         "start": "2026-10-09T15:00:00Z",
         "end": "2027-04-21T04:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303490"
   },
   {
     "id": "tm-slash-2027-dusseldorf-z698xzc2z16vongy8s",
@@ -1242,10 +1330,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8303491",
+        "url": "https://www.ticketnetwork.com/en/p/8303491",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "official_seller": "seatgeek"
+    "official_seller": "seatgeek",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303491"
   }
 ]

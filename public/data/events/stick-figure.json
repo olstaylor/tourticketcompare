@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013342",
+        "url": "https://www.ticketnetwork.com/en/p/8013342",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17k8v0G65wB3M1u",
@@ -57,7 +64,8 @@
         "start": "2026-06-05T17:00:00Z",
         "end": "2027-05-07T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013342"
   },
   {
     "id": "tm-stick-figure-2027-englewood-z7r9jz1a7pdzg",
@@ -106,11 +114,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013339",
+        "url": "https://www.ticketnetwork.com/en/p/8013339",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7PdZg",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013339"
   },
   {
     "id": "tm-stick-figure-2027-morrison-z7r9jz1aa7-a_",
@@ -159,11 +175,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8332810",
+        "url": "https://www.ticketnetwork.com/en/p/8332810",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7-a_",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332810"
   },
   {
     "id": "tm-stick-figure-2027-shakopee-17f8v0g65uxpejg",
@@ -212,6 +236,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013344",
+        "url": "https://www.ticketnetwork.com/en/p/8013344",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17F8v0G65UxpeJg",
@@ -228,7 +259,8 @@
         "start": "2026-11-23T16:00:00Z",
         "end": "2027-06-09T23:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013344"
   },
   {
     "id": "tm-stick-figure-2027-grand-rapids-vvg1oz_5mnr9lx",
@@ -277,6 +309,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013345",
+        "url": "https://www.ticketnetwork.com/en/p/8013345",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1OZ_5mnr9lx",
@@ -288,7 +327,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-05-15T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013345"
   },
   {
     "id": "tm-stick-figure-2027-bethel-k7vgf_fdvn6c3",
@@ -337,11 +377,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8333079",
+        "url": "https://www.ticketnetwork.com/en/p/8333079",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_fDVn6C3",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333079"
   },
   {
     "id": "tm-stick-figure-2027-mansfield-vvg17z_5uacj_l",
@@ -390,6 +438,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013346",
+        "url": "https://www.ticketnetwork.com/en/p/8013346",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG17Z_5UACj_l",
@@ -406,7 +461,8 @@
         "start": "2026-11-23T15:00:00Z",
         "end": "2027-06-19T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013346"
   },
   {
     "id": "tm-stick-figure-2027-wantagh-g5vvz_5mkonw_",
@@ -455,6 +511,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013347",
+        "url": "https://www.ticketnetwork.com/en/p/8013347",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_5mkoNW_",
@@ -466,7 +529,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-05-24T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013347"
   },
   {
     "id": "tm-stick-figure-2027-gilford-vvg17z_5m32h37",
@@ -515,6 +579,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013348",
+        "url": "https://www.ticketnetwork.com/en/p/8013348",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG17Z_5m32H37",
@@ -526,7 +597,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-05-26T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013348"
   },
   {
     "id": "tm-stick-figure-2027-bristow-17a8v0g65zyeldi",
@@ -575,6 +647,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013349",
+        "url": "https://www.ticketnetwork.com/en/p/8013349",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17A8v0G65zYEldI",
@@ -591,7 +670,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-06-25T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013349"
   },
   {
     "id": "tm-stick-figure-2027-virginia-beach-vvg17z_5sfunlj",
@@ -640,6 +720,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013350",
+        "url": "https://www.ticketnetwork.com/en/p/8013350",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG17Z_5SFUnlj",
@@ -651,7 +738,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-05-30T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013350"
   },
   {
     "id": "tm-stick-figure-2027-charlotte-g5evz_5side0z",
@@ -700,6 +788,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013351",
+        "url": "https://www.ticketnetwork.com/en/p/8013351",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_5SIDe0z",
@@ -711,7 +806,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-06-02T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013351"
   },
   {
     "id": "tm-stick-figure-2027-west-palm-beach-vvg1vz_5mzvc0g",
@@ -760,6 +856,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013352",
+        "url": "https://www.ticketnetwork.com/en/p/8013352",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_5MzvC0g",
@@ -771,7 +874,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-06-04T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013352"
   },
   {
     "id": "tm-stick-figure-2027-tampa-vvg1vz_5s1gad7",
@@ -820,6 +924,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013353",
+        "url": "https://www.ticketnetwork.com/en/p/8013353",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_5S1gaD7",
@@ -831,7 +942,8 @@
         "start": "2026-06-05T14:00:00Z",
         "end": "2027-06-06T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013353"
   },
   {
     "id": "tm-stick-figure-2027-west-valley-city-g5vzz_5yxe2hd",
@@ -880,6 +992,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013355",
+        "url": "https://www.ticketnetwork.com/en/p/8013355",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_5Yxe2hD",
@@ -901,7 +1020,8 @@
         "start": "2026-11-23T17:00:00Z",
         "end": "2027-07-09T02:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013355"
   },
   {
     "id": "tm-stick-figure-2027-chula-vista-vvg1iz_5rfonmt",
@@ -950,6 +1070,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013356",
+        "url": "https://www.ticketnetwork.com/en/p/8013356",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_5RFonmt",
@@ -961,7 +1088,8 @@
         "start": "2026-06-05T17:00:00Z",
         "end": "2027-06-13T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013356"
   },
   {
     "id": "tm-stick-figure-2027-long-beach-vvg1iz_5wpipfv",
@@ -1010,6 +1138,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013357",
+        "url": "https://www.ticketnetwork.com/en/p/8013357",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_5wPiPfV",
@@ -1021,7 +1156,8 @@
         "start": "2026-06-05T17:00:00Z",
         "end": "2027-06-16T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013357"
   },
   {
     "id": "tm-stick-figure-2027-wheatland-g5vyz_5tepyhh",
@@ -1070,6 +1206,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8013358",
+        "url": "https://www.ticketnetwork.com/en/p/8013358",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_5tepyhh",
@@ -1081,7 +1224,8 @@
         "start": "2026-06-05T17:00:00Z",
         "end": "2027-06-18T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013358"
   },
   {
     "id": "tm-stick-figure-2027-george-vvg1hz_5ybfyh6",

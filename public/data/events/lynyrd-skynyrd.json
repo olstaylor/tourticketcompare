@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8295415",
+        "url": "https://www.ticketnetwork.com/en/p/8295415",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkfzGkeVdmTC",
@@ -57,7 +64,8 @@
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-02-13T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295415"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-bethlehem-vv16ezkfzj3zag1vea",
@@ -106,6 +114,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8295418",
+        "url": "https://www.ticketnetwork.com/en/p/8295418",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16eZkfzJ3ZAG1veA",
@@ -117,7 +132,8 @@
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-02-14T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295418"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-beaver-dam-z7r9jz1aaa0vj",
@@ -166,11 +182,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8386184",
+        "url": "https://www.ticketnetwork.com/en/p/8386184",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA0vJ",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386184"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-columbus-vv1kv8vpj0gacznwg",
@@ -219,6 +243,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398002",
+        "url": "https://www.ticketnetwork.com/en/p/8398002",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kv8vPj0GACZnwg",
@@ -230,7 +261,8 @@
         "start": "2026-12-04T15:00:00Z",
         "end": "2027-07-21T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398002"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-syracuse-k7vgf_bkvuutv",
@@ -279,6 +311,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409802",
+        "url": "https://www.ticketnetwork.com/en/p/8409802",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_bKvuuTv",
@@ -295,7 +334,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-14T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409802"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-darien-center-k7vgf_bgcz-70",
@@ -344,6 +384,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409803",
+        "url": "https://www.ticketnetwork.com/en/p/8409803",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_bGcz-70",
@@ -365,7 +412,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-21T22:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409803"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-cuyahoga-falls-vv1aazkpdgkdvsxgc",
@@ -414,6 +462,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409804",
+        "url": "https://www.ticketnetwork.com/en/p/8409804",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkdVsXGC",
@@ -435,7 +490,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-23T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409804"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-burgettstown-1apzkp7gkdg1xkn",
@@ -484,6 +540,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409805",
+        "url": "https://www.ticketnetwork.com/en/p/8409805",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdG1XKn",
@@ -500,7 +563,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409805"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-virginia-beach-vv1avzkp7gkeg_h9b",
@@ -549,6 +613,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409807",
+        "url": "https://www.ticketnetwork.com/en/p/8409807",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkp7Gkeg_H9B",
@@ -570,7 +641,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-29T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409807"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-raleigh-g5evz_bkmmu9-",
@@ -619,6 +691,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409808",
+        "url": "https://www.ticketnetwork.com/en/p/8409808",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bKmmu9-",
@@ -635,7 +714,8 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-23T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409808"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-franklin-g5viz_b2mp9gt",
@@ -684,6 +764,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409809",
+        "url": "https://www.ticketnetwork.com/en/p/8409809",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b2MP9gt",
@@ -700,7 +787,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-28T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409809"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-orange-beach-g5viz_b3kbuwp",
@@ -749,6 +837,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409810",
+        "url": "https://www.ticketnetwork.com/en/p/8409810",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b3kBUwp",
@@ -765,7 +860,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-29T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409810"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-birmingham-1aozkpdgkdj4pss",
@@ -814,6 +910,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409811",
+        "url": "https://www.ticketnetwork.com/en/p/8409811",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGkdj4PSs",
@@ -830,7 +933,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-30T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409811"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-fort-worth-vvg1yz_bcsqpxh",
@@ -879,6 +983,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409813",
+        "url": "https://www.ticketnetwork.com/en/p/8409813",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bCsQpXh",
@@ -895,7 +1006,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-03T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409813"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-brandon-g5viz_b3r0qpt",
@@ -944,6 +1056,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409814",
+        "url": "https://www.ticketnetwork.com/en/p/8409814",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b3r0qpt",
@@ -960,7 +1079,8 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-04T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409814"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-long-beach-vvg1iz_bk4d0zg",
@@ -1009,6 +1129,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409816",
+        "url": "https://www.ticketnetwork.com/en/p/8409816",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_bK4D0zg",
@@ -1025,7 +1152,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-10T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409816"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-wheatland-g5vyz_b3b0nom",
@@ -1074,6 +1202,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409817",
+        "url": "https://www.ticketnetwork.com/en/p/8409817",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3b0nOM",
@@ -1090,7 +1225,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-09T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409817"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-mountain-view-g5vyz_b3jgjik",
@@ -1139,6 +1275,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409818",
+        "url": "https://www.ticketnetwork.com/en/p/8409818",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3JGjIK",
@@ -1160,7 +1303,8 @@
         "start": "2026-12-16T18:00:00Z",
         "end": "2027-09-19T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409818"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-bend-vvg1hz_b2igar1",
@@ -1209,6 +1353,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409819",
+        "url": "https://www.ticketnetwork.com/en/p/8409819",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b2iGaR1",
@@ -1225,7 +1376,8 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-18T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409819"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-ridgefield-vvg1hz_b2pqy9o",
@@ -1274,6 +1426,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409820",
+        "url": "https://www.ticketnetwork.com/en/p/8409820",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b2PQy9o",
@@ -1290,6 +1449,7 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-19T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409820"
   }
 ]

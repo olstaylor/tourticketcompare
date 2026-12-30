@@ -1036,6 +1036,12 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(/<details class="city"(?![^>]* open)/.test(page.main), "city rows start closed");
   assert(/\/tour-page\.js/.test(page.html) && !/\/artist-board\.js/.test(page.html), "the city page loads the script its rows use, not the card board's");
   assert(!/class="glance"/.test((await render(`/cities/${RUN_CITY_SLUG}`, { withDb: false })).main), "the summary line does not depend on prices");
+  // An artist under review shows no seller, so no price either.
+  const reviewCity = await render(`/cities/${RUN_CITY_SLUG}`, {
+    artists: artistsMeta.map((artist) => (String(artist?.slug) === ARTIST.slug ? { ...artist, indexing_status: "review_required" } : artist))
+  });
+  const reviewRows = (reviewCity.main.match(/<details class="city"[\s\S]*<\/details>/) || [])[0] || "";
+  assert(reviewRows.includes("still being checked") && !/182|Compare prices|See sellers/.test(text(reviewRows)) && !reviewRows.includes("/api/out"), `an artist under review shows no price in the city list (got ${text(reviewRows).slice(0, 300)})`);
 }
 
 // ── the artist page snippet quotes its next date, never a tour-wide minimum ──

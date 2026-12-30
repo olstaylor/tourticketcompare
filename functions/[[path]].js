@@ -3179,23 +3179,26 @@ function renderPlaceBoardHtml(place, events, indexableArtistSlugs, indexableVenu
   if (!all.length) return "";
   const withYear = nightsSpanYears(all.flatMap((group) => group.shows));
   const venueRuns = venueRunIndex(place.shows);
-  const specsFor = (show) => serverShowCtaSpecs(show, availability);
   const sortCurrencies = [];
   const items = all.map((group) => {
     const artist = { slug: group.slug, name: group.name };
+    // An artist whose ticket links are still being checked shows no seller, so
+    // no price either.
+    const linksReady = indexableArtistSlugs.has(group.slug);
+    const specsFor = (show) => (linksReady ? serverShowCtaSpecs(show, availability) : []);
     const { rows } = deriveCityDatePrices(group.shows, { ctaSpecsFor: specsFor, wasChecked: pricesWereChecked, leaveOutVividNonUs: true });
     const rowById = new Map(rows.map((row) => [row.showId, row]));
     const single = group.shows.length === 1;
     const low = lowestNight(group.shows.map((show) => rowById.get(String(show.id || ""))));
     if (low) sortCurrencies.push(low.lane.currency);
-    const priced = group.shows.some((show) => !eventLifecycleHeld(show) && hasApprovedServerPriceSnapshot(show));
+    const priced = linksReady && group.shows.some((show) => !eventLifecycleHeld(show) && hasApprovedServerPriceSnapshot(show));
     const held = group.shows.every((show) => eventLifecycleHeld(show));
     const priceHtml = low
       ? `${single ? "" : "<small>lowest</small> "}${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}${low.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? '<small class="city-fee">before fees</small>' : ""}`
-      : `<small>${priced ? "Compare prices" : held ? "Not on sale" : "See sellers"}</small>`;
+      : `<small>${priced ? "Compare prices" : held ? "Not on sale" : linksReady ? "See sellers" : "No ticket link yet"}</small>`;
     const nights = group.shows.map((show) => renderNightHtml(show, rowById.get(String(show.id || "")), {
       artist, availability, venueRuns, withYear,
-      isIndexableArtist: indexableArtistSlugs.has(group.slug),
+      isIndexableArtist: linksReady,
       artistChecks: [],
       eventLinkFor: options.eventPageLinkFor || null,
       best: false,
@@ -6925,7 +6928,9 @@ export function renderOnsaleCalendarBody(route) {
     .join(" ");
   let nextHtml = "";
   if (nextShow) {
-    const sameSale = nextOnsale.shows;
+    // The artist's dates are grouped by day, and a later sale that day has its
+    // own time in the list below.
+    const sameSale = nextOnsale.shows.filter((show) => show.onsaleMs === nextShow.onsaleMs);
     const cities = [...new Set(sameSale.map((show) => show.city).filter(Boolean))];
     const days = Math.floor((nextShow.onsaleMs - Date.now()) / 86400000);
     const wait = days >= 1 ? `${days} ${days === 1 ? "day" : "days"} to go` : "Less than a day to go";

@@ -80567,7 +80567,7 @@
     "ticketmaster_event_id": "11006518DA15ED29",
     "ticketmaster_url": "https://www.ticketmaster.ca/saint-levant-afandi-world-tour-vancouver-british-columbia-05-13-2027/event/11006518DA15ED29",
     "seatgeek_url": "https://seatgeek.com/saint-levant-tickets/vancouver-canada-malkin-bowl-2027-05-13-6-pm/concert/18551642",
-    "vividseats_url": "https://www.vividseats.com/saint-levant-tickets-vancouver-malkin-bowl---stanley-park-5-13-2027--concerts-pop/production/7505910",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/saint-levant-afandi-world-tour-vancouver-british-columbia-05-13-2027/event/11006518DA15ED29",
     "last_verified_at": "2026-11-07",
@@ -80589,11 +80589,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7505910,
-        "url": "https://www.vividseats.com/saint-levant-tickets-vancouver-malkin-bowl---stanley-park-5-13-2027--concerts-pop/production/7505910",
-        "verified": true,
-        "last_verified_at": "2026-12-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -111058,7 +111058,7 @@
         "event_id": 7557168,
         "url": "https://www.vividseats.com/the-warning-tickets-manchester-o2-victoria-warehouse-4-1-2027/production/7557168",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -120029,7 +120029,7 @@
         "event_id": 7588937,
         "url": "https://www.vividseats.com/atmosphere-tickets-eugene-mcdonald-theatre-1-28-2027--concerts-rap-hip-hop/production/7588937",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -288937,7 +288937,7 @@
         "event_id": 7658881,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-atlanta-the-eastern-2-27-2027/production/7658881",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -352816,7 +352816,7 @@
         "event_id": 7594407,
         "url": "https://www.vividseats.com/air-supply-tickets-rama-casino-rama-3-5-2027/production/7594407",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -387741,7 +387741,7 @@
         "event_id": 7804078,
         "url": "https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7804078",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -413096,7 +413096,7 @@
         "event_id": 7859943,
         "url": "https://www.vividseats.com/the-rankin-family-tickets-ottawa-southam-hall-at-national-arts-centre-3-24-2027/production/7859943",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -435240,7 +435240,7 @@
         "event_id": 7270361,
         "url": "https://www.vividseats.com/travis-tritt-tickets-oxford-oxford-performing-arts-center-4-16-2027--concerts-country-and-folk/production/7270361",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -444756,7 +444756,7 @@
         "event_id": 7886905,
         "url": "https://www.vividseats.com/intocable-tickets-indio-fantasy-springs-resort-casino-3-20-2027/production/7886905",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -450484,7 +450484,7 @@
     "ticketmaster_event_id": "3800656DA55B1B97",
     "ticketmaster_url": "https://www.ticketmaster.ie/hardy-promise-not-to-cancel-solo-belfast-13-04-2027/event/3800656DA55B1B97",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-belfast-the-limelight-4-13-2027/production/7926110",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/hardy-promise-not-to-cancel-solo-belfast-13-04-2027/event/3800656DA55B1B97",
     "last_verified_at": "2026-11-27",
@@ -450506,11 +450506,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7926110,
+        "url": "https://www.vividseats.com/hardy-tickets-belfast-the-limelight-4-13-2027/production/7926110",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -461575,7 +461575,7 @@
     "ticketmaster_event_id": "370064EFE3C521B7",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-watford-11-03-2027/event/370064EFE3C521B7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-watford-watford-colosseum-3-11-2027/production/8077620",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-watford-11-03-2027/event/370064EFE3C521B7",
     "last_verified_at": "2026-11-27",
@@ -461597,11 +461597,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8077620,
+        "url": "https://www.vividseats.com/10cc-tickets-watford-watford-colosseum-3-11-2027/production/8077620",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -489204,7 +489204,7 @@
         "event_id": 8000978,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-uncasville-sun-patio-at-mohegan-sun-5-30-2027--concerts-rock/production/8000978",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -498144,7 +498144,7 @@
         "event_id": 8045557,
         "url": "https://www.vividseats.com/morat-tickets-london-british-airways-arc-7-4-2027/production/8045557",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -510312,7 +510312,7 @@
         "event_id": 7730452,
         "url": "https://www.vividseats.com/alanis-morissette-tickets-las-vegas-fontainebleau-las-vegas-1-1-2027--concerts-pop/production/7730452",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -510386,7 +510386,7 @@
         "event_id": 7761493,
         "url": "https://www.vividseats.com/alanis-morissette-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-1-2-2027/production/7761493",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub": {

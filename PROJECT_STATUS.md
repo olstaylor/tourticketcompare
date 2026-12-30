@@ -10,20 +10,20 @@ Current-state snapshot: data counts, per-artist status and the generated route s
 
 **Production cross-check agrees (2026-09-02).** `/api/health` reports `artists: 50`, `events: 1022`, `needsRecheck: 151`, provider event-URL coverage `seatgeek 294 / vividseats 719 / ticketnetwork 670 / ticketliquidator 562 / stubhub_international 498` — matching the repository figures below exactly. The 2026-08-26 roster batch has deployed. The repo figures still win where the two disagree, and they have since moved: The Weeknd was promoted 2026-09-08 and the 2026-09-09 roster batch added 15 unpromoted shells, neither of which is in the production numbers above.
 
-- `public/data/artists.json`: **308 records — 302 `indexable_with_substantial_content` + 6 `review_required` shells** — the 7 held from earlier batches (sabrina-carpenter, lady-gaga, coldplay, rush, muse, system-of-a-down, laura-pausini; rush and muse were promoted 2026-11-25), with the 15 created by the 2026-09-09 roster batch and the 10 created by the 2026-09-22 batch (oasis, hans-zimmer, trans-siberian-orchestra, kenny-chesney, death-cab-for-cutie, alan-walker, the-psychedelic-furs, eros-ramazzotti, atmosphere, the-warning) all now promoted after owner confirmation of their API-captured destinations, plus the 5 auto-promoted on 2026-09-24 by the first `auto-promote.yml` run (#1117: hilary-duff, josiah-queen, ha-ash, lukas-graham, passenger — each ingested its dates in the same job). The indexable artists (275 as of 2026-11-21; 98 when this paragraph was written) carry `verified_providers: ["ticketmaster","seatgeek"]`; the 7 shells carry `verified_providers: []` and render no CTA. 13 of the 98 indexable carry 0 events — beyonce, raye, tate-mcrae, the-weeknd (fact corrected 2026-09-24 by agent: oasis, hans-zimmer, kenny-chesney and atmosphere, eventless after the 2026-09-22 promote because their Ticketmaster dates were withheld, landed dates through the automated Ticketmaster lane in #1110; event ingestion remains a separate phase after promotion is merged and deployed; the 2026-09-10 Ticketmaster run landed dates for 14 of the 15 artists promoted on 2026-09-09, and yuridia's 17 have since landed as well, so all fifteen now carry dates — fact corrected 2026-09-13). A promoted artist with 0 events renders the empty-state watchlist board with its artist-level ticket button (fact corrected 2026-09-23 by agent: since #1092 the empty board carries exactly one artist-level `/api/out` link; event buttons still appear only once dates land). Separately, indexable artists with 0 _upcoming_ events are listed in the generated empty-boards block below, which `daily-audit.yml` refreshes and is the only authority for that count, the list and each page's indexing state; that is the indexable-surface decay BACKLOG item 3 tracks. (The zero-event figure **is** machine-pinned — `SCALAR_ASSERTIONS` matches "N of the M indexable carry 0 events", so `status:validate` fails if N drifts (the denominator M is not pinned) — but the slug list beside it is not. The zero-_upcoming_ figure is pinned by nothing, so recount it from `public/data/` whenever the calendar or an ingestion run moves it; the generated empty-boards block below is its authority and is rewritten by `status:surface:write`.)
-- `public/data/catalog.json`: 308 artist records; 0 tour records; **610 ticket_links rows** (308 ticketmaster + 302 seatgeek artist pages; 603 `verified` + `public_enabled`, plus 5 unverified/hidden shell ticketmaster rows for the 7 `review_required` artists); the `seatgeek` provider entry has `public_enabled: true`.
-- `public/data/events.json`: **6751 events** — 285 `human_verified`, 5301 `machine_high_confidence`, 1165 `needs_recheck`. Verified event-level provider provenance is pinned one provider per line below, each separated by a blank line. Keep both properties: git needs an unchanged line between two edits to merge them as separate hunks, so without the blank lines two lanes editing adjacent providers still conflict. This makes any two provider lanes merge cleanly, except on the shared no-resale figure at the end of the list.
-  - SeatGeek 4106 (4169 rows carry a stored `seatgeek_url`); 913 `needs_recheck` rows retain a standalone SeatGeek CTA.
+- `public/data/artists.json`: **321 records — 316 `indexable_with_substantial_content` + 5 `review_required` shells** — the 7 held from earlier batches (sabrina-carpenter, lady-gaga, coldplay, rush, muse, system-of-a-down, laura-pausini; rush and muse were promoted 2026-11-25), with the 15 created by the 2026-09-09 roster batch and the 10 created by the 2026-09-22 batch (oasis, hans-zimmer, trans-siberian-orchestra, kenny-chesney, death-cab-for-cutie, alan-walker, the-psychedelic-furs, eros-ramazzotti, atmosphere, the-warning) all now promoted after owner confirmation of their API-captured destinations, plus the 5 auto-promoted on 2026-09-24 by the first `auto-promote.yml` run (#1117: hilary-duff, josiah-queen, ha-ash, lukas-graham, passenger — each ingested its dates in the same job). The indexable artists (275 as of 2026-11-21; 98 when this paragraph was written) carry `verified_providers: ["ticketmaster","seatgeek"]`; the 7 shells carry `verified_providers: []` and render no CTA. 13 of the 98 indexable carry 0 events — beyonce, raye, tate-mcrae, the-weeknd (fact corrected 2026-09-24 by agent: oasis, hans-zimmer, kenny-chesney and atmosphere, eventless after the 2026-09-22 promote because their Ticketmaster dates were withheld, landed dates through the automated Ticketmaster lane in #1110; event ingestion remains a separate phase after promotion is merged and deployed; the 2026-09-10 Ticketmaster run landed dates for 14 of the 15 artists promoted on 2026-09-09, and yuridia's 17 have since landed as well, so all fifteen now carry dates — fact corrected 2026-09-13). A promoted artist with 0 events renders the empty-state watchlist board with its artist-level ticket button (fact corrected 2026-09-23 by agent: since #1092 the empty board carries exactly one artist-level `/api/out` link; event buttons still appear only once dates land). Separately, indexable artists with 0 _upcoming_ events are listed in the generated empty-boards block below, which `daily-audit.yml` refreshes and is the only authority for that count, the list and each page's indexing state; that is the indexable-surface decay BACKLOG item 3 tracks. (The zero-event figure **is** machine-pinned — `SCALAR_ASSERTIONS` matches "N of the M indexable carry 0 events", so `status:validate` fails if N drifts (the denominator M is not pinned) — but the slug list beside it is not. The zero-_upcoming_ figure is pinned by nothing, so recount it from `public/data/` whenever the calendar or an ingestion run moves it; the generated empty-boards block below is its authority and is rewritten by `status:surface:write`.)
+- `public/data/catalog.json`: 321 artist records; 0 tour records; **637 ticket_links rows** (321 ticketmaster + 316 seatgeek artist pages; 631 `verified` + `public_enabled`, plus 4 unverified/hidden shell ticketmaster rows for the 7 `review_required` artists); the `seatgeek` provider entry has `public_enabled: true`.
+- `public/data/events.json`: **7142 events** — 285 `human_verified`, 5637 `machine_high_confidence`, 1220 `needs_recheck`. Verified event-level provider provenance is pinned one provider per line below, each separated by a blank line. Keep both properties: git needs an unchanged line between two edits to merge them as separate hunks, so without the blank lines two lanes editing adjacent providers still conflict. This makes any two provider lanes merge cleanly, except on the shared no-resale figure at the end of the list.
+  - SeatGeek 4446 (4509 rows carry a stored `seatgeek_url`); 960 `needs_recheck` rows retain a standalone SeatGeek CTA.
 
-  - Vivid Seats 4085; 643 `needs_recheck` rows retain a standalone Vivid Seats CTA.
+  - Vivid Seats 4445; 685 `needs_recheck` rows retain a standalone Vivid Seats CTA.
 
-  - TicketNetwork 4261.
+  - TicketNetwork 4616.
 
-  - Ticket Liquidator 4338.
+  - Ticket Liquidator 4691.
 
-  - StubHub International 2182.
+  - StubHub International 2339.
 
-  - Across all lanes, 104 `needs_recheck` rows have no independently verified resale provider. Every lane recomputes this, so two lanes running the same night still conflict here and no layout can fix that — the two values genuinely disagree. It is now the only such line; regenerate it with `npm run status:validate:write` instead of hand-merging.
+  - Across all lanes, 105 `needs_recheck` rows have no independently verified resale provider. Every lane recomputes this, so two lanes running the same night still conflict here and no layout can fix that — the two values genuinely disagree. It is now the only such line; regenerate it with `npm run status:validate:write` instead of hand-merging.
 
   Of those 89, 17 are past and **72 are upcoming** (recounted 2026-10-05 with the bullet's own `RESALE_KEYS` test and `datetime_iso`). Once past its public on-sale, each upcoming one is **not** CTA-less: it carries a Ticketmaster or `source_url` destination, so `eventLinkPublishable` passes and it renders its plain, unmonetized Ticketmaster button. Before its public on-sale a date shows no link (`publicOnsalePending`); `npm run report:link-coverage` lists those as awaiting the on-sale. What they lack is any verified resale lane — none of the 72 carries a stored `seatgeek_url` either — so the date offers one official link and no resale alternative, and no affiliate lane. Outside those on-sale holds, only **4** recheck rows publish no lane at all, and all four are past: ed-sheeran Nashville 6/20, bts Madrid 6/26 and 6/27, bad-bunny Marseille 7/1 (re-verified 2026-10-05 against `eventLinkPublishable`/`providerEventPublishable`). A failing `eventLinkPublishable` is not that test on its own — 10 recheck rows fail it while still publishing verified SeatGeek, Vivid Seats or marketplace lanes. The step change came with the 2026-09-10 ingestion runs — 251 Ticketmaster dates across 16 artists, then 21 more for Harry Styles: ingestion lands dates far faster than resale provenance is verified for them, so this figure tracks ingestion volume rather than the calendar and keeps climbing after each large run until the CTA syncs catch up. Only the counts in the bullets above are machine-pinned; the past/upcoming split is not, and a "no CTA" claim must be computed with the runtime predicates in `functions/[[path]].js` (`eventLinkPublishable`, `providerEventPublishable`) across **all** providers including Ticketmaster, never from the validator's resale-only test. See BACKLOG item 4.
 - `public/data/events/<artist>.json`: per-artist partitions used at runtime.
@@ -32,10 +32,10 @@ Current-state snapshot: data counts, per-artist status and the generated route s
 - `functions/_guide-routes.generated.js`: **29 guide routes** (published guides only), re-exported by `functions/_route-metadata.js`, which still owns the trust/static route metadata and `OLD_GUIDE_REDIRECTS`.
 - Route surface — **generated, do not hand-edit.** `npm run status:surface:write` refreshes this line from the audit's own render of every route (robots meta as served, not as inferred), and `npm run audit:indexable-surface:check` — which runs in `test:mvp` — warns when it goes stale. Exclusion reasons, expiry horizon and the stored baseline live in `reports/indexable-surface/`.
   <!-- generated:route-surface -->
-  Generated 2026-12-29: **6500 rendered / 982 indexable**. By type (rendered/indexable): home 1/1 · index 6/5 · static 16/14 · guide 29/29 · blog-post 54/54 · blog-tag 5/5 · artist 308/237 · city 603/89 · venue 1390/163 · artist-city 3744/185 · price-guide 196/182 · presale 148/18.
+  Generated 2026-12-30: **6968 rendered / 1061 indexable**. By type (rendered/indexable): home 1/1 · index 6/5 · static 16/14 · guide 29/29 · blog-post 54/54 · blog-tag 5/5 · artist 321/250 · city 623/100 · venue 1426/207 · artist-city 4118/185 · price-guide 208/194 · presale 161/17.
   <!-- /generated:route-surface -->
-- `functions/api/out.js` `VERIFIED_TICKET_LINKS`: **605 artist-level entries** — one plain `<slug>:ticketmaster` and one Impact-wrapped `<slug>:seatgeek` per indexable artist (103 artists). There are no artist-level Vivid Seats entries; live event-level Vivid redirects resolve from verified event data.
-- `data/provider-identities.json`: all **303 entries** verified with `ticketmaster_attraction_id`, `ticketmaster_artist_url`, `seatgeek_performer_id`, and `seatgeek_artist_url` (the 7 remaining `review_required` shells have no registry entry yet — added at Promote). The onboarding manifest lives in gitignored `artifacts/` and does not survive environment recycling; regenerate it with `npm run artists:onboard:propose -- --names <names> --allow-existing-shells`.
+- `functions/api/out.js` `VERIFIED_TICKET_LINKS`: **633 artist-level entries** — one plain `<slug>:ticketmaster` and one Impact-wrapped `<slug>:seatgeek` per indexable artist (103 artists). There are no artist-level Vivid Seats entries; live event-level Vivid redirects resolve from verified event data.
+- `data/provider-identities.json`: all **317 entries** verified with `ticketmaster_attraction_id`, `ticketmaster_artist_url`, `seatgeek_performer_id`, and `seatgeek_artist_url` (the 7 remaining `review_required` shells have no registry entry yet — added at Promote). The onboarding manifest lives in gitignored `artifacts/` and does not survive environment recycling; regenerate it with `npm run artists:onboard:propose -- --names <names> --allow-existing-shells`.
 
 ## Per-artist status
 
@@ -68,14 +68,14 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | the-weeknd | 2026-12-29 | 0 | 0 | 0 | 0 | — | Promoted 2026-09-08 after verified provider checks. No event records yet: the empty board carries its artist-level ticket button, and the page is `noindex,follow` until a first date lands. |
 | coldplay | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry. |
 | karol-g | 2026-12-20 | 32 | 1 | 1 | **1** | Viajando Por El Mundo Tropitour | Promoted 2026-08-21. |
-| foo-fighters | 2026-12-20 | 31 | 16 | 16 | **3** | — | Promoted 2026-08-21. |
+| foo-fighters | 2026-12-20 | 32 | 17 | 17 | **4** | — | Promoted 2026-08-21. |
 | metallica | 2026-12-20 | 38 | 32 | 32 | **2** | Life Burns Faster | Promoted 2026-08-21. |
 | rush | 2026-12-20 | 32 | 18 | 18 | 0 | — | promoted 2026-11-25, indexable (Ticketmaster only). |
 | muse | 2026-12-20 | 11 | 0 | 0 | 0 | — | promoted 2026-11-25, indexable (Ticketmaster only). |
 | my-chemical-romance | 2026-12-29 | 11 | 0 | 0 | **1** | The Black Parade 2026 | Promoted 2026-08-21. |
 | teddy-swims | 2026-12-20 | 56 | 9 | 9 | **9** | The Ugly Tour | Promoted 2026-08-21. |
 | five-finger-death-punch | 2026-12-20 | 35 | 0 | 0 | **1** | 20th Anniversary World Tour | Promoted 2026-08-21. |
-| system-of-a-down | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
+| system-of-a-down | 2026-12-29 | 4 | 4 | 4 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
 | laura-pausini | null | 0 | 0 | 0 | 0 | — | `review_required` shell: noindex, no CTA, no registry entry; owner browser-checked the TM identity. |
 | gracie-abrams | 2026-12-20 | 58 | 36 | 36 | 0 | The Look at My Life Tour | Both Antwerp dates restored on official TM links. |
 | niall-horan | 2026-12-20 | 52 | 23 | 23 | **11** | Dinner Party Live On Tour | Kraków and Antwerp restored on official TM links. |
@@ -146,7 +146,7 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | greta-van-fleet | 2026-12-20 | 57 | 44 | 44 | **3** | Into The Beginning Tour |  |
 | fontaines-d-c | 2026-12-20 | 49 | 26 | 26 | **14** | D.C. EU & UK Tour 2026 |  |
 | riley-green | 2026-12-20 | 39 | 37 | 37 | **5** | That's Just Me Tour |  |
-| hazlett | 2026-12-20 | 28 | 21 | 21 | **8** | — |  |
+| hazlett | 2026-12-20 | 29 | 22 | 22 | **8** | — |  |
 | carly-rae-jepsen | 2026-12-20 | 27 | 27 | 27 | **3** | Day and Night Tour |  |
 | the-neighbourhood | 2026-12-20 | 32 | 28 | 27 | **1** | — |  |
 | staind | 2026-12-20 | 39 | 29 | 29 | **3** | — |  |
@@ -230,12 +230,12 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | jack-johnson | 2026-12-20 | 18 | 2 | 2 | 0 | — |  |
 | phil-wickham | 2026-12-29 | 5 | 4 | 4 | **1** | — |  |
 | gavin-adcock | 2026-12-20 | 24 | 18 | 18 | **12** | — |  |
-| u2 | 2026-12-20 | 39 | 19 | 19 | 0 | — |  |
+| u2 | 2026-12-20 | 42 | 22 | 22 | **3** | — |  |
 | beck | 2026-12-20 | 25 | 22 | 22 | **7** | — |  |
 | dermot-kennedy | 2026-12-20 | 27 | 15 | 15 | **3** | — |  |
 | turnpike-troubadours | 2026-12-20 | 8 | 8 | 8 | **4** | — |  |
 | sam-fender | 2026-12-20 | 21 | 9 | 9 | **2** | — |  |
-| bon-jovi | 2026-12-20 | 14 | 6 | 6 | 0 | — |  |
+| bon-jovi | 2026-12-20 | 16 | 7 | 7 | **1** | — |  |
 | logic | 2026-12-29 | 0 | 0 | 0 | 0 | — |  |
 | anuel-aa | 2026-12-29 | 3 | 0 | 0 | 0 | — |  |
 | luke-bryan | 2026-12-20 | 3 | 0 | 0 | 0 | — |  |
@@ -247,7 +247,7 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | koe-wetzel | 2026-12-20 | 12 | 10 | 10 | **10** | — |  |
 | victoria-monet | 2026-12-29 | 25 | 17 | 17 | **3** | — |  |
 | jon-pardi | 2026-12-20 | 22 | 17 | 17 | **6** | — |  |
-| brandi-carlile | 2026-12-20 | 25 | 11 | 11 | **3** | — |  |
+| brandi-carlile | 2026-12-20 | 26 | 11 | 11 | **3** | — |  |
 | keith-urban | 2026-12-29 | 0 | 0 | 0 | 0 | — |  |
 | interpol | 2026-12-20 | 20 | 14 | 14 | **3** | — |  |
 | little-big-town | 2026-12-29 | 15 | 8 | 8 | **4** | — |  |
@@ -267,13 +267,13 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | dropkick-murphys | 2026-12-20 | 31 | 29 | 29 | **5** | — |  |
 | kaleo | 2026-12-20 | 20 | 0 | 0 | 0 | — |  |
 | alex-warren | 2026-12-20 | 38 | 27 | 27 | **2** | — |  |
-| marc-anthony | 2026-12-20 | 26 | 25 | 25 | **1** | — |  |
+| marc-anthony | 2026-12-20 | 27 | 26 | 26 | **2** | — |  |
 | calvin-harris | 2026-12-20 | 50 | 37 | 37 | **6** | — |  |
 | aespa | 2026-12-20 | 6 | 0 | 0 | 0 | — |  |
 | cage-the-elephant | 2026-12-20 | 8 | 0 | 0 | 0 | — |  |
 | two-door-cinema-club | 2026-12-20 | 27 | 11 | 11 | **6** | — |  |
 | bullet-for-my-valentine | 2026-12-20 | 6 | 0 | 0 | 0 | — |  |
-| jake-bugg | 2026-12-29 | 17 | 0 | 0 | 0 | — |  |
+| jake-bugg | 2026-12-29 | 18 | 0 | 0 | 0 | — |  |
 | hollywood-undead | 2026-12-29 | 10 | 0 | 0 | **1** | — |  |
 | goo-goo-dolls | 2026-12-29 | 0 | 0 | 0 | 0 | — |  |
 | lord-huron | 2026-12-20 | 23 | 18 | 18 | **5** | — |  |
@@ -289,14 +289,14 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | grupo-frontera | 2026-12-29 | 1 | 0 | 0 | 0 | — |  |
 | lady-a | 2026-12-29 | 7 | 5 | 5 | **3** | — |  |
 | jason-aldean | 2026-12-20 | 2 | 2 | 2 | 0 | — |  |
-| mariah-carey | 2026-12-20 | 6 | 0 | 0 | 0 | — |  |
+| mariah-carey | 2026-12-20 | 7 | 0 | 0 | 0 | — |  |
 | sting | 2026-12-20 | 39 | 21 | 20 | 0 | — |  |
 | queens-of-the-stone-age | 2026-12-20 | 21 | 16 | 16 | **3** | — |  |
 | daniel-caesar | 2026-12-29 | 0 | 0 | 0 | 0 | — |  |
 | three-days-grace | 2026-12-29 | 14 | 8 | 8 | **2** | — |  |
 | cody-johnson | 2026-12-20 | 16 | 12 | 12 | **1** | — |  |
 | hardy | 2026-12-20 | 5 | 1 | 1 | **1** | — |  |
-| shania-twain | 2026-12-29 | 6 | 0 | 0 | 0 | — |  |
+| shania-twain | 2026-12-29 | 7 | 0 | 0 | 0 | — |  |
 | dom-dolla | 2026-12-20 | 2 | 2 | 2 | **2** | — |  |
 | motionless-in-white | 2026-12-29 | 13 | 3 | 3 | 0 | — |  |
 | yg | 2026-12-20 | 5 | 4 | 4 | **3** | — |  |
@@ -318,10 +318,10 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | the-dead-south | 2026-12-20 | 31 | 22 | 22 | **11** | — |  |
 | kpop-demon-hunters | 2026-12-20 | 36 | 17 | 17 | **7** | — |  |
 | the-rankin-family | 2026-12-20 | 11 | 10 | 10 | **1** | — |  |
-| cody-jinks | 2026-12-20 | 14 | 13 | 13 | **6** | — |  |
+| cody-jinks | 2026-12-20 | 15 | 13 | 13 | **6** | — |  |
 | melissa-etheridge | 2026-12-20 | 25 | 23 | 23 | **13** | — |  |
 | two-friends | 2026-12-20 | 31 | 28 | 28 | **8** | — |  |
-| intocable | 2026-12-20 | 13 | 12 | 12 | **3** | — |  |
+| intocable | 2026-12-20 | 15 | 14 | 14 | **5** | — |  |
 | jhene-aiko | 2026-12-20 | 38 | 38 | 38 | **3** | — |  |
 | travis-tritt | 2026-12-20 | 25 | 21 | 21 | **12** | — |  |
 | grace-potter | 2026-12-20 | 49 | 45 | 45 | **25** | — |  |
@@ -330,7 +330,7 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | chris-tomlin | 2026-12-20 | 18 | 14 | 14 | **5** | — |  |
 | rascal-flatts | 2026-12-20 | 2 | 1 | 1 | **1** | — |  |
 | powderfinger | 2026-12-29 | 36 | 0 | 0 | 0 | — |  |
-| slash | 2026-12-29 | 6 | 0 | 0 | 0 | — |  |
+| slash | 2026-12-29 | 21 | 6 | 6 | **5** | — |  |
 | culture-club | 2026-12-29 | 10 | 0 | 0 | 0 | — |  |
 | 10cc | 2026-12-20 | 37 | 0 | 0 | 0 | — |  |
 | the-doobie-brothers | 2026-12-20 | 17 | 17 | 17 | 0 | — |  |
@@ -340,7 +340,7 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | enjambre | 2026-12-20 | 20 | 17 | 17 | **8** | — |  |
 | fonseca | 2026-12-20 | 17 | 14 | 14 | **4** | — |  |
 | julieta-venegas | 2026-12-20 | 11 | 10 | 10 | **4** | — |  |
-| yuri | 2026-12-20 | 10 | 9 | 9 | 0 | — |  |
+| yuri | 2026-12-20 | 11 | 10 | 10 | **1** | — |  |
 | sin-bandera | 2026-12-20 | 8 | 6 | 6 | **1** | — |  |
 | pancho-barraza | 2026-12-20 | 10 | 9 | 9 | **3** | — |  |
 | silvestre-dangond | 2026-12-29 | 7 | 6 | 6 | **1** | — |  |
@@ -351,13 +351,26 @@ As of 2026-11-21, 275 of the 283 artists are `indexable_with_substantial_content
 | forrest-frank | 2026-12-25 | 32 | 30 | 30 | **7** | — |  |
 | widespread-panic | 2026-12-26 | 8 | 6 | 6 | **3** | — |  |
 | alanis-morissette | 2026-12-27 | 2 | 2 | 2 | 0 | — |  |
+| boosie-badazz | 2026-12-29 | 24 | 22 | 22 | **1** | — |  |
+| skillet | 2026-12-29 | 24 | 24 | 24 | **10** | — |  |
+| creed | 2026-12-29 | 37 | 35 | 35 | **1** | — |  |
+| all-time-low | 2026-12-29 | 32 | 26 | 26 | **7** | — |  |
+| third-eye-blind | 2026-12-29 | 30 | 26 | 26 | **2** | — |  |
+| lynyrd-skynyrd | 2026-12-29 | 20 | 20 | 20 | **1** | — |  |
+| slayyyter | 2026-12-29 | 38 | 28 | 28 | **8** | — |  |
+| bigbang | 2026-12-29 | 1 | 1 | 1 | 0 | — |  |
+| matchbox-twenty | 2026-12-29 | 64 | 60 | 60 | **6** | — |  |
+| deftones | 2026-12-29 | 24 | 21 | 21 | **2** | — |  |
+| papa-roach | 2026-12-29 | 29 | 27 | 27 | **1** | — |  |
+| iron-maiden | 2026-12-29 | 14 | 13 | 13 | 0 | — |  |
+| stick-figure | 2026-12-29 | 19 | 17 | 17 | **2** | — |  |
 
 Event CTAs publish independently per provider (`providerEventPublishable`; see `docs/ARCHITECTURE.md`). Across the 507 recheck rows, 234 publish SeatGeek, 279 publish Vivid Seats, 418 have at least one independently verified resale provider, and 4 (all past events) are fully CTA-suppressed, not counting dates held until their public on-sale. (Recounted 2026-10-05 from `public/data/events.json` through `scripts/lib/event-link-coverage.mjs`. The four suppressed rows: ed-sheeran Nashville, bts Madrid ×2, bad-bunny Marseille.)
 
 **Empty boards move daily** — generated by the same `npm run status:surface:write` pass, from `artistHasUpcomingShow` in `functions/_artist-indexability.js`. An empty board is not a noindex: the artist URL is a durable destination that stays `index,follow` and renders an explicit empty state.
 
 <!-- generated:empty-boards -->
-Generated 2026-12-29: 54 of the 302 editorially-indexable artists have no upcoming date and render an empty board (ended tours still `index,follow`) — beyonce, ariana-grande, bad-bunny, jay-z, ed-sheeran, shakira, tate-mcrae, summer-walker, rosalia, the-weeknd, doja-cat, latto, my-chemical-romance, pentatonix, in-flames, rod-wave, uicideboy, twenty-one-pilots, guns-n-roses, bring-me-the-horizon, kylie-minogue, lewis-capaldi, gorillaz, aerosmith, jonas-brothers, brent-faiyaz, ye, chris-brown, brand-new, chevelle, arcangel, stevie-wonder, ricky-martin, beabadoobee, dave-matthews-band, the-chicks, young-miko, chayanne, phil-wickham, logic, victoria-monet, keith-urban, little-big-town, imagine-dragons, usher, goo-goo-dolls, lady-a, daniel-caesar, three-days-grace, rawayana, omer-adam, kodak-black, culture-club, silvestre-dangond — leaving **248 artist pages with upcoming dates**; 13 of them (beyonce, tate-mcrae, the-weeknd, bring-me-the-horizon, kylie-minogue, lewis-capaldi, chevelle, logic, keith-urban, usher, goo-goo-dolls, daniel-caesar, kodak-black) have never had an event record and are `noindex,follow` until one lands; 62 auto-promoted artist(s) (rod-wave, uicideboy, steve-lacy, twenty-one-pilots, guns-n-roses, bring-me-the-horizon, kylie-minogue, lewis-capaldi, blink-182, janet-jackson, gorillaz, aerosmith, jonas-brothers, brent-faiyaz, ye, chris-brown, kevin-gates, brand-new, knocked-loose, chris-stapleton, chevelle, bryson-tiller, arcangel, stevie-wonder, zach-top, ricky-martin, beabadoobee, dave-matthews-band, the-chicks, young-miko, zac-brown-band, chayanne, cece-winans, phil-wickham, logic, anuel-aa, luke-bryan, victoria-monet, keith-urban, little-big-town, shaboozey, imagine-dragons, rufus-du-sol, usher, goo-goo-dolls, grupo-frontera, lady-a, jason-aldean, daniel-caesar, three-days-grace, dom-dolla, motionless-in-white, yg, rawayana, omer-adam, chris-stassy, kodak-black, rascal-flatts, culture-club, silvestre-dangond, anthony-santos, alanis-morissette) are `noindex,follow` until they have 3 upcoming dates.
+Generated 2026-12-30: 54 of the 316 editorially-indexable artists have no upcoming date and render an empty board (ended tours still `index,follow`) — beyonce, ariana-grande, bad-bunny, jay-z, ed-sheeran, shakira, tate-mcrae, summer-walker, rosalia, the-weeknd, doja-cat, latto, my-chemical-romance, pentatonix, in-flames, rod-wave, uicideboy, twenty-one-pilots, guns-n-roses, bring-me-the-horizon, kylie-minogue, lewis-capaldi, gorillaz, aerosmith, jonas-brothers, brent-faiyaz, ye, chris-brown, brand-new, chevelle, arcangel, stevie-wonder, ricky-martin, beabadoobee, dave-matthews-band, the-chicks, young-miko, chayanne, phil-wickham, logic, victoria-monet, keith-urban, little-big-town, imagine-dragons, usher, goo-goo-dolls, lady-a, daniel-caesar, three-days-grace, rawayana, omer-adam, kodak-black, culture-club, silvestre-dangond — leaving **262 artist pages with upcoming dates**; 13 of them (beyonce, tate-mcrae, the-weeknd, bring-me-the-horizon, kylie-minogue, lewis-capaldi, chevelle, logic, keith-urban, usher, goo-goo-dolls, daniel-caesar, kodak-black) have never had an event record and are `noindex,follow` until one lands; 63 auto-promoted artist(s) (rod-wave, uicideboy, steve-lacy, twenty-one-pilots, guns-n-roses, bring-me-the-horizon, kylie-minogue, lewis-capaldi, blink-182, janet-jackson, gorillaz, aerosmith, jonas-brothers, brent-faiyaz, ye, chris-brown, kevin-gates, brand-new, knocked-loose, chris-stapleton, chevelle, bryson-tiller, arcangel, stevie-wonder, zach-top, ricky-martin, beabadoobee, dave-matthews-band, the-chicks, young-miko, zac-brown-band, chayanne, cece-winans, phil-wickham, logic, anuel-aa, luke-bryan, victoria-monet, keith-urban, little-big-town, shaboozey, imagine-dragons, rufus-du-sol, usher, goo-goo-dolls, grupo-frontera, lady-a, jason-aldean, daniel-caesar, three-days-grace, dom-dolla, motionless-in-white, yg, rawayana, omer-adam, chris-stassy, kodak-black, rascal-flatts, culture-club, silvestre-dangond, anthony-santos, alanis-morissette, bigbang) are `noindex,follow` until they have 3 upcoming dates.
 <!-- /generated:empty-boards -->
 
 ## What's true right now

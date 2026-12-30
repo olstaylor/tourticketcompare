@@ -116,7 +116,7 @@
         "event_id": "8157005",
         "url": "https://www.ticketnetwork.com/en/p/8157005",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -249,6 +249,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8446548",
+        "url": "https://www.ticketnetwork.com/en/p/8446548",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17kZv0G6uvBpBa3",
@@ -259,7 +266,8 @@
       "MCD PRODUCTIONS"
     ],
     "ticket_limit": 6,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8446548"
   },
   {
     "id": "tm-role-model-2027-london-17uyv0g6ueic0m_",
@@ -327,7 +335,7 @@
         "event_id": "8074604",
         "url": "https://www.ticketnetwork.com/en/p/8074604",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },

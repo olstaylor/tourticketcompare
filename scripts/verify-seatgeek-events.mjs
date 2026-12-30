@@ -31,7 +31,8 @@
 //      after a confirmed-gone id lookup (404/410) or a confirmed content
 //      mismatch, AND a successful (HTTP 2xx) discovery query found no
 //      qualifying replacement. Transient API failures (5xx/network/parse)
-//      leave the event untouched; auth/config failures (401/403) abort the
+//      leave the event untouched; auth/config failures (401, or a 403 that
+//      outlasts the rate-limit retries) abort the
 //      whole run with exit 1 and no writes — an outage or expired client id
 //      must never mass-clear valid links.
 //
@@ -411,6 +412,13 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+// SeatGeek also answers a busy spell with 403s that clear by themselves (30 Dec 2026: 19 in
+// two minutes, on a key that worked before and after), so a 403 is waited out like a 429.
+// One that outlasts the retries still reaches the caller and aborts the run, as does any 401.
+function waitsOut(status) {
+  return status === 429 || status === 403;
+}
+
 async function pacedRequest(url, options, runState) {
   if (options.maxApiCalls !== null && runState.apiCalls >= options.maxApiCalls) {
     return { stopped: true, stopReason: "api_call_limit_reached" };
@@ -419,7 +427,7 @@ async function pacedRequest(url, options, runState) {
   runState.apiCalls += 1;
   let response = await httpsJson(url);
   let retries = 0;
-  while (response.status === 429 && retries < RATE_LIMIT_MAX_RETRIES) {
+  while (waitsOut(response.status) && retries < RATE_LIMIT_MAX_RETRIES) {
     retries += 1;
     runState.rateLimitResponses += 1;
     await sleep(RATE_LIMIT_RETRY_MS * retries);
@@ -654,6 +662,7 @@ function selfTest() {
   assert("uncapped run keeps the whole priority order", rotateSelection(queue, null, 3).join() === queue.join());
   assert("capped run starts at the day's window", rotateSelection(queue, 8, 1).join() === "4,5,6,7,8,9,0,1,2,3");
   assert("windows wrap so every event is reached", rotateSelection(queue, 8, 3).join() === "0,1,2,3,4,5,6,7,8,9");
+  assert("a 403 or 429 is waited out; a 401 is not", waitsOut(403) && waitsOut(429) && !waitsOut(401) && !waitsOut(200) && !waitsOut(500));
   assert("past event skipped, never touched", !selectedIds.includes("s0") && selection.skipped.some((row) => row.event.id === "s0" && row.reason.includes("past")));
 
   // --artist semantics, shared with the enrichment lane: exact slug or exact

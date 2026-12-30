@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030795,
+        "url": "https://seatgeek.com/creed-tickets/louisville-kentucky-kfc-yum-center-2027-06-02-7-pm/concert/19030795",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990479,
@@ -108,11 +108,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030794,
+        "url": "https://seatgeek.com/creed-tickets/grand-rapids-michigan-acrisure-amphitheater-2027-06-04-7-pm/concert/19030794",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990513,
@@ -189,11 +189,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030796,
+        "url": "https://seatgeek.com/creed-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-06-05-7-pm/concert/19030796",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990511,
@@ -275,11 +275,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030798,
+        "url": "https://seatgeek.com/creed-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-06-08-7-pm/concert/19030798",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -421,11 +421,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19031916,
+        "url": "https://seatgeek.com/creed-tickets/englewood-colorado-fiddler-s-green-amphitheatre-2027-06-11-7-pm/concert/19031916",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -571,11 +571,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030806,
+        "url": "https://seatgeek.com/creed-tickets/wheatland-california-toyota-amphitheatre-2027-06-15-7-pm/concert/19030806",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990521,
@@ -657,11 +657,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030807,
+        "url": "https://seatgeek.com/creed-tickets/mountain-view-california-shoreline-amphitheatre-2027-06-16-7-pm/concert/19030807",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990523,
@@ -751,11 +751,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030808,
+        "url": "https://seatgeek.com/creed-tickets/chula-vista-california-north-island-credit-union-amphitheatre-2027-06-18-7-pm/concert/19030808",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990525,
@@ -2006,7 +2006,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "10006584B52BA2D2",
     "ticketmaster_url": "https://www.ticketmaster.ca/creed-the-one-tour-toronto-ontario-07-17-2027/event/10006584B52BA2D2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/toronto-canada-rbc-amphitheatre-2027-07-17-7-pm/concert/19030862",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-toronto-rbc-amphitheatre-7-17-2027--concerts-alternative/production/7990613",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/creed-the-one-tour-toronto-ontario-07-17-2027/event/10006584B52BA2D2",
@@ -2022,11 +2022,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030862,
+        "url": "https://seatgeek.com/creed-tickets/toronto-canada-rbc-amphitheatre-2027-07-17-7-pm/concert/19030862",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990613,

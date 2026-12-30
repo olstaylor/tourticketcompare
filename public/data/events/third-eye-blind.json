@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18799122,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/catoosa-oklahoma-hard-rock-live-tulsa-2026-12-29-8-pm/concert/18799122",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -80,7 +80,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1700652DB6409E78",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-las-vegas-nevada-12-31-2026/event/1700652DB6409E78",
-    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/las-vegas-nevada-zouk-nightclub-2-2026-12-31-8-30-pm/concert/18594814",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-las-vegas-nevada-12-31-2026/event/1700652DB6409E78",
@@ -100,7 +100,7 @@
         "url": null,
         "verified": false,
         "last_verified_at": null,
-        "availability_status": "not_checked"
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,
@@ -165,11 +165,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030868,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/mountain-view-california-shoreline-amphitheatre-2027-06-12-6-15-pm/concert/19030868",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990638,
@@ -254,11 +254,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030870,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/wheatland-california-toyota-amphitheatre-2027-06-13-6-15-pm/concert/19030870",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990640,
@@ -432,11 +432,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030867,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/san-diego-california-the-rady-shell-at-jacobs-park-2027-06-18-6-15-pm/concert/19030867",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990644,
@@ -594,11 +594,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030872,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-22-6-15-pm/concert/19030872",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990648,
@@ -683,11 +683,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030879,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/morrison-colorado-red-rocks-amphitheatre-2027-06-24-6-15-pm/concert/19030879",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990650,
@@ -1394,7 +1394,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "020065829C6C75E1",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-philadelphia-pennsylvania-07-09-2027/event/020065829C6C75E1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/philadelphia-pennsylvania-td-pavilion-at-the-mann-center-2027-07-09-6-15-pm/concert/19030896",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-philadelphia-td-pavilion-at-the-mann-7-9-2027/production/7990575",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-philadelphia-pennsylvania-07-09-2027/event/020065829C6C75E1",
@@ -1410,11 +1410,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030896,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/philadelphia-pennsylvania-td-pavilion-at-the-mann-center-2027-07-09-6-15-pm/concert/19030896",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990575,

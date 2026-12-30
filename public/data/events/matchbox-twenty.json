@@ -393,7 +393,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7abA",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7abA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-22-7-30-pm/concert/18675101",
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-22-2027--concerts-pop/production/7697909",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7abA",
@@ -409,11 +409,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675101,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-22-7-30-pm/concert/18675101",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7697909,
@@ -470,7 +470,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7-vo",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-vo",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-23-7-30-pm/concert/18706611",
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-23-2027/production/7729772",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-vo",
@@ -486,11 +486,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18706611,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/morrison-colorado-red-rocks-amphitheatre-2027-05-23-7-30-pm/concert/18706611",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7729772,
@@ -633,7 +633,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7ab8",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/nampa-idaho-ford-idaho-center-2027-05-27-7-30-pm/concert/18675110",
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-nampa-ford-idaho-center-amphitheater-5-27-2027/production/7698101",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab8",
@@ -649,11 +649,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675110,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/nampa-idaho-ford-idaho-center-2027-05-27-7-30-pm/concert/18675110",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698101,
@@ -755,7 +755,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7abO",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7abO",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/vancouver-canada-freedom-mobile-arch-2027-05-30-7-30-pm/concert/18675196",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7abO",
@@ -771,11 +771,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675196,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/vancouver-canada-freedom-mobile-arch-2027-05-30-7-30-pm/concert/18675196",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2021,7 +2021,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7ab-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab-",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-06-26-7-30-pm/concert/18675140",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab-",
@@ -2037,11 +2037,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675140,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-06-26-7-30-pm/concert/18675140",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -3015,7 +3015,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "02006541CDABDF32",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-philadelphia-pennsylvania-07-17-2027/event/02006541CDABDF32",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/philadelphia-pennsylvania-td-pavilion-at-the-mann-center-2027-07-17-7-30-pm/concert/18675166",
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-philadelphia-td-pavilion-at-the-mann-7-17-2027--concerts-pop/production/7698850",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-philadelphia-pennsylvania-07-17-2027/event/02006541CDABDF32",
@@ -3031,11 +3031,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675166,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/philadelphia-pennsylvania-td-pavilion-at-the-mann-center-2027-07-17-7-30-pm/concert/18675166",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698850,
@@ -3242,7 +3242,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "100065498830518F",
     "ticketmaster_url": "https://www.ticketmaster.ca/matchbox-twenty-30-toronto-ontario-07-21-2027/event/100065498830518F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/toronto-canada-rbc-amphitheatre-2027-07-21-7-30-pm/concert/18675197",
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-toronto-rbc-amphitheatre-7-21-2027--concerts-pop/production/7698866",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-toronto-ontario-07-21-2027/event/100065498830518F",
@@ -3258,11 +3258,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675197,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/toronto-canada-rbc-amphitheatre-2027-07-21-7-30-pm/concert/18675197",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698866,
@@ -4039,11 +4039,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675186,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/charleston-south-carolina-credit-one-stadium-2027-08-07-7-30-pm/concert/18675186",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698028,
@@ -4120,11 +4120,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675188,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-08-08-7-30-pm/concert/18675188",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698872,
@@ -4201,11 +4201,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675192,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-08-11-7-30-pm/concert/18675192",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698034,
@@ -4287,11 +4287,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675193,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/grand-rapids-michigan-acrisure-amphitheater-2027-08-12-7-30-pm/concert/18675193",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698197,
@@ -4368,11 +4368,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19019133,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/calgary-canada-epcor-centre-2027-09-29-7-30-pm/concert/19019133",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7978233,
@@ -4444,11 +4444,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19018885,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/edmonton-canada-rogers-place-2027-09-30-7-30-pm/concert/19018885",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7973429,
@@ -4520,11 +4520,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19013489,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/saskatoon-canada-sasktel-centre-2027-10-02-7-30-pm/concert/19013489",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7973427,
@@ -4601,11 +4601,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19013493,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/winnipeg-canada-canada-life-centre-2027-10-03-7-30-pm/concert/19013493",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7973439,
@@ -4677,11 +4677,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19013483,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/london-canada-canada-life-place-2027-10-06-7-30-pm/concert/19013483",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7973437,
@@ -4742,11 +4742,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19013512,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/hamilton-canada-td-coliseum-2027-10-07-7-30-pm/concert/19013512",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7973425,

@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696576,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-05-6-30-pm/concert/18696576",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720912,
@@ -103,11 +103,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18715521,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-06-6-30-pm/concert/18715521",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7748371,
@@ -179,11 +179,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18715555,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-10-6-30-pm/concert/18715555",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7748825,
@@ -255,11 +255,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18724616,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-12-6-30-pm/concert/18724616",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7759163,

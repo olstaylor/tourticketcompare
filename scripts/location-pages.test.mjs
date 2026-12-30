@@ -281,27 +281,25 @@ assert(
   !cityPage.main.includes(`href="/artists/${artistB.slug}/tickets/${CITY_SLUG}"`) && cityPage.main.includes(`/artists/${artistB.slug}#show-`),
   "an artist with two dates on a new artist-city page links the artist-page card instead"
 );
+// One row per artist and venue, with the nights inside it (29 Dec 2026).
+const cityRows = [...cityPage.main.matchAll(/<details class="city"[\s\S]*?<div class="city-body">[\s\S]*?<\/div><\/details>/g)].map((m) => m[0]);
 assert(
-  new RegExp(`<article[^>]*class="info-card show-card[^>]*>[\\s\\S]*?href="/artists/${artistA.slug}/tickets/${CITY_SLUG}"[\\s\\S]*?</article>`).test(cityPage.main),
-  "city page keeps each artist detail link inside its show card"
+  cityRows.some((row) => row.includes(`<h3>${artistA.name}</h3>`) && row.includes(`href="/artists/${artistA.slug}/tickets/${CITY_SLUG}"`)),
+  "city page keeps each artist detail link inside that artist's row"
 );
 assert(
   /href="\/api\/out\?showId=[^"]+&amp;provider=ticketmaster/.test(cityPage.main),
   "city page surfaces the existing gated event-level ticket destination"
 );
 assert(
-  occurrences(cityPage.main, 'class="info-card show-card') === cityRecord.showCount,
-  "city page renders one event card per upcoming source show"
+  occurrences(cityPage.main, '<article class="night') === cityRecord.showCount,
+  "city page renders one night per upcoming source show"
 );
-// The performer is each card's heading: the page names the city and the group
-// heading names the venue, so "city · venue" is not repeated on every card.
 assert(
-  occurrences(cityPage.main, 'class="show-card-title"') === cityRecord.showCount &&
-    // The heading may be a link to the date's own page (data-event-page-link).
-    new RegExp(`<h3 class="show-card-title">(?:<a [^>]*>)?${artistA.name}(?:</a>)?</h3>`).test(cityPage.main) &&
-    new RegExp(`<h3 class="show-card-title">(?:<a [^>]*>)?${artistB.name}(?:</a>)?</h3>`).test(cityPage.main) &&
-    !cityPage.main.includes('class="show-card-artist muted"'),
-  "city cards identify the performer even when the event name adds nothing"
+  cityRows.every((row) => row.includes(`<h3>${artistA.name}</h3>`) || row.includes(`<h3>${artistB.name}</h3>`)) &&
+    cityPage.main.includes(`<h3>${artistA.name}</h3>`) &&
+    cityPage.main.includes(`<h3>${artistB.name}</h3>`),
+  "city rows identify the performer even when the event name adds nothing"
 );
 assert(
   !cityPage.main.includes('data-copy-show-link='),
@@ -323,8 +321,10 @@ assert(
 assert(cityText.includes("By Tour Ticket Compare"), "city page carries the site byline");
 assert(!cityPage.main.includes('href="/about/ollie-taylor"'), "city page byline does not link the creator page");
 
+// The nights are native <details> rows, so the FAQ marker is checked outside them.
+const cityOutsideNights = cityPage.main.replace(/<article class="night[\s\S]*?<\/article>/g, "");
 for (const marker of FILLER_MARKERS) {
-  assert(!cityPage.main.includes(marker), `city page no longer renders template filler: "${marker}"`);
+  assert(!cityOutsideNights.includes(marker), `city page no longer renders template filler: "${marker}"`);
 }
 
 // Metadata, canonical, indexability and structured data survive the trim.
@@ -401,7 +401,7 @@ assert(
 assert(occurrences(venueText, "4 upcoming shows") === 1, "venue page states its show count exactly once");
 assert(occurrences(venueText, "2 artists") === 1, "venue page states its artist count exactly once");
 
-assert(venueText.includes("Upcoming dates"), "venue page keeps its schedule heading");
+assert(venueText.includes("Who's playing"), "venue page keeps its schedule heading");
 // The lead's span and the show cards below it are formatted by different code
 // paths; a UTC fallback in either would make the page contradict itself.
 assert(!venueText.includes("Fri, Sep 11, 2026"), "venue page uses no UTC date labels anywhere");
@@ -437,9 +437,9 @@ for (const [label, page] of [["city", cityPage], ["venue", venuePage]]) {
   // 2026-12-22 (agreed with the coordinator): the summary sentence is under the title;
   // the one-line price caveat stays above the dates, and the commission line and the
   // "About prices, seller order & affiliate links" fold sit directly under the list.
-  const listAt = page.main.indexOf("data-show-list");
+  const listAt = page.main.indexOf("data-night-list");
   const notesAt = page.main.indexOf('class="location-page-notes"');
-  const firstCardAt = page.main.indexOf('class="show-card', listAt);
+  const firstCardAt = page.main.indexOf('class="city-row', listAt);
   assert(listAt !== -1 && notesAt > listAt, `${label} page renders its summary and coverage note after the date list`);
   assert(page.main.indexOf("Checked tour dates only") > listAt, `${label} page has no coverage note above the date list`);
   const moneyAt = page.main.indexOf("About prices, seller order");
@@ -447,13 +447,14 @@ for (const [label, page] of [["city", cityPage], ["venue", venuePage]]) {
   assert(page.main.includes("Starting prices only. Seats and fees vary") && page.main.indexOf("Starting prices only. Seats and fees vary") < firstCardAt, `${label} page keeps the price caveat above the first date`);
   assert(page.main.includes("Tour Ticket Compare may earn a commission if you buy through these links."), `${label} page says plainly that it may earn commission, under the list`);
   assert(occurrences(page.main, "About prices, seller order") === 1, `${label} page states how the site makes money once`);
-  assert(page.main.includes("<h2>Upcoming dates</h2>"), `${label} page's board heading does not repeat the page title`);
+  assert(page.main.includes(`<h2 id="placeBoardTitle">Who's playing</h2>`), `${label} page's board heading does not repeat the page title`);
 }
 assert(venueText.includes("By Tour Ticket Compare"), "venue page carries the site byline");
 assert(!venuePage.main.includes('href="/about/ollie-taylor"'), "venue page byline does not link the creator page");
 
+const venueOutsideNights = venuePage.main.replace(/<article class="night[\s\S]*?<\/article>/g, "");
 for (const marker of FILLER_MARKERS) {
-  assert(!venuePage.main.includes(marker), `venue page no longer renders template filler: "${marker}"`);
+  assert(!venueOutsideNights.includes(marker), `venue page no longer renders template filler: "${marker}"`);
 }
 
 assert(venuePage.robots.startsWith("index,follow"), "indexable venue page stays index,follow");

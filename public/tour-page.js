@@ -73,11 +73,29 @@
   var country = list.querySelector("[data-night-country]");
   var search = list.querySelector("[data-night-search]");
   var empty = list.querySelector("[data-night-empty]");
+  // A long city page folds its later rows behind one button. Searching, sorting
+  // or a link to a night shows them all.
+  var more = list.querySelector("[data-night-more]");
+  var limit = more && cities.length > Number(list.getAttribute("data-night-limit")) + 3 ? Number(list.getAttribute("data-night-limit")) : 0;
+  function limitRows() {
+    cities.forEach(function (city, index) { city.classList.toggle("later", Boolean(limit) && index >= limit); });
+    if (more) more.hidden = !limit;
+  }
+  function showAllRows() { if (limit) { limit = 0; limitRows(); } }
+  if (more) {
+    more.addEventListener("click", function () {
+      var next = cities[limit];
+      showAllRows();
+      if (next) next.querySelector("summary").focus({ preventScroll: true });
+    });
+    limitRows();
+  }
   function fold(value) { return String(value || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
   function apply(fromUser) {
     var place = country ? country.value : "";
     var terms = fold(search ? search.value : "").split(/\s+/).filter(Boolean);
     var shown = 0;
+    if (place || terms.length) showAllRows();
     cities.forEach(function (city) {
       var text = fold(city.getAttribute("data-search"));
       var match = (!place || city.getAttribute("data-country") === place) && terms.every(function (term) { return text.indexOf(term) !== -1; });
@@ -85,7 +103,7 @@
       if (match) shown += 1;
     });
     empty.hidden = shown > 0;
-    empty.textContent = shown ? "" : "No nights match. Clear the search, or try another city or venue.";
+    empty.textContent = shown ? "" : "No nights match. Clear the search, or try another " + (list.getAttribute("data-night-what") || "city or venue") + ".";
     if (!fromUser) return;
     try {
       var url = new URL(window.location.href);
@@ -116,6 +134,7 @@
     sorter.hidden = false;
     sorter.addEventListener("click", function () {
       var cheap = sorter.getAttribute("aria-pressed") !== "true";
+      showAllRows();
       sorter.setAttribute("aria-pressed", String(cheap));
       var figure = function (city) { return Number(city.getAttribute("data-sort-price")) || Infinity; };
       var order = cheap ? cities.slice().sort(function (a, b) { var x = figure(a), y = figure(b); return x === y ? cities.indexOf(a) - cities.indexOf(b) : x - y; }) : cities;

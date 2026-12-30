@@ -23,7 +23,7 @@ const TRUSTED = new Set(["human_verified", "machine_high_confidence"]);
  */
 export function derivePlayingSoon(events, linkableSlugs, now = Date.now()) {
   const limit = now + PLAYING_SOON_DAYS * DAY_MS;
-  /** @type {Map<string, { artistSlug: string, artistName: string, dates: number, cities: Set<string>, firstMs: number }>} */
+  /** @type {Map<string, { artistSlug: string, artistName: string, dates: number, cities: Set<string>, firstMs: number, timezone: string }>} */
   const byArtist = new Map();
   for (const event of events) {
     const slug = String(event?.artist_slug || "");
@@ -31,16 +31,29 @@ export function derivePlayingSoon(events, linkableSlugs, now = Date.now()) {
     if (/cancel|postpone/i.test(String(event.status || ""))) continue;
     const ms = Date.parse(event.datetime_iso);
     if (!Number.isFinite(ms) || ms < now || ms > limit) continue;
-    const entry = byArtist.get(slug) || { artistSlug: slug, artistName: String(event.artist_name || slug), dates: 0, cities: new Set(), firstMs: ms };
+    const entry = byArtist.get(slug) || { artistSlug: slug, artistName: String(event.artist_name || slug), dates: 0, cities: new Set(), firstMs: ms, timezone: "UTC" };
     entry.dates += 1;
     entry.cities.add(String(event.city || ""));
-    entry.firstMs = Math.min(entry.firstMs, ms);
+    if (ms <= entry.firstMs) {
+      entry.firstMs = ms;
+      entry.timezone = safeZone(event.timezone);
+    }
     byArtist.set(slug, entry);
   }
   return [...byArtist.values()]
-    .map((entry) => ({ artistSlug: entry.artistSlug, artistName: entry.artistName, dates: entry.dates, cities: entry.cities.size, firstMs: entry.firstMs }))
+    .map((entry) => ({ artistSlug: entry.artistSlug, artistName: entry.artistName, dates: entry.dates, cities: entry.cities.size, firstMs: entry.firstMs, timezone: entry.timezone }))
     .sort((a, b) => b.dates - a.dates || a.firstMs - b.firstMs || a.artistName.localeCompare(b.artistName))
     .slice(0, PLAYING_SOON_MAX_ITEMS);
+}
+
+// The first date is named in its venue's local day, never the UTC one.
+function safeZone(timezone) {
+  try {
+    new Intl.DateTimeFormat("en-US", { timeZone: timezone || "UTC" });
+    return timezone || "UTC";
+  } catch (error) {
+    return "UTC";
+  }
 }
 
 function esc(value) {
@@ -62,9 +75,9 @@ export function renderPlayingSoonHtml(items, id = "playingSoonTitle") {
     .map((item) => {
       const dates = `${item.dates} ${item.dates === 1 ? "date" : "dates"}`;
       const cities = `${item.cities} ${item.cities === 1 ? "city" : "cities"}`;
-      const first = new Date(item.firstMs).toISOString().slice(0, 10);
-      return `<li><a href="/artists/${esc(item.artistSlug)}"><strong>${esc(item.artistName)}</strong><span> ${esc(dates)} in ${esc(cities)}, from ${esc(first)}</span></a></li>`;
+      const first = new Date(item.firstMs).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: item.timezone });
+      return `<li><a href="/artists/${esc(item.artistSlug)}"><strong>${esc(item.artistName)}</strong><span>${esc(dates)} in ${esc(cities)}, from ${esc(first)}</span></a></li>`;
     })
     .join("");
-  return `<section class="nested-panel playing-soon" aria-labelledby="${esc(id)}"><h2 id="${esc(id)}">Playing in the next 8 weeks</h2><p>Artists with reviewed dates in the next ${PLAYING_SOON_DAYS / 7} weeks, most dates first. Each artist page shows its ticket links and when they were last checked.</p><ul>${rows}</ul></section>`;
+  return `<details class="page-more playing-soon"><summary><h2 id="${esc(id)}">Playing in the next 8 weeks</h2></summary><div class="page-more__body"><ul>${rows}</ul></div></details>`;
 }

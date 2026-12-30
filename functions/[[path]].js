@@ -3152,79 +3152,78 @@ function renderArtistCitiesHtml(events, artist) {
     .join("");
 }
 
-function cityShowsByVenue(city) {
-  const order = [];
-  const byVenue = new Map();
-  for (const show of city.shows) {
-    if (!byVenue.has(show.venue_slug)) {
-      byVenue.set(show.venue_slug, { slug: show.venue_slug, name: show.venue, shows: [] });
-      order.push(show.venue_slug);
-    }
-    byVenue.get(show.venue_slug).shows.push(show);
+// A city's or venue's dates in the artist page's row style (site-wide roll-out asked for
+// 2026-12-29): one row per artist and venue, soonest first, with its lowest
+// listed price; its nights and every seller open inside. No price is compared
+// between artists and no row is called the cheapest. Rows past the first
+// LOCATION_ROWS_SHOWN are folded by public/tour-page.js, never dropped.
+const LOCATION_ROWS_SHOWN = 20;
+function renderPlaceBoardHtml(place, events, indexableArtistSlugs, indexableVenueSlugs, options) {
+  const atVenue = options.atVenue === true;
+  const eventsById = new Map((Array.isArray(events) ? events : []).filter((event) => event?.id).map((event) => [String(event.id), event]));
+  const availability = {
+    seatGeekAvailable: options.seatGeekAvailable === true,
+    vividSeatsAvailable: options.vividSeatsAvailable === true,
+    marketplaceAvailability: options.marketplaceAvailability || {}
+  };
+  const groups = new Map();
+  for (const show of place.shows) {
+    const event = eventsById.get(String(show.id));
+    const full = event ? futureShowsForArtist([event], show.artist_slug, 1)[0] : null;
+    if (!full) continue;
+    const key = `${show.artist_slug}|${show.venue_slug}`;
+    if (!groups.has(key)) groups.set(key, { slug: show.artist_slug, name: show.artist_name || show.artist_slug, venue: show.venue, venueSlug: show.venue_slug, shows: [] });
+    groups.get(key).shows.push(full);
   }
-  return order.map((slug) => byVenue.get(slug));
-}
-
-// City and venue boards (owner-approved 2026-12-09, Google recovery plan):
-// each venue or artist group shows its first dates as full cards with every
-// seller button; later dates render compact (lowest listed line plus a link
-// to the date's own page). public/artist-board.js shows 3 per group before
-// "Show all", so the full cards are exactly the ones on first screen.
-const LOCATION_FULL_CARDS_PER_GROUP = 3;
-function renderCityShowGroups(city, events = [], indexableArtistSlugs = new Set(), indexableVenueSlugs = new Set(), options = {}) {
-  const eventsById = new Map(
-    (Array.isArray(events) ? events : [])
-      .filter((event) => event && event.id)
-      .map((event) => [String(event.id), event])
-  );
-  const venueRuns = venueRunIndex(city.shows);
-  return cityShowsByVenue(city)
-    .map((group) => {
-      const venueHeading = indexableVenueSlugs.has(group.slug)
-        ? anchor(group.name, `/venues/${group.slug}`)
-        : escapeHtml(group.name);
-      const cards = group.shows
-        .map((show, index) => {
-          const sourceEvent = eventsById.get(show.id);
-          const fullShow = sourceEvent ? futureShowsForArtist([sourceEvent], show.artist_slug, 1)[0] : null;
-          if (!fullShow) return "";
-          const artistLabel = show.artist_name || show.artist_slug;
-          const artistCityPath = options.artistCityPaths?.get(show.artist_slug);
-          const eventPagePath = options.eventPageLinkFor ? options.eventPageLinkFor(show.id) : "";
-          // With the date's own page linked as "Show details", the artist-page
-          // link (still deep-linked to this date's card) is named for what it
-          // adds, all of the artist's dates, so the card has one "details" link.
-          const detailsLink = artistCityPath
-            ? anchor(`All ${artistLabel} dates in ${city.city}`, artistCityPath, "text-link")
-            : (options.linkableArtistSlugs || indexableArtistSlugs).has(show.artist_slug)
-              ? anchor(
-                  eventPagePath ? `All ${artistLabel} dates` : `View ${artistLabel} date details`,
-                  `/artists/${show.artist_slug}#${showAnchorId(show)}`,
-                  "text-link"
-                )
-              : "";
-          return renderShowCardServerHtml(
-            fullShow,
-            options.seatGeekAvailable === true,
-            indexableArtistSlugs.has(show.artist_slug),
-            options.vividSeatsAvailable === true,
-            artistLabel,
-            options.marketplaceAvailability || {},
-            show.artist_slug,
-            venueRuns,
-            {
-              includeCopyLink: false,
-              titleArtist: true,
-              compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
-              eventPagePath,
-              supplementalHtml: `${showDetailsLinkHtml(eventPagePath, fullShow, artistLabel)}${detailsLink}`
-            }
-          );
-        })
-        .join("");
-      return `<article class="nested-panel" data-show-group><h3>${venueHeading}</h3><div class="card-grid show-card-grid city-show-cards" data-show-grid="true">${cards}</div></article>`;
-    })
-    .join("");
+  const all = [...groups.values()];
+  if (!all.length) return "";
+  const withYear = nightsSpanYears(all.flatMap((group) => group.shows));
+  const venueRuns = venueRunIndex(place.shows);
+  const specsFor = (show) => serverShowCtaSpecs(show, availability);
+  const sortCurrencies = [];
+  const items = all.map((group) => {
+    const artist = { slug: group.slug, name: group.name };
+    const { rows } = deriveCityDatePrices(group.shows, { ctaSpecsFor: specsFor, wasChecked: pricesWereChecked, leaveOutVividNonUs: true });
+    const rowById = new Map(rows.map((row) => [row.showId, row]));
+    const single = group.shows.length === 1;
+    const low = lowestNight(group.shows.map((show) => rowById.get(String(show.id || ""))));
+    if (low) sortCurrencies.push(low.lane.currency);
+    const priced = group.shows.some((show) => !eventLifecycleHeld(show) && hasApprovedServerPriceSnapshot(show));
+    const held = group.shows.every((show) => eventLifecycleHeld(show));
+    const priceHtml = low
+      ? `${single ? "" : "<small>lowest</small> "}${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}${low.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? '<small class="city-fee">before fees</small>' : ""}`
+      : `<small>${priced ? "Compare prices" : held ? "Not on sale" : "See sellers"}</small>`;
+    const nights = group.shows.map((show) => renderNightHtml(show, rowById.get(String(show.id || "")), {
+      artist, availability, venueRuns, withYear,
+      isIndexableArtist: indexableArtistSlugs.has(group.slug),
+      artistChecks: [],
+      eventLinkFor: options.eventPageLinkFor || null,
+      best: false,
+      open: single
+    })).join("");
+    const venueHtml = atVenue ? "" : indexableVenueSlugs.has(group.venueSlug) ? anchor(group.venue, `/venues/${group.venueSlug}`) : escapeHtml(group.venue || "");
+    const artistCityPath = options.artistCityPaths?.get(group.slug);
+    const guidePath = options.priceGuidePaths?.get(group.slug);
+    const linkable = (options.linkableArtistSlugs || indexableArtistSlugs).has(group.slug);
+    const links = [
+      venueHtml,
+      artistCityPath ? anchor(`All ${group.name} dates in ${place.city}`, artistCityPath, "text-link") : "",
+      // A venue page is a way in to the whole tour as well as this city's dates.
+      linkable && (atVenue || !artistCityPath) ? anchor(`All ${group.name} dates`, `/artists/${group.slug}${atVenue ? "" : `#${showAnchorId(group.shows[0])}`}`, "text-link") : "",
+      guidePath ? anchor(`${group.name} ticket prices`, guidePath, "text-link") : ""
+    ].filter(Boolean);
+    const search = [group.name, group.venue, ...new Set(group.shows.flatMap((show) => [show.tour_name, show.event_name]).filter(Boolean))].join(" ");
+    const sortPrice = low ? comparablePrice(low.provider, low.price) : 0;
+    const span = single ? nightDateLabel(group.shows[0], withYear) : nightSpanLabel(group.shows, withYear);
+    return `<details class="city" data-city data-search="${escapeAttr(search)}"${sortPrice ? ` data-sort-price="${sortPrice.toFixed(2)}"` : ""}><summary class="city-row city-row-plain"><span class="city-name"><h3>${escapeHtml(group.name)}</h3><small><span class="city-span">${escapeHtml(span)}</span>${single ? "" : `, ${group.shows.length} nights`}${atVenue ? "" : `<span class="city-twin">${escapeHtml(group.venue || "")}</span>`}</small></span><span class="city-price">${priceHtml}</span>${NIGHT_CHEVRON}</summary><div class="city-body"><p class="city-venue">${links.join(" · ")}</p><div class="nights">${nights}</div></div></details>`;
+  }).join("");
+  const sortable = sortCurrencies.length >= 3 && new Set(sortCurrencies).size === 1;
+  const findLabel = atVenue ? "Find an artist" : "Find an artist or venue";
+  const searchBox = all.length >= 8
+    ? `<div class="night-filters" data-night-filters hidden><label class="sr-only" for="nightSearch">${findLabel}</label><input id="nightSearch" type="search" placeholder="${findLabel}" autocomplete="off" enterkeyhint="search" data-night-search></div>`
+    : "";
+  const sortHtml = sortable ? '<button type="button" class="night-sort" data-night-sort aria-pressed="false" hidden>Price: low to high</button>' : "";
+  return `<section class="night-list" aria-labelledby="placeBoardTitle" data-night-list data-night-limit="${LOCATION_ROWS_SHOWN}" data-night-what="${atVenue ? "artist" : "artist or venue"}"><div class="night-head"><h2 id="placeBoardTitle">Who's playing</h2>${searchBox}</div><div class="night-tools"><p class="night-key">${escapeHtml(PRICE_SUMMARY)}</p>${sortHtml}</div><div class="city-list">${items}</div><button type="button" class="night-sort night-more" data-night-more hidden>Show ${all.length - LOCATION_ROWS_SHOWN} more${new Set(all.map((group) => group.slug)).size === all.length && all.length - LOCATION_ROWS_SHOWN > 1 ? " artists" : ""}</button><p class="night-note" data-night-empty role="status" hidden></p>${renderLocationMoneyFootHtml()}</section>`;
 }
 
 // artist slug -> path of that artist's indexable artist-city page for one city.
@@ -3294,19 +3293,6 @@ function venueMetaDescription(venue) {
 }
 
 // Group a venue's upcoming shows by artist, preserving first-show chronological order.
-function venueShowsByArtist(venue) {
-  const order = [];
-  const byArtist = new Map();
-  for (const show of venue.shows) {
-    if (!byArtist.has(show.artist_slug)) {
-      byArtist.set(show.artist_slug, { slug: show.artist_slug, name: show.artist_name || show.artist_slug, shows: [] });
-      order.push(show.artist_slug);
-    }
-    byArtist.get(show.artist_slug).shows.push(show);
-  }
-  return order.map((slug) => byArtist.get(slug));
-}
-
 function renderVenueTiles(venues) {
   if (!venues.length) return renderVenueLinks(venues);
   return renderTileListHtml(
@@ -4761,61 +4747,6 @@ function renderArtistCityRelatedLinks(artist, artistCity, otherCities, cityIndex
   return parts.join("");
 }
 
-function renderVenueShowGroups(venue, events = [], indexableArtistSlugs = new Set(), seatGeekAvailable = false, vividSeatsAvailable = false, marketplaceAvailability = {}, linkableArtistSlugs = null, cachedEvents = null, eventPageLinkFor = null, priceGuidePaths = new Map()) {
-  const venueRuns = venueRunIndex(venue.shows);
-  const artistCityPaths = venue.city
-    ? indexableArtistCityPaths(cachedEvents || events, citySlug(venue.city, venue.country), linkableArtistSlugs || indexableArtistSlugs, venue.artistSlugs)
-    : new Map();
-  const eventsById = new Map(
-    (Array.isArray(events) ? events : [])
-      .filter((event) => event && event.id)
-      .map((event) => [String(event.id), event])
-  );
-  return venueShowsByArtist(venue)
-    .map((group) => {
-      const cards = group.shows
-        .map((show, index) => {
-          const sourceEvent = eventsById.get(show.id);
-          const fullShow = sourceEvent ? futureShowsForArtist([sourceEvent], group.slug, 1)[0] : null;
-          const eventPagePath = eventPageLinkFor ? eventPageLinkFor(show.id) : "";
-          return fullShow
-            ? renderShowCardServerHtml(
-                fullShow,
-                seatGeekAvailable,
-                indexableArtistSlugs.has(group.slug),
-                vividSeatsAvailable,
-                group.name,
-                marketplaceAvailability,
-                group.slug,
-                venueRuns,
-                {
-                  titleArtist: true,
-                  compact: Boolean(eventPagePath) && index >= LOCATION_FULL_CARDS_PER_GROUP,
-                  eventPagePath,
-                  supplementalHtml: showDetailsLinkHtml(eventPagePath, fullShow, group.name)
-                }
-              )
-            : "";
-        })
-        .join("");
-      return `<article class="nested-panel" data-show-group><h3>${anchor(
-        `${group.name} at ${venue.venue}`,
-        `/artists/${group.slug}`
-      )}</h3><div class="card-grid show-card-grid venue-show-cards" data-show-grid="true">${cards}</div><p class="show-group-links">${anchor(
-        `View all ${group.name} dates and ticket options`,
-        `/artists/${group.slug}`,
-        "text-link"
-      )}${
-        artistCityPaths.has(group.slug)
-          ? ` · ${anchor(`${group.name} in ${venue.city}`, artistCityPaths.get(group.slug), "text-link")}`
-          : ""
-      }${
-        priceGuidePaths.has(group.slug) ? ` · ${anchor(`${group.name} ticket prices`, priceGuidePaths.get(group.slug), "text-link")}` : ""
-      }</p></article>`;
-    })
-    .join("");
-}
-
 // ---------------------------------------------------------------------------
 // City and venue page bodies
 // ---------------------------------------------------------------------------
@@ -4846,9 +4777,6 @@ function renderLocationGuideLinks() {
 // directly under the list, as on the show page (2026-12-22, agreed with the
 // coordinator). Wording for the commission line is shared with the show page.
 const LOCATION_COMMISSION_LINE = "Tour Ticket Compare may earn a commission if you buy through these links.";
-function renderLocationPriceSummaryHtml() {
-  return `<p class="disclosure-note price-disclosure">${escapeHtml(PRICE_SUMMARY)}</p>`;
-}
 function renderLocationMoneyFootHtml() {
   return `<div class="location-money-foot"><p class="disclosure-note">${escapeHtml(LOCATION_COMMISSION_LINE)}</p>${renderMoneyDisclosureHtml({ summary: false })}</div>`;
 }
@@ -4873,17 +4801,23 @@ function renderLocationSummaryHtml(sentence) {
   return `<p class="location-summary">${escapeHtml(sentence)}</p>`;
 }
 
+// A big city links 60 or more artist price pages: one fold, every link in it.
+function renderCityPriceGuideFold(entries, options) {
+  const html = renderPriceGuideLinksHtml(entries, options);
+  return html ? collapsedGroupHtml(`${options.heading} (${entries.length})`, html) : "";
+}
+
 export function renderCityPageBody(route, events = [], options = {}) {
   const city = route.city;
   const yearLabel = cityYearLabel(city);
   const indexableArtistSlugs = new Set(route.indexableArtistSlugs || []);
   const indexableVenueSlugs = options.indexableVenueSlugs || new Set();
   const shell = (body) =>
-    `<main id="mainContent"><section class="content-page city-page" aria-labelledby="cityTitle">${renderBreadcrumbHtml(
+    `<main id="mainContent"><section class="content-page city-page tour-page" aria-labelledby="cityTitle">${renderBreadcrumbHtml(
       route
     )}<h1 id="cityTitle">Concerts in ${escapeHtml(route.cityNameIsAmbiguous ? `${city.city}, ${city.country}` : city.city)}${
       yearLabel ? `: <span class="nowrap">${escapeHtml(yearLabel)}</span> dates and venues` : ""
-    }</h1>${body}${renderPriceGuideLinksHtml(route.priceGuides, {
+    }</h1>${body}${renderCityPriceGuideFold(route.priceGuides, {
       id: "cityPriceGuides",
       heading: `Ticket prices for artists playing ${city.city}`,
       intro: "Each artist's price page lists all of their upcoming dates, here and on the rest of the tour, with each ticket site's listed price and when it was checked."
@@ -4912,7 +4846,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
   );
 
   return shell(
-    `${renderLocationSummaryHtml(cityLeadSentence(city))}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderLocationPriceSummaryHtml()}</div>${renderCityShowGroups(
+    `${renderLocationSummaryHtml(cityLeadSentence(city))}${lastMinuteHtml}${renderCityPresaleLinksHtml(city, route.events || events, new Set(route.linkableArtistSlugs || route.indexableArtistSlugs || []))}${renderPlaceBoardHtml(
       city,
       events,
       indexableArtistSlugs,
@@ -4930,7 +4864,7 @@ export function renderCityPageBody(route, events = [], options = {}) {
           city.artistSlugs
         )
       }
-    )}${renderLocationMoneyFootHtml()}</section>${renderLocationPageNotesHtml(
+    )}${renderLocationPageNotesHtml(
       `Checked tour dates only, not every event in ${city.city}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more cities",
@@ -4950,7 +4884,7 @@ export function renderVenuePageBody(route, events = [], options = {}) {
   const indexableArtistSlugs = new Set(route.indexableArtistSlugs || []);
   const cityPage = options.cityPage || null;
   const shell = (body) =>
-    `<main id="mainContent"><section class="content-page venue-page" aria-labelledby="venueTitle">${renderBreadcrumbHtml(
+    `<main id="mainContent"><section class="content-page venue-page tour-page" aria-labelledby="venueTitle">${renderBreadcrumbHtml(
       route
     )}<h1 id="venueTitle">${escapeHtml(
       venue.sharedName && venue.city ? `${venue.venue}, ${venue.city}` : venue.venue
@@ -4972,18 +4906,16 @@ export function renderVenuePageBody(route, events = [], options = {}) {
   }
 
   return shell(
-    `${renderLocationSummaryHtml(venueLeadSentence(venue))}<section class="section-grid" data-show-list><div class="section-intro"><h2>Upcoming dates</h2>${renderLocationPriceSummaryHtml()}</div>${renderVenueShowGroups(
-      venue,
-      events,
-      indexableArtistSlugs,
-      options.seatGeekAvailable === true,
-      options.vividSeatsAvailable === true,
-      options.marketplaceAvailability || {},
-      null,
-      route.events || events,
-      route.artistsMeta ? eventPageLinker(route.events || events, route.artistsMeta) : null,
-      new Map((route.priceGuides || []).map((entry) => [entry.slug, entry.path]))
-    )}${renderLocationMoneyFootHtml()}</section>${renderLocationPageNotesHtml(
+    `${renderLocationSummaryHtml(venueLeadSentence(venue))}${renderPlaceBoardHtml(venue, events, indexableArtistSlugs, new Set(), {
+      ...options,
+      atVenue: true,
+      eventPageLinkFor: route.artistsMeta ? eventPageLinker(route.events || events, route.artistsMeta) : null,
+      priceGuidePaths: new Map((route.priceGuides || []).map((entry) => [entry.slug, entry.path])),
+      // route.events is the isolate's cached array: see renderCityPageBody.
+      artistCityPaths: venue.city
+        ? indexableArtistCityPaths(route.events || events, citySlug(venue.city, venue.country), indexableArtistSlugs, venue.artistSlugs)
+        : new Map()
+    })}${renderLocationPageNotesHtml(
       `Checked tour dates only, not every event at ${venue.venue}.`
     )}${collapsedGroupHtml(
       "Tips for buying and more venues",
@@ -6371,22 +6303,40 @@ function renderOnsaleShowList(shows) {
   )}</summary><ul class="venue-show-list onsale-shows">${renderOnsaleShowItems(rest)}</ul></details>`;
 }
 
+// The calendar leaf at the start of a dated row: the venue's local day.
+function dateLeafHtml(ms, timezone) {
+  const part = (options) => new Date(ms).toLocaleDateString("en-US", { timeZone: timezone || "UTC", ...options });
+  try {
+    return `<span class="leaf" aria-hidden="true"><small>${escapeHtml(part({ month: "short" }))}</small><b>${escapeHtml(part({ day: "numeric" }))}</b></span>`;
+  } catch (error) {
+    return "";
+  }
+}
+
+// One row per artist and day. The dates open inside the row; a page with a
+// single row shows them open, because there is nothing else to scan.
 function renderOnsaleDayGroups(groups) {
-  return groups
-    .map(
-      (group) =>
-        `<section class="nested-panel onsale-day" data-onsale-day="${escapeAttr(group.day)}"><h3>${escapeHtml(
-          onsaleDayHeading(group.day)
-        )}</h3>${group.artists
-          .map(
-            (artist) =>
-              `<h4>${anchor(artist.artistName, `/artists/${slugify(artist.artistSlug)}`, "text-link")} <span class="muted">${escapeHtml(
-                `· ${artist.shows.length} ${artist.shows.length === 1 ? "date" : "dates"}`
-              )}</span></h4>${renderOnsaleShowList(artist.shows)}`
-          )
-          .join("")}</section>`
+  const single = groups.length === 1 && groups[0].artists.length === 1;
+  return `<div class="city-list">${groups
+    .map((group) =>
+      group.artists
+        .map((artist) => {
+          const first = artist.shows[0];
+          const cities = [...new Set(artist.shows.map((show) => show.city).filter(Boolean))];
+          const where = cities.length > 3 ? `${cities.slice(0, 2).join(", ")} and ${cities.length - 2} more cities` : cities.join(", ");
+          const noun = artist.shows.length === 1 ? "date" : "dates";
+          return `<details class="city onsale-row" data-onsale-day="${escapeAttr(group.day)}"${single ? " open" : ""}><summary class="city-row onsale-line">${dateLeafHtml(
+            first.onsaleMs,
+            first.timezone
+          )}<div class="city-name"><h3>${escapeHtml(artist.artistName)}</h3><small>${escapeHtml(
+            `${onsaleDayHeading(group.day)}${where ? `. ${where}` : ""}`
+          )}</small></div><span class="onsale-count">${artist.shows.length} ${noun}</span>${NIGHT_CHEVRON}</summary><div class="city-body">${renderOnsaleShowList(
+            artist.shows
+          )}<p>${anchor(`${artist.artistName} tickets and dates`, `/artists/${slugify(artist.artistSlug)}`, "text-link")}</p></div></details>`;
+        })
+        .join("")
     )
-    .join("");
+    .join("")}</div>`;
 }
 
 // ---------------------------------------------------------------------------
@@ -6561,26 +6511,31 @@ function renderCityPresaleLinksHtml(city, events, indexableArtistSlugs, now = Da
 }
 
 // /on-sale: each artist's windows, the first few shown and the rest folded.
-const ONSALE_VISIBLE_PRESALES = 3;
 
 function renderOnsalePresaleArtistHtml(artist) {
-  const item = (window) =>
-    `<li><strong>${escapeHtml(window.name)}</strong> · ${escapeHtml(presaleWindowWhen(window))} ${escapeHtml(
-      `· ${presalePlural(window.shows.length, "date", "dates")}`
-    )}</li>`;
-  const shown = artist.windows.slice(0, ONSALE_VISIBLE_PRESALES);
-  const rest = artist.windows.slice(ONSALE_VISIBLE_PRESALES);
-  return `<section class="nested-panel onsale-presales" data-presale-artist="${escapeAttr(artist.artistSlug)}"><h3>${anchor(
-    artist.artistName,
-    `/artists/${slugify(artist.artistSlug)}`,
+  const items = artist.windows
+    .map(
+      (window) =>
+        `<li><strong>${escapeHtml(window.name)}</strong><span>${escapeHtml(presaleWindowWhen(window))}. ${escapeHtml(
+          presalePlural(window.shows.length, "date", "dates")
+        )}.</span></li>`
+    )
+    .join("");
+  const open = artist.windows.filter((window) => window.open).sort((a, b) => a.endMs - b.endMs);
+  const dayLabel = (ms, window) => new Date(ms).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: presaleWindowZone(window) || "UTC" });
+  const next = artist.windows.filter((window) => !window.open).sort((a, b) => a.startMs - b.startMs)[0];
+  const nextLabel = next ? dayLabel(next.startMs, next) : "";
+  const closes = open.length ? `. ${open.length > 1 ? "First closes" : "Closes"} ${dayLabel(open[0].endMs, open[0])}` : "";
+  const state = open.length
+    ? '<span class="onsale-state onsale-state-open">Open now</span>'
+    : `<span class="onsale-state">Opens ${escapeHtml(nextLabel)}</span>`;
+  return `<details class="city onsale-presales" data-presale-artist="${escapeAttr(artist.artistSlug)}"><summary class="city-row city-row-plain"><div class="city-name"><h3>${escapeHtml(
+    artist.artistName
+  )}</h3><small>${escapeHtml(`${presalePlural(artist.windows.length, "presale", "presales")}${closes}`)}</small></div>${state}${NIGHT_CHEVRON}</summary><div class="city-body"><ul class="presale-list">${items}</ul><p class="onsale-links">${anchor(
+    `Every ${artist.artistName} presale time`,
+    presalePath(slugify(artist.artistSlug)),
     "text-link"
-  )} <span class="muted">${escapeHtml(`· ${presalePlural(artist.windows.length, "presale", "presales")}`)}</span></h3><ul class="venue-show-list">${shown
-    .map(item)
-    .join("")}</ul>${
-    rest.length
-      ? `<details class="onsale-more"><summary>${escapeHtml(`Show ${rest.length} more`)}</summary><ul class="venue-show-list">${rest.map(item).join("")}</ul></details>`
-      : ""
-  }<p>${anchor(`Every ${artist.artistName} presale time`, presalePath(slugify(artist.artistSlug)), "text-link")}</p></section>`;
+  )}${anchor(`${artist.artistName} tickets and dates`, `/artists/${slugify(artist.artistSlug)}`, "text-link")}</p></div></details>`;
 }
 
 function presaleListedShowIds(presales) {
@@ -6922,11 +6877,6 @@ export function renderOnsaleCalendarBody(route) {
   const upcomingCount = calendar.upcomingCount || 0;
   const recentCount = calendar.recentCount || 0;
   const plural = (count, one, many) => `${count} ${count === 1 ? one : many}`;
-  const lead = `${plural(upcomingCount, "date goes", "dates go")} on general sale in the next ${ONSALE_LOOKAHEAD_DAYS} days, and ${plural(
-    recentCount,
-    "date",
-    "dates"
-  )} went on sale in the last ${ONSALE_RECENT_DAYS}. Times are from Ticketmaster, in each venue's local time.`;
   // Dated, quotable answer for "what's on sale / just announced / artist presale"
   // searches. Counts and the next time come straight from the calendar and
   // presale derivations above; nothing is estimated or priced here.
@@ -6944,13 +6894,32 @@ export function renderOnsaleCalendarBody(route) {
       }
     }
   }
-  const presaleSummary = (route.presales?.windowCount || 0)
-    ? ` ${plural(route.presales.windowCount, "presale is", "presales are")} open or opening soon for ${plural(route.presales.artistCount, "artist", "artists")}, listed below.`
-    : "";
-  const answerText = `As of ${new Date().toISOString().slice(0, 10)}: ${plural(upcomingCount, "date goes", "dates go")} on general sale in the next ${ONSALE_LOOKAHEAD_DAYS} days${
-    nextShow ? `, the next being ${nextOnsale.artistName} on ${presaleTimeLabel(nextShow.onsaleMs, nextShow.timezone)}` : ""
-  }. ${plural(recentCount, "date", "dates")} went on sale in the last ${ONSALE_RECENT_DAYS} days.${presaleSummary} Source: Ticketmaster's listed times.`;
-  const answerHtml = `<p class="quick-answer"><strong>Quick answer.</strong> ${escapeHtml(answerText)} Presale names and times are per date; no codes are shown.</p>`;
+  // The opening answer: the next sale and how many presales there are. Counts
+  // of nothing are left out rather than printed as "0 dates".
+  const windowCount = route.presales?.windowCount || 0;
+  const lead = [
+    nextShow ? "" : `No general sale is listed for the next ${ONSALE_LOOKAHEAD_DAYS} days.`,
+    windowCount ? `${plural(windowCount, "presale is", "presales are")} open or opening soon for ${plural(route.presales.artistCount, "artist", "artists")}.` : "",
+    "Times are in each venue's local time."
+  ]
+    .filter(Boolean)
+    .join(" ");
+  let nextHtml = "";
+  if (nextShow) {
+    const sameSale = nextOnsale.shows;
+    const cities = [...new Set(sameSale.map((show) => show.city).filter(Boolean))];
+    const days = Math.floor((nextShow.onsaleMs - Date.now()) / 86400000);
+    const wait = days >= 1 ? `${days} ${days === 1 ? "day" : "days"} to go` : "Less than a day to go";
+    nextHtml = `<section class="cheap onsale-next" aria-labelledby="onsaleNextTitle"><div><h2 id="onsaleNextTitle">Next general sale</h2><p class="onsale-who">${escapeHtml(
+      nextOnsale.artistName
+    )}</p><p><b>${escapeHtml(presaleTimeLabel(nextShow.onsaleMs, nextShow.timezone))}</b></p><p class="cheap-basis">${escapeHtml(
+      `${plural(sameSale.length, "date", "dates")}${cities.length && cities.length <= 4 ? ` in ${cities.join(", ")}` : ""}. Time listed by Ticketmaster.`
+    )}</p></div><div class="cheap-act"><p class="onsale-wait" data-countdown="${nextShow.onsaleMs}">${escapeHtml(wait)}</p>${anchor(
+      `See ${nextOnsale.artistName} dates`,
+      `/artists/${slugify(nextOnsale.artistSlug)}`,
+      "onsale-go"
+    )}${anchor("How to prepare for a ticket on-sale", "/guides/how-to-prepare-for-a-ticket-onsale", "cheap-compare")}</div></section>`;
+  }
   const upcomingHtml = upcoming.length
     ? renderOnsaleDayGroups(upcoming)
     : `<p>Nothing here goes on general sale in the next ${ONSALE_LOOKAHEAD_DAYS} days. New dates are added as tours are announced; ${anchor(
@@ -6959,30 +6928,26 @@ export function renderOnsaleCalendarBody(route) {
         "text-link"
       )} to see what is already on sale.</p>`;
   const recentHtml = recent.length
-    ? `<section aria-labelledby="onsaleRecentTitle"><h2 id="onsaleRecentTitle">Just went on sale</h2><p>Dates whose public on-sale opened in the last ${ONSALE_RECENT_DAYS} days. Their artist pages now carry the ticket links.</p>${renderOnsaleDayGroups(
-        recent
-      )}</section>`
+    ? `<section class="night-list" aria-labelledby="onsaleRecentTitle"><h2 id="onsaleRecentTitle">Just went on sale</h2><p class="night-note">General sale opened in the last ${ONSALE_RECENT_DAYS} days.</p>${renderOnsaleDayGroups(recent)}</section>`
     : "";
   const presales = route.presales || { artists: [], windowCount: 0, artistCount: 0 };
   const presaleHtml = presales.artists.length
-    ? `<section aria-labelledby="onsalePresaleTitle"><h2 id="onsalePresaleTitle">Presales open now or opening soon</h2><p>${escapeHtml(
-        `${plural(presales.windowCount, "presale", "presales")} for ${plural(presales.artistCount, "artist", "artists")}, opened in the last ${PRESALE_PAGE_FRESH_DAYS} days or opening in the next ${PRESALE_LOOKAHEAD_DAYS} days. Longer-running VIP and card sales are on each artist's presale page. Times are in the first listed venue's local time. Codes aren't shared here.`
-      )}</p>${presales.artists.slice(0, ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join("")}${collapsedGroupHtml(`Show ${presales.artists.length - ONSALE_PRESALE_SHOWN} more artists with presales`, presales.artists.slice(ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join(""))}</section>`
+    ? `<section class="night-list" aria-labelledby="onsalePresaleTitle"><h2 id="onsalePresaleTitle">Presales open now or opening soon</h2><p class="night-note">${escapeHtml(
+        `Opened in the last ${PRESALE_PAGE_FRESH_DAYS} days or opening in the next ${PRESALE_LOOKAHEAD_DAYS}. Tap an artist for each sale's name and times. Codes come from the artist, card issuer or venue and aren't shared here.`
+      )}</p><div class="city-list">${presales.artists.slice(0, ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join("")}</div>${collapsedGroupHtml(
+        `Show ${presales.artists.length - ONSALE_PRESALE_SHOWN} more artists with presales`,
+        presales.artists.slice(ONSALE_PRESALE_SHOWN).map(renderOnsalePresaleArtistHtml).join("")
+      )}</section>`
     : "";
-  return `<main id="mainContent"><section class="content-page" aria-labelledby="onsaleTitle">${renderBreadcrumbHtml(
+  return `<main id="mainContent"><section class="content-page tour-page onsale-page" data-tour-style data-onsale-page aria-labelledby="onsaleTitle">${renderBreadcrumbHtml(
     route
-  )}<h1 id="onsaleTitle">Concert tickets going on sale</h1><p class="lead">${escapeHtml(lead)}</p>${answerHtml}${renderFeedFollowHtml([["Follow new on-sales", "/feeds/on-sale.xml"]])}${route.thisWeekHtml || ""}${route.playingSoonHtml || ""}${route.onsalePriceHtml || ""}${presaleHtml}<section aria-labelledby="onsaleUpcomingTitle"><h2 id="onsaleUpcomingTitle">Going on sale</h2><p>Before its on-sale time, a date's artist page shows the time and no Ticketmaster button. Resale sites can list tickets earlier, and those listings can sit above face value.</p>${upcomingHtml}</section>${recentHtml}${collapsedGroupHtml(
+  )}<h1 id="onsaleTitle">Concert tickets going on sale</h1><p class="lead">${escapeHtml(lead)}</p>${nextHtml}${route.onsalePriceHtml || ""}${route.thisWeekHtml || ""}<section class="night-list" aria-labelledby="onsaleUpcomingTitle"><h2 id="onsaleUpcomingTitle">Going on sale</h2><p class="night-note">Resale sites can list tickets before the general sale, sometimes above face value.</p>${upcomingHtml}</section>${presaleHtml}${recentHtml}<div class="tour-more">${route.playingSoonHtml || ""}${collapsedGroupHtml(
     "About this calendar",
-    `<section class="nested-panel"><h2>Where these times come from</h2><div class="card-grid"><article class="info-card"><h3>Ticketmaster's public on-sale</h3><p>Each time is the public on-sale Ticketmaster lists for that exact date, carried on the same reviewed event record the artist page uses. Nothing is estimated.</p></article><article class="info-card"><h3>Presales from Ticketmaster</h3><p>Fan-club, card and venue presales are listed where Ticketmaster's record for a date names them, with their start and end times. Codes are never shown: they come from the artist, the card issuer or the venue.</p></article><article class="info-card"><h3>Times can change</h3><p>Promoters move on-sales. Confirm the time on Ticketmaster before the sale, and be signed in and ready a few minutes early.</p></article></div><div class="mini-link-grid">${anchor(
-      "How to prepare for a ticket on-sale",
-      "/guides/how-to-prepare-for-a-ticket-onsale",
-      "mini-link"
-    )}${anchor("Primary vs resale concert tickets", "/guides/primary-vs-resale-concert-tickets", "mini-link")}</div></section>`
-  )}<div class="action-row">${anchor("Concert tickets this week", TICKETS_THIS_WEEK_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}${anchor(
-    "Browse cities",
-    "/cities",
-    "button button-secondary"
-  )}${anchor("Read buying guides", "/guides", "button button-secondary")}</div></section></main>`;
+    `<section class="nested-panel"><h2>Ticketmaster's public on-sale</h2><p>Each time is the public on-sale Ticketmaster lists for that exact date, in the venue's local time. Nothing is estimated. Until then, the artist page shows the time and no Ticketmaster button.</p></section><section class="nested-panel"><h2>Presales from Ticketmaster</h2><p>Fan-club, card and venue presales are listed where Ticketmaster names them for a date. Longer-running VIP and card sales are on each artist's presale page. Times are in the first listed venue's local time.</p></section><section class="nested-panel"><h2>Times can change</h2><p>Promoters move on-sales. Confirm the time on Ticketmaster before the sale, and be signed in and ready a few minutes early.</p></section>`
+  )}${collapsedGroupHtml(
+    "More ways to find a show",
+    `<ul class="guide-link-list"><li>${anchor("Concert tickets this week", TICKETS_THIS_WEEK_PATH)}</li><li>${anchor("Browse artists", "/artists")}</li><li>${anchor("Browse cities", "/cities")}</li><li>${anchor("Read buying guides", "/guides")}</li><li>${anchor("Primary vs resale concert tickets", "/guides/primary-vs-resale-concert-tickets")}</li></ul>${renderFeedFollowHtml([["Follow new on-sales", "/feeds/on-sale.xml"]])}`
+  )}</div></section></main>`;
 }
 
 const TOURS_HUB_RUNS_SHOWN = 6;
@@ -10808,8 +10773,7 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // on the artist, city and venue indexes (2026-09-24).
   if (
     (route.type === "artist" && !next.includes("data-night-list")) ||
-    route.type === "city" ||
-    route.type === "venue" ||
+    ((route.type === "city" || route.type === "venue") && !next.includes("data-night-list")) ||
     route.type === "cities-index" ||
     route.type === "venues-index" ||
     route.type === "tours-hub" ||
@@ -10819,12 +10783,19 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   }
   // The artist page's city and night list has its own stylesheet and script.
   if (next.includes("data-night-list")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230b" /></head>');
-    next = next.replace("</body>", '<script src="/tour-page.js?v=20261230b" defer></script></body>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230c" /></head>');
+    next = next.replace("</body>", '<script src="/tour-page.js?v=20261230c" defer></script></body>');
+  }
+  // Pages in the same style without a night list: the on-sale calendar.
+  if (next.includes("data-tour-style") && !next.includes("data-night-list")) {
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230c" /></head>');
+  }
+  if (next.includes("data-onsale-page")) {
+    next = next.replace("</body>", '<script src="/on-sale.js?v=20261230a" defer></script></body>');
   }
   // The show page shares that stylesheet and has a small script for its price bar.
   if (next.includes("data-show-page")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230b" /></head>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230c" /></head>');
     next = next.replace("</body>", '<script src="/show-page.js?v=20261229a" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,

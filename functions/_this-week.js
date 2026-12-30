@@ -100,10 +100,22 @@ function whenLabel(item) {
   }
 }
 
+// Month and day for the calendar leaf, in the venue's zone.
+function leafParts(item) {
+  const part = (options) => {
+    try {
+      return new Date(item.atMs).toLocaleDateString("en-US", { ...options, timeZone: item.timezone });
+    } catch (error) {
+      return new Date(item.atMs).toLocaleDateString("en-US", { ...options, timeZone: "UTC" });
+    }
+  };
+  return { month: part({ month: "short" }), day: part({ day: "numeric" }) };
+}
+
 /**
  * @param {ReturnType<typeof deriveThisWeek>} items
  * @param {string} [id] Unique heading id for the page.
- * @param {{ checkedAt?: number, onCalendar?: boolean }} [options] `onCalendar`: rendering on /on-sale itself, so no self-link and an explicit empty state.
+ * @param {{ checkedAt?: number, onCalendar?: boolean, leaf?: boolean }} [options] `leaf`: rows with a calendar date.  `onCalendar`: rendering on /on-sale itself, so no self-link and an explicit empty state.
  */
 export function renderThisWeekHtml(items, id = "thisWeekOnsaleTitle", options = {}) {
   if (!items.length) {
@@ -119,6 +131,10 @@ export function renderThisWeekHtml(items, id = "thisWeekOnsaleTitle", options = 
       const dates = `${item.dates} ${item.dates === 1 ? "date" : "dates"}`;
       const what = item.kind === "presale" ? `${item.name}${/presale/i.test(item.name) ? "" : " presale"} opens` : "Public on-sale";
       const href = item.kind === "presale" && item.presaleLinked ? presalePath(item.artistSlug) : `/artists/${item.artistSlug}`;
+      if (options.onCalendar || options.leaf) {
+        const leaf = leafParts(item);
+        return `<li><a class="onsale-line onsale-link" href="${esc(href)}"><span class="leaf" aria-hidden="true"><small>${esc(leaf.month)}</small><b>${esc(leaf.day)}</b></span><span class="city-name"><strong>${esc(item.artistName)}</strong><small>${esc(what)} ${esc(whenLabel(item))}</small></span><span class="onsale-count">${esc(dates)}</span></a></li>`;
+      }
       return `<li><a href="${esc(href)}"><strong>${esc(item.artistName)}</strong><span> ${esc(what)} ${esc(whenLabel(item))} · ${esc(dates)}</span></a></li>`;
     })
     .join("");

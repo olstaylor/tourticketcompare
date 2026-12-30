@@ -1616,5 +1616,58 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367766",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8367766/Sam-Fender-tickets-Thu-Apr-29-2027-Red-Rocks-Amphitheatre",
     "stubhub_international_url": "https://www.stubhub.ie/sam-fender-morrison-tickets-4-29-2027/event/107681049"
+  },
+  {
+    "id": "tm-sam-fender-2027-portland-z7r9jz1aak9aj",
+    "artist_slug": "sam-fender",
+    "artist_name": "Sam Fender",
+    "event_name": "Sam Fender",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-05-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk9aJ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9aJ",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9aJ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk9aJ",
+        "discovery_event_id": "Z7r9jZ1AAk9aJ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9aJ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk9aJ",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
   }
 ]

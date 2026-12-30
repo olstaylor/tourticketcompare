@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-lincoln-the-venue-at-thunder-valley-casino-resort-4-23-2027/production/7881413",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-lincoln-california-04-23-2027/event/1C00656AE51CD896",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -66,7 +66,9 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8374607",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8374607/Matchbox-Twenty-tickets-Fri-Apr-23-2027-The-Venue-At-Thunder-Valley-Casino-Resort"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8374607/Matchbox-Twenty-tickets-Fri-Apr-23-2027-The-Venue-At-Thunder-Valley-Casino-Resort",
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-birmingham-1aozk4agkexc7my",
@@ -84,7 +86,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-birmingham-coca-cola-amphitheater-5-15-2027/production/7698097",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-birmingham-alabama-05-15-2027/event/20006549A2384BB0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -147,7 +149,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320007",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320007/Matchbox-Twenty-tickets-Sat-May-15-2027-Coca-Cola-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320007/Matchbox-Twenty-tickets-Sat-May-15-2027-Coca-Cola-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-charlotte-g5evz_fljqb_-",
@@ -165,7 +172,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-charlotte-truliant-amphitheater-5-16-2027/production/7697998",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-charlotte-north-carolina-05-16-2027/event/2D006547E66BA661",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -233,7 +240,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320008",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320008/Matchbox-Twenty-tickets-Sun-May-16-2027-Truliant-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320008/Matchbox-Twenty-tickets-Sun-May-16-2027-Truliant-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-nashville-g5viz_fxnfxx8",
@@ -251,7 +263,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-nashville-bridgestone-arena-5-18-2027/production/7698030",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-nashville-tennessee-05-18-2027/event/1B006548AA522F90",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -314,7 +326,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320009",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320009/Matchbox-Twenty-tickets-Tue-May-18-2027-Bridgestone-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320009/Matchbox-Twenty-tickets-Tue-May-18-2027-Bridgestone-Arena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-kansas-city-1a-zk46gkdtcbvj",
@@ -332,7 +348,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-kansas-city-morton-amphitheater-5-20-2027/production/7698161",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-kansas-city-missouri-05-20-2027/event/21006547FF39805C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -379,7 +395,12 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-05-14T04:55:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-morrison-z7r9jz1aa7aba",
@@ -397,7 +418,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-22-2027--concerts-pop/production/7697909",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7abA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -456,7 +477,11 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319998",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319998/Matchbox-Twenty-tickets-Sat-May-22-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-22-2027/event/107686387"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-22-2027/event/107686387",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   },
   {
     "id": "tm-matchbox-twenty-2027-morrison-z7r9jz1aa7-vo",
@@ -474,7 +499,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-morrison-red-rocks-amphitheatre-5-23-2027/production/7729772",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-vo",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -533,7 +558,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333549",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333549/Matchbox-Twenty-tickets-Sun-May-23-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-23-2027/event/107686388"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-morrison-tickets-5-23-2027/event/107686388",
+    "genre": "Alternative"
   },
   {
     "id": "tm-matchbox-twenty-2027-west-valley-city-g5vzz_f9arlbt",
@@ -551,7 +577,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -619,7 +645,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320012",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320012/Matchbox-Twenty-tickets-Wed-May-26-2027-Utah-First-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320012/Matchbox-Twenty-tickets-Wed-May-26-2027-Utah-First-Credit-Union-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-nampa-z7r9jz1aa7ab8",
@@ -637,7 +668,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-nampa-ford-idaho-center-amphitheater-5-27-2027/production/7698101",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -688,7 +719,11 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320013",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320013/Matchbox-Twenty-tickets-Thu-May-27-2027-Outdoor-Amphitheater-At-Ford-Idaho-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320013/Matchbox-Twenty-tickets-Thu-May-27-2027-Outdoor-Amphitheater-At-Ford-Idaho-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   },
   {
     "id": "tm-matchbox-twenty-2027-airway-heights-z7r9jz1aa7abf",
@@ -706,7 +741,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7abf",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -741,7 +776,11 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7abf",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   },
   {
     "id": "tm-matchbox-twenty-2027-vancouver-z7r9jz1aa7abo",
@@ -759,7 +798,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7abO",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -810,7 +849,8 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320071",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320071/Matchbox-Twenty-tickets-Sun-May-30-2027-Freedom-Mobile-Arch"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320071/Matchbox-Twenty-tickets-Sun-May-30-2027-Freedom-Mobile-Arch",
+    "genre": "Alternative"
   },
   {
     "id": "tm-matchbox-twenty-2027-auburn-vvg1hz_fqbiyus",
@@ -828,7 +868,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-auburn-white-river-amphitheatre-6-2-2027--concerts-pop/production/7698344",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-auburn-washington-06-02-2027/event/0F006546BAA39373",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -891,7 +931,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320015",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320015/Matchbox-Twenty-tickets-Wed-Jun-2-2027-White-River-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320015/Matchbox-Twenty-tickets-Wed-Jun-2-2027-White-River-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-ridgefield-vvg1hz_f5a_jj0",
@@ -909,7 +954,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-ridgefield-cascades-amphitheater-6-4-2027--concerts-pop/production/7698369",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-ridgefield-washington-06-04-2027/event/0F006542C965C9A4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -972,7 +1017,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320016",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320016/Matchbox-Twenty-tickets-Fri-Jun-4-2027-Cascades-Amphitheater-WA"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320016/Matchbox-Twenty-tickets-Fri-Jun-4-2027-Cascades-Amphitheater-WA",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-bend-vvg1hz_f5drgeg",
@@ -990,7 +1040,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-bend-hayden-homes-amphitheater-6-5-2027--concerts-pop/production/7698388",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-bend-oregon-06-05-2027/event/0F006542C378C0B5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1053,7 +1103,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320021",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320021/Matchbox-Twenty-tickets-Sat-Jun-5-2027-Hayden-Homes-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320021/Matchbox-Twenty-tickets-Sat-Jun-5-2027-Hayden-Homes-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-mountain-view-g5vyz_fkannnv",
@@ -1071,7 +1126,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-mountain-view-shoreline-amphitheatre---ca-6-8-2027/production/7698139",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-mountain-view-california-06-08-2027/event/1C006544C9AAAA81",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1152,7 +1207,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320024",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320024/Matchbox-Twenty-tickets-Tue-Jun-8-2027-Shoreline-Amphitheatre-CA",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-mountain-view-tickets-6-8-2027/event/107692919"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-mountain-view-tickets-6-8-2027/event/107692919",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-hollywood-vvg1iz_flwpfyj",
@@ -1170,7 +1230,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-los-angeles-hollywood-bowl-6-9-2027/production/7698151",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-hollywood-california-06-09-2027/event/0B006547F2588C1C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1236,7 +1296,13 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320027",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320027/Matchbox-Twenty-tickets-Wed-Jun-9-2027-Hollywood-Bowl",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-9-2027/event/107674962"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-9-2027/event/107674962",
+    "organizer_names": [
+      "ANDREW HEWITT & BILL SILVA PRESENTS",
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-las-vegas-1ayzk46gkdigabn",
@@ -1254,7 +1320,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-las-vegas-the-colosseum-at-caesars-palace-6-11-2027/production/7698394",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-las-vegas-nevada-06-11-2027/event/39006547E8309623",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1325,7 +1391,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320028",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320028/Matchbox-Twenty-tickets-Fri-Jun-11-2027-The-Colosseum-At-Caesars-Palace",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-las-vegas-tickets-6-11-2027/event/107674961"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-las-vegas-tickets-6-11-2027/event/107674961",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-phoenix-1a_zk4agkd-rgkn",
@@ -1343,7 +1414,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-phoenix-talking-stick-resort-amphitheatre-6-12-2027/production/7698079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-phoenix-arizona-06-12-2027/event/19006545E178C1A3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1406,7 +1477,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320029",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320029/Matchbox-Twenty-tickets-Sat-Jun-12-2027-Talking-Stick-Resort-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320029/Matchbox-Twenty-tickets-Sat-Jun-12-2027-Talking-Stick-Resort-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-albuquerque-g5vzz_fqnymbl",
@@ -1424,7 +1500,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-albuquerque-first-financial-credit-union-amphitheater-6-13-2027/production/7698191",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-albuquerque-new-mexico-06-13-2027/event/1E006546AAC37EAB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1487,7 +1563,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320030",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320030/Matchbox-Twenty-tickets-Sun-Jun-13-2027-First-Financial-Credit-Union-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320030/Matchbox-Twenty-tickets-Sun-Jun-13-2027-First-Financial-Credit-Union-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-austin-g5diz_fqu8qq0",
@@ -1505,7 +1585,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-austin-moody-center-atx-6-16-2027/production/7698024",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-austin-texas-06-16-2027/event/3A006546B641D6A4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1576,7 +1656,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320031",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320031/Matchbox-Twenty-tickets-Wed-Jun-16-2027-Moody-Center-ATX",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-austin-tickets-6-16-2027/event/107674213"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-austin-tickets-6-16-2027/event/107674213",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-the-woodlands-g5diz_fnsjrze",
@@ -1594,7 +1679,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-6-18-2027/production/7698032",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-the-woodlands-texas-06-18-2027/event/3A006548F399E027",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1665,7 +1750,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320032",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320032/Matchbox-Twenty-tickets-Fri-Jun-18-2027-The-Cynthia-Woods-Mitchell-Pavilion",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-the-woodlands-tickets-6-18-2027/event/107674960"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-the-woodlands-tickets-6-18-2027/event/107674960",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-dallas-vvg1yz_fxt69on",
@@ -1683,7 +1773,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-dallas-dos-equis-pavilion-6-19-2027--concerts-pop/production/7698258",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-dallas-texas-06-19-2027/event/0C006548A91D782A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1754,7 +1844,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320033",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320033/Matchbox-Twenty-tickets-Sat-Jun-19-2027-Dos-Equis-Pavilion",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-dallas-tickets-6-19-2027/event/107674959"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-dallas-tickets-6-19-2027/event/107674959",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-rogers-g5viz_fhpgazh",
@@ -1772,7 +1867,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-rogers-walmart-amp-6-20-2027/production/7698050",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-rogers-arkansas-06-20-2027/event/1B006546E530901B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1840,7 +1935,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320034",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320034/Matchbox-Twenty-tickets-Sun-Jun-20-2027-Walmart-AMP"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320034/Matchbox-Twenty-tickets-Sun-Jun-20-2027-Walmart-AMP",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-maryland-heights-vv1akzk46gkdrit1p",
@@ -1858,7 +1957,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-maryland-heights-missouri-06-23-2027/event/06006547DEB3F296",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1921,7 +2020,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320035",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320035/Matchbox-Twenty-tickets-Wed-Jun-23-2027-Hollywood-Casino-Amphitheatre-MO"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320035/Matchbox-Twenty-tickets-Wed-Jun-23-2027-Hollywood-Casino-Amphitheatre-MO",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-alpharetta-vvg1zz_fkhlnjm",
@@ -1939,7 +2043,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-alpharetta-ameris-bank-amphitheatre-6-25-2027/production/7698135",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-alpharetta-georgia-06-25-2027/event/0E006541BCAE39B7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2007,7 +2111,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320036",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320036/Matchbox-Twenty-tickets-Fri-Jun-25-2027-Ameris-Bank-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320036/Matchbox-Twenty-tickets-Fri-Jun-25-2027-Ameris-Bank-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-saint-augustine-z7r9jz1aa7ab-",
@@ -2025,7 +2134,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2076,7 +2185,11 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8319999",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319999/Matchbox-Twenty-tickets-Sat-Jun-26-2027-St-Augustine-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8319999/Matchbox-Twenty-tickets-Sat-Jun-26-2027-St-Augustine-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   },
   {
     "id": "tm-matchbox-twenty-2027-tampa-vvg1vz_fkl6_3p",
@@ -2094,7 +2207,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-6-27-2027/production/7698137",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-tampa-florida-06-27-2027/event/0D0065419F1D94A5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2157,7 +2270,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320038",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320038/Matchbox-Twenty-tickets-Sun-Jun-27-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320038/Matchbox-Twenty-tickets-Sun-Jun-27-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-hollywood-vvg1vz_fnlo4h6",
@@ -2175,7 +2293,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-6-30-2027--concerts-pop/production/7698642",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-hollywood-florida-06-30-2027/event/0D006548EB455F07",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2246,7 +2364,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320039",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320039/Matchbox-Twenty-tickets-Wed-Jun-30-2027-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-30-2027/event/107674890"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-hollywood-tickets-6-30-2027/event/107674890",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-wilmington-g5evz_fkgudcc",
@@ -2264,7 +2387,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-wilmington-live-oak-bank-pavilion-7-2-2027--concerts-pop/production/7698682",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-wilmington-north-carolina-07-02-2027/event/2D006541B5343B6D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2327,7 +2450,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320040",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320040/Matchbox-Twenty-tickets-Fri-Jul-2-2027-Live-Oak-Bank-Pavilion-At-Riverfront-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320040/Matchbox-Twenty-tickets-Fri-Jul-2-2027-Live-Oak-Bank-Pavilion-At-Riverfront-Park",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-virginia-beach-vv1avzk4agkd7gofh",
@@ -2345,7 +2473,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-7-3-2027--concerts-pop/production/7698736",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-virginia-beach-virginia-07-03-2027/event/01006545C4D5121B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2408,7 +2536,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320041",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320041/Matchbox-Twenty-tickets-Sat-Jul-3-2027-Veterans-United-Home-Loans-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320041/Matchbox-Twenty-tickets-Sat-Jul-3-2027-Veterans-United-Home-Loans-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-burgettstown-15vbz_fjfok1d",
@@ -2426,7 +2559,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-burgettstown-the-pavilion-at-star-lake-7-7-2027--concerts-pop/production/7698756",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-burgettstown-pennsylvania-07-07-2027/event/1600654988813283",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2489,7 +2622,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320042",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320042/Matchbox-Twenty-tickets-Wed-Jul-7-2027-The-Pavilion-At-Star-Lake"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320042/Matchbox-Twenty-tickets-Wed-Jul-7-2027-The-Pavilion-At-Star-Lake",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-holmdel-vv1aezk4fgkdaawox",
@@ -2507,7 +2645,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-holmdel-pnc-bank-arts-center-7-8-2027/production/7698026",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-holmdel-new-jersey-07-08-2027/event/02006548C927D822",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2583,7 +2721,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320043",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320043/Matchbox-Twenty-tickets-Thu-Jul-8-2027-PNC-Bank-Arts-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-holmdel-tickets-7-8-2027/event/107676307"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-holmdel-tickets-7-8-2027/event/107676307",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-mansfield-vv1avzk4kgkddnfwx",
@@ -2601,7 +2744,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-mansfield-xfinity-center---ma-7-10-2027--concerts-pop/production/7698814",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-mansfield-massachusetts-07-10-2027/event/01006546C38C8CA2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2672,7 +2815,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320046",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320046/Matchbox-Twenty-tickets-Sat-Jul-10-2027-Xfinity-Center-MA",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-mansfield-tickets-7-10-2027/event/107674223"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-mansfield-tickets-7-10-2027/event/107674223",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-gilford-vv1avzk4fgkd3evw-",
@@ -2690,7 +2838,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-gilford-banknh-pavilion-7-11-2027/production/7698167",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-gilford-new-hampshire-07-11-2027/event/01006548D20B4F61",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2753,7 +2901,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320049",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320049/Matchbox-Twenty-tickets-Sun-Jul-11-2027-Bank-of-New-Hampshire-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320049/Matchbox-Twenty-tickets-Sun-Jul-11-2027-Bank-of-New-Hampshire-Pavilion",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-bridgeport-g5vvz_frzvo-c",
@@ -2771,7 +2924,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-bridgeport-hartford-healthcare-amphitheater-7-13-2027/production/7698149",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-bridgeport-connecticut-07-13-2027/event/1D00654780D1184E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2839,7 +2992,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320051",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320051/Matchbox-Twenty-tickets-Tue-Jul-13-2027-Hartford-HealthCare-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320051/Matchbox-Twenty-tickets-Tue-Jul-13-2027-Hartford-HealthCare-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-richmond-vv1avzk4vgkdpnwox",
@@ -2857,7 +3014,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-richmond-allianz-amphitheater-at-riverfront-7-14-2027/production/7698870",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-richmond-virginia-07-14-2027/event/01006541D68FD83E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2920,7 +3077,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320052",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320052/Matchbox-Twenty-tickets-Wed-Jul-14-2027-Allianz-Amphitheater-at-Riverfront"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320052/Matchbox-Twenty-tickets-Wed-Jul-14-2027-Allianz-Amphitheater-at-Riverfront",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-columbia-1a4zk4agkev1y7_",
@@ -2938,7 +3100,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-columbia-merriweather-post-pavilion-7-16-2027/production/7698176",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-columbia-maryland-07-16-2027/event/15006549B42B9119",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3001,7 +3163,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320053",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320053/Matchbox-Twenty-tickets-Fri-Jul-16-2027-Merriweather-Post-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320053/Matchbox-Twenty-tickets-Fri-Jul-16-2027-Merriweather-Post-Pavilion",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-philadelphia-vv1aezk4vgkdunwhw",
@@ -3019,7 +3186,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-philadelphia-td-pavilion-at-the-mann-7-17-2027--concerts-pop/production/7698850",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-philadelphia-pennsylvania-07-17-2027/event/02006541CDABDF32",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3066,7 +3233,12 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-11T03:55:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-wantagh-g5vvz_fh6kfm7",
@@ -3084,7 +3256,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-wantagh-northwell-health-at-jones-beach-theater-7-18-2027/production/7698804",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-wantagh-new-york-07-18-2027/event/1D006546C7194DC4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3147,7 +3319,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320055",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320055/Matchbox-Twenty-tickets-Sun-Jul-18-2027-Northwell-at-Jones-Beach-Theater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320055/Matchbox-Twenty-tickets-Sun-Jul-18-2027-Northwell-at-Jones-Beach-Theater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-saratoga-springs-k7vgf_fqhlfls",
@@ -3165,7 +3342,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-saratoga-springs-albany-med-health-system-at-saratoga-performing-arts-center-7-20-2027/production/7698860",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-saratoga-springs-new-york-07-20-2027/event/000065469B7D4AF3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3228,7 +3405,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320056",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320056/Matchbox-Twenty-tickets-Tue-Jul-20-2027-Albany-Med-Health-System-at-SPAC"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320056/Matchbox-Twenty-tickets-Tue-Jul-20-2027-Albany-Med-Health-System-at-SPAC",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-toronto-117zvp3boyfbv8",
@@ -3246,7 +3428,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-toronto-rbc-amphitheatre-7-21-2027--concerts-pop/production/7698866",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-toronto-ontario-07-21-2027/event/100065498830518F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3288,7 +3470,15 @@
         "start": "2026-10-23T14:00:00Z",
         "end": "2027-07-15T03:55:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-ROGERS",
+      "LIVE NATION CANADA-RBC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-tinley-park-vv1a7zk4kgkesf_hg",
@@ -3306,7 +3496,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-tinley-park-credit-union-1-amphitheatre-7-23-2027/production/7698081",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-tinley-park-illinois-07-23-2027/event/04006546B12196CC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3377,7 +3567,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320059",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320059/Matchbox-Twenty-tickets-Fri-Jul-23-2027-Credit-Union-1-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-tinley-park-tickets-7-23-2027/event/107674956"
+    "stubhub_international_url": "https://www.stubhub.ie/matchbox-twenty-tinley-park-tickets-7-23-2027/event/107674956",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-clarkston-vv1afzk4fgkdgb6kt",
@@ -3395,7 +3590,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-clarkston-pine-knob-music-theatre-7-24-2027/production/7698133",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-clarkston-michigan-07-24-2027/event/08006548CCE871A9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3458,7 +3653,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320060",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320060/Matchbox-Twenty-tickets-Sat-Jul-24-2027-Pine-Knob-Music-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320060/Matchbox-Twenty-tickets-Sat-Jul-24-2027-Pine-Knob-Music-Theatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-cincinnati-1avbz_4gkrpabks",
@@ -3476,7 +3675,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-cincinnati-ohio-07-27-2027/event/1600655BD61584F1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3539,7 +3738,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8356992",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8356992/Matchbox-Twenty-tickets-Tue-Jul-27-2027-The-Farmer-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8356992/Matchbox-Twenty-tickets-Tue-Jul-27-2027-The-Farmer-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-noblesville-vv1aazk46gkdzpa64",
@@ -3557,7 +3760,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-noblesville-ruoff-music-center-7-28-2027/production/7698125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-noblesville-indiana-07-28-2027/event/05006547C05891D5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3620,7 +3823,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320061",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320061/Matchbox-Twenty-tickets-Wed-Jul-28-2027-Ruoff-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320061/Matchbox-Twenty-tickets-Wed-Jul-28-2027-Ruoff-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-council-bluffs-vv1akzk4kgkdzqcj6",
@@ -3638,7 +3846,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-council-bluffs-iowa-07-30-2027/event/06006546C074E707",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3701,7 +3909,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320062",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320062/Matchbox-Twenty-tickets-Fri-Jul-30-2027-Stir-Cove-At-Harrahs"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320062/Matchbox-Twenty-tickets-Fri-Jul-30-2027-Stir-Cove-At-Harrahs",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-shakopee-1a-zk46gkdhguv0",
@@ -3719,7 +3932,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-shakopee-mystic-lake-amphitheater---shakopee-7-31-2027/production/7698189",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-shakopee-minnesota-07-31-2027/event/21006547DB336D24",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3782,7 +3995,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320063",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320063/Matchbox-Twenty-tickets-Sat-Jul-31-2027-Mystic-Lake-Amphitheatre-Shakopee"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320063/Matchbox-Twenty-tickets-Sat-Jul-31-2027-Mystic-Lake-Amphitheatre-Shakopee",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-milwaukee-vv1fjz_fxf_dzd5af",
@@ -3800,7 +4017,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-milwaukee-wisconsin-08-01-2027/event/0700654894643A47",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3847,7 +4064,13 @@
         "start": "2026-10-23T15:00:00Z",
         "end": "2027-07-26T04:55:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "FRANK PRODUCTIONS",
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-brandon-g5viz_fhelosj",
@@ -3865,7 +4088,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-brandon-brandon-amphitheater-8-4-2027/production/7698207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-brandon-mississippi-08-04-2027/event/1B006546C27D1C5C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3928,7 +4151,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320065",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320065/Matchbox-Twenty-tickets-Wed-Aug-4-2027-Brandon-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320065/Matchbox-Twenty-tickets-Wed-Aug-4-2027-Brandon-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-orange-beach-g5viz_fqboqkg",
@@ -3946,7 +4174,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-orange-beach-amphitheater-at-the-wharf-8-5-2027/production/7698077",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-orange-beach-alabama-08-05-2027/event/1B0065469845A4F5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4009,7 +4237,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320066",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320066/Matchbox-Twenty-tickets-Thu-Aug-5-2027-The-Wharf-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320066/Matchbox-Twenty-tickets-Thu-Aug-5-2027-The-Wharf-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-charleston-g5evz_flnltwd",
@@ -4027,7 +4260,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-charleston-credit-one-stadium-8-7-2027/production/7698028",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-charleston-south-carolina-08-07-2027/event/2D006547E37E9CBB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4090,7 +4323,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320067",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320067/Matchbox-Twenty-tickets-Sat-Aug-7-2027-Credit-One-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320067/Matchbox-Twenty-tickets-Sat-Aug-7-2027-Credit-One-Stadium",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-raleigh-g5evz_fkt4tju",
@@ -4108,7 +4345,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-8-8-2027/production/7698872",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-raleigh-north-carolina-08-08-2027/event/2D006541A957F98D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4171,7 +4408,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320068",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320068/Matchbox-Twenty-tickets-Sun-Aug-8-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320068/Matchbox-Twenty-tickets-Sun-Aug-8-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-cuyahoga-falls-vv1aazk4agkd8bynd",
@@ -4189,7 +4431,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-cuyahoga-falls-blossom-music-center-8-11-2027/production/7698034",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-cuyahoga-falls-ohio-08-11-2027/event/05006545D0EB98C3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4257,7 +4499,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320069",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320069/Matchbox-Twenty-tickets-Wed-Aug-11-2027-Blossom-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320069/Matchbox-Twenty-tickets-Wed-Aug-11-2027-Blossom-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-grand-rapids-vv1afzk46gkdo46mj",
@@ -4275,7 +4522,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-grand-rapids-acrisure-amphitheater-8-12-2027/production/7698197",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-grand-rapids-michigan-08-12-2027/event/08006547E0547BA6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4338,7 +4585,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8320070",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320070/Matchbox-Twenty-tickets-Thu-Aug-12-2027-Acrisure-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8320070/Matchbox-Twenty-tickets-Thu-Aug-12-2027-Acrisure-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-calgary-1av7z_9gkrfeyww",
@@ -4356,7 +4608,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-calgary-scotia-place-9-29-2027/production/7978233",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-calgary-alberta-09-29-2027/event/1100657BD49F9CBD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4414,7 +4666,15 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402407",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402407/Matchbox-Twenty-tickets-Wed-Sep-29-2027-Scotia-Place"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402407/Matchbox-Twenty-tickets-Wed-Sep-29-2027-Scotia-Place",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-ROGERS",
+      "LIVE NATION CANADA-RBC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-edmonton-1av7z_9-w8vzd8a1",
@@ -4432,7 +4692,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-edmonton-rogers-place-9-30-2027/production/7973429",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-edmonton-alberta-09-30-2027/event/1100657872401F89",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4490,7 +4750,15 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402408",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402408/Matchbox-Twenty-tickets-Thu-Sep-30-2027-Rogers-Place"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402408/Matchbox-Twenty-tickets-Thu-Sep-30-2027-Rogers-Place",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-RBC",
+      "LIVE NATION CANADA-ROGERS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-saskatoon-16ozk4yrpza2av6g",
@@ -4508,7 +4776,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-saskatoon-sasktel-centre-10-2-2027/production/7973427",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-saskatoon-saskatchewan-10-02-2027/event/11006579796E406B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4571,7 +4839,15 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402410",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402410/Matchbox-Twenty-tickets-Sat-Oct-2-2027-SaskTel-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402410/Matchbox-Twenty-tickets-Sat-Oct-2-2027-SaskTel-Centre",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-ROGERS",
+      "LIVE NATION CANADA-RBC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-winnipeg-1av7z_9gky-roqo",
@@ -4589,7 +4865,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-winnipeg-canada-life-centre-10-3-2027/production/7973439",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-winnipeg-manitoba-10-03-2027/event/1100657E61BD1751",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4647,7 +4923,15 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402415",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402415/Matchbox-Twenty-tickets-Sun-Oct-3-2027-Canada-Life-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402415/Matchbox-Twenty-tickets-Sun-Oct-3-2027-Canada-Life-Centre",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-RBC",
+      "LIVE NATION CANADA-ROGERS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-london-15vzz_9j8v0_s",
@@ -4665,7 +4949,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-london-canada-life-place-10-6-2027/production/7973437",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-london-ontario-10-06-2027/event/1000657990064673",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4712,7 +4996,15 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-10-07T01:30:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-ROGERS",
+      "LIVE NATION CANADA-RBC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-hamilton-1a8zk4ggkdjlu0z",
@@ -4730,7 +5022,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-hamilton-td-coliseum-10-7-2027/production/7973425",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-hamilton-ontario-10-07-2027/event/10006575DCACD900",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4777,7 +5069,15 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-09-30T03:55:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-ROGERS",
+      "LIVE NATION CANADA-RBC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-montreal-1aszk4zgkei04md",
@@ -4795,7 +5095,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-montreal-bell-centre-10-8-2027/production/7973443",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-montreal-quebec-10-08-2027/event/31006578A8915DC3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4853,7 +5153,15 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402414",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402414/Matchbox-Twenty-tickets-Fri-Oct-8-2027-Centre-Bell"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402414/Matchbox-Twenty-tickets-Fri-Oct-8-2027-Centre-Bell",
+    "organizer_names": [
+      "EVENKO CO-PRO WITH LIVE NATION",
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-ROGERS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-kanata-1kg8vpqmga2lvtf",
@@ -4871,7 +5179,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-kanata-ontario-10-10-2027/event/310065777FAC1FC8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4913,7 +5221,15 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-10-03T03:55:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-RBC",
+      "LIVE NATION CANADA-ROGERS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-moncton-1aszk4zgkdbzq8x",
@@ -4931,7 +5247,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-moncton-avenir-centre-10-12-2027/production/7973435",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-moncton-new-brunswick-10-12-2027/event/31006578FAE1A43E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -4994,7 +5310,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402412",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402412/Matchbox-Twenty-tickets-Tue-Oct-12-2027-Avenir-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402412/Matchbox-Twenty-tickets-Tue-Oct-12-2027-Avenir-Centre",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-matchbox-twenty-2027-halifax-1aszkpvgkep5a-w",
@@ -5012,7 +5333,7 @@
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-halifax-scotiabank-centre-10-13-2027/production/7973433",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/matchbox-twenty-30-halifax-nova-scotia-10-13-2027/event/31006581A52C587D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -5075,6 +5396,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8402411",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402411/Matchbox-Twenty-tickets-Wed-Oct-13-2027-Scotiabank-Centre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8402411/Matchbox-Twenty-tickets-Wed-Oct-13-2027-Scotiabank-Centre",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "EVENKO CO-PRO WITH LIVE NATION"
+    ],
+    "genre": "Rock"
   }
 ]

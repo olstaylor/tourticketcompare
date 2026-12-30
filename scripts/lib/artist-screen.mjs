@@ -60,6 +60,9 @@ export function parseDenylist(text) {
   return denylist;
 }
 
+/** Ticketmaster's own classification of the top-billed attraction as a festival. */
+const isFestivalBill = (e) => (e?._embedded?.attractions?.[0]?.classifications || []).some((c) => c?.subType?.name === "Festival");
+
 // `requested`: the owner named this artist in data/artist-requests.json
 // (owner-approved 2026-09-24). A named request has already had the human
 // judgement D3 and D4 stand in for — "is this a real headliner with a real
@@ -85,12 +88,16 @@ export function screenCandidate({ name, slug, sg, tm, tmEvents = [], denylist = 
   if (tm?.attraction_id && tm?.segment !== "Music") reasons.push(`D2: Ticketmaster does not classify it as music (${tm?.segment || "no classification"})`);
   if (/tribute/i.test(String(tm?.sub_type || ""))) reasons.push("D2: Ticketmaster classifies it as a tribute act");
 
-  // D3 — primary-attraction share over upcoming Ticketmaster events.
+  // D3 — primary-attraction share over upcoming Ticketmaster events. A festival
+  // bills itself first whoever plays it, so a festival date says nothing about
+  // whether the act headlines its own tour and is left out of the share (Judas
+  // Priest, 2026-12-30: 21 own shows, held at 78% by six festival listings).
   const upcoming = tmEvents.filter((e) => eventTime(e) >= now);
+  const ownBill = upcoming.filter((e) => e?._embedded?.attractions?.[0]?.id === tm?.attraction_id || !isFestivalBill(e));
   const primary = upcoming.filter((e) => e?._embedded?.attractions?.[0]?.id === tm?.attraction_id).length;
-  const share = upcoming.length ? primary / upcoming.length : 0;
+  const share = ownBill.length ? primary / ownBill.length : 0;
   if (!requested) {
-    if (upcoming.length < THRESHOLDS.minPrimaryEvents) reasons.push(`D3: ${upcoming.length} upcoming TM events (< ${THRESHOLDS.minPrimaryEvents})`);
+    if (ownBill.length < THRESHOLDS.minPrimaryEvents) reasons.push(`D3: ${ownBill.length} upcoming TM events (< ${THRESHOLDS.minPrimaryEvents})`);
     else if (share < THRESHOLDS.minPrimaryShare) reasons.push(`D3: primary-attraction share ${Math.round(share * 100)}% (< 80%)`);
   }
 
@@ -165,6 +172,10 @@ function selfTest() {
   check(run({}).eligible, "a 100%-primary headliner with dates and live links is eligible (2026-09-22 picks)");
   check(!run({ tmEvents: events(20, (i) => ({ id: i < 3 ? "K1" : "K2" })) }).eligible, "a 15% support act is rejected (09-09: RJ Pasin, Avery Anna)");
   check(!run({ tmEvents: events(20, (i) => ({ id: i < 14 ? "K1" : "K2" })) }).eligible, "a 70% co-headliner is held for a human (09-09: Whitechapel)");
+  const billedUnder = (n, subType) => events(n, { id: "FEST" }).map((e) => ({ ...e, _embedded: { ...e._embedded, attractions: [{ id: "FEST", classifications: [{ subType: { name: subType } }] }, { id: "K1" }] } }));
+  check(run({ tmEvents: [...events(21), ...billedUnder(6, "Festival")] }).eligible, "festival slots do not count against a headliner (Judas Priest, 2026-12-30)");
+  check(!run({ tmEvents: [...events(21), ...billedUnder(6, "Undefined")] }).eligible, "slots under another act still count against it");
+  check(!run({ tmEvents: [...events(7), ...billedUnder(20, "Festival")] }).eligible, "a festival-only act still needs eight dates of its own bill");
   check(!run({ tmEvents: [] }).eligible, "zero upcoming TM events is rejected (Oasis)");
   check(!run({ sg: { ...good.sg, num_upcoming_events: 0 } }).eligible, "zero SeatGeek upcoming is rejected (laura-pausini)");
   const offsale = events(20, { status: "offsale", publicStart: "2026-10-10T15:00:00Z" });

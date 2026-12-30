@@ -382,7 +382,7 @@
         "event_id": "107671560",
         "url": "https://www.stubhub.ie/muse-tickets-madrid-movistar-arena-palacio-de-los-deportes-19-1-2027/event/107671560",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -455,7 +455,7 @@
         "event_id": "107670894",
         "url": "https://www.stubhub.ie/muse-tickets-madrid-movistar-arena-palacio-de-los-deportes-20-1-2027/event/107670894",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -535,7 +535,7 @@
         "event_id": "107671561",
         "url": "https://www.stubhub.ie/muse-tickets-valencia-roig-arena-23-1-2027/event/107671561",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -602,7 +602,7 @@
         "event_id": "107671989",
         "url": "https://www.stubhub.ie/muse-tickets-valencia-roig-arena-24-1-2027/event/107671989",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -676,6 +676,13 @@
         "verified": true,
         "last_verified_at": "2026-12-30",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107680217",
+        "url": "https://www.stubhub.ie/muse-tickets-cardiff-blackweir-fields-23-6-2027/event/107680217",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_KLws9KH",
@@ -688,7 +695,8 @@
     "ticket_limit": 6,
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8365851",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8365851/Muse-tickets-Wed-Jun-23-2027-Blackweir-Fields"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8365851/Muse-tickets-Wed-Jun-23-2027-Blackweir-Fields",
+    "stubhub_international_url": "https://www.stubhub.ie/muse-tickets-cardiff-blackweir-fields-23-6-2027/event/107680217"
   },
   {
     "id": "tm-muse-2027-london-1amzk4pgkebnmny",
@@ -756,7 +764,7 @@
         "event_id": "107680652",
         "url": "https://www.stubhub.ie/muse-tickets-london-hyde-park-26-6-2027/event/107680652",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -846,7 +854,7 @@
         "event_id": "107680218",
         "url": "https://www.stubhub.ie/muse-tickets-leeds-roundhay-park-27-6-2027/event/107680218",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },

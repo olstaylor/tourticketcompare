@@ -944,7 +944,7 @@
         "event_id": "107670677",
         "url": "https://www.stubhub.ie/air-supply-hollywood-tickets-1-29-2027/event/107670677",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2789,6 +2789,13 @@
         "verified": true,
         "last_verified_at": "2026-12-30",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692759",
+        "url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-5-28-2027/event/107692759",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdl-VT7",
@@ -2804,7 +2811,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8417639",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417639/Air-Supply-tickets-Fri-May-28-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417639/Air-Supply-tickets-Fri-May-28-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+    "stubhub_international_url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-5-28-2027/event/107692759"
   },
   {
     "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdln7tw",
@@ -2867,6 +2875,13 @@
         "verified": true,
         "last_verified_at": "2026-12-30",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692760",
+        "url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-5-29-2027/event/107692760",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdlN7Tw",
@@ -2882,7 +2897,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8417666",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417666/Air-Supply-tickets-Sat-May-29-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417666/Air-Supply-tickets-Sat-May-29-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+    "stubhub_international_url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-5-29-2027/event/107692760"
   },
   {
     "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdl04z2",
@@ -2945,6 +2961,13 @@
         "verified": true,
         "last_verified_at": "2026-12-30",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692757",
+        "url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-9-3-2027/event/107692757",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdl04Z2",
@@ -2960,7 +2983,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8417747",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417747/Air-Supply-tickets-Fri-Sep-3-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417747/Air-Supply-tickets-Fri-Sep-3-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+    "stubhub_international_url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-9-3-2027/event/107692757"
   },
   {
     "id": "tm-air-supply-2027-las-vegas-1a9zkpdgkdlj4vk",
@@ -3023,6 +3047,13 @@
         "verified": true,
         "last_verified_at": "2026-12-30",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107692758",
+        "url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-9-4-2027/event/107692758",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9ZkpdGkdlJ4vk",
@@ -3038,7 +3069,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8417521",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417521/Air-Supply-tickets-Sat-Sep-4-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8417521/Air-Supply-tickets-Sat-Sep-4-2027-International-Westgate-Theater-At-Westgate-Las-Vegas-Resort-Casino",
+    "stubhub_international_url": "https://www.stubhub.ie/air-supply-las-vegas-tickets-9-4-2027/event/107692758"
   },
   {
     "id": "tm-air-supply-2027-prior-lake-vv1akzkp7gkeln1hm",

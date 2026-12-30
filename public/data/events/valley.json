@@ -2287,6 +2287,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107693768",
+        "url": "https://www.stubhub.ie/valley-tickets-bristol-thekla-10-5-2027/event/107693768",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vHZ_3zkBAfq",
@@ -2296,7 +2303,8 @@
       "SJM LIMITED (NEW)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/valley-tickets-bristol-thekla-10-5-2027/event/107693768"
   },
   {
     "id": "tm-valley-2027-birmingham-g5dzz_36osp2q",
@@ -2467,7 +2475,7 @@
         "event_id": "107692522",
         "url": "https://www.stubhub.ie/valley-tickets-london-o2-forum-kentish-town-14-5-2027/event/107692522",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2529,6 +2537,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107694355",
+        "url": "https://www.stubhub.ie/valley-tickets-leeds-brudenell-social-club-16-5-2027/event/107694355",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdfZ_3GkIHRZJF",
@@ -2538,6 +2553,7 @@
       "SJM LIMITED (NEW)"
     ],
     "ticket_limit": 6,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/valley-tickets-leeds-brudenell-social-club-16-5-2027/event/107694355"
   }
 ]

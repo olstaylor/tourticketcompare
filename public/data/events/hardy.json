@@ -205,7 +205,7 @@
     "ticketmaster_event_id": "3800656DA55B1B97",
     "ticketmaster_url": "https://www.ticketmaster.ie/hardy-promise-not-to-cancel-solo-belfast-13-04-2027/event/3800656DA55B1B97",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-belfast-the-limelight-4-13-2027/production/7926110",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/hardy-promise-not-to-cancel-solo-belfast-13-04-2027/event/3800656DA55B1B97",
     "last_verified_at": "2026-11-27",
@@ -227,11 +227,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7926110,
+        "url": "https://www.vividseats.com/hardy-tickets-belfast-the-limelight-4-13-2027/production/7926110",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

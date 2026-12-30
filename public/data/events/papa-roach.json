@@ -897,7 +897,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0800654FE1DF6ED5",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-clarkston-michigan-05-30-2027/event/0800654FE1DF6ED5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/clarkston-michigan-pine-knob-music-theatre-2027-05-30-7-pm/concert/18696619",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-clarkston-pine-knob-music-theatre-5-30-2027--concerts-hard-rock/production/7720856",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-clarkston-michigan-05-30-2027/event/0800654FE1DF6ED5",
@@ -913,11 +913,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696619,
+        "url": "https://seatgeek.com/papa-roach-tickets/clarkston-michigan-pine-knob-music-theatre-2027-05-30-7-pm/concert/18696619",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720856,
@@ -978,7 +978,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0100654CF4A82DCF",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-boston-massachusetts-06-02-2027/event/0100654CF4A82DCF",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/boston-massachusetts-leader-bank-pavilion-2027-06-02-7-pm/concert/18696620",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-boston-leader-bank-pavilion-6-2-2027/production/7720980",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-boston-massachusetts-06-02-2027/event/0100654CF4A82DCF",
@@ -994,11 +994,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696620,
+        "url": "https://seatgeek.com/papa-roach-tickets/boston-massachusetts-leader-bank-pavilion-2027-06-02-7-pm/concert/18696620",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720980,
@@ -1067,7 +1067,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0200654FD784F192",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-camden-new-jersey-06-03-2027/event/0200654FD784F192",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-06-03-7-pm/concert/18696623",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-camden-freedom-mortgage-pavilion-6-3-2027/production/7721008",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-camden-new-jersey-06-03-2027/event/0200654FD784F192",
@@ -1083,11 +1083,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696623,
+        "url": "https://seatgeek.com/papa-roach-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-06-03-7-pm/concert/18696623",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721008,
@@ -1148,7 +1148,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0200654FD81AF257",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-scranton-pennsylvania-06-05-2027/event/0200654FD81AF257",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/scranton-pennsylvania-the-pavilion-at-montage-mountain-2027-06-05-7-pm/concert/18696625",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-scranton-the-pavilion-at-montage-mountain-6-5-2027/production/7721004",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-scranton-pennsylvania-06-05-2027/event/0200654FD81AF257",
@@ -1164,11 +1164,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696625,
+        "url": "https://seatgeek.com/papa-roach-tickets/scranton-pennsylvania-the-pavilion-at-montage-mountain-2027-06-05-7-pm/concert/18696625",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721004,
@@ -1229,7 +1229,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0500654FE4E43338",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cuyahoga-falls-ohio-06-06-2027/event/0500654FE4E43338",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-06-06-7-pm/concert/18696626",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-cuyahoga-falls-blossom-music-center-6-6-2027--concerts-hard-rock/production/7720858",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cuyahoga-falls-ohio-06-06-2027/event/0500654FE4E43338",
@@ -1245,11 +1245,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696626,
+        "url": "https://seatgeek.com/papa-roach-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-06-06-7-pm/concert/18696626",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720858,
@@ -1315,7 +1315,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0400654AE89492BA",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-chicago-illinois-06-08-2027/event/0400654AE89492BA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/chicago-illinois-huntington-bank-pavilion-at-northerly-island-2027-06-08-6-45-pm/concert/18696629",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-chicago-huntington-bank-pavilion-at-northerly-island-6-8-2027/production/7721389",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-chicago-illinois-06-08-2027/event/0400654AE89492BA",
@@ -1331,11 +1331,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696629,
+        "url": "https://seatgeek.com/papa-roach-tickets/chicago-illinois-huntington-bank-pavilion-at-northerly-island-2027-06-08-6-45-pm/concert/18696629",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721389,
@@ -1404,7 +1404,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0600654DE6AA3F91",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-maryland-heights-missouri-06-09-2027/event/0600654DE6AA3F91",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/maryland-heights-missouri-saint-louis-music-park-2027-06-09-6-pm/concert/18696630",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-maryland-heights-saint-louis-music-park-6-9-2027/production/7721385",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-maryland-heights-missouri-06-09-2027/event/0600654DE6AA3F91",
@@ -1420,11 +1420,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696630,
+        "url": "https://seatgeek.com/papa-roach-tickets/maryland-heights-missouri-saint-louis-music-park-2027-06-09-6-pm/concert/18696630",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721385,
@@ -1493,7 +1493,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A00654EC474DD8D",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-austin-texas-06-12-2027/event/3A00654EC474DD8D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/austin-texas-moody-center-atx-2027-06-12-7-pm/concert/18696631",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-austin-moody-center-atx-6-12-2027--concerts-hard-rock/production/7720860",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-austin-texas-06-12-2027/event/3A00654EC474DD8D",
@@ -1509,11 +1509,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696631,
+        "url": "https://seatgeek.com/papa-roach-tickets/austin-texas-moody-center-atx-2027-06-12-7-pm/concert/18696631",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720860,
@@ -1582,7 +1582,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A00654F1B677BB0",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-the-woodlands-texas-06-13-2027/event/3A00654F1B677BB0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-06-13-7-pm/concert/18696635",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-the-woodlands-texas-06-13-2027/event/3A00654F1B677BB0",
@@ -1598,11 +1598,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696635,
+        "url": "https://seatgeek.com/papa-roach-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-06-13-7-pm/concert/18696635",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1671,7 +1671,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1E00654ED94AB3D5",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-albuquerque-new-mexico-06-15-2027/event/1E00654ED94AB3D5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-06-15-7-pm/concert/18696651",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-albuquerque-first-financial-credit-union-amphitheater-6-15-2027/production/7721433",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-albuquerque-new-mexico-06-15-2027/event/1E00654ED94AB3D5",
@@ -1687,11 +1687,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696651,
+        "url": "https://seatgeek.com/papa-roach-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-06-15-7-pm/concert/18696651",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721433,
@@ -1752,7 +1752,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1900654EB704651E",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-phoenix-arizona-06-16-2027/event/1900654EB704651E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-16-7-pm/concert/18696636",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-phoenix-talking-stick-resort-amphitheatre-6-16-2027--concerts-hard-rock/production/7720864",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-phoenix-arizona-06-16-2027/event/1900654EB704651E",
@@ -1768,11 +1768,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696636,
+        "url": "https://seatgeek.com/papa-roach-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-16-7-pm/concert/18696636",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720864,
@@ -1833,7 +1833,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "09006550B5CEC127",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ontario-california-06-18-2027/event/09006550B5CEC127",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/ontario-california-toyota-arena-ontario-2027-06-18-7-pm/concert/18696638",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-ontario-toyota-arena---ca-6-18-2027/production/7721460",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ontario-california-06-18-2027/event/09006550B5CEC127",
@@ -1849,11 +1849,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696638,
+        "url": "https://seatgeek.com/papa-roach-tickets/ontario-california-toyota-arena-ontario-2027-06-18-7-pm/concert/18696638",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721460,
@@ -1922,7 +1922,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3900654FF6D1A96C",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-las-vegas-nevada-06-19-2027/event/3900654FF6D1A96C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/las-vegas-nevada-ph-live-at-planet-hollywood-2027-06-19-7-pm/concert/18696641",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-las-vegas-ph-live-at-planet-hollywood-6-19-2027/production/7721618",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-las-vegas-nevada-06-19-2027/event/3900654FF6D1A96C",
@@ -1938,11 +1938,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696641,
+        "url": "https://seatgeek.com/papa-roach-tickets/las-vegas-nevada-ph-live-at-planet-hollywood-2027-06-19-7-pm/concert/18696641",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721618,
@@ -2174,7 +2174,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1C00654DFD52BE37",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-sacramento-california-06-24-2027/event/1C00654DFD52BE37",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/sacramento-california-golden-1-center-2027-06-24-7-pm/concert/18696644",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-sacramento-golden-1-center-6-24-2027/production/7720970",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-sacramento-california-06-24-2027/event/1C00654DFD52BE37",
@@ -2190,11 +2190,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696644,
+        "url": "https://seatgeek.com/papa-roach-tickets/sacramento-california-golden-1-center-2027-06-24-7-pm/concert/18696644",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720970,
@@ -2263,7 +2263,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0F00654DAEE47E43",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ridgefield-washington-06-26-2027/event/0F00654DAEE47E43",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/ridgefield-washington-cascades-amphitheater-2027-06-26-7-pm/concert/18696646",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-ridgefield-cascades-amphitheater-6-26-2027/production/7721494",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ridgefield-washington-06-26-2027/event/0F00654DAEE47E43",
@@ -2279,11 +2279,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696646,
+        "url": "https://seatgeek.com/papa-roach-tickets/ridgefield-washington-cascades-amphitheater-2027-06-26-7-pm/concert/18696646",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7721494,
@@ -2344,7 +2344,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0F00654F267D663C",
     "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-auburn-washington-06-27-2027/event/0F00654F267D663C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/auburn-washington-white-river-amphitheatre-2027-06-27-7-pm/concert/18696649",
     "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-auburn-white-river-amphitheatre-6-27-2027/production/7720992",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-auburn-washington-06-27-2027/event/0F00654F267D663C",
@@ -2360,11 +2360,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18696649,
+        "url": "https://seatgeek.com/papa-roach-tickets/auburn-washington-white-river-amphitheatre-2027-06-27-7-pm/concert/18696649",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7720992,

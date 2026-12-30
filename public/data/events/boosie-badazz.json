@@ -693,7 +693,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "16006586AD254CD1",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-cincinnati-ohio-03-21-2027/event/16006586AD254CD1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/cincinnati-ohio-heritage-bank-center-2027-03-21-7-pm/concert/19044585",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-cincinnati-heritage-bank-center-3-21-2027--concerts-rap-hip-hop/production/8008432",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-cincinnati-ohio-03-21-2027/event/16006586AD254CD1",
@@ -709,11 +709,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044585,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/cincinnati-ohio-heritage-bank-center-2027-03-21-7-pm/concert/19044585",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008432,
@@ -762,7 +762,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "07006585CA1058EC",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-chicago-illinois-03-26-2027/event/07006585CA1058EC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/chicago-illinois-wintrust-arena-2027-03-26-7-30-pm/concert/19044586",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-chicago-wintrust-arena-3-26-2027--concerts-rap-hip-hop/production/8008434",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-chicago-illinois-03-26-2027/event/07006585CA1058EC",
@@ -778,11 +778,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044586,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/chicago-illinois-wintrust-arena-2027-03-26-7-30-pm/concert/19044586",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008434,
@@ -900,7 +900,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006584C8417EFC",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-nashville-tennessee-04-02-2027/event/1B006584C8417EFC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/nashville-tennessee-bridgestone-arena-2027-04-02-7-30-pm/concert/19044592",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-nashville-bridgestone-arena-4-2-2027--concerts-rap-hip-hop/production/8008440",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-nashville-tennessee-04-02-2027/event/1B006584C8417EFC",
@@ -916,11 +916,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044592,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/nashville-tennessee-bridgestone-arena-2027-04-02-7-30-pm/concert/19044592",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008440,
@@ -969,7 +969,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "05006587988831F2",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-indianapolis-indiana-04-03-2027/event/05006587988831F2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/indianapolis-indiana-gainbridge-fieldhouse-2027-04-03-7-30-pm/concert/19044567",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-indianapolis-gainbridge-fieldhouse-4-3-2027--concerts-rap-hip-hop/production/8008442",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-indianapolis-indiana-04-03-2027/event/05006587988831F2",
@@ -985,11 +985,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044567,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/indianapolis-indiana-gainbridge-fieldhouse-2027-04-03-7-30-pm/concert/19044567",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008442,
@@ -1038,7 +1038,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "16006584A3AA8C7F",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-louisville-kentucky-04-04-2027/event/16006584A3AA8C7F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/louisville-kentucky-kfc-yum-center-2027-04-04-7-pm/concert/19044588",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-louisville-kfc-yum-center-4-4-2027--concerts-rap-hip-hop/production/8008444",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-louisville-kentucky-04-04-2027/event/16006584A3AA8C7F",
@@ -1054,11 +1054,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044588,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/louisville-kentucky-kfc-yum-center-2027-04-04-7-pm/concert/19044588",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008444,
@@ -1107,7 +1107,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B00658873A9363B",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-biloxi-mississippi-04-09-2027/event/1B00658873A9363B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/biloxi-mississippi-mississippi-coast-coliseum-2027-04-09-7-30-pm/concert/19044564",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-biloxi-mississippi-coast-coliseum-4-9-2027--concerts-rap-hip-hop/production/8008446",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-biloxi-mississippi-04-09-2027/event/1B00658873A9363B",
@@ -1123,11 +1123,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044564,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/biloxi-mississippi-mississippi-coast-coliseum-2027-04-09-7-30-pm/concert/19044564",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008446,
@@ -1245,7 +1245,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "20006588871E21A4",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-birmingham-alabama-04-11-2027/event/20006588871E21A4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/birmingham-alabama-legacy-arena-at-the-bjcc-2027-04-11-7-pm/concert/19044566",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-birmingham-legacy-arena-at-the-bjcc-4-11-2027--concerts-rap-hip-hop/production/8008450",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-birmingham-alabama-04-11-2027/event/20006588871E21A4",
@@ -1261,11 +1261,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044566,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/birmingham-alabama-legacy-arena-at-the-bjcc-2027-04-11-7-pm/concert/19044566",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008450,
@@ -1314,7 +1314,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2D006585D4A09EBD",
     "ticketmaster_url": "https://www.ticketmaster.com/the-lituation-tour-columbia-south-carolina-04-16-2027/event/2D006585D4A09EBD",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/columbia-south-carolina-colonial-life-arena-2027-04-16-7-30-pm/concert/19044593",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-columbia-colonial-life-arena-4-16-2027--concerts-rap-hip-hop/production/8008452",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-lituation-tour-columbia-south-carolina-04-16-2027/event/2D006585D4A09EBD",
@@ -1330,11 +1330,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044593,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/columbia-south-carolina-colonial-life-arena-2027-04-16-7-30-pm/concert/19044593",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008452,
@@ -1383,7 +1383,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2D006588AC14A4BE",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-greenville-south-carolina-04-17-2027/event/2D006588AC14A4BE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/greenville-south-carolina-bon-secours-wellness-arena-2027-04-17-7-30-pm/concert/19044597",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-greenville-bon-secours-wellness-arena-4-17-2027--concerts-rap-hip-hop/production/8008454",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-greenville-south-carolina-04-17-2027/event/2D006588AC14A4BE",
@@ -1399,11 +1399,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044597,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/greenville-south-carolina-bon-secours-wellness-arena-2027-04-17-7-30-pm/concert/19044597",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008454,
@@ -1452,7 +1452,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2D00658A44E1C768",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-north-charleston-south-carolina-04-18-2027/event/2D00658A44E1C768",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/north-charleston-south-carolina-north-charleston-coliseum-2027-04-18-7-pm/concert/19045265",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-north-charleston-north-charleston-coliseum-4-18-2027--concerts-rap-hip-hop/production/8008456",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-north-charleston-south-carolina-04-18-2027/event/2D00658A44E1C768",
@@ -1468,11 +1468,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19045265,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/north-charleston-south-carolina-north-charleston-coliseum-2027-04-18-7-pm/concert/19045265",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008456,
@@ -1521,7 +1521,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "080065869AE23150",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-grand-rapids-michigan-04-23-2027/event/080065869AE23150",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/grand-rapids-michigan-van-andel-arena-2027-04-23-7-30-pm/concert/19044598",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-grand-rapids-van-andel-arena-4-23-2027--concerts-rap-hip-hop/production/8008458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-grand-rapids-michigan-04-23-2027/event/080065869AE23150",
@@ -1537,11 +1537,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044598,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/grand-rapids-michigan-van-andel-arena-2027-04-23-7-30-pm/concert/19044598",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008458,
@@ -1590,7 +1590,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0800658421F5F160",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-detroit-michigan-04-25-2027/event/0800658421F5F160",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/detroit-michigan-little-caesars-arena-2027-04-25-7-pm/concert/19044599",
     "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-detroit-little-caesars-arena-4-25-2027--concerts-rap-hip-hop/production/8008460",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-detroit-michigan-04-25-2027/event/0800658421F5F160",
@@ -1606,11 +1606,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044599,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/detroit-michigan-little-caesars-arena-2027-04-25-7-pm/concert/19044599",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8008460,

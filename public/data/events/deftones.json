@@ -861,7 +861,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0F006564EF2BBAF8",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-ridgefield-washington-05-29-2027/event/0F006564EF2BBAF8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/ridgefield-washington-cascades-amphitheater-2027-05-29-7-pm/concert/18760680",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-ridgefield-cascades-amphitheater-5-29-2027/production/7861715",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-ridgefield-washington-05-29-2027/event/0F006564EF2BBAF8",
@@ -877,11 +877,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760680,
+        "url": "https://seatgeek.com/deftones-tickets/ridgefield-washington-cascades-amphitheater-2027-05-29-7-pm/concert/18760680",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861715,
@@ -1010,7 +1010,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "060065658EEE83D4",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-maryland-heights-missouri-06-03-2027/event/060065658EEE83D4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-06-03-7-pm/concert/18760675",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-maryland-heights-missouri-06-03-2027/event/060065658EEE83D4",
@@ -1026,11 +1026,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760675,
+        "url": "https://seatgeek.com/deftones-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-06-03-7-pm/concert/18760675",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1094,7 +1094,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0E006566421F874F",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-atlanta-georgia-06-05-2027/event/0E006566421F874F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/atlanta-georgia-lakewood-amphitheatre-2027-06-05-7-pm/concert/18760684",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-atlanta-georgia-06-05-2027/event/0E006566421F874F",
@@ -1110,11 +1110,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760684,
+        "url": "https://seatgeek.com/deftones-tickets/atlanta-georgia-lakewood-amphitheatre-2027-06-05-7-pm/concert/18760684",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1170,7 +1170,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "2D006565AEEEA3E2",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-charlotte-north-carolina-06-06-2027/event/2D006565AEEEA3E2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/charlotte-north-carolina-truliant-amphitheater-2027-06-06-7-pm/concert/18760683",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-charlotte-truliant-amphitheater-6-6-2027--concerts-rock/production/7861831",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-charlotte-north-carolina-06-06-2027/event/2D006565AEEEA3E2",
@@ -1186,11 +1186,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760683,
+        "url": "https://seatgeek.com/deftones-tickets/charlotte-north-carolina-truliant-amphitheater-2027-06-06-7-pm/concert/18760683",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861831,
@@ -1254,7 +1254,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0800656BF5D6B375",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-clarkston-michigan-06-08-2027/event/0800656BF5D6B375",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/clarkston-michigan-pine-knob-music-theatre-2027-06-08-7-pm/concert/18760673",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-clarkston-pine-knob-music-theatre-6-8-2027--concerts-rock/production/7861839",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-clarkston-michigan-06-08-2027/event/0800656BF5D6B375",
@@ -1270,11 +1270,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760673,
+        "url": "https://seatgeek.com/deftones-tickets/clarkston-michigan-pine-knob-music-theatre-2027-06-08-7-pm/concert/18760673",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861839,
@@ -1338,7 +1338,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0500656521D03119",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-noblesville-indiana-06-09-2027/event/0500656521D03119",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/noblesville-indiana-ruoff-music-center-2027-06-09-7-pm/concert/18760674",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-noblesville-ruoff-music-center-6-9-2027--concerts-rock/production/7861841",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-noblesville-indiana-06-09-2027/event/0500656521D03119",
@@ -1354,11 +1354,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760674,
+        "url": "https://seatgeek.com/deftones-tickets/noblesville-indiana-ruoff-music-center-2027-06-09-7-pm/concert/18760674",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861841,
@@ -1422,7 +1422,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "1600656591D54484",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-cincinnati-ohio-06-11-2027/event/1600656591D54484",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/cincinnati-ohio-the-farmer-music-center-2027-06-11-7-pm/concert/18760678",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-cincinnati-the-farmer-music-center-6-11-2027--concerts-rock/production/7861843",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-cincinnati-ohio-06-11-2027/event/1600656591D54484",
@@ -1438,11 +1438,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760678,
+        "url": "https://seatgeek.com/deftones-tickets/cincinnati-ohio-the-farmer-music-center-2027-06-11-7-pm/concert/18760678",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861843,
@@ -1498,7 +1498,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "15006566B5036233",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-bristow-virginia-06-12-2027/event/15006566B5036233",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/bristow-virginia-jiffy-lube-live-2027-06-12-7-pm/concert/18760679",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-bristow-jiffy-lube-live-6-12-2027/production/7861533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-bristow-virginia-06-12-2027/event/15006566B5036233",
@@ -1514,11 +1514,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760679,
+        "url": "https://seatgeek.com/deftones-tickets/bristow-virginia-jiffy-lube-live-2027-06-12-7-pm/concert/18760679",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861533,
@@ -1582,7 +1582,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "01006565E3D75D3E",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-virginia-beach-virginia-06-14-2027/event/01006565E3D75D3E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/virginia-beach-virginia-veterans-united-home-loans-amphitheater-at-virginia-beach-2027-06-14-7-pm/concert/18760690",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-6-14-2027/production/7861717",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-virginia-beach-virginia-06-14-2027/event/01006565E3D75D3E",
@@ -1598,11 +1598,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760690,
+        "url": "https://seatgeek.com/deftones-tickets/virginia-beach-virginia-veterans-united-home-loans-amphitheater-at-virginia-beach-2027-06-14-7-pm/concert/18760690",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861717,
@@ -1666,7 +1666,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "02006566EB2226E5",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-camden-new-jersey-06-15-2027/event/02006566EB2226E5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-06-15-7-pm/concert/18760689",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-camden-freedom-mortgage-pavilion-6-15-2027--concerts-rock/production/7861845",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-camden-new-jersey-06-15-2027/event/02006566EB2226E5",
@@ -1682,11 +1682,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760689,
+        "url": "https://seatgeek.com/deftones-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-06-15-7-pm/concert/18760689",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861845,

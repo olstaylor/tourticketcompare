@@ -918,7 +918,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "31006555DEB7BFBF",
     "ticketmaster_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-laval-quebec-06-26-2027/event/31006555DEB7BFBF",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/laval-canada-place-bell-2027-06-26-8-pm/concert/19007363",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-laval-place-bell-6-26-2027--concerts-pop/production/7962291",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-laval-quebec-06-26-2027/event/31006555DEB7BFBF",
@@ -934,11 +934,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007363,
+        "url": "https://seatgeek.com/slayyyter-tickets/laval-canada-place-bell-2027-06-26-8-pm/concert/19007363",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962291,
@@ -1071,7 +1071,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "05006555D82422FC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-columbus-ohio-06-29-2027/event/05006555D82422FC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/columbus-ohio-value-city-arena-at-schottenstein-center-2027-06-29-8-pm/concert/19007337",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-columbus-value-city-arena-at-schottenstein-center-6-29-2027--concerts-pop/production/7962237",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-columbus-ohio-06-29-2027/event/05006555D82422FC",
@@ -1087,11 +1087,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007337,
+        "url": "https://seatgeek.com/slayyyter-tickets/columbus-ohio-value-city-arena-at-schottenstein-center-2027-06-29-8-pm/concert/19007337",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962237,
@@ -1155,7 +1155,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "04006554CF8ABF4E",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-chicago-illinois-07-01-2027/event/04006554CF8ABF4E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/chicago-illinois-united-center-2027-07-01-8-pm/concert/19007339",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-chicago-illinois-07-01-2027/event/04006554CF8ABF4E",
@@ -1171,11 +1171,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007339,
+        "url": "https://seatgeek.com/slayyyter-tickets/chicago-illinois-united-center-2027-07-01-8-pm/concert/19007339",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1239,7 +1239,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "07006573EB69AC62",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-milwaukee-wisconsin-07-03-2027/event/07006573EB69AC62",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/summerfest-tickets/milwaukee-wisconsin-american-family-insurance-amphitheater-summerfest-grounds-2027-07-03-7-pm/concert/19007340",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-milwaukee-wisconsin-07-03-2027/event/07006573EB69AC62",
@@ -1255,11 +1255,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007340,
+        "url": "https://seatgeek.com/summerfest-tickets/milwaukee-wisconsin-american-family-insurance-amphitheater-summerfest-grounds-2027-07-03-7-pm/concert/19007340",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1292,7 +1292,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "06006554D32BCFE7",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-minneapolis-minnesota-07-05-2027/event/06006554D32BCFE7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/minneapolis-minnesota-the-armory-minneapolis-2027-07-05-8-pm/concert/18961887",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-minneapolis-armory---minneapolis-7-5-2027/production/7769198",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-minneapolis-minnesota-07-05-2027/event/06006554D32BCFE7",
@@ -1308,11 +1308,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18961887,
+        "url": "https://seatgeek.com/slayyyter-tickets/minneapolis-minnesota-the-armory-minneapolis-2027-07-05-8-pm/concert/18961887",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7769198,
@@ -1376,7 +1376,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "1E006555D30C8DEC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-denver-colorado-07-07-2027/event/1E006555D30C8DEC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/denver-colorado-ball-arena-2027-07-07-8-pm/concert/19007347",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-denver-ball-arena-7-7-2027--concerts-pop/production/7962267",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-denver-colorado-07-07-2027/event/1E006555D30C8DEC",
@@ -1392,11 +1392,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007347,
+        "url": "https://seatgeek.com/slayyyter-tickets/denver-colorado-ball-arena-2027-07-07-8-pm/concert/19007347",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962267,
@@ -1460,7 +1460,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "0F006555B0CDC4AC",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-seattle-washington-07-10-2027/event/0F006555B0CDC4AC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/seattle-washington-wamu-theater-2027-07-10-8-pm/concert/19007348",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-seattle-wamu-theater---seattle-7-10-2027--concerts-pop/production/7962275",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-seattle-washington-07-10-2027/event/0F006555B0CDC4AC",
@@ -1476,11 +1476,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007348,
+        "url": "https://seatgeek.com/slayyyter-tickets/seattle-washington-wamu-theater-2027-07-10-8-pm/concert/19007348",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962275,
@@ -1544,7 +1544,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "11006554D7691C38",
     "ticketmaster_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-vancouver-british-columbia-07-11-2027/event/11006554D7691C38",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/vancouver-canada-ubc-doug-mitchell-thunderbird-sports-centre-2027-07-11-8-pm/concert/19007364",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-vancouver-doug-mitchell-thunderbird-sports-centre-7-11-2027--concerts-pop/production/7962295",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slayyyter-wort-man-in-the-world-vancouver-british-columbia-07-11-2027/event/11006554D7691C38",
@@ -1560,11 +1560,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007364,
+        "url": "https://seatgeek.com/slayyyter-tickets/vancouver-canada-ubc-doug-mitchell-thunderbird-sports-centre-2027-07-11-8-pm/concert/19007364",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962295,
@@ -1628,7 +1628,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "0F006554B562952C",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-portland-oregon-07-13-2027/event/0F006554B562952C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/portland-oregon-veterans-memorial-coliseum-2-2027-07-13-8-pm/concert/19007350",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-portland-veterans-memorial-coliseum---portland-7-13-2027--concerts-pop/production/7962277",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-portland-oregon-07-13-2027/event/0F006554B562952C",
@@ -1644,11 +1644,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007350,
+        "url": "https://seatgeek.com/slayyyter-tickets/portland-oregon-veterans-memorial-coliseum-2-2027-07-13-8-pm/concert/19007350",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962277,
@@ -1858,7 +1858,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "09006555DA852F99",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-20-2027/event/09006555DA852F99",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/inglewood-california-kia-forum-2027-07-20-8-pm/concert/19007352",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-inglewood-kia-forum-7-20-2027--concerts-pop/production/7962281",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-20-2027/event/09006555DA852F99",
@@ -1874,11 +1874,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007352,
+        "url": "https://seatgeek.com/slayyyter-tickets/inglewood-california-kia-forum-2027-07-20-8-pm/concert/19007352",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962281,
@@ -1942,7 +1942,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "0900656E025F62C1",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-21-2027/event/0900656E025F62C1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/inglewood-california-kia-forum-2027-07-21-8-pm/concert/19052229",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-inglewood-kia-forum-7-21-2027/production/8026753",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-inglewood-california-07-21-2027/event/0900656E025F62C1",
@@ -1958,11 +1958,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19052229,
+        "url": "https://seatgeek.com/slayyyter-tickets/inglewood-california-kia-forum-2027-07-21-8-pm/concert/19052229",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8026753,
@@ -2100,7 +2100,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "0C0065548C96321A",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-dallas-texas-07-25-2027/event/0C0065548C96321A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/dallas-texas-american-airlines-center-2027-07-25-8-pm/concert/19007353",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-dallas-american-airlines-center---tx-7-25-2027--concerts-pop/production/7962197",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-dallas-texas-07-25-2027/event/0C0065548C96321A",
@@ -2116,11 +2116,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007353,
+        "url": "https://seatgeek.com/slayyyter-tickets/dallas-texas-american-airlines-center-2027-07-25-8-pm/concert/19007353",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962197,
@@ -2184,7 +2184,7 @@
     "tour_name": "wor$t man in the world tour",
     "ticketmaster_event_id": "3A006554E5C3547B",
     "ticketmaster_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-austin-texas-07-27-2027/event/3A006554E5C3547B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slayyyter-tickets/austin-texas-moody-center-atx-2027-07-27-8-pm/concert/19007356",
     "vividseats_url": "https://www.vividseats.com/slayyyter-tickets-austin-moody-center-atx-7-27-2027--concerts-pop/production/7962283",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slayyyter-wort-man-in-the-world-austin-texas-07-27-2027/event/3A006554E5C3547B",
@@ -2200,11 +2200,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19007356,
+        "url": "https://seatgeek.com/slayyyter-tickets/austin-texas-moody-center-atx-2027-07-27-8-pm/concert/19007356",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7962283,

@@ -55,6 +55,7 @@
 //   node scripts/verify-seatgeek-events.mjs --self-test      (offline tests)
 // Options: --event-id <exact-id> (repeatable; overrides broad selection),
 //          --add-only (positive matches; never clear or unverify),
+//          --missing (only events with no SeatGeek link; one call each),
 //          --limit N, --max-api-calls N, --delay-ms N, --recheck-days N,
 //          --json, --log-path <path>
 
@@ -328,7 +329,8 @@ export function selectEvents(events, registryBySlug, options, now = new Date()) 
     const sgLink = event?.provider_links?.seatgeek;
     const verified = sgLink?.verified === true;
     const stale = verified && daysSince(sgLink?.last_verified_at, now) >= options.recheckDays;
-    const wanted = options.eventIds || status === "needs_recheck" || (storedUrl && !verified) || stale;
+    // --missing: only events with no link yet, whatever their status (new artists).
+    const wanted = options.eventIds || (options.missing ? !storedUrl && !verified : status === "needs_recheck" || (storedUrl && !verified) || stale);
     if (!wanted) continue;
     const registry = registryBySlug.get(slug);
     if (!registry || clean(registry.review_status) !== "verified" || !Number.isInteger(registry.seatgeek_performer_id)) {
@@ -626,6 +628,12 @@ function selfTest() {
   assert("fresh provenance not re-checked", !selectedIds.includes("s3"));
   assert("stale provenance re-checked", selectedIds.includes("s4"));
   assert("publishable event without URL not selected", !selectedIds.includes("s5"));
+  const missing = selectEvents([
+    { ...base, id: "m1", verification_status: "machine_high_confidence" },
+    { ...base, id: "m2", verification_status: "machine_high_confidence", seatgeek_url: "https://seatgeek.com/x/concert/1" },
+    { ...base, id: "m3", verification_status: "machine_high_confidence", artist_slug: "unknown-artist" }
+  ], registryBySlug, { ...selOptions, missing: true }, now).selected.map((event) => event.id);
+  assert("--missing selects only registered artists' events without a link", missing.join() === "m1");
   assert("ambiguous datetime skipped with reason", selection.skipped.some((row) => row.event.id === "s6" && row.reason.includes("ambiguous")));
   assert("unregistered artist skipped with reason", selection.skipped.some((row) => row.event.id === "s7"));
   assert("unproven links are checked before stale and fresh proofs",
@@ -677,6 +685,7 @@ export function parseArgs(argv) {
     artist: "",
     eventIds: null,
     addOnly: false,
+    missing: false,
     limit: null,
     delayMs: DEFAULT_REQUEST_DELAY_MS,
     maxApiCalls: null,
@@ -697,6 +706,7 @@ export function parseArgs(argv) {
     if (arg === "--apply") options.apply = true;
     else if (arg === "--event-id") (options.eventIds ??= []).push(next());
     else if (arg === "--add-only") options.addOnly = true;
+    else if (arg === "--missing") options.missing = true;
     else if (arg === "--artist") options.artist = clean(next(), 120);
     else if (arg === "--limit") options.limit = Math.max(1, Number.parseInt(next(), 10) || 1);
     else if (arg === "--delay-ms") options.delayMs = Math.max(0, Number.parseInt(next(), 10) || 0);

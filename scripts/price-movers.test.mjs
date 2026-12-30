@@ -64,4 +64,10 @@ assert(derivePriceMovers(fetched, events, catalog, ["amy"], now).movers.length =
 const slug = rows[0].artist_slug;
 assert((await fetchPriceMoverRows(db, now, slug)).length === 8, "one artist's rows");
 assert((await fetchPriceMoverRows(db, now, "someone-else")).length === 0, "another artist's rows are not read");
+// The homepage's narrower read: top-ranked shows only, over fewer days.
+sqlite.prepare("INSERT INTO show_priority VALUES ('gbp', 900)").run();
+const home = await fetchPriceMoverRows(db, now, "", { topRank: 250, days: 8 });
+assert(home.length === 8 && home.every((r) => r.event_id === "drop"), "a show ranked past the limit is not read");
+assert((await fetchPriceMoverRows(db, now, "", { topRank: 250, days: 3 })).length === 4, "only the days asked for are read");
+assert(derivePriceMovers(home, events, catalog, ["amy"], now).movers[0].points.at(-1) === 120, "a drop carries its daily prices, ending on the current one");
 console.log("price-movers: ok");

@@ -115,13 +115,15 @@ function literal(block, constName) {
 
 const headline = literal(serverBlock, "HOME_HEADLINE");
 const subcopy = literal(serverBlock, "HOME_SUBCOPY");
+const note = literal(serverBlock, "HOME_NOTE");
 const primaryCtaLabel = literal(serverBlock, "HOME_PRIMARY_CTA_LABEL");
 const primaryCtaHref = literal(serverBlock, "HOME_PRIMARY_CTA_HREF");
 
-assert(headline === "Find your show. Compare ticket prices side by side.", "the homepage headline is the agreed proposition");
+// Owner-approved wording, 27 Dec 2026.
+assert(headline === "Find the cheapest concert tickets", "the homepage headline is the agreed proposition");
 assert(
   subcopy ===
-    "Pick an artist and date to see each site's listed price, where available, and when it was checked. Confirm the total on the ticket site.",
+    "Compare prices across tour dates, cities and ticket sellers.",
   "the homepage supporting copy is the agreed proposition"
 );
 // "Compare", not "Find" (owner review, 2026-10-06): the product is comparison,
@@ -162,7 +164,9 @@ function copyStrings(block) {
 }
 
 for (const [label, block] of [["homepage-proposition", serverBlock], ["site-proposition", siteBlock]]) {
-  const copy = copyStrings(block).join(" ");
+  // The approved headline is the one place the proposition says "cheapest": it
+  // names what a buyer is doing, and HOME_NOTE carries the limits beside it.
+  const copy = copyStrings(block).filter((value) => value !== headline).join(" ");
   for (const { pattern, why } of BANNED) {
     assert(!pattern.test(copy), `${label} ${why} (matched ${pattern})`);
   }
@@ -180,7 +184,8 @@ for (const [label, block] of [["homepage-proposition", serverBlock], ["site-prop
 
 // The proposition is deliberately conditional about price coverage; losing that
 // hedge would turn it into a coverage claim.
-assert(/where available|where we have them/.test(subcopy), "the supporting copy keeps the 'where available' hedge on price coverage");
+assert(/where available|where we have them/.test(note), "the note beside the search keeps the 'where available' hedge on price coverage");
+assert(/fees differ/i.test(note) && /ticket site/.test(note), "the note says fees differ and where the total is confirmed");
 
 // ─── The blocks are actually used ───────────────────────────────────────────
 
@@ -196,7 +201,7 @@ function usesOutsideBlock(file, constName, blockName) {
 }
 
 for (const file of HOMEPAGE_BLOCK_FILES) {
-  for (const constName of ["HOME_HEADLINE", "HOME_SUBCOPY", "HOME_PRIMARY_CTA_LABEL", "HOME_PRIMARY_CTA_HREF", "HOME_STEPS"]) {
+  for (const constName of ["HOME_HEADLINE", "HOME_SUBCOPY", "HOME_NOTE", "HOME_PRIMARY_CTA_LABEL", "HOME_PRIMARY_CTA_HREF", "HOME_STEPS"]) {
     assert(usesOutsideBlock(file, constName, "homepage-proposition"), `${file} must render ${constName} rather than its own wording`);
   }
 }
@@ -209,6 +214,7 @@ for (const file of SITE_BLOCK_FILES) {
 // ─── No renderer keeps a superseded headline ────────────────────────────────
 
 const SUPERSEDED = [
+  "Find your show. Compare ticket prices side by side.",
   "Find your show, then compare the ticket sites that have it.",
   "Compare concert ticket prices <em>for the same show.</em>",
   "Search an artist, pick your date, and see the prices we have from each ticket site."

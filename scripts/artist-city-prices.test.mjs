@@ -929,29 +929,36 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(!empty.main.includes("data-night-list") && !empty.main.includes('money-disclosure'), "an empty board has neither a night list nor ranking disclosure");
 }
 
-// ── the homepage shows the next dates' prices (revenue-per-visitor test 2) ──
+// ── the homepage charts its popular tours (owner-approved design, 2026-12-27) ──
 {
-  const home = await render("/");
-  assert(home.status === 200, "the homepage renders");
-  const section = (home.main.match(/<section class="section-grid home-section home-next-dates"[\s\S]*?<\/section><section id="featured-artists"/) || [])[0] || "";
-  assert(section, "the homepage carries a next-dates price block");
-  assert(home.main.indexOf("home-next-dates") < home.main.indexOf('id="featured-artists"'), "it sits above the artist list, under the hero");
-  assert(section.includes(`Next ${ARTIST.name} date`) && /USD\s+(182|190|240)/.test(text(section)), `the fixture artist's next date shows its lowest listed price (got ${text(section).slice(0, 200)})`);
-  const outHrefs = [...section.matchAll(/href="(\/api\/out\?[^"]+)"/g)].map((m) => m[1]);
-  assert(outHrefs.length >= 1 && outHrefs.every((href) => href.includes("ctaLocation=home_answer")), "homepage buttons report home_answer");
-  assert(CTA_LOCATIONS.includes("home_answer"), "home_answer is in the allowlist, or /api/out discards it");
-  assert([...section.matchAll(/href="(\/artists\/[^"#]+#show-[^"]+)"/g)].length >= 1 || !section.includes("See all"), "its all-sites link points at the artist page's card");
-  assert(home.main.split("About prices, seller order").length === 2, "one money disclosure for the block");
-  assert(occurrences(home.main, "homeNextDate0") >= 1 && !home.main.includes("homeNextDate2"), "at most two picks");
-  const unpriced = await render("/", { withDb: false });
-  assert(!unpriced.main.includes("/api/out"), "with no price on record the homepage links to no ticket site");
-  const reviewArtists = artistsMeta.map((artist) =>
-    String(artist?.slug) === ARTIST.slug ? { ...artist, indexing_status: "review_required" } : artist
-  );
-  const review = await render("/", { artists: reviewArtists });
-  assert(!review.main.includes(`Next ${ARTIST.name} date`), "an artist under review is never picked");
-  const none = await render("/", { events: [] });
-  assert(none.status === 200 && !none.main.includes("home-next-dates"), "no events, no block");
+  const none = await render("/");
+  assert(none.status === 200, "the homepage renders");
+  assert(!none.main.includes("home-next-dates") && !none.main.includes("data-home-chart"), "an artist without a licensed photo gets no tour card or chart");
+  const run = [...none.main.matchAll(/<a class="hm-run"[\s\S]*?<\/a>/g)].map((m) => text(m[0])).find((row) => row.includes(` in ${MULTI_CITY} `)) || "";
+  assert(run.includes("3 dates") && /lowest\s+USD\s?310\b/.test(run), `a city run on the homepage states its nights' lowest listed price (got ${run})`);
+  const TOUR_SLUG = "harry-styles";
+  const tourEvents = EVENTS.map((event) => ({ ...event, artist_slug: TOUR_SLUG }));
+  const home = await render("/", { events: tourEvents });
+  const chart = (home.main.match(/<div class="hm-chart"[\s\S]*?<p class="hm-hint">/) || [])[0] || "";
+  const cards = (home.main.match(/<section class="hm-sec home-next-dates"[\s\S]*?<\/section>/) || [])[0] || "";
+  assert(chart && cards, "a photographed artist with priced nights gets the chart and a tour card");
+  const cheapest = Math.min(...[...chart.matchAll(/data-n="USD\s?([\d,.]+)/g)].map((m) => Number(m[1].replace(/,/g, ""))));
+  assert(occurrences(chart, "data-n=") === tourEvents.length, "every upcoming night has a bar, priced or not");
+  assert(text(chart).includes(`USD ${cheapest}`) && text(chart).includes("Cheapest night we found"), `the caption states the chart's own lowest night (got ${text(chart).slice(-200)})`);
+  assert(text(cards).replace(/\s+/g, " ").includes(`lowest USD ${cheapest}`), "the tour card states the same figure as the chart");
+  assert(/<a class="hm-cap is-best" href="\/artists\/harry-styles#show-[^"]+"/.test(chart), "the caption opens that night on the artist page");
+  assert(!home.main.includes("/api/out"), "the homepage links to no ticket site directly");
+  assert(cards.includes("Photo credits") && cards.includes("creativecommons.org"), "each photo carries its credit and licence");
+  const unpriced = await render("/", { events: tourEvents, withDb: false });
+  assert(!unpriced.main.includes("data-home-chart") && !/USD\s?\d/.test(text(unpriced.main)), "with no price on record there is no chart and no figure");
+  assert(unpriced.main.includes("home-next-dates"), "the tour cards stay without prices");
+  const review = await render("/", {
+    events: tourEvents,
+    artists: artistsMeta.map((artist) => (String(artist?.slug) === TOUR_SLUG ? { ...artist, indexing_status: "review_required" } : artist))
+  });
+  assert(!review.main.includes("home-next-dates"), "an artist under review is never shown");
+  const empty = await render("/", { events: [] });
+  assert(empty.status === 200 && !empty.main.includes("home-next-dates"), "no events, no block");
 }
 
 // ── the on-sale calendar opens with the priced date going on sale ──

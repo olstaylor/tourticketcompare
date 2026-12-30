@@ -399,7 +399,6 @@ export const OG_CARDS = {
   "/artists/luke-combs": {"url":"/og/artists-luke-combs.png","alt":"Tickets & tour dates: Luke Combs"},
   "/artists/luke-combs/ticket-prices": {"url":"/og/artists-luke-combs-ticket-prices.png","alt":"Ticket prices: Luke Combs"},
   "/artists/lynyrd-skynyrd": {"url":"/og/artists-lynyrd-skynyrd.png","alt":"Tickets & tour dates: Lynyrd Skynyrd"},
-  "/artists/lynyrd-skynyrd/presale": {"url":"/og/artists-lynyrd-skynyrd-presale.png","alt":"Presale: Lynyrd Skynyrd"},
   "/artists/lynyrd-skynyrd/ticket-prices": {"url":"/og/artists-lynyrd-skynyrd-ticket-prices.png","alt":"Ticket prices: Lynyrd Skynyrd"},
   "/artists/malcolm-todd": {"url":"/og/artists-malcolm-todd.png","alt":"Tickets & tour dates: Malcolm Todd"},
   "/artists/malcolm-todd/ticket-prices": {"url":"/og/artists-malcolm-todd-ticket-prices.png","alt":"Ticket prices: Malcolm Todd"},

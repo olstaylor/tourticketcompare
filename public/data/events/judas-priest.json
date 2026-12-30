@@ -1,0 +1,1198 @@
+[
+  {
+    "id": "tm-judas-priest-2027-boston-vv1avzkp7gkdnlvae",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "MGM Music Hall at Fenway",
+    "datetime_iso": "2027-04-29T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "01006584E3AF4242",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-29-7-30-pm/concert/19083242",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "01006584E3AF4242",
+        "discovery_event_id": "vv1AvZkp7GkdNlVae",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AvZkp7GkdNlVae",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-23T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-atlantic-city-vv17fz_bgkneffti",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Atlantic City",
+    "country": "United States Of America",
+    "venue": "Ovation Hall at Ocean Casino Resort",
+    "datetime_iso": "2027-05-01T01:00:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "0200658A82214FE8",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/atlantic-city-new-jersey-ovation-hall-at-ocean-resort-casino-2027-04-30-9-pm/concert/19083243",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200658A82214FE8",
+        "discovery_event_id": "vv17FZ_bGkneFfTI",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_bGkneFfTI",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-24T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-uncasville-g5vvz_bnwbp4j",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Uncasville",
+    "country": "United States Of America",
+    "venue": "Mohegan Sun Arena",
+    "datetime_iso": "2027-05-02T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1D00658AB2EA5566",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/uncasville-connecticut-mohegan-sun-arena-2027-05-02-7-30-pm/concert/19083241",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D00658AB2EA5566",
+        "discovery_event_id": "G5vVZ_bnwBP4J",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_bnwBP4J",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-26T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-youngstown-vv1aazkpfgkd_mqi6",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest:  Only The Strong Survive Tour",
+    "city": "Youngstown",
+    "country": "United States Of America",
+    "venue": "Covelli Centre",
+    "datetime_iso": "2027-05-04T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "05006588D9DDAA07",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/youngstown-ohio-covelli-centre-2027-05-04-7-30-pm/concert/19083244",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "05006588D9DDAA07",
+        "discovery_event_id": "vv1AAZkpFGkd_MQI6",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AAZkpFGkd_MQI6",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-28T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-johnstown-1avbz_bgklqx3vf",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Johnstown",
+    "country": "United States Of America",
+    "venue": "1st SUMMIT ARENA at Cambria County War Memorial",
+    "datetime_iso": "2027-05-05T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1600658ADAF92048",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/johnstown-pennsylvania-1st-summit-arena-at-cambria-county-war-memorial-2027-05-05-7-30-pm/concert/19083245",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600658ADAF92048",
+        "discovery_event_id": "1AvbZ_bGklQX3vF",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_bGklQX3vF",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-29T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-cherokee-g5evz_bemziok",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Cherokee",
+    "country": "United States Of America",
+    "venue": "Harrah's Cherokee Resort Event Center",
+    "datetime_iso": "2027-05-08T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "2D006589EE028813",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/cherokee-north-carolina-harrah-s-cherokee-resort-event-center-2027-05-08-7-30-pm/concert/19083249",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006589EE028813",
+        "discovery_event_id": "G5eVZ_bEmZIOK",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_bEmZIOK",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-02T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-maryland-heights-vv17bz_bgkmn6rif",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive",
+    "city": "Maryland Heights",
+    "country": "United States Of America",
+    "venue": "Saint Louis Music Park",
+    "datetime_iso": "2027-05-11T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0600658BA31EFB14",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/maryland-heights-missouri-saint-louis-music-park-2027-05-10-7-30-pm/concert/19083254",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600658BA31EFB14",
+        "discovery_event_id": "vv17bZ_bGkmN6Rif",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_bGkmN6Rif",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-04T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-cincinnati-1apzkpagkdagxgc",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Cincinnati",
+    "country": "United States Of America",
+    "venue": "PNC PAVILION",
+    "datetime_iso": "2027-05-11T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "16006589C533ED6D",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/cincinnati-ohio-pnc-pavilion-2027-05-11-7-30-pm/concert/19083255",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006589C533ED6D",
+        "discovery_event_id": "1ApZkpaGkdAGXgc",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpaGkdAGXgc",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-05T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-indianapolis-vv1kfz_bxbg7wvj9",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Indianapolis",
+    "country": "United States Of America",
+    "venue": "Everwise Amphitheater at White River State Park",
+    "datetime_iso": "2027-05-13T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "0500658898CB4717",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-05-13-7-30-pm/concert/19083258",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0500658898CB4717",
+        "discovery_event_id": "vv1kfZ_bxbG7wVj9",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kfZ_bxbG7wVj9",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-16T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-07T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-charlotte-g5evz_b8twht-",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Truliant Amphitheater",
+    "datetime_iso": "2027-05-15T22:45:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "2D00658429CBCA61",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/charlotte-north-carolina-truliant-amphitheater-2027-05-15-6-45-pm/concert/19083260",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D00658429CBCA61",
+        "discovery_event_id": "G5eVZ_b8twHt-",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_b8twHt-",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-09T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-pikeville-1avbz_bgklnsdzv",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Pikeville",
+    "country": "United States Of America",
+    "venue": "Appalachian Wireless Arena (Formerly Eastern Kentucky Expo Ctr)",
+    "datetime_iso": "2027-05-18T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1600658AEAC43E01",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/pikeville-kentucky-appalachian-wireless-arena-2027-05-18-7-30-pm/concert/19083261",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600658AEAC43E01",
+        "discovery_event_id": "1AvbZ_bGklnsdzv",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083261,
+        "url": "https://seatgeek.com/judas-priest-tickets/pikeville-kentucky-appalachian-wireless-arena-2027-05-18-7-30-pm/concert/19083261",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_bGklnsdzv",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-12T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-saginaw-vv1afzkp6gkdzrfhy",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Saginaw",
+    "country": "United States Of America",
+    "venue": "Dow Event Center",
+    "datetime_iso": "2027-05-19T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "08006587C0BD46F9",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/saginaw-michigan-the-dow-event-center-2027-05-19-7-30-pm/concert/19083262",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "08006587C0BD46F9",
+        "discovery_event_id": "vv1AFZkp6GkdZRfhy",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083262,
+        "url": "https://seatgeek.com/judas-priest-tickets/saginaw-michigan-the-dow-event-center-2027-05-19-7-30-pm/concert/19083262",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AFZkp6GkdZRfhy",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-13T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-toledo-vv1koz_bj9g7bfps",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest -  Only The Strong Survive Tour",
+    "city": "Toledo",
+    "country": "United States Of America",
+    "venue": "Huntington Center",
+    "datetime_iso": "2027-05-21T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "0800658997E945B3",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/toledo-ohio-huntington-center-2027-05-21-7-30-pm/concert/19083263",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0800658997E945B3",
+        "discovery_event_id": "vv1kOZ_bJ9G7BfpS",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083263,
+        "url": "https://seatgeek.com/judas-priest-tickets/toledo-ohio-huntington-center-2027-05-21-7-30-pm/concert/19083263",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kOZ_bJ9G7BfpS",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-15T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-moline-vv17bz_bgknqhgt7",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest:  \"Only The Strong Survive\"",
+    "city": "Moline",
+    "country": "United States Of America",
+    "venue": "Vibrant Arena at the Mark",
+    "datetime_iso": "2027-05-24T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0600658A9AF0CFC4",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/moline-illinois-vibrant-arena-at-the-mark-2027-05-23-7-pm/concert/19083266",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600658A9AF0CFC4",
+        "discovery_event_id": "vv17bZ_bGknQHGT7",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083266,
+        "url": "https://seatgeek.com/judas-priest-tickets/moline-illinois-vibrant-arena-at-the-mark-2027-05-23-7-pm/concert/19083266",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_bGknQHGT7",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-17T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-waukee-1kf8vp-9gacgzyu",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Waukee",
+    "country": "United States Of America",
+    "venue": "Vibrant Music Hall",
+    "datetime_iso": "2027-05-26T00:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "210065857E300C36",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/waukee-iowa-vibrant-music-hall-2027-05-25-7-30-pm/concert/19083270",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "210065857E300C36",
+        "discovery_event_id": "1kF8vP-9GACGZYU",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083270,
+        "url": "https://seatgeek.com/judas-priest-tickets/waukee-iowa-vibrant-music-hall-2027-05-25-7-30-pm/concert/19083270",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kF8vP-9GACGZYU",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-28T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-19T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-west-valley-city-g5vzz_bn3ig7p",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "West Valley City",
+    "country": "United States Of America",
+    "venue": "Canyon View Credit Union Stage at Maverik Center",
+    "datetime_iso": "2027-05-28T01:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1E00658A92A35125",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/west-valley-city-utah-maverik-center-2027-05-27-7-30-pm/concert/19083271",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E00658A92A35125",
+        "discovery_event_id": "G5vzZ_bn3Ig7P",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083271,
+        "url": "https://seatgeek.com/judas-priest-tickets/west-valley-city-utah-maverik-center-2027-05-27-7-30-pm/concert/19083271",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_bn3Ig7P",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T17:00:00Z",
+        "end": "2027-05-21T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-reno-1kayvpxbgaglzn8",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Reno",
+    "country": "United States Of America",
+    "venue": "Reno Events Center",
+    "datetime_iso": "2027-05-29T03:00:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "170065898CAF8A90",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/reno-nevada-reno-events-center-2027-05-28-8-pm/concert/19083273",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "170065898CAF8A90",
+        "discovery_event_id": "1kAYvPxbGAGlzn8",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083273,
+        "url": "https://seatgeek.com/judas-priest-tickets/reno-nevada-reno-events-center-2027-05-28-8-pm/concert/19083273",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kAYvPxbGAGlzn8",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-05-22T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-las-vegas-1kayvpxbgacgaub",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Fontainebleau Las Vegas",
+    "datetime_iso": "2027-05-31T02:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "170065898ED49358",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-30-7-30-pm/concert/19083240",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "170065898ED49358",
+        "discovery_event_id": "1kAYvPxbGACgaub",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083240,
+        "url": "https://seatgeek.com/judas-priest-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-30-7-30-pm/concert/19083240",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kAYvPxbGACgaub",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-05-24T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-groningen-z698xzbpz1kgsbp1a",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest – Only The Strong Survive",
+    "city": "Groningen",
+    "country": "Netherlands",
+    "venue": "Martiniplaza",
+    "datetime_iso": "2027-06-22T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "331625289",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "331625289",
+        "discovery_event_id": "Z698xZbpZ1kGsbP1a",
+        "url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ1kGsbP1a",
+    "timezone": "Europe/Amsterdam",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-judas-priest-2027-gliwice-z698xzqpz16vztqbfd",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive",
+    "city": "Gliwice",
+    "country": "Poland",
+    "venue": "PreZero Arena Gliwice",
+    "datetime_iso": "2027-07-08T16:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1029698203",
+    "ticketmaster_url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1029698203",
+        "discovery_event_id": "Z698xZQpZ16vZtQbFd",
+        "url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZQpZ16vZtQbFd",
+    "timezone": "Europe/Warsaw",
+    "status": "on-sale"
+  }
+]

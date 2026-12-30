@@ -1,0 +1,1142 @@
+[
+  {
+    "id": "tm-third-day-2027-clarksville-g5viz_2bd5arp",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Clarksville",
+    "country": "United States Of America",
+    "venue": "F&M Bank Arena",
+    "datetime_iso": "2027-04-02T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B0064FE832C5796",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-clarksville-tennessee-04-01-2027/event/1B0064FE832C5796",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/clarksville-tennessee-f-m-bank-arena-2027-04-01-7-pm/concert/18416398",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-clarksville-tennessee-04-01-2027/event/1B0064FE832C5796",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B0064FE832C5796",
+        "discovery_event_id": "G5viZ_2Bd5Arp",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-clarksville-tennessee-04-01-2027/event/1B0064FE832C5796",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_2Bd5Arp",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-corbin-17aov0g62ml0r5p",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Corbin",
+    "country": "United States Of America",
+    "venue": "The Corbin Arena",
+    "datetime_iso": "2027-04-02T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "160064FDEB92F2E5",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/corbin-kentucky-the-corbin-arena-2027-04-02-7-pm/concert/18415928",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "160064FDEB92F2E5",
+        "discovery_event_id": "17AOv0G62Ml0R5P",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17AOv0G62Ml0R5P",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-fort-wayne-vvg1fz_2ustibp",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Fort Wayne",
+    "country": "United States Of America",
+    "venue": "Allen County War Memorial Coliseum",
+    "datetime_iso": "2027-04-03T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "050064FDB3FEC625",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/fort-wayne-indiana-allen-county-war-memorial-coliseum-2027-04-03-7-pm/concert/18415880",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "050064FDB3FEC625",
+        "discovery_event_id": "vvG1fZ_2USTibP",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1fZ_2USTibP",
+    "timezone": "America/Indiana/Indianapolis",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-saginaw-vvg1oz_2gzyk1u",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Saginaw",
+    "country": "United States Of America",
+    "venue": "Dow Event Center",
+    "datetime_iso": "2027-04-04T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "080064FD78E532B6",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/saginaw-michigan-the-dow-event-center-2027-04-04-7-pm/concert/18415879",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "080064FD78E532B6",
+        "discovery_event_id": "vvG1OZ_2gzyK1U",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1OZ_2gzyK1U",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-port-wentworth-vvg1zz_2duajww",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Port Wentworth",
+    "country": "United States Of America",
+    "venue": "VyStar Pavilion",
+    "datetime_iso": "2027-04-08T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E0064FECD15CCBD",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/port-wentworth-georgia-port-wentworth-amphitheater-2027-04-08-7-pm/concert/18416529",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E0064FECD15CCBD",
+        "discovery_event_id": "vvG1zZ_2DuAjwW",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_2DuAjwW",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Christams 50% Off Offer",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-tampa-vvg1vz_2bgzkqg",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Tampa",
+    "country": "United States Of America",
+    "venue": "Benchmark International Arena",
+    "datetime_iso": "2027-04-09T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D0064FE8CE136B5",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/tampa-florida-benchmark-international-arena-2027-04-09-7-pm/concert/18415853",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D0064FE8CE136B5",
+        "discovery_event_id": "vvG1VZ_2BGzKQg",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_2BGzKQg",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% Off Christmas Offer",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-west-palm-beach-vvg1vz_2dk8iuu",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "West Palm Beach",
+    "country": "United States Of America",
+    "venue": "iTHINK Financial Amphitheatre",
+    "datetime_iso": "2027-04-10T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D0064FED3428DB6",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-04-10-7-pm/concert/18416005",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D0064FED3428DB6",
+        "discovery_event_id": "vvG1VZ_2DK8IUU",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_2DK8IUU",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-tallahassee-17fov0g62uqyw_5",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Tallahassee",
+    "country": "United States Of America",
+    "venue": "Donald L. Tucker Civic Center",
+    "datetime_iso": "2027-04-11T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "220064FD9DE7264B",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/tallahassee-florida-donald-l-tucker-civic-center-2027-04-11-7-pm/concert/18415901",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "220064FD9DE7264B",
+        "discovery_event_id": "17FOv0G62Uqyw_5",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17FOv0G62Uqyw_5",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-charleston-17aov0g62mcxgg_",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Charleston",
+    "country": "United States Of America",
+    "venue": "Charleston Coliseum",
+    "datetime_iso": "2027-04-15T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "160064FDCEF8CD59",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/charleston-west-virginia-charleston-coliseum-convention-center-2027-04-15-7-pm/concert/18415913",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "160064FDCEF8CD59",
+        "discovery_event_id": "17AOv0G62MCXGg_",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17AOv0G62MCXGg_",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Group Offer",
+        "start": "2026-08-14T16:00:00Z",
+        "end": "2027-04-15T23:00:00Z"
+      },
+      {
+        "name": "50% Off Christmas Offer",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-pittsburgh-17aov0g62duuwtv",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Pittsburgh",
+    "country": "United States Of America",
+    "venue": "Petersen Events Center",
+    "datetime_iso": "2027-04-16T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "160064FECDDBDFF4",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/pittsburgh-pennsylvania-petersen-events-center-2027-04-16-7-pm/concert/18415925",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "160064FECDDBDFF4",
+        "discovery_event_id": "17AOv0G62DuUWTV",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17AOv0G62DuUWTV",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-springfield-z7r9jz1aaa8-s",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day With Very Special Guest Zach Williams & Scout And The Saints",
+    "city": "Springfield",
+    "country": "United States Of America",
+    "venue": "MassMutual Center",
+    "datetime_iso": "2027-04-17T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAA8-s",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/springfield-massachusetts-massmutual-center-2027-04-17-7-pm/concert/18614066",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAA8-s",
+        "discovery_event_id": "Z7r9jZ1AAA8-s",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18614066,
+        "url": "https://seatgeek.com/third-day-tickets/springfield-massachusetts-massmutual-center-2027-04-17-7-pm/concert/18614066",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAA8-s",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-waco-z7r9jz1aav_pf",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Waco",
+    "country": "United States Of America",
+    "venue": "Foster Pavilion",
+    "datetime_iso": "2027-04-23T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAv_pf",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/waco-texas-foster-pavilion-2027-04-22-7-pm/concert/18443361",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAv_pf",
+        "discovery_event_id": "Z7r9jZ1AAv_pf",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18443361,
+        "url": "https://seatgeek.com/third-day-tickets/waco-texas-foster-pavilion-2027-04-22-7-pm/concert/18443361",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv_pf",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-wichita-vvg1bz_2mbywja",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Wichita",
+    "country": "United States Of America",
+    "venue": "INTRUST Bank Arena",
+    "datetime_iso": "2027-04-24T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "060064FDD8E72985",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/wichita-kansas-intrust-bank-arena-2027-04-23-7-pm/concert/18416020",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "060064FDD8E72985",
+        "discovery_event_id": "vvG1bZ_2MbywJA",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18416020,
+        "url": "https://seatgeek.com/third-day-tickets/wichita-kansas-intrust-bank-arena-2027-04-23-7-pm/concert/18416020",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1bZ_2MbywJA",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Friends & Family",
+        "start": "2026-10-05T05:01:00Z",
+        "end": "2027-04-23T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-colorado-springs-z7r9jz1aazivy",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Colorado Springs",
+    "country": "United States Of America",
+    "venue": "Broadmoor World Arena",
+    "datetime_iso": "2027-04-25T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAZIvY",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/colorado-springs-colorado-broadmoor-world-arena-2027-04-24-7-pm/concert/18490504",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAZIvY",
+        "discovery_event_id": "Z7r9jZ1AAZIvY",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18490504,
+        "url": "https://seatgeek.com/third-day-tickets/colorado-springs-colorado-broadmoor-world-arena-2027-04-24-7-pm/concert/18490504",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIvY",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-rio-rancho-g5vzz_2mf8rnj",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Rio Rancho",
+    "country": "United States Of America",
+    "venue": "Rio Rancho Events Center",
+    "datetime_iso": "2027-04-26T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E0064FDC841E8DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/rio-rancho-new-mexico-rio-rancho-events-center-2027-04-25-7-pm/concert/18415852",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E0064FDC841E8DC",
+        "discovery_event_id": "G5vzZ_2MF8rNj",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18415852,
+        "url": "https://seatgeek.com/third-day-tickets/rio-rancho-new-mexico-rio-rancho-events-center-2027-04-25-7-pm/concert/18415852",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_2MF8rNj",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-spokane-z7r9jz1aav__k",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Spokane",
+    "country": "United States Of America",
+    "venue": "Numerica Veterans Arena",
+    "datetime_iso": "2027-05-01T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAv__K",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/spokane-washington-numerica-veterans-arena-2027-04-30-7-pm/concert/18672632",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAv__K",
+        "discovery_event_id": "Z7r9jZ1AAv__K",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18672632,
+        "url": "https://seatgeek.com/third-day-tickets/spokane-washington-numerica-veterans-arena-2027-04-30-7-pm/concert/18672632",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__K",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-kennewick-vvg1hz_2uotu1r",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Kennewick",
+    "country": "United States Of America",
+    "venue": "Toyota Center Kennewick",
+    "datetime_iso": "2027-05-02T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0F0064FD91FF629E",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/kennewick-washington-toyota-center-wa-2027-05-01-7-pm/concert/18415902",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F0064FD91FF629E",
+        "discovery_event_id": "vvG1HZ_2UoTU1r",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18415902,
+        "url": "https://seatgeek.com/third-day-tickets/kennewick-washington-toyota-center-wa-2027-05-01-7-pm/concert/18415902",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_2UoTU1r",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% Off Christmas Offer",
+        "start": "2026-12-15T08:01:00Z",
+        "end": "2027-01-01T07:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-nampa-z7r9jz1aav__a",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Nampa",
+    "country": "United States Of America",
+    "venue": "Ford Idaho Center Arena",
+    "datetime_iso": "2027-05-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAv__A",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/nampa-idaho-ford-idaho-center-2027-05-02-7-pm/concert/18736233",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAv__A",
+        "discovery_event_id": "Z7r9jZ1AAv__A",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18736233,
+        "url": "https://seatgeek.com/third-day-tickets/nampa-idaho-ford-idaho-center-2027-05-02-7-pm/concert/18736233",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__A",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-brandon-g5viz_2dgzchj",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Brandon",
+    "country": "United States Of America",
+    "venue": "Brandon Amphitheater",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B0064FECC00E6DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/brandon-mississippi-brandon-amphitheater-2027-05-08-7-pm/concert/18416321",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B0064FECC00E6DC",
+        "discovery_event_id": "G5viZ_2DGZChj",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18416321,
+        "url": "https://seatgeek.com/third-day-tickets/brandon-mississippi-brandon-amphitheater-2027-05-08-7-pm/concert/18416321",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_2DGZChj",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-beaumont-g5diz_2t-b2ve",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Beaumont",
+    "country": "United States Of America",
+    "venue": "Doggett Ford Park",
+    "datetime_iso": "2027-05-10T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A0064FFE1E8FD02",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/beaumont-texas-doggett-ford-park-2027-05-09-7-pm/concert/18415911",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A0064FFE1E8FD02",
+        "discovery_event_id": "G5dIZ_2T-B2Ve",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18415911,
+        "url": "https://seatgeek.com/third-day-tickets/beaumont-texas-doggett-ford-park-2027-05-09-7-pm/concert/18415911",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_2T-B2Ve",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "GROUP SALES 4 OR MORE",
+        "start": "2026-08-13T16:00:00Z",
+        "end": "2027-05-10T00:00:00Z"
+      },
+      {
+        "name": "50%OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
+  }
+]

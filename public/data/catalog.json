@@ -9288,6 +9288,110 @@
         "primary-vs-resale-concert-tickets",
         "how-to-avoid-overpaying-for-concert-tickets"
       ]
+    },
+    {
+      "slug": "ricardo-arjona",
+      "name": "Ricardo Arjona",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Ricardo Arjona artist ticket information",
+      "factual_summary": "Ricardo Arjona is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Ricardo Arjona page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Ricardo Arjona Tickets & Tour Dates | Tour Ticket Compare",
+      "meta_description": "Ricardo Arjona tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Ricardo Arjona tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is Tour Ticket Compare official?",
+          "answer": "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "judas-priest",
+      "name": "Judas Priest",
+      "short_description": "Metal act listed on Ticketmaster.",
+      "image_alt": "Judas Priest artist ticket information",
+      "factual_summary": "Judas Priest is listed by Ticketmaster under Metal. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Judas Priest page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Judas Priest Tickets & Tour Dates | Tour Ticket Compare",
+      "meta_description": "Judas Priest tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Judas Priest tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is Tour Ticket Compare official?",
+          "answer": "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "third-day",
+      "name": "Third Day",
+      "short_description": "Religious act listed on Ticketmaster.",
+      "image_alt": "Third Day artist ticket information",
+      "factual_summary": "Third Day is listed by Ticketmaster under Religious. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Third Day page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Third Day Tickets & Tour Dates | Tour Ticket Compare",
+      "meta_description": "Third Day tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Third Day tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is Tour Ticket Compare official?",
+          "answer": "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
+    },
+    {
+      "slug": "for-king-country",
+      "name": "For King & Country",
+      "short_description": "Pop act listed on Ticketmaster.",
+      "image_alt": "For King & Country artist ticket information",
+      "factual_summary": "For King & Country is listed by Ticketmaster under Pop. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the For King & Country page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "For King & Country Tickets & Dates | Tour Ticket Compare",
+      "meta_description": "For King & Country tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find For King & Country tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is Tour Ticket Compare official?",
+          "answer": "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
     }
   ],
   "tours": [],
@@ -18573,6 +18677,118 @@
       "last_checked_at": "2026-12-29",
       "disclosure_required": true,
       "url": "https://seatgeek.com/stick-figure-tickets"
+    },
+    {
+      "link_id": "tm-artist-ricardo-arjona",
+      "artist_slug": "ricardo-arjona",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/ricardo-arjona-tickets/artist/759981"
+    },
+    {
+      "link_id": "sg-artist-ricardo-arjona",
+      "artist_slug": "ricardo-arjona",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/ricardo-arjona-tickets"
+    },
+    {
+      "link_id": "tm-artist-judas-priest",
+      "artist_slug": "judas-priest",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/judas-priest-tickets/artist/807246"
+    },
+    {
+      "link_id": "sg-artist-judas-priest",
+      "artist_slug": "judas-priest",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/judas-priest-tickets"
+    },
+    {
+      "link_id": "tm-artist-third-day",
+      "artist_slug": "third-day",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/third-day-tickets/artist/779803"
+    },
+    {
+      "link_id": "sg-artist-third-day",
+      "artist_slug": "third-day",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/third-day-tickets"
+    },
+    {
+      "link_id": "tm-artist-for-king-country",
+      "artist_slug": "for-king-country",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/for-king-country-tickets/artist/1696962"
+    },
+    {
+      "link_id": "sg-artist-for-king-country",
+      "artist_slug": "for-king-country",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2026-12-30",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/for-king-country-tickets"
     }
   ],
   "safety_rules": [

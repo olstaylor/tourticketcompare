@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3497,6 +3497,50 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 31939 and Ticketmaster attraction K8vZ91781_0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "ricardo-arjona",
+      "ticketmaster_attraction_id": "K8vZ9171hk0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/ricardo-arjona-tickets/artist/759981",
+      "seatgeek_performer_id": 1531,
+      "seatgeek_artist_url": "https://seatgeek.com/ricardo-arjona-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 1531 and Ticketmaster attraction K8vZ9171hk0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "judas-priest",
+      "ticketmaster_attraction_id": "K8vZ91715LV",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/judas-priest-tickets/artist/807246",
+      "seatgeek_performer_id": 1009,
+      "seatgeek_artist_url": "https://seatgeek.com/judas-priest-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 1009 and Ticketmaster attraction K8vZ91715LV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "third-day",
+      "ticketmaster_attraction_id": "K8vZ9171O9f",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/third-day-tickets/artist/779803",
+      "seatgeek_performer_id": 1895,
+      "seatgeek_artist_url": "https://seatgeek.com/third-day-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 1895 and Ticketmaster attraction K8vZ9171O9f captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "for-king-country",
+      "ticketmaster_attraction_id": "K8vZ9172rR0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/for-king-country-tickets/artist/1696962",
+      "seatgeek_performer_id": 57788,
+      "seatgeek_artist_url": "https://seatgeek.com/for-king-country-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 57788 and Ticketmaster attraction K8vZ9172rR0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

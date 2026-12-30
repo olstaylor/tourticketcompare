@@ -2923,7 +2923,12 @@ function renderHomeTours(route, events, env) {
   return { chartHtml: renderHomeChartHtml(tours.filter(({ tour }) => tour.chart)), cardsHtml: renderHomeTourCardsHtml(tours) };
 }
 
-const homeSellerLabel = (lane) => `on ${lane.name}${beforeFeesSuffix(lane.provider)}`;
+// Every homepage price names its ticket site and when it was checked.
+const homeCheckedLabel = (site, provider, fetchedAt) => {
+  const age = fetchedAt ? relativeCheckAge(fetchedAt) : "";
+  return `${site}${beforeFeesSuffix(provider)}${age ? `, checked ${age}` : ""}`;
+};
+const homeSellerLabel = (lane) => `on ${homeCheckedLabel(lane.name, lane.provider, lane.fetchedAt)}`;
 
 function renderHomeChartHtml(tours) {
   if (!tours.length) return "";
@@ -2951,7 +2956,7 @@ function renderHomeTourCardsHtml(tours) {
   const cards = tours.map(({ artist, photo, tour }) => {
     const { pick, nights } = tour;
     const facts = pick
-      ? `<span class="hm-low">lowest <b>${priceFigureHtml(formatServerPrice(pick.lane.price, pick.lane.currency))}</b></span><small>${escapeHtml([nightDateLabel(nights.find((night) => night.best)?.show, false), nights.find((night) => night.best)?.show.city].filter(Boolean).join(", "))}${escapeHtml(beforeFeesSuffix(pick.lane.provider))}</small>`
+      ? `<span class="hm-low">lowest <b>${priceFigureHtml(formatServerPrice(pick.lane.price, pick.lane.currency))}</b></span><small>${escapeHtml([nightDateLabel(nights.find((night) => night.best)?.show, false), nights.find((night) => night.best)?.show.city].filter(Boolean).join(", "))}</small><small>${escapeHtml(homeSellerLabel(pick.lane))}</small>`
       : `<small>${nights.length} ${nights.length === 1 ? "night" : "nights"}</small>`;
     return `<li><a href="/artists/${escapeAttr(artist.slug)}"><span class="hm-photo"><img src="/photos/${photo.slug}.jpg" alt="" width="360" height="450" loading="lazy" decoding="async" /></span><strong>${escapeHtml(artist.name)}</strong>${facts}</a></li>`;
   }).join("");
@@ -2969,7 +2974,7 @@ function renderHomeDropsHtml(movers) {
     const top = Math.max(...item.points);
     const bars = item.points.map((price, index) => `<i class="${chartStepClass(price / top)}${index === item.points.length - 1 ? " best" : ""}"></i>`).join("");
     const siteSlug = slugify(item.site);
-    return `<li><a class="hm-stub" href="${escapeAttr(item.path)}"><span class="hm-stub-main"><strong>${escapeHtml(item.artist)}</strong><small>${escapeHtml([day(item.localDate), item.city].filter(Boolean).join(", "))}</small><span class="hm-spark" aria-hidden="true">${bars}</span></span><span class="hm-stub-price"><span class="hm-down">Down ${Math.round(item.dropShare * 100)}%</span><b>${priceFigureHtml(formatServerPrice(item.to, item.currency))}</b><small>was ${escapeHtml(formatServerPrice(item.from, item.currency))} a week earlier</small><small>${escapeHtml(`${item.site}${beforeFeesSuffix(siteSlug)}`)}</small></span></a></li>`;
+    return `<li><a class="hm-stub" href="${escapeAttr(item.path)}"><span class="hm-stub-main"><strong>${escapeHtml(item.artist)}</strong><small>${escapeHtml([day(item.localDate), item.city].filter(Boolean).join(", "))}</small><span class="hm-spark" aria-hidden="true">${bars}</span></span><span class="hm-stub-price"><span class="hm-down">Down ${Math.round(item.dropShare * 100)}%</span><b>${priceFigureHtml(formatServerPrice(item.to, item.currency))}</b><small>was ${escapeHtml(formatServerPrice(item.from, item.currency))} a week earlier</small><small>${escapeHtml(homeCheckedLabel(item.site, siteSlug, item.capturedAt))}</small></span></a></li>`;
   }).join("");
   return `<section class="hm-sec" aria-labelledby="homeDropsTitle"><div class="hm-head"><h2 id="homeDropsTitle">Prices that fell this week</h2>${anchor("All price drops", PRICE_MOVERS_PATH, "text-link")}</div><ul class="hm-stubs">${cards}</ul><p class="hm-note">Each compares one site's lowest listed price with its own price about a week earlier. Prices can go back up.</p></section>`;
 }
@@ -3010,8 +3015,8 @@ function renderHomepageCityRuns(runs, catalog, events, availability) {
   const rowsHtml = items.map((run) => {
     const { rows } = deriveCityDatePrices(homeCityRunShows(run, events), { ctaSpecsFor: (show) => serverShowCtaSpecs(show, availability), wasChecked: pricesWereChecked, leaveOutVividNonUs: true });
     const low = lowestNight(rows);
-    const priceHtml = low ? `<span class="hm-run-price"><span><small>lowest</small> ${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}</span>${beforeFeesSuffix(low.provider) ? "<small>before fees</small>" : ""}</span>` : "";
-    return `<li><a class="hm-run" href="${escapeAttr(run.path)}"><span><strong>${escapeHtml(`${names.get(run.artistSlug)} in ${run.city}`)}</strong><small>${escapeHtml(`${run.showCount} dates, ${run.country}`)}</small></span>${priceHtml}${NIGHT_CHEVRON}</a></li>`;
+    const priceHtml = low ? `<span class="hm-run-price"><span><small>lowest</small> ${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}</span></span>` : "";
+    return `<li><a class="hm-run" href="${escapeAttr(run.path)}"><span><strong>${escapeHtml(`${names.get(run.artistSlug)} in ${run.city}`)}</strong><small>${escapeHtml(`${run.showCount} dates, ${run.country}${low ? `. Lowest ${homeSellerLabel(low.lane)}` : ""}`)}</small></span>${priceHtml}${NIGHT_CHEVRON}</a></li>`;
   }).join("");
   return `<section class="hm-sec" aria-labelledby="homeCityRunsTitle"><div class="hm-head"><h2 id="homeCityRunsTitle">Many nights in one city</h2>${anchor("All cities", "/cities", "text-link")}</div><ul class="hm-runs">${rowsHtml}</ul></section>`;
 }

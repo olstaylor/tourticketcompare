@@ -8,6 +8,7 @@
 
 import { barScale } from "./_tour-nights.js";
 import { cheapestAcrossDates } from "./_artist-city-prices.js";
+import { PRICE_MOVERS_RULES } from "./_price-movers.js";
 
 /** @typedef {import("./_artist-city-prices.js").CityPriceRow} CityPriceRow */
 
@@ -30,8 +31,13 @@ export const HOME_CHART_MIN_PRICED = 4;
 // Price-drop tickets shown, one per artist.
 export const HOME_DROPS = 4;
 // The homepage reads price history for the highest-priority shows only: the
-// price-drops page's whole-table read is far too heavy for this page.
-export const HOME_DROP_READ = Object.freeze({ topRank: 250, days: 8 });
+// price-drops page's whole-table read is far too heavy for this page. The days
+// cover the oldest baseline the rules accept: the newest reading may be 30
+// hours old, so up to two dates back, and its baseline 8 days before that.
+export const HOME_DROP_READ = Object.freeze({
+  topRank: 250,
+  days: Math.ceil(PRICE_MOVERS_RULES.maxLatestAgeHours / 24) + Math.max(...PRICE_MOVERS_RULES.baseGapDays)
+});
 
 /**
  * What one tour's chart and card may state, or null when it has no dates.

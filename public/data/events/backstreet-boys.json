@@ -231,7 +231,7 @@
         "event_id": "8194445",
         "url": "https://www.ticketliquidator.com/tickets/8194445/Backstreet-Boys-tickets-Thu-Dec-31-2026-Sphere",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -321,7 +321,7 @@
         "event_id": "8194446",
         "url": "https://www.ticketliquidator.com/tickets/8194446/Backstreet-Boys-tickets-Fri-Jan-1-2027-Sphere",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -411,7 +411,7 @@
         "event_id": "8194447",
         "url": "https://www.ticketliquidator.com/tickets/8194447/Backstreet-Boys-tickets-Sat-Jan-2-2027-Sphere",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1400,11 +1400,11 @@
         "availability_status": "not_checked"
       },
       "ticket-liquidator": {
-        "event_id": "8330023",
-        "url": "https://www.ticketliquidator.com/tickets/8330023/Backstreet-Boys-tickets-Tue-Dec-29-2026-Sphere",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107677322",
@@ -1431,7 +1431,7 @@
     "ticketmaster_discovery_event_id": "17AYv0G62ThvzYN",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8330023/Backstreet-Boys-tickets-Tue-Dec-29-2026-Sphere",
+    "ticketliquidator_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -1500,7 +1500,7 @@
         "event_id": "8392537",
         "url": "https://www.ticketliquidator.com/tickets/8392537/Backstreet-Boys-tickets-Tue-Jun-8-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1578,7 +1578,7 @@
         "event_id": "8392538",
         "url": "https://www.ticketliquidator.com/tickets/8392538/Backstreet-Boys-tickets-Wed-Jun-9-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1656,7 +1656,7 @@
         "event_id": "8392539",
         "url": "https://www.ticketliquidator.com/tickets/8392539/Backstreet-Boys-tickets-Fri-Jun-11-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1734,7 +1734,7 @@
         "event_id": "8392540",
         "url": "https://www.ticketliquidator.com/tickets/8392540/Backstreet-Boys-tickets-Sat-Jun-12-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1819,7 +1819,7 @@
         "event_id": "8397280",
         "url": "https://www.ticketliquidator.com/tickets/8397280/Backstreet-Boys-tickets-Thu-Jun-24-2027-Ernst-Happel-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -1900,7 +1900,7 @@
         "event_id": "8397281",
         "url": "https://www.ticketliquidator.com/tickets/8397281/Backstreet-Boys-tickets-Fri-Jun-25-2027-Ernst-Happel-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -1981,7 +1981,7 @@
         "event_id": "8397285",
         "url": "https://www.ticketliquidator.com/tickets/8397285/Backstreet-Boys-tickets-Fri-Jul-2-2027-Johan-Cruijff-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2127,7 +2127,7 @@
         "event_id": "8397291",
         "url": "https://www.ticketliquidator.com/tickets/8397291/Backstreet-Boys-tickets-Fri-Jul-23-2027-Volksparkstadion",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2208,7 +2208,7 @@
         "event_id": "8397292",
         "url": "https://www.ticketliquidator.com/tickets/8397292/Backstreet-Boys-tickets-Fri-Jul-30-2027-Allianz-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2289,7 +2289,7 @@
         "event_id": "8397294",
         "url": "https://www.ticketliquidator.com/tickets/8397294/Backstreet-Boys-tickets-Sat-Jul-31-2027-Allianz-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2363,7 +2363,7 @@
         "event_id": "8407185",
         "url": "https://www.ticketliquidator.com/tickets/8407185/Backstreet-Boys-tickets-Sat-Apr-17-2027-Estadio-GNP-Seguros-Mexico-City",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2451,7 +2451,7 @@
         "event_id": "8407186",
         "url": "https://www.ticketliquidator.com/tickets/8407186/Backstreet-Boys-tickets-Sun-Apr-18-2027-Estadio-GNP-Seguros-Mexico-City",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2539,7 +2539,7 @@
         "event_id": "8397361",
         "url": "https://www.ticketliquidator.com/tickets/8397361/Backstreet-Boys-tickets-Sun-Jun-13-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2617,7 +2617,7 @@
         "event_id": "8397362",
         "url": "https://www.ticketliquidator.com/tickets/8397362/Backstreet-Boys-tickets-Tue-Jun-15-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2695,7 +2695,7 @@
         "event_id": "8397363",
         "url": "https://www.ticketliquidator.com/tickets/8397363/Backstreet-Boys-tickets-Wed-Jun-16-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2773,7 +2773,7 @@
         "event_id": "8397364",
         "url": "https://www.ticketliquidator.com/tickets/8397364/Backstreet-Boys-tickets-Fri-Jun-18-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2844,7 +2844,7 @@
         "event_id": "8404104",
         "url": "https://www.ticketliquidator.com/tickets/8404104/Backstreet-Boys-tickets-Sat-Jun-19-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2922,7 +2922,7 @@
         "event_id": "8404105",
         "url": "https://www.ticketliquidator.com/tickets/8404105/Backstreet-Boys-tickets-Sun-Jun-20-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3014,7 +3014,7 @@
         "event_id": "8411980",
         "url": "https://www.ticketliquidator.com/tickets/8411980/Backstreet-Boys-tickets-Sat-Jul-3-2027-Johan-Cruijff-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -3153,7 +3153,7 @@
         "event_id": "8399661",
         "url": "https://www.ticketliquidator.com/tickets/8399661/Backstreet-Boys-tickets-Sat-Jul-24-2027-Volksparkstadion",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3234,7 +3234,7 @@
         "event_id": "8399699",
         "url": "https://www.ticketliquidator.com/tickets/8399699/Backstreet-Boys-tickets-Sun-Aug-1-2027-Allianz-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3315,7 +3315,7 @@
         "event_id": "8411981",
         "url": "https://www.ticketliquidator.com/tickets/8411981/Backstreet-Boys-tickets-Sun-Jul-4-2027-Johan-Cruijff-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3396,7 +3396,7 @@
         "event_id": "8403834",
         "url": "https://www.ticketliquidator.com/tickets/8403834/Backstreet-Boys-tickets-Sun-Jul-25-2027-Volksparkstadion",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3484,7 +3484,7 @@
         "event_id": "8442787",
         "url": "https://www.ticketliquidator.com/tickets/8442787/Backstreet-Boys-tickets-Wed-Aug-4-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -3555,7 +3555,7 @@
         "event_id": "8442788",
         "url": "https://www.ticketliquidator.com/tickets/8442788/Backstreet-Boys-tickets-Fri-Aug-6-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -3632,7 +3632,7 @@
         "event_id": "8442789",
         "url": "https://www.ticketliquidator.com/tickets/8442789/Backstreet-Boys-tickets-Sat-Aug-7-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -3703,7 +3703,7 @@
         "event_id": "8404107",
         "url": "https://www.ticketliquidator.com/tickets/8404107/Backstreet-Boys-tickets-Sun-Aug-8-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3788,7 +3788,7 @@
         "event_id": "8442790",
         "url": "https://www.ticketliquidator.com/tickets/8442790/Backstreet-Boys-tickets-Tue-Aug-10-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -3866,7 +3866,7 @@
         "event_id": "8442791",
         "url": "https://www.ticketliquidator.com/tickets/8442791/Backstreet-Boys-tickets-Wed-Aug-11-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -3944,7 +3944,7 @@
         "event_id": "8442792",
         "url": "https://www.ticketliquidator.com/tickets/8442792/Backstreet-Boys-tickets-Fri-Aug-13-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -4094,7 +4094,7 @@
         "event_id": "8442793",
         "url": "https://www.ticketliquidator.com/tickets/8442793/Backstreet-Boys-tickets-Sat-Aug-14-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -4172,7 +4172,7 @@
         "event_id": "8442794",
         "url": "https://www.ticketliquidator.com/tickets/8442794/Backstreet-Boys-tickets-Sun-Aug-15-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -4250,7 +4250,7 @@
         "event_id": "8442795",
         "url": "https://www.ticketliquidator.com/tickets/8442795/Backstreet-Boys-tickets-Tue-Aug-17-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -4544,7 +4544,7 @@
         "event_id": "8439246",
         "url": "https://www.ticketliquidator.com/tickets/8439246/Backstreet-Boys-tickets-Sun-Apr-25-2027-Estadio-GNP-Seguros-Mexico-City",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },

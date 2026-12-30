@@ -30,5 +30,5 @@ export function readingLayout(html, route) {
   const contents = headings.length > 2
     ? `<details class="reading-contents" data-reading-contents open><summary>On this page</summary><nav aria-label="On this page"><ol>${headings.map(({ id, label }) => `<li><a href="#${id}">${label}</a></li>`).join("")}</ol></nav></details>`
     : "";
-  return `${opening}${classes} reading-page${attributes}<header class="reading-heading">${title}${intro}</header><div class="reading-layout${contents ? "" : " reading-layout--single"}">${contents}<div class="reading-body">${body}</div></div>${closing}`;
+  return `${opening}${classes} reading-page tour-page article-page${attributes.replace(/>$/, " data-tour-style>")}<header class="reading-heading">${title}${intro}</header><div class="reading-layout${contents ? "" : " reading-layout--single"}">${contents}<div class="reading-body">${body}</div></div>${closing}`;
 }

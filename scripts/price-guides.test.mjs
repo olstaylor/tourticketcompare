@@ -348,8 +348,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   // The first three dates (Manchester) are unpriced, so the next-dates table
   // shows the next dates that have a price, each with its own figure, and says so.
   assert(!artist.html.includes("artistNextDatesTitle"), "the artist page has no next-dates preview table (owner decision 2026-12-21); the guide keeps its own");
-  const guideNext = guide.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || "";
-  assert(text(guideNext).includes("with a listed price") && text(guideNext).includes("GBP 395"), "the price guide's next dates do the same");
+  assert(/From GBP\s395/.test(text(guide.main.slice(guide.main.indexOf("data-night-list")))), "the guide's city list gives each priced date its own button");
   const guideAlert = guide.main.match(/<section[^>]*id="guideListingAlert"[\s\S]*?<\/section>/)?.[0] || "";
   assert(/Email me if Lizzy McAlpine \(London, [^)]*Sep 18, 2026\) tickets drop/.test(text(guideAlert)), "the guide offers an alert for the soonest priced date, named with city and date");
   assert(guideAlert.includes('data-price-alert-interest="lizzy-mcalpine"') && guideAlert.includes('data-event-id="') && !/cheapest|save/i.test(text(guideAlert)), "the guide alert posts to the existing handler and makes no price claim");
@@ -448,7 +447,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   // cheapest of their own lowest prices and its check date, the same pick the
   // page's "Cheapest" panel prints.
   assert(page.title === "Oasis Ticket Prices 2026: Cheapest GBP 182, Checked Aug 9", `the title names the cheapest priced date and its check date (got ${page.title})`);
-  assert(text(page.main).replace(/\s/g, " ").includes("Cheapest listed price of 2 priced dates: GBP 182 on Vivid Seats"), "the title's figure is the one the Cheapest panel prints");
+  assert(/Cheapest Oasis tickets\s+GBP\s+182\s/.test(text(page.main).replace(/\s/g, " ")), "the title's figure is the one the Cheapest panel prints");
   assert(page.html.includes(`<meta property="og:title" content="${page.title}"`) && page.html.includes(`<meta name="twitter:title" content="${page.title}"`), "social titles carry the same title");
   assert(!/"name":"Oasis Ticket Prices 2026: Cheapest/.test(page.html), "JSON-LD keeps the price-free route title");
   // Focus pages (functions/_page-seo-focus.js) lead with the searched question;
@@ -488,10 +487,10 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(lead.startsWith("2 of 6 dates show a listed resale price right now."), "the lead opens with the answer: how many dates have a price");
   // Owner decision 2026-10-30: the cheapest across dates may be named, always
   // with its date, place, site and check time, as that date's own button.
-  const cheapest = page.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
+  const cheapest = page.main.match(/<section class="cheap price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
   assert(/<h2 id="priceGuideCheapestTitle">Cheapest Oasis tickets<\/h2>/.test(cheapest), "a guide with two priced dates names the cheapest under a search-wording heading");
   assert(
-    text(cheapest).includes("Cheapest listed price of 2 priced dates: GBP 182 on Vivid Seats for Fri, Sep 11, 2026 in Manchester (Heaton Park).") && /datetime="2026-08-09T09:00/.test(cheapest),
+    /GBP\s+182 Fri, Sep 11, 2026 ?, Heaton Park, Manchester on Vivid Seats\. Fees not confirmed, so check the total\./.test(text(cheapest)) && text(cheapest).includes("Lowest of 2 priced dates") && /datetime="2026-08-09T09:00/.test(cheapest),
     `the cheapest names its figure, site, date, place and check time (got ${text(cheapest).slice(0, 240)})`
   );
   assert(/href="\/api\/out\?[^"]*showId=pg-man-1[^"]*"/.test(cheapest.replace(/&amp;/g, "&")) && !/GBP\s?395/.test(cheapest), "the cheapest is that date's own tracked button, not a range");
@@ -505,15 +504,15 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
     const rowsFor = [snapshot("pg-man-1", "vivid-seats", 182), snapshot("pg-lon-1", "vivid-seats", 420), snapshot("pg-lon-2", "vivid-seats", 380)];
     const mixedEvents = EVENTS.map((event) => (event.id === "pg-lon-1" || event.id === "pg-lon-2" ? toUs(event) : event));
     const regional = await render(GUIDE_PATH, { withDb: true, events: mixedEvents, dbOptions: { priceRows: rowsFor } });
-    const panel = regional.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
-    assert(text(panel).includes("Cheapest listed price of 3 priced dates: GBP 182 on Vivid Seats for Fri, Sep 11, 2026 in Manchester"), "the overall cheapest line stays first");
-    assert(/Cheapest in the US and Canada, 2 priced dates: GBP\s380 on Vivid Seats for [A-Za-z]{3}, Sep 19, 2026 in London/.test(text(panel)), `a guide whose cheapest date is abroad gains a US and Canada line (got ${text(panel).slice(0, 500)})`);
+    const panel = regional.main.match(/<section class="cheap price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
+    assert(/^Cheapest Oasis tickets GBP\s+182 Fri, Sep 11, 2026/.test(text(panel)) && text(panel).includes("Lowest of 3 priced dates"), "the overall cheapest line stays first");
+    assert(/Cheapest in the US and Canada: [A-Za-z]{3}, Sep 19, 2026 ?, [^.]*London\.[\s\S]*Vivid Seats[\s\S]*From GBP\s380/.test(text(panel)), `a guide whose cheapest date is abroad gains a US and Canada line (got ${text(panel).slice(0, 500)})`);
     assert(panel.replace(/&amp;/g, "&").split("ctaLocation=price_guide").length === 3 && panel.includes("showId=pg-man-1") && panel.includes("showId=pg-lon-2"), "each line is its own date's tracked button");
     const allUs = await render(GUIDE_PATH, { withDb: true, events: EVENTS.map(toUs), dbOptions: { priceRows: rowsFor } });
-    const usPanel = allUs.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
+    const usPanel = allUs.main.match(/<section class="cheap price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
     assert(!/US and Canada/.test(text(usPanel)), "when the overall cheapest is already a US date there is no second line");
     const oneUs = await render(GUIDE_PATH, { withDb: true, events: EVENTS.map((event) => (event.id === "pg-lon-1" ? toUs(event) : event)), dbOptions: { priceRows: rowsFor } });
-    assert(!/US and Canada/.test(text(oneUs.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "")), "a single priced US date gives no regional line");
+    assert(!/US and Canada/.test(text(oneUs.main.match(/<section class="cheap price-cheapest"[\s\S]*?<\/section>/)?.[0] || "")), "a single priced US date gives no regional line");
   }
   // 2026-11-06: the artist page opens with the same cheapest pick (owner request
   // to make the cheapest ticket findable on the first phone screen).
@@ -549,11 +548,10 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert((page.main.match(/>Compare this show<\/a>/g) || []).length === 6, "every date, including a priced date, links to all its exact-show ticket options");
   assert(page.main.includes('href="/artists/oasis#show-pg-man-1"'), "exact-show comparison goes to the artist card anchor");
 
-  assert(/<h3 id="priceGuideCity-[^"]+">Oasis ticket prices in [^<]+/.test(page.main), "each city table is headed with the artist and city");
-  const cityJumps = [...page.main.matchAll(/href="#(priceGuideCity-[^"]+)"/g)].map(match => match[1]);
-  assert(cityJumps.length === 3 && new Set(cityJumps).size === cityJumps.length, "the city picker lists each current city once");
-  for (const id of cityJumps) assert(page.main.includes(`<h3 id="${id}">`), "each city shortcut reaches its own displayed date table");
-  assert(page.main.indexOf('id="priceGuideCheapestTitle"') < page.main.indexOf('<summary>Choose a city</summary>'), "the price summary remains before city navigation");
+  assert(/<h3 id="priceGuideCity-[^"]+"><span class="sr-only">Oasis ticket prices in <\/span>[^<]+/.test(page.main), "each city row is headed with the artist and city");
+  const cityRows = [...page.main.matchAll(/<details class="city" data-city [^>]*>[\s\S]*?<h3 id="(priceGuideCity-[^"]+)">/g)].map((match) => match[1]);
+  assert(cityRows.length === 3 && new Set(cityRows).size === cityRows.length, "each current city has one row that opens to its dates");
+  assert(page.main.indexOf('id="priceGuideCheapestTitle"') < page.main.indexOf('data-night-list'), "the price summary comes before the city list");
   const body = text(page.main);
   assert(body.includes("Face value: the official ticket price"), "the page answers the face-value question");
   assert(body.includes("This page doesn't show face value."), "and says plainly that it prints no face value");
@@ -578,8 +576,7 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
   assert(outHrefs.length >= 2, "priced dates link out through /api/out");
   assert(outHrefs.every((href) => href.includes("ctaLocation=price_guide")), "the guide's CTAs carry the price_guide location");
   // The next dates and their buttons open the guide, before the date tables.
-  assert(page.main.indexOf('id="artistNextDatesTitle"') > page.main.indexOf('id="priceGuideTitle"') && page.main.indexOf('id="artistNextDatesTitle"') < page.main.indexOf('id="priceGuideDatesTitle"'), "the guide opens with its next dates");
-  assert(!/href="#show-/.test(page.main.match(/<section[^>]*aria-labelledby="artistNextDatesTitle"[\s\S]*?<\/section>/)?.[0] || ""), "the guide's next dates link to the artist page's cards, not this page");
+  assert(!page.main.includes('id="artistNextDatesTitle"'), "with a cheapest card there is no second list of dates above the cities (Dec 2026 design)");
   assert(CTA_LOCATIONS.includes("price_guide"), "price_guide is in the allowlist, or /api/out discards it");
   assert(!/href="https:\/\/www\.(vividseats|ticketnetwork)/.test(page.main), "no raw affiliate URL on the page");
   assert(page.main.includes("About prices, seller order"), "a page with ticket buttons carries the money disclosure");

@@ -809,7 +809,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "21006582D11313C0",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-shakopee-minnesota-06-27-2027/event/21006582D11313C0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/shakopee-minnesota-mystic-lake-amphitheater-2027-06-27-6-15-pm/concert/19030881",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-shakopee-mystic-lake-amphitheater---shakopee-6-27-2027--concerts-rock/production/7990654",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-shakopee-minnesota-06-27-2027/event/21006582D11313C0",
@@ -825,11 +825,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030881,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/shakopee-minnesota-mystic-lake-amphitheater-2027-06-27-6-15-pm/concert/19030881",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990654,
@@ -895,7 +895,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "08006582D4AC6DCA",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-grand-rapids-michigan-06-30-2027/event/08006582D4AC6DCA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/grand-rapids-michigan-acrisure-amphitheater-2027-06-30-6-15-pm/concert/19030882",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-grand-rapids-acrisure-amphitheater-6-30-2027--concerts-rock/production/7990656",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-grand-rapids-michigan-06-30-2027/event/08006582D4AC6DCA",
@@ -911,11 +911,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030882,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/grand-rapids-michigan-acrisure-amphitheater-2027-06-30-6-15-pm/concert/19030882",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990656,
@@ -976,7 +976,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0800658202F5957B",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-clarkston-michigan-07-01-2027/event/0800658202F5957B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/clarkston-michigan-pine-knob-music-theatre-2027-07-01-6-15-pm/concert/19030884",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-clarkston-pine-knob-music-theatre-7-1-2027--concerts-rock/production/7990658",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-clarkston-michigan-07-01-2027/event/0800658202F5957B",
@@ -992,11 +992,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030884,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/clarkston-michigan-pine-knob-music-theatre-2027-07-01-6-15-pm/concert/19030884",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990658,
@@ -1057,7 +1057,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "04006582AF744599",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-tinley-park-illinois-07-02-2027/event/04006582AF744599",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/tinley-park-illinois-credit-union-1-amphitheatre-2027-07-02-6-15-pm/concert/19030886",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-tinley-park-credit-union-1-amphitheatre-7-2-2027--concerts-rock/production/7990660",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-tinley-park-illinois-07-02-2027/event/04006582AF744599",
@@ -1073,11 +1073,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030886,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/tinley-park-illinois-credit-union-1-amphitheatre-2027-07-02-6-15-pm/concert/19030886",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990660,
@@ -1151,7 +1151,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "05006582B0CE7566",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-noblesville-indiana-07-03-2027/event/05006582B0CE7566",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/noblesville-indiana-ruoff-music-center-2027-07-03-6-15-pm/concert/19030891",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-noblesville-ruoff-music-center-7-3-2027--concerts-rock/production/7990662",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-noblesville-indiana-07-03-2027/event/05006582B0CE7566",
@@ -1167,11 +1167,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030891,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/noblesville-indiana-ruoff-music-center-2027-07-03-6-15-pm/concert/19030891",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990662,
@@ -1232,7 +1232,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "160065829B334DEE",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-cincinnati-ohio-07-06-2027/event/160065829B334DEE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/cincinnati-ohio-the-farmer-music-center-2027-07-06-6-15-pm/concert/19030892",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-cincinnati-the-farmer-music-center-7-6-2027--concerts-rock/production/7990664",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-cincinnati-ohio-07-06-2027/event/160065829B334DEE",
@@ -1248,11 +1248,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030892,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/cincinnati-ohio-the-farmer-music-center-2027-07-06-6-15-pm/concert/19030892",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990664,
@@ -1308,7 +1308,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "05006584C974B7F7",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-cuyahoga-falls-ohio-07-07-2027/event/05006584C974B7F7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-07-07-6-15-pm/concert/19030894",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-cuyahoga-falls-blossom-music-center-7-7-2027--concerts-rock/production/7990666",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-cuyahoga-falls-ohio-07-07-2027/event/05006584C974B7F7",
@@ -1324,11 +1324,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030894,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-07-07-6-15-pm/concert/19030894",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990666,
@@ -1459,7 +1459,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "01006582DED1DFEC",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-gilford-new-hampshire-07-10-2027/event/01006582DED1DFEC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/gilford-new-hampshire-banknh-pavilion-2027-07-10-6-15-pm/concert/19030899",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-gilford-banknh-pavilion-7-10-2027--concerts-rock/production/7990668",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-gilford-new-hampshire-07-10-2027/event/01006582DED1DFEC",
@@ -1475,11 +1475,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030899,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/gilford-new-hampshire-banknh-pavilion-2027-07-10-6-15-pm/concert/19030899",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990668,
@@ -1545,7 +1545,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "010065829D0471DE",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-mansfield-massachusetts-07-11-2027/event/010065829D0471DE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/mansfield-massachusetts-xfinity-center-ma-2027-07-11-6-15-pm/concert/19030898",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-mansfield-xfinity-center---ma-7-11-2027--concerts-rock/production/7990670",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-mansfield-massachusetts-07-11-2027/event/010065829D0471DE",
@@ -1561,11 +1561,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030898,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/mansfield-massachusetts-xfinity-center-ma-2027-07-11-6-15-pm/concert/19030898",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990670,
@@ -1634,7 +1634,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1D006583B6EE3CE7",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-wantagh-new-york-07-13-2027/event/1D006583B6EE3CE7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-07-13-6-15-pm/concert/19030903",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-wantagh-northwell-health-at-jones-beach-theater-7-13-2027--concerts-rock/production/7990672",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-wantagh-new-york-07-13-2027/event/1D006583B6EE3CE7",
@@ -1650,11 +1650,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030903,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-07-13-6-15-pm/concert/19030903",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990672,
@@ -1715,7 +1715,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "00006583E29B3188",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-bethel-new-york-07-14-2027/event/00006583E29B3188",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/bethel-new-york-bethel-woods-center-for-the-arts-2027-07-14-6-15-pm/concert/19030905",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-bethel-bethel-woods-center-for-the-arts-7-14-2027--concerts-rock/production/7990674",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-bethel-new-york-07-14-2027/event/00006583E29B3188",
@@ -1731,11 +1731,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030905,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/bethel-new-york-bethel-woods-center-for-the-arts-2027-07-14-6-15-pm/concert/19030905",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990674,
@@ -1796,7 +1796,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "02006583ADC0A7A2",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-holmdel-new-jersey-07-16-2027/event/02006583ADC0A7A2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/holmdel-new-jersey-pnc-bank-arts-center-2027-07-16-6-15-pm/concert/19030906",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-holmdel-pnc-bank-arts-center-7-16-2027--concerts-rock/production/7990676",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-holmdel-new-jersey-07-16-2027/event/02006583ADC0A7A2",
@@ -1812,11 +1812,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030906,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/holmdel-new-jersey-pnc-bank-arts-center-2027-07-16-6-15-pm/concert/19030906",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990676,
@@ -1890,7 +1890,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "15006582DD0EBD8D",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-columbia-maryland-07-17-2027/event/15006582DD0EBD8D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/columbia-maryland-merriweather-post-pavilion-2027-07-17-6-15-pm/concert/19030909",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-columbia-merriweather-post-pavilion-7-17-2027--concerts-rock/production/7990678",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-columbia-maryland-07-17-2027/event/15006582DD0EBD8D",
@@ -1906,11 +1906,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030909,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/columbia-maryland-merriweather-post-pavilion-2027-07-17-6-15-pm/concert/19030909",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990678,
@@ -1971,7 +1971,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2D0065839DDD9C91",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-raleigh-north-carolina-07-18-2027/event/2D0065839DDD9C91",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-07-18-6-15-pm/concert/19030910",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-7-18-2027--concerts-rock/production/7990680",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-raleigh-north-carolina-07-18-2027/event/2D0065839DDD9C91",
@@ -1987,11 +1987,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030910,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-07-18-6-15-pm/concert/19030910",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990680,
@@ -2052,7 +2052,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D006584D3FCF036",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-tampa-florida-07-20-2027/event/0D006584D3FCF036",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/tampa-florida-midflorida-credit-union-amphitheatre-2027-07-20-6-15-pm/concert/19030911",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-7-20-2027--concerts-rock/production/7990682",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-tampa-florida-07-20-2027/event/0D006584D3FCF036",
@@ -2068,11 +2068,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030911,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/tampa-florida-midflorida-credit-union-amphitheatre-2027-07-20-6-15-pm/concert/19030911",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990682,
@@ -2133,7 +2133,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0E006582AAA15E4F",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-alpharetta-georgia-07-21-2027/event/0E006582AAA15E4F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/alpharetta-georgia-ameris-bank-amphitheatre-2027-07-21-6-15-pm/concert/19030915",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-alpharetta-ameris-bank-amphitheatre-7-21-2027--concerts-rock/production/7990684",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-alpharetta-georgia-07-21-2027/event/0E006582AAA15E4F",
@@ -2149,11 +2149,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030915,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/alpharetta-georgia-ameris-bank-amphitheatre-2027-07-21-6-15-pm/concert/19030915",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990684,
@@ -2214,7 +2214,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3A006583E2D9B0BA",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-the-woodlands-texas-07-23-2027/event/3A006583E2D9B0BA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-07-23-6-15-pm/concert/19030917",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-7-23-2027--concerts-rock/production/7990686",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-the-woodlands-texas-07-23-2027/event/3A006583E2D9B0BA",
@@ -2230,11 +2230,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030917,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-07-23-6-15-pm/concert/19030917",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990686,
@@ -2298,7 +2298,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0C00658496BF3765",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-dallas-texas-07-24-2027/event/0C00658496BF3765",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/dallas-texas-dos-equis-pavilion-2027-07-24-6-15-pm/concert/19030918",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-dallas-dos-equis-pavilion-7-24-2027--concerts-rock/production/7990688",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-dallas-texas-07-24-2027/event/0C00658496BF3765",
@@ -2314,11 +2314,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030918,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/dallas-texas-dos-equis-pavilion-2027-07-24-6-15-pm/concert/19030918",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990688,
@@ -2392,7 +2392,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B00658389A16AE6",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-rogers-arkansas-07-25-2027/event/1B00658389A16AE6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/third-eye-blind-tickets/rogers-arkansas-walmart-amp-2027-07-25-6-15-pm/concert/19030921",
     "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-rogers-walmart-amp-7-25-2027--concerts-rock/production/7990690",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-rogers-arkansas-07-25-2027/event/1B00658389A16AE6",
@@ -2408,11 +2408,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030921,
+        "url": "https://seatgeek.com/third-eye-blind-tickets/rogers-arkansas-walmart-amp-2027-07-25-6-15-pm/concert/19030921",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990690,

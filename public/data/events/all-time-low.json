@@ -1074,7 +1074,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "07006574D9539176",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-milwaukee-wisconsin-07-30-2027/event/07006574D9539176",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/milwaukee-wisconsin-landmark-credit-union-live-2027-07-30-7-pm/concert/19022811",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-milwaukee-landmark-credit-union-live-7-30-2027--concerts-alternative/production/7979347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-milwaukee-wisconsin-07-30-2027/event/07006574D9539176",
@@ -1090,11 +1090,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022811,
+        "url": "https://seatgeek.com/all-time-low-tickets/milwaukee-wisconsin-landmark-credit-union-live-2027-07-30-7-pm/concert/19022811",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979347,
@@ -1143,7 +1143,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "05006581912AA7F9",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-indianapolis-indiana-07-31-2027/event/05006581912AA7F9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-07-31-7-pm/concert/19022814",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-7-31-2027--concerts-alternative/production/7979429",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-indianapolis-indiana-07-31-2027/event/05006581912AA7F9",
@@ -1159,11 +1159,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022814,
+        "url": "https://seatgeek.com/all-time-low-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-07-31-7-pm/concert/19022814",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979429,
@@ -1224,7 +1224,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0800657EEA55797B",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-sterling-heights-michigan-08-01-2027/event/0800657EEA55797B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/sterling-heights-michigan-michigan-lottery-amphitheatre-at-freedom-hill-2027-08-01-7-pm/concert/19022815",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-sterling-heights-michigan-lottery-amphitheatre-at-freedom-hill-8-1-2027--concerts-alternative/production/7979363",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-sterling-heights-michigan-08-01-2027/event/0800657EEA55797B",
@@ -1240,11 +1240,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022815,
+        "url": "https://seatgeek.com/all-time-low-tickets/sterling-heights-michigan-michigan-lottery-amphitheatre-at-freedom-hill-2027-08-01-7-pm/concert/19022815",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979363,
@@ -1293,7 +1293,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "10006582A9D4728C",
     "ticketmaster_url": "https://www.ticketmaster.ca/all-time-low-presents-so-wrong-toronto-ontario-08-03-2027/event/10006582A9D4728C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/toronto-canada-the-theatre-at-great-canadian-casino-resort-toronto-2027-08-03-8-pm/concert/19022816",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/all-time-low-presents-so-wrong-toronto-ontario-08-03-2027/event/10006582A9D4728C",
@@ -1309,11 +1309,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022816,
+        "url": "https://seatgeek.com/all-time-low-tickets/toronto-canada-the-theatre-at-great-canadian-casino-resort-toronto-2027-08-03-8-pm/concert/19022816",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1423,7 +1423,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1D006576FC4D33AC",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-uncasville-connecticut-08-06-2027/event/1D006576FC4D33AC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/uncasville-connecticut-mohegan-sun-arena-2027-08-06-7-pm/concert/19022820",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-uncasville-mohegan-sun-arena-ct-8-6-2027--concerts-alternative/production/7979365",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-uncasville-connecticut-08-06-2027/event/1D006576FC4D33AC",
@@ -1439,11 +1439,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022820,
+        "url": "https://seatgeek.com/all-time-low-tickets/uncasville-connecticut-mohegan-sun-arena-2027-08-06-7-pm/concert/19022820",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979365,
@@ -1492,7 +1492,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "010065819C437896",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-07-2027/event/010065819C437896",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/boston-massachusetts-leader-bank-pavilion-2027-08-07-7-pm/concert/19022824",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-7-2027--concerts-alternative/production/7979367",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-07-2027/event/010065819C437896",
@@ -1508,11 +1508,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022824,
+        "url": "https://seatgeek.com/all-time-low-tickets/boston-massachusetts-leader-bank-pavilion-2027-08-07-7-pm/concert/19022824",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979367,
@@ -1576,7 +1576,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "01006581BAD0B144",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-08-2027/event/01006581BAD0B144",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/boston-massachusetts-leader-bank-pavilion-2027-08-08-7-pm/concert/19038022",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-8-2027/production/8005183",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-08-2027/event/01006581BAD0B144",
@@ -1592,11 +1592,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038022,
+        "url": "https://seatgeek.com/all-time-low-tickets/boston-massachusetts-leader-bank-pavilion-2027-08-08-7-pm/concert/19038022",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8005183,
@@ -1652,7 +1652,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1600658196D84452",
     "ticketmaster_url": "https://www.ticketmaster.com/wxdx-presents-all-time-low-presents-pittsburgh-pennsylvania-08-10-2027/event/1600658196D84452",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/pittsburgh-pennsylvania-citizens-live-at-the-wylie-2027-08-10-8-pm/concert/19022826",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-pittsburgh-citizens-live-at-the-wylie-8-10-2027--concerts-alternative/production/7979369",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/wxdx-presents-all-time-low-presents-pittsburgh-pennsylvania-08-10-2027/event/1600658196D84452",
@@ -1668,11 +1668,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022826,
+        "url": "https://seatgeek.com/all-time-low-tickets/pittsburgh-pennsylvania-citizens-live-at-the-wylie-2027-08-10-8-pm/concert/19022826",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979369,
@@ -1721,7 +1721,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1600657EA3A34A60",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-cincinnati-ohio-08-11-2027/event/1600657EA3A34A60",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/cincinnati-ohio-andrew-j-brady-music-center-2027-08-11-7-pm/concert/19022827",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-cincinnati-andrew-j-brady-music-center-8-11-2027--concerts-alternative/production/7979373",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-cincinnati-ohio-08-11-2027/event/1600657EA3A34A60",
@@ -1737,11 +1737,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022827,
+        "url": "https://seatgeek.com/all-time-low-tickets/cincinnati-ohio-andrew-j-brady-music-center-2027-08-11-7-pm/concert/19022827",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979373,
@@ -1790,7 +1790,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0200657DD50279CD",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-philadelphia-pennsylvania-08-13-2027/event/0200657DD50279CD",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/philadelphia-pennsylvania-skyline-stage-at-the-mann-2027-08-13-6-30-pm/concert/19022828",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-philadelphia-skyline-stage-at-the-mann-8-13-2027/production/7979329",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-philadelphia-pennsylvania-08-13-2027/event/0200657DD50279CD",
@@ -1806,11 +1806,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022828,
+        "url": "https://seatgeek.com/all-time-low-tickets/philadelphia-pennsylvania-skyline-stage-at-the-mann-2027-08-13-6-30-pm/concert/19022828",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979329,
@@ -1859,7 +1859,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "15006581B3275A40",
     "ticketmaster_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-baltimore-maryland-08-14-2027/event/15006581B3275A40",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/all-time-low-tickets/baltimore-maryland-cfg-bank-arena-2027-08-14-7-pm/concert/19022831",
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-baltimore-cfg-bank-arena-8-14-2027--concerts-alternative/production/7979381",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-baltimore-maryland-08-14-2027/event/15006581B3275A40",
@@ -1875,11 +1875,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19022831,
+        "url": "https://seatgeek.com/all-time-low-tickets/baltimore-maryland-cfg-bank-arena-2027-08-14-7-pm/concert/19022831",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7979381,

@@ -69,6 +69,14 @@ jobs:
         if: steps.switch.outputs.on == 'true'
         run: npm ci
 
+      # Every Ticketmaster lane shares 5,000 lookups a day and this run costs about 1,000. Five runs on
+      # 2026-12-29 spent them all, and the new-shows lane could not look for new dates.
+      - name: Keep Ticketmaster lookups for the other lanes
+        if: steps.switch.outputs.on == 'true'
+        env:
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+        run: node scripts/check-tm-quota.mjs --need 2200
+
       - name: Capture, screen and promote
         id: promote
         if: steps.switch.outputs.on == 'true'
@@ -152,6 +160,9 @@ jobs:
               node scripts/apply-artists.mjs --candidate "artifacts/auto/tm-$SLUG" --write
             fi
             node scripts/enrich-seatgeek-events.mjs --apply-high-confidence --artist "$SLUG" --max-api-calls 50 --delay-ms 1000
+            # That budget covers about ten shows (up to five calls each). The rest of a long tour
+            # waited up to five nights for the nightly rotation; this asks by verified performer id.
+            node scripts/verify-seatgeek-events.mjs --apply --add-only --missing --artist "$SLUG" --delay-ms 1000 --log-path "artifacts/auto/sg-missing-$SLUG.log"
             # Each run rewrites the audit log; keep every artist's section.
             cp reports/provider-sync/seatgeek-cta-auto-add.md "artifacts/auto/sg-$SLUG.md"
           done

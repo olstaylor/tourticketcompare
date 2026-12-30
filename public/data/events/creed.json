@@ -824,7 +824,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "0900658302284E9C",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-san-bernardino-california-06-19-2027/event/0900658302284E9C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/san-bernardino-california-glen-helen-amphitheater-2027-06-19-7-pm/concert/19030809",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-san-bernardino-glen-helen-amphitheater-6-19-2027--concerts-alternative/production/7990527",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-san-bernardino-california-06-19-2027/event/0900658302284E9C",
@@ -840,11 +840,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030809,
+        "url": "https://seatgeek.com/creed-tickets/san-bernardino-california-glen-helen-amphitheater-2027-06-19-7-pm/concert/19030809",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990527,
@@ -905,7 +905,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "190065849BCD4234",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-phoenix-arizona-06-21-2027/event/190065849BCD4234",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-21-7-pm/concert/19030811",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-phoenix-talking-stick-resort-amphitheatre-6-21-2027--concerts-alternative/production/7990529",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-phoenix-arizona-06-21-2027/event/190065849BCD4234",
@@ -921,11 +921,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030811,
+        "url": "https://seatgeek.com/creed-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-21-7-pm/concert/19030811",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990529,
@@ -994,7 +994,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "3A00658479D92C09",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-austin-texas-06-24-2027/event/3A00658479D92C09",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/austin-texas-moody-center-atx-2027-06-24-7-pm/concert/19030810",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-austin-moody-center-atx-6-24-2027--concerts-alternative/production/7990531",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-austin-texas-06-24-2027/event/3A00658479D92C09",
@@ -1010,11 +1010,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030810,
+        "url": "https://seatgeek.com/creed-tickets/austin-texas-moody-center-atx-2027-06-24-7-pm/concert/19030810",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990531,
@@ -1083,7 +1083,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "3A006584A1A458D6",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-the-woodlands-texas-06-26-2027/event/3A006584A1A458D6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-06-26-7-pm/concert/19030818",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-6-26-2027--concerts-alternative/production/7990533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-the-woodlands-texas-06-26-2027/event/3A006584A1A458D6",
@@ -1099,11 +1099,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030818,
+        "url": "https://seatgeek.com/creed-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-06-26-7-pm/concert/19030818",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990533,
@@ -1172,7 +1172,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "0C006584EF44BDD5",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-dallas-texas-06-27-2027/event/0C006584EF44BDD5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/dallas-texas-dos-equis-pavilion-2027-06-27-7-pm/concert/19030819",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-dallas-dos-equis-pavilion-6-27-2027--concerts-alternative/production/7990535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-dallas-texas-06-27-2027/event/0C006584EF44BDD5",
@@ -1188,11 +1188,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030819,
+        "url": "https://seatgeek.com/creed-tickets/dallas-texas-dos-equis-pavilion-2027-06-27-7-pm/concert/19030819",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990535,
@@ -1261,7 +1261,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "20006583A1E03FBE",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-birmingham-alabama-06-29-2027/event/20006583A1E03FBE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/birmingham-alabama-coca-cola-amphitheater-2027-06-29-7-pm/concert/19030820",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-birmingham-coca-cola-amphitheater-6-29-2027--concerts-alternative/production/7990537",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-birmingham-alabama-06-29-2027/event/20006583A1E03FBE",
@@ -1277,11 +1277,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030820,
+        "url": "https://seatgeek.com/creed-tickets/birmingham-alabama-coca-cola-amphitheater-2027-06-29-7-pm/concert/19030820",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990537,
@@ -1342,7 +1342,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "0E006584C55EB8F4",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-atlanta-georgia-06-30-2027/event/0E006584C55EB8F4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/atlanta-georgia-lakewood-amphitheatre-2027-06-30-7-pm/concert/19030822",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-atlanta-scana-energy-amphitheatre-at-lakewood-6-30-2027--concerts-alternative/production/7990539",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-atlanta-georgia-06-30-2027/event/0E006584C55EB8F4",
@@ -1358,11 +1358,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030822,
+        "url": "https://seatgeek.com/creed-tickets/atlanta-georgia-lakewood-amphitheatre-2027-06-30-7-pm/concert/19030822",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990539,
@@ -1423,7 +1423,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "0D006583EB407506",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-tampa-florida-07-02-2027/event/0D006583EB407506",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/tampa-florida-midflorida-credit-union-amphitheatre-2027-07-02-7-pm/concert/19030823",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-7-2-2027--concerts-alternative/production/7990541",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-tampa-florida-07-02-2027/event/0D006583EB407506",
@@ -1439,11 +1439,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030823,
+        "url": "https://seatgeek.com/creed-tickets/tampa-florida-midflorida-credit-union-amphitheatre-2027-07-02-7-pm/concert/19030823",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990541,
@@ -1504,7 +1504,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "0D006584ADC297A0",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-west-palm-beach-florida-07-03-2027/event/0D006584ADC297A0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-07-03-7-pm/concert/19030827",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-west-palm-beach-ithink-financial-amphitheatre-7-3-2027--concerts-alternative/production/7990543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-west-palm-beach-florida-07-03-2027/event/0D006584ADC297A0",
@@ -1520,11 +1520,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030827,
+        "url": "https://seatgeek.com/creed-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-07-03-7-pm/concert/19030827",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990543,
@@ -1593,7 +1593,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "2D006583EEDC8045",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-charlotte-north-carolina-07-06-2027/event/2D006583EEDC8045",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/charlotte-north-carolina-truliant-amphitheater-2027-07-06-7-pm/concert/19030830",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-charlotte-truliant-amphitheater-7-6-2027--concerts-alternative/production/7990545",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-charlotte-north-carolina-07-06-2027/event/2D006583EEDC8045",
@@ -1609,11 +1609,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030830,
+        "url": "https://seatgeek.com/creed-tickets/charlotte-north-carolina-truliant-amphitheater-2027-07-06-7-pm/concert/19030830",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990545,
@@ -1682,7 +1682,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "2D0065839ED19F21",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-raleigh-north-carolina-07-07-2027/event/2D0065839ED19F21",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-07-07-7-pm/concert/19030831",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-7-7-2027--concerts-alternative/production/7990547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-raleigh-north-carolina-07-07-2027/event/2D0065839ED19F21",
@@ -1698,11 +1698,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030831,
+        "url": "https://seatgeek.com/creed-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-07-07-7-pm/concert/19030831",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990547,
@@ -1763,7 +1763,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "010065848076490F",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-virginia-beach-virginia-07-09-2027/event/010065848076490F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/virginia-beach-virginia-veterans-united-home-loans-amphitheater-at-virginia-beach-2027-07-09-7-pm/concert/19030832",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-7-9-2027--concerts-alternative/production/7990549",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-virginia-beach-virginia-07-09-2027/event/010065848076490F",
@@ -1779,11 +1779,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030832,
+        "url": "https://seatgeek.com/creed-tickets/virginia-beach-virginia-veterans-united-home-loans-amphitheater-at-virginia-beach-2027-07-09-7-pm/concert/19030832",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990549,
@@ -1844,7 +1844,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "15006583A98C657B",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-bristow-virginia-07-10-2027/event/15006583A98C657B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/bristow-virginia-jiffy-lube-live-2027-07-10-7-pm/concert/19030833",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-bristow-jiffy-lube-live-7-10-2027--concerts-alternative/production/7990551",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-bristow-virginia-07-10-2027/event/15006583A98C657B",
@@ -1860,11 +1860,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030833,
+        "url": "https://seatgeek.com/creed-tickets/bristow-virginia-jiffy-lube-live-2027-07-10-7-pm/concert/19030833",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990551,
@@ -1925,7 +1925,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "08006583EB548F1C",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-clarkston-michigan-07-13-2027/event/08006583EB548F1C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/clarkston-michigan-pine-knob-music-theatre-2027-07-13-7-pm/concert/19030837",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-clarkston-pine-knob-music-theatre-7-13-2027--concerts-alternative/production/7990553",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-clarkston-michigan-07-13-2027/event/08006583EB548F1C",
@@ -1941,11 +1941,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030837,
+        "url": "https://seatgeek.com/creed-tickets/clarkston-michigan-pine-knob-music-theatre-2027-07-13-7-pm/concert/19030837",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990553,
@@ -2066,7 +2066,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "0000658499EE806D",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-darien-center-new-york-07-18-2027/event/0000658499EE806D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/darien-center-new-york-darien-lake-amphitheater-2027-07-18-7-pm/concert/19030839",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-darien-center-darien-lake-amphitheater-7-18-2027--concerts-alternative/production/7990555",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-darien-center-new-york-07-18-2027/event/0000658499EE806D",
@@ -2082,11 +2082,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030839,
+        "url": "https://seatgeek.com/creed-tickets/darien-center-new-york-darien-lake-amphitheater-2027-07-18-7-pm/concert/19030839",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990555,
@@ -2147,7 +2147,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "16006584E5FF149E",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-burgettstown-pennsylvania-07-20-2027/event/16006584E5FF149E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/burgettstown-pennsylvania-the-pavilion-at-star-lake-2027-07-20-7-pm/concert/19030842",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-burgettstown-the-pavilion-at-star-lake-7-20-2027--concerts-alternative/production/7990557",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-burgettstown-pennsylvania-07-20-2027/event/16006584E5FF149E",
@@ -2163,11 +2163,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030842,
+        "url": "https://seatgeek.com/creed-tickets/burgettstown-pennsylvania-the-pavilion-at-star-lake-2027-07-20-7-pm/concert/19030842",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990557,
@@ -2228,7 +2228,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "1D006583BA593EB4",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-wantagh-new-york-07-21-2027/event/1D006583BA593EB4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-07-21-7-pm/concert/19030843",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-wantagh-northwell-health-at-jones-beach-theater-7-21-2027--concerts-alternative/production/7990559",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-wantagh-new-york-07-21-2027/event/1D006583BA593EB4",
@@ -2244,11 +2244,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030843,
+        "url": "https://seatgeek.com/creed-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-07-21-7-pm/concert/19030843",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990559,
@@ -2309,7 +2309,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "01006583D6252E4C",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-mansfield-massachusetts-07-23-2027/event/01006583D6252E4C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/mansfield-massachusetts-xfinity-center-ma-2027-07-23-7-pm/concert/19030844",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-mansfield-xfinity-center---ma-7-23-2027--concerts-alternative/production/7990561",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-mansfield-massachusetts-07-23-2027/event/01006583D6252E4C",
@@ -2325,11 +2325,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030844,
+        "url": "https://seatgeek.com/creed-tickets/mansfield-massachusetts-xfinity-center-ma-2027-07-23-7-pm/concert/19030844",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990561,
@@ -2398,7 +2398,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "00006584A786A337",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-saratoga-springs-new-york-07-25-2027/event/00006584A786A337",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/saratoga-springs-new-york-albany-med-health-system-at-spac-2027-07-25-7-pm/concert/19030846",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-saratoga-springs-albany-med-health-system-at-saratoga-performing-arts-center-7-25-2027--concerts-alternative/production/7990563",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-saratoga-springs-new-york-07-25-2027/event/00006584A786A337",
@@ -2414,11 +2414,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030846,
+        "url": "https://seatgeek.com/creed-tickets/saratoga-springs-new-york-albany-med-health-system-at-spac-2027-07-25-7-pm/concert/19030846",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990563,
@@ -2479,7 +2479,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "1D006583D58C5440",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-hartford-connecticut-07-27-2027/event/1D006583D58C5440",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/hartford-connecticut-the-meadows-music-theatre-2027-07-27-7-pm/concert/19030849",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-hartford-the-meadows-music-theatre-7-27-2027--concerts-alternative/production/7990565",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-hartford-connecticut-07-27-2027/event/1D006583D58C5440",
@@ -2495,11 +2495,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030849,
+        "url": "https://seatgeek.com/creed-tickets/hartford-connecticut-the-meadows-music-theatre-2027-07-27-7-pm/concert/19030849",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990565,
@@ -2560,7 +2560,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "02006583A5909779",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-holmdel-new-jersey-07-28-2027/event/02006583A5909779",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/holmdel-new-jersey-pnc-bank-arts-center-2027-07-28-7-pm/concert/19030851",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-holmdel-pnc-bank-arts-center-7-28-2027--concerts-alternative/production/7990615",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-holmdel-new-jersey-07-28-2027/event/02006583A5909779",
@@ -2576,11 +2576,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030851,
+        "url": "https://seatgeek.com/creed-tickets/holmdel-new-jersey-pnc-bank-arts-center-2027-07-28-7-pm/concert/19030851",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990615,
@@ -2654,7 +2654,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "020065848AFC4D7D",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-camden-new-jersey-07-30-2027/event/020065848AFC4D7D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-07-30-7-pm/concert/19030854",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-camden-freedom-mortgage-pavilion-7-30-2027--concerts-alternative/production/7990617",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-camden-new-jersey-07-30-2027/event/020065848AFC4D7D",
@@ -2670,11 +2670,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030854,
+        "url": "https://seatgeek.com/creed-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-07-30-7-pm/concert/19030854",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990617,
@@ -2735,7 +2735,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "02006584CBCADD4E",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-hershey-pennsylvania-07-31-2027/event/02006584CBCADD4E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/hershey-pennsylvania-hersheypark-stadium-2027-07-31-7-pm/concert/19030855",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-hershey-hersheypark-stadium-7-31-2027--concerts-alternative/production/7990567",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-hershey-pennsylvania-07-31-2027/event/02006584CBCADD4E",
@@ -2751,11 +2751,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030855,
+        "url": "https://seatgeek.com/creed-tickets/hershey-pennsylvania-hersheypark-stadium-2027-07-31-7-pm/concert/19030855",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990567,
@@ -2816,7 +2816,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "16006581D3BAA3FD",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-cincinnati-ohio-08-17-2027/event/16006581D3BAA3FD",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/cincinnati-ohio-the-farmer-music-center-2027-08-17-7-pm/concert/19030857",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-cincinnati-the-farmer-music-center-8-17-2027--concerts-alternative/production/7990569",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-cincinnati-ohio-08-17-2027/event/16006581D3BAA3FD",
@@ -2832,11 +2832,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030857,
+        "url": "https://seatgeek.com/creed-tickets/cincinnati-ohio-the-farmer-music-center-2027-08-17-7-pm/concert/19030857",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990569,
@@ -2892,7 +2892,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "07006584922830BF",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-milwaukee-wisconsin-08-18-2027/event/07006584922830BF",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/milwaukee-wisconsin-american-family-insurance-amphitheater-summerfest-grounds-2027-08-18-7-pm/concert/19030860",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-milwaukee-wisconsin-08-18-2027/event/07006584922830BF",
@@ -2908,11 +2908,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030860,
+        "url": "https://seatgeek.com/creed-tickets/milwaukee-wisconsin-american-family-insurance-amphitheater-summerfest-grounds-2027-08-18-7-pm/concert/19030860",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -2957,7 +2957,7 @@
     "tour_name": "the ONE tour",
     "ticketmaster_event_id": "0500658302D3FA78",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-noblesville-indiana-08-20-2027/event/0500658302D3FA78",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/creed-tickets/noblesville-indiana-ruoff-music-center-2027-08-20-7-pm/concert/19030861",
     "vividseats_url": "https://www.vividseats.com/creed-tickets-noblesville-ruoff-music-center-8-20-2027--concerts-alternative/production/7990573",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-noblesville-indiana-08-20-2027/event/0500658302D3FA78",
@@ -2973,11 +2973,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19030861,
+        "url": "https://seatgeek.com/creed-tickets/noblesville-indiana-ruoff-music-center-2027-08-20-7-pm/concert/19030861",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7990573,

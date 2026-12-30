@@ -809,7 +809,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006583F7957D69",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-franklin-tennessee-09-03-2027/event/1B006583F7957D69",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/franklin-tennessee-firstbank-amphitheater-2027-09-03-6-30-pm/concert/19036360",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-franklin-firstbank-amphitheater-9-3-2027/production/7999844",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-franklin-tennessee-09-03-2027/event/1B006583F7957D69",
@@ -825,11 +825,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036360,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/franklin-tennessee-firstbank-amphitheater-2027-09-03-6-30-pm/concert/19036360",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999844,
@@ -890,7 +890,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B00658486EB6C96",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-orange-beach-alabama-09-04-2027/event/1B00658486EB6C96",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/orange-beach-alabama-the-wharf-amphitheater-2027-09-04-6-30-pm/concert/19036364",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-orange-beach-amphitheater-at-the-wharf-9-4-2027--concerts-rock/production/7999842",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-orange-beach-alabama-09-04-2027/event/1B00658486EB6C96",
@@ -906,11 +906,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036364,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/orange-beach-alabama-the-wharf-amphitheater-2027-09-04-6-30-pm/concert/19036364",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999842,
@@ -971,7 +971,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "20006583DC565CF1",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-birmingham-alabama-09-05-2027/event/20006583DC565CF1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/birmingham-alabama-coca-cola-amphitheater-2027-09-05-6-30-pm/concert/19036366",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-birmingham-coca-cola-amphitheater-9-5-2027--concerts-rock/production/7999814",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-birmingham-alabama-09-05-2027/event/20006583DC565CF1",
@@ -987,11 +987,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036366,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/birmingham-alabama-coca-cola-amphitheater-2027-09-05-6-30-pm/concert/19036366",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999814,
@@ -1052,7 +1052,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0C006583B1696F9B",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-fort-worth-texas-09-09-2027/event/0C006583B1696F9B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/fort-worth-texas-ariat-arena-2027-09-09-6-30-pm/concert/19036367",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-fort-worth-ariat-arena-9-9-2027--concerts-rock/production/7999810",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-fort-worth-texas-09-09-2027/event/0C006583B1696F9B",
@@ -1068,11 +1068,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036367,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/fort-worth-texas-ariat-arena-2027-09-09-6-30-pm/concert/19036367",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999810,
@@ -1141,7 +1141,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B0065849E91D5A9",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-brandon-mississippi-09-10-2027/event/1B0065849E91D5A9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/brandon-mississippi-brandon-amphitheater-2027-09-10-6-30-pm/concert/19036368",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-brandon-brandon-amphitheater-9-10-2027/production/7999984",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-brandon-mississippi-09-10-2027/event/1B0065849E91D5A9",
@@ -1157,11 +1157,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036368,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/brandon-mississippi-brandon-amphitheater-2027-09-10-6-30-pm/concert/19036368",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999984,
@@ -1222,7 +1222,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0B006584D5EE4E35",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-long-beach-california-09-16-2027/event/0B006584D5EE4E35",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/long-beach-california-long-beach-amphitheater-2027-09-16-6-30-pm/concert/19036370",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-long-beach-fm-bank-amphitheater-of-long-beach-9-16-2027--concerts-rock/production/7999808",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-long-beach-california-09-16-2027/event/0B006584D5EE4E35",
@@ -1238,11 +1238,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036370,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/long-beach-california-long-beach-amphitheater-2027-09-16-6-30-pm/concert/19036370",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999808,
@@ -1303,7 +1303,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1C0065849892A837",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-wheatland-california-09-17-2027/event/1C0065849892A837",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/wheatland-california-toyota-amphitheatre-2027-09-17-6-30-pm/concert/19036372",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-wheatland-toyota-amphitheatre-9-17-2027/production/7999558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-wheatland-california-09-17-2027/event/1C0065849892A837",
@@ -1319,11 +1319,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036372,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/wheatland-california-toyota-amphitheatre-2027-09-17-6-30-pm/concert/19036372",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999558,
@@ -1384,7 +1384,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1C006584A631CA13",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-mountain-view-california-09-19-2027/event/1C006584A631CA13",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/mountain-view-california-shoreline-amphitheatre-2027-09-19-6-30-pm/concert/19036374",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-mountain-view-shoreline-amphitheatre---ca-9-19-2027/production/7999614",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-mountain-view-california-09-19-2027/event/1C006584A631CA13",
@@ -1400,11 +1400,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036374,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/mountain-view-california-shoreline-amphitheatre-2027-09-19-6-30-pm/concert/19036374",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999614,
@@ -1478,7 +1478,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0F006583EC309BCA",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-bend-oregon-09-24-2027/event/0F006583EC309BCA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/bend-oregon-hayden-homes-amphitheater-2027-09-24-6-30-pm/concert/19036378",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-bend-hayden-homes-amphitheater-9-24-2027--concerts-rock/production/7999804",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-bend-oregon-09-24-2027/event/0F006583EC309BCA",
@@ -1494,11 +1494,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036378,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/bend-oregon-hayden-homes-amphitheater-2027-09-24-6-30-pm/concert/19036378",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999804,
@@ -1559,7 +1559,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0F006583E56B95D1",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-ridgefield-washington-09-25-2027/event/0F006583E56B95D1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/ridgefield-washington-cascades-amphitheater-2027-09-25-6-30-pm/concert/19036379",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-ridgefield-cascades-amphitheater-9-25-2027--concerts-rock/production/7999802",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-ridgefield-washington-09-25-2027/event/0F006583E56B95D1",
@@ -1575,11 +1575,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036379,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/ridgefield-washington-cascades-amphitheater-2027-09-25-6-30-pm/concert/19036379",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999802,

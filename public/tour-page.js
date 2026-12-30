@@ -128,12 +128,13 @@
     var night = id ? document.getElementById(id) : null;
     if (!night || !list.contains(night)) return false;
     var city = night.closest("[data-city]");
-    if (city.hidden) {
+    if (city && city.hidden) {
       if (country) country.value = "";
       if (search) search.value = "";
       apply(true);
     }
-    if (!city.open) openRow(city, true);
+    if (city && city.classList.contains("later")) showAllRows();
+    if (city && !city.open) openRow(city, true);
     var row = night.querySelector(":scope > details");
     if (!row.open) openRow(row, true);
     night.scrollIntoView({ block: "start", behavior: instant || calm.matches ? "instant" : "smooth" });

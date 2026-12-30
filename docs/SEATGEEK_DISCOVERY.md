@@ -121,7 +121,7 @@ provenance. Per event it:
    confirmed-gone id lookup (HTTP 404/410) or a confirmed content mismatch,
    plus a successful (HTTP 2xx) zero-candidate discovery query. Transient API
    failures (5xx/network/parse) leave the event untouched for the next run;
-   auth/config failures (401/403) abort the run with exit 1 and no writes.
+   auth/config failures (401, or a 403 that outlasts the rate-limit retries) abort the run with exit 1 and no writes.
    Events whose `datetime_iso` is date-only (time TBA) or timezone-naive with
    no IANA `timezone` field are skipped as date-ambiguous.
 

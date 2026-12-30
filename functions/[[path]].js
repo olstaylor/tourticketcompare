@@ -4249,7 +4249,7 @@ function renderCityReportLinkHtml(artist, report, upcomingCount = null) {
 // currency, and says so; it is a listing, not an average paid, a forecast or
 // advice on where to go. Text only: no new outbound link. Needs three cities
 // priced in a currency to render that currency's table.
-const PRICE_GUIDE_CITY_RANK_FIRST_SLUGS = new Set(["def-leppard"]);
+const PRICE_GUIDE_CITY_RANK_FIRST_SLUGS = new Set(["def-leppard", "morgan-wallen", "harry-styles", "noah-kahan"]);
 
 function renderPriceGuideCityRanking(artist, guide, rowById) {
   const byCurrency = new Map();

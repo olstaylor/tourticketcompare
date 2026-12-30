@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-5-2027/production/7720912",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -73,7 +73,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329616",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329616/System-of-a-Down-tickets-Sat-Jun-5-2027-Rose-Bowl-Stadium-Pasadena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329616/System-of-a-Down-tickets-Sat-Jun-5-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qcapgz",
@@ -91,7 +96,7 @@
     "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-6-2027/production/7748371",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -149,7 +154,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8338959",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8338959/System-of-a-Down-tickets-Sun-Jun-6-2027-Rose-Bowl-Stadium-Pasadena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8338959/System-of-a-Down-tickets-Sun-Jun-6-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qc5juv",
@@ -167,7 +177,7 @@
     "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-10-2027/production/7748825",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-10-2027/event/0B006556AD2E6341",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -225,7 +235,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8339326",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8339326/System-of-a-Down-tickets-Thu-Jun-10-2027-Rose-Bowl-Stadium-Pasadena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8339326/System-of-a-Down-tickets-Thu-Jun-10-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
   },
   {
     "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qccku2",
@@ -243,7 +258,7 @@
     "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-12-2027/production/7759163",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-12-2027/event/0B006556AD38634F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -301,6 +316,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342819",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342819/System-of-a-Down-tickets-Sat-Jun-12-2027-Rose-Bowl-Stadium-Pasadena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342819/System-of-a-Down-tickets-Sat-Jun-12-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
   }
 ]

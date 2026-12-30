@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-phoenix-talking-stick-resort-amphitheatre-6-3-2027/production/7105760",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-phoenix-arizona-06-03-2027/event/190064BCBA4B728D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -73,7 +73,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013342",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013342/Stick-Figure-tickets-Thu-Jun-3-2027-Talking-Stick-Resort-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013342/Stick-Figure-tickets-Thu-Jun-3-2027-Talking-Stick-Resort-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-englewood-z7r9jz1a7pdzg",
@@ -91,7 +96,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PdZg",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -142,7 +147,8 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013339",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013339/Stick-Figure-tickets-Sat-Jun-5-2027-Fiddlers-Green-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013339/Stick-Figure-tickets-Sat-Jun-5-2027-Fiddlers-Green-Amphitheatre",
+    "genre": "World"
   },
   {
     "id": "tm-stick-figure-2027-morrison-z7r9jz1aa7-a_",
@@ -160,7 +166,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-morrison-red-rocks-amphitheatre-6-7-2027--concerts-reggae/production/7727491",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-a_",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -219,7 +225,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332810",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8332810/Stick-Figure-tickets-Mon-Jun-7-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-morrison-tickets-6-7-2027/event/107686392"
+    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-morrison-tickets-6-7-2027/event/107686392",
+    "genre": "World"
   },
   {
     "id": "tm-stick-figure-2027-shakopee-17f8v0g65uxpejg",
@@ -237,7 +244,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-shakopee-mystic-lake-amphitheater---shakopee-6-9-2027/production/7105939",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-shakopee-minnesota-06-09-2027/event/210064BDA25829B5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -300,7 +307,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013344",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013344/Stick-Figure-tickets-Wed-Jun-9-2027-Mystic-Lake-Amphitheatre-Shakopee"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013344/Stick-Figure-tickets-Wed-Jun-9-2027-Mystic-Lake-Amphitheatre-Shakopee",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-grand-rapids-vvg1oz_5mnr9lx",
@@ -318,7 +330,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-grand-rapids-acrisure-amphitheater-6-11-2027/production/7105854",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-grand-rapids-michigan-06-11-2027/event/080064BBAA797AE2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -376,7 +388,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013345",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013345/Stick-Figure-tickets-Fri-Jun-11-2027-Acrisure-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013345/Stick-Figure-tickets-Fri-Jun-11-2027-Acrisure-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-bethel-k7vgf_fdvn6c3",
@@ -394,7 +411,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-bethel-bethel-woods-center-for-the-arts-6-13-2027--concerts-reggae/production/7728328",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-bethel-new-york-06-13-2027/event/0000654EF4A87392",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -445,7 +462,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333079",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333079/Stick-Figure-tickets-Sun-Jun-13-2027-Bethel-Woods-Center-For-The-Arts"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333079/Stick-Figure-tickets-Sun-Jun-13-2027-Bethel-Woods-Center-For-The-Arts",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-mansfield-vvg17z_5uacj_l",
@@ -463,7 +485,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-mansfield-xfinity-center---ma-6-18-2027/production/7105793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-mansfield-massachusetts-06-18-2027/event/010064BD8539C66B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -534,7 +556,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013346",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013346/Stick-Figure-tickets-Fri-Jun-18-2027-Xfinity-Center-MA",
-    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-mansfield-tickets-6-18-2027/event/107669695"
+    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-mansfield-tickets-6-18-2027/event/107669695",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-wantagh-g5vvz_5mkonw_",
@@ -552,7 +579,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-wantagh-northwell-health-at-jones-beach-theater-6-20-2027/production/7105862",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wantagh-new-york-06-20-2027/event/1D0064BB86463F59",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -610,7 +637,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013347",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013347/Stick-Figure-tickets-Sun-Jun-20-2027-Northwell-at-Jones-Beach-Theater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013347/Stick-Figure-tickets-Sun-Jun-20-2027-Northwell-at-Jones-Beach-Theater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-gilford-vvg17z_5m32h37",
@@ -628,7 +660,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-gilford-banknh-pavilion-6-22-2027/production/7105833",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-gilford-new-hampshire-06-22-2027/event/010064BB923FC484",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -686,7 +718,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013348",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013348/Stick-Figure-tickets-Tue-Jun-22-2027-Bank-of-New-Hampshire-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013348/Stick-Figure-tickets-Tue-Jun-22-2027-Bank-of-New-Hampshire-Pavilion",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-bristow-17a8v0g65zyeldi",
@@ -704,7 +741,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-bristow-jiffy-lube-live-6-24-2027/production/7105731",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-bristow-virginia-06-24-2027/event/150064BE309EB0E8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -767,7 +804,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013349",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013349/Stick-Figure-tickets-Thu-Jun-24-2027-Jiffy-Lube-Live"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013349/Stick-Figure-tickets-Thu-Jun-24-2027-Jiffy-Lube-Live",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-virginia-beach-vvg17z_5sfunlj",
@@ -785,7 +827,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-6-26-2027/production/7105767",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-virginia-beach-virginia-06-26-2027/event/010064BCC8DAAADC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -843,7 +885,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013350",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013350/Stick-Figure-tickets-Sat-Jun-26-2027-Veterans-United-Home-Loans-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013350/Stick-Figure-tickets-Sat-Jun-26-2027-Veterans-United-Home-Loans-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-charlotte-g5evz_5side0z",
@@ -861,7 +908,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-charlotte-truliant-amphitheater-6-29-2027/production/7105771",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-charlotte-north-carolina-06-29-2027/event/2D0064BCE8EC2938",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -919,7 +966,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013351",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013351/Stick-Figure-tickets-Tue-Jun-29-2027-Truliant-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013351/Stick-Figure-tickets-Tue-Jun-29-2027-Truliant-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-west-palm-beach-vvg1vz_5mzvc0g",
@@ -937,7 +989,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-west-palm-beach-ithink-financial-amphitheatre-7-1-2027/production/7105733",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-west-palm-beach-florida-07-01-2027/event/0D0064BDF804E935",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1003,7 +1055,11 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013352",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013352/Stick-Figure-tickets-Thu-Jul-1-2027-iTHINK-Financial-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-west-palm-beach-tickets-7-1-2027/event/107448291"
+    "stubhub_international_url": "https://www.stubhub.ie/stick-figure-west-palm-beach-tickets-7-1-2027/event/107448291",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-tampa-vvg1vz_5s1gad7",
@@ -1021,7 +1077,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-7-3-2027/production/7105743",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-tampa-florida-07-03-2027/event/0D0064BCCAD49EC4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1079,7 +1135,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013353",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013353/Stick-Figure-tickets-Sat-Jul-3-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013353/Stick-Figure-tickets-Sat-Jul-3-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-west-valley-city-g5vzz_5yxe2hd",
@@ -1097,7 +1158,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-west-valley-city-utah-07-08-2027/event/1E0064BC2208F6FB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1165,7 +1226,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013355",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013355/Stick-Figure-tickets-Thu-Jul-8-2027-Utah-First-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013355/Stick-Figure-tickets-Thu-Jul-8-2027-Utah-First-Credit-Union-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-chula-vista-vvg1iz_5rfonmt",
@@ -1183,7 +1249,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-chula-vista-north-island-credit-union-amphitheatre-7-10-2027/production/7105860",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-chula-vista-california-07-10-2027/event/0A0064BBC846ABA9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1241,7 +1307,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013356",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013356/Stick-Figure-tickets-Sat-Jul-10-2027-North-Island-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013356/Stick-Figure-tickets-Sat-Jul-10-2027-North-Island-Credit-Union-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-long-beach-vvg1iz_5wpipfv",
@@ -1259,7 +1330,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-long-beach-long-beach-amphitheater-7-13-2027/production/7105902",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-long-beach-california-07-13-2027/event/0B0064BCA5B25534",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1317,7 +1388,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013357",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013357/Stick-Figure-tickets-Tue-Jul-13-2027-FM-Bank-Amphitheater-of-Long-Beach"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013357/Stick-Figure-tickets-Tue-Jul-13-2027-FM-Bank-Amphitheater-of-Long-Beach",
+    "organizer_names": [
+      "LIVE NATION MUSIC",
+      "SMG"
+    ],
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-wheatland-g5vyz_5tepyhh",
@@ -1335,7 +1411,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-wheatland-toyota-amphitheatre-7-15-2027--concerts-reggae/production/7105864",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-wheatland-california-07-15-2027/event/1C0064BA425B96DB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1393,7 +1469,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8013358",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013358/Stick-Figure-tickets-Thu-Jul-15-2027-Toyota-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8013358/Stick-Figure-tickets-Thu-Jul-15-2027-Toyota-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   },
   {
     "id": "tm-stick-figure-2027-george-vvg1hz_5ybfyh6",
@@ -1411,7 +1492,7 @@
     "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-george-gorge-amphitheatre-7-17-2027/production/7105856",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-george-washington-07-17-2027/event/0F0064BC18539F07",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1453,6 +1534,11 @@
         "start": "2026-06-05T17:00:00Z",
         "end": "2027-06-13T05:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Reggae"
   }
 ]

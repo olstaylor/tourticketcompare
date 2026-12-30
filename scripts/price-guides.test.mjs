@@ -513,6 +513,12 @@ const GUIDE_PATH = "/artists/oasis/ticket-prices";
     assert(!/US and Canada/.test(text(usPanel)), "when the overall cheapest is already a US date there is no second line");
     const oneUs = await render(GUIDE_PATH, { withDb: true, events: EVENTS.map((event) => (event.id === "pg-lon-1" ? toUs(event) : event)), dbOptions: { priceRows: rowsFor } });
     assert(!/US and Canada/.test(text(oneUs.main.match(/<section class="cheap price-cheapest"[\s\S]*?<\/section>/)?.[0] || "")), "a single priced US date gives no regional line");
+    // One city priced in two currencies has no single lowest price, but it does have prices.
+    const twoCurrencies = [snapshot("pg-man-1", "vivid-seats", 182), snapshot("pg-man-2", "ticketnetwork", 190), snapshot("pg-lon-1", "vivid-seats", 420, "GBP"), snapshot("pg-lon-2", "vivid-seats", 380, "USD")];
+    const split = await render(GUIDE_PATH, { withDb: true, dbOptions: { priceRows: twoCurrencies } });
+    const cityRow = (name) => text([...split.main.matchAll(/<summary class="city-row[\s\S]*?<\/summary>/g)].map((match) => match[0]).find((row) => row.includes(name)) || "");
+    assert(cityRow("London").includes("Compare prices") && !cityRow("London").includes("No price right now"), `a city whose prices cannot be ranked still says it has prices (got ${cityRow("London")})`);
+    assert(cityRow("Cardiff").includes("No price right now"), `a city with no price says so (got ${cityRow("Cardiff")})`);
   }
   // 2026-11-06: the artist page opens with the same cheapest pick (owner request
   // to make the cheapest ticket findable on the first phone screen).

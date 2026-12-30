@@ -4290,7 +4290,7 @@ function renderPriceGuideCityList(artist, guide, rowById, lowByShowId, indexable
         : "";
       const priceHtml = low
         ? `${shows.length > 1 ? "<small>lowest</small> " : ""}${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}${low.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? '<small class="city-fee">before fees</small>' : ""}`
-        : `<small>${anyPrice ? "No price right now" : "See sellers"}</small>`;
+        : `<small>${cityRows.some((row) => row.lowest) ? "Compare prices" : anyPrice ? "No price right now" : "See sellers"}</small>`;
       const nights = shows
         .map((show, index) => {
           const row = cityRows[index];

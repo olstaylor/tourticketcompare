@@ -123,7 +123,7 @@
         "event_id": "8157005",
         "url": "https://www.ticketliquidator.com/tickets/8157005/Role-Model-tickets-Mon-Feb-15-2027-Vorst-Nationaal",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -256,6 +256,13 @@
         "verified": true,
         "last_verified_at": "2026-12-30",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8446548",
+        "url": "https://www.ticketliquidator.com/tickets/8446548/Role-Model-tickets-Mon-Feb-22-2027-3Arena-Dublin",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17kZv0G6uvBpBa3",
@@ -267,7 +274,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8446548"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8446548",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8446548/Role-Model-tickets-Mon-Feb-22-2027-3Arena-Dublin"
   },
   {
     "id": "tm-role-model-2027-london-17uyv0g6ueic0m_",
@@ -321,7 +329,7 @@
         "event_id": "8074604",
         "url": "https://www.ticketliquidator.com/tickets/8074604/Role-Model-tickets-Wed-Feb-24-2027-OVO-Arena-Wembley",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "stubhub-international": {

@@ -65,7 +65,7 @@
         "event_id": "107670807",
         "url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-19-2027/event/107670807",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -154,7 +154,7 @@
         "event_id": "107671425",
         "url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-20-2027/event/107671425",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -238,7 +238,7 @@
         "event_id": "107689938",
         "url": "https://www.stubhub.ie/all-time-low-atlanta-tickets-7-11-2027/event/107689938",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -315,7 +315,7 @@
         "event_id": "107689945",
         "url": "https://www.stubhub.ie/all-time-low-charlotte-tickets-7-13-2027/event/107689945",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -463,13 +463,21 @@
         "verified": true,
         "last_verified_at": "2026-12-30",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107694427",
+        "url": "https://www.stubhub.ie/all-time-low-austin-tickets-7-16-2027/event/107694427",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAVOy",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404723",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404723/All-Time-Low-tickets-Fri-Jul-16-2027-United-Heritage-Hall"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404723/All-Time-Low-tickets-Fri-Jul-16-2027-United-Heritage-Hall",
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-austin-tickets-7-16-2027/event/107694427"
   },
   {
     "id": "tm-all-time-low-2027-irving-vvg1yz_b59m6b5",
@@ -537,7 +545,7 @@
         "event_id": "107691420",
         "url": "https://www.stubhub.ie/all-time-low-irving-tickets-7-17-2027/event/107691420",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -614,7 +622,7 @@
         "event_id": "107691402",
         "url": "https://www.stubhub.ie/all-time-low-phoenix-tickets-7-19-2027/event/107691402",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -698,7 +706,7 @@
         "event_id": "107689949",
         "url": "https://www.stubhub.ie/all-time-low-los-angeles-tickets-7-20-2027/event/107689949",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -1051,7 +1059,7 @@
         "event_id": "107691429",
         "url": "https://www.stubhub.ie/all-time-low-morrison-tickets-7-27-2027/event/107691429",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -1400,7 +1408,7 @@
         "event_id": "107689933",
         "url": "https://www.stubhub.ie/all-time-low-cleveland-tickets-8-4-2027/event/107689933",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -1546,7 +1554,7 @@
         "event_id": "107691428",
         "url": "https://www.stubhub.ie/all-time-low-boston-tickets-8-7-2027/event/107691428",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -1913,7 +1921,7 @@
         "event_id": "107689954",
         "url": "https://www.stubhub.ie/all-time-low-baltimore-tickets-8-14-2027/event/107689954",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2029,7 +2037,7 @@
         "event_id": "107691299",
         "url": "https://www.stubhub.ie/all-time-low-tickets-glasgow-ovo-hydro-arena-glasgow-6-9-2027/event/107691299",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2090,7 +2098,7 @@
         "event_id": "107691296",
         "url": "https://www.stubhub.ie/all-time-low-tickets-cardiff-utilita-arena-cardiff-7-9-2027/event/107691296",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2151,7 +2159,7 @@
         "event_id": "107691297",
         "url": "https://www.stubhub.ie/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027/event/107691297",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2212,7 +2220,7 @@
         "event_id": "107691300",
         "url": "https://www.stubhub.ie/all-time-low-tickets-london-ovo-arena-wembley-10-9-2027/event/107691300",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -2287,7 +2295,7 @@
         "event_id": "107691298",
         "url": "https://www.stubhub.ie/all-time-low-tickets-manchester-co-op-live-11-9-2027/event/107691298",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },

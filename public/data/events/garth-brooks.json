@@ -793,7 +793,7 @@
         "event_id": "107681021",
         "url": "https://www.stubhub.ie/garth-brooks-tickets-belfast-boucher-playing-fields-21-5-2027/event/107681021",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       }
     },
@@ -1652,6 +1652,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107693789",
+        "url": "https://www.stubhub.ie/garth-brooks-tickets-belfast-boucher-playing-fields-23-5-2027/event/107693789",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AdOZ_pGkmHjvMs",
@@ -1661,7 +1668,8 @@
       "AIKEN PROMOTIONS"
     ],
     "ticket_limit": 9,
-    "genre": "Country"
+    "genre": "Country",
+    "stubhub_international_url": "https://www.stubhub.ie/garth-brooks-tickets-belfast-boucher-playing-fields-23-5-2027/event/107693789"
   },
   {
     "id": "tm-garth-brooks-2026-minneapolis-z7r9jz1aaaff6",

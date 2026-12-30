@@ -48,7 +48,6 @@ import { eventLocalDateParts } from "./_event-local-date.js";
 import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
-import { HOME_TOUR_PHOTOS, HOME_DROP_READ, homeTour, homeDrops } from "./_home-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers } from "./_price-movers.js";
 import { TICKETS_THIS_WEEK_PATH, TICKETS_THIS_WEEK_INDEXABLE, TICKETS_THIS_WEEK_MIN_PRICED_SELLERS, TICKETS_THIS_WEEK_PANELS_PER_ARTIST, TICKETS_THIS_WEEK_MAX_PANELS, TICKETS_THIS_WEEK_PANELS_PER_DAY, deriveThisWeekPicks } from "./_tickets-this-week.js";
 import {
@@ -204,9 +203,9 @@ function reviewerSchemaRef(origin) {
 // copied verbatim into all three files. Keep the block byte-identical —
 // scripts/homepage-proposition.test.mjs fails the build the moment it drifts.
 // >>> homepage-proposition >>>
-const HOME_HEADLINE = "Find the cheapest concert tickets";
-const HOME_SUBCOPY = "Compare prices across tour dates, cities and ticket sellers.";
-const HOME_NOTE = "Listed prices where available. Fees differ, so check the total on the ticket site.";
+const HOME_HEADLINE = "Find your show. Compare ticket prices side by side.";
+const HOME_SUBCOPY =
+  "Pick an artist and date to see each site's listed price, where available, and when it was checked. Confirm the total on the ticket site.";
 const HOME_PRIMARY_CTA_LABEL = "Compare a show";
 const HOME_PRIMARY_CTA_HREF = "/artists";
 const HOME_STEPS = [
@@ -2708,6 +2707,26 @@ function renderArtistIndexTilesHtml(catalog, events = [], now = Date.now()) {
   }`;
 }
 
+// Revenue-per-visitor test 2 (2026-10-23): the homepage had no ticket button at
+// all (D1, 9-23 Oct: 163 visitor-days, none saw or clicked one). It now shows
+// the next date of the first two featured artists with an indexable page, each
+// as the artist page's next-dates table: lowest listed price as the button, its
+// checked time and a link to that date's card. The picks follow the featured
+// order the tiles below already use, so no new ranking is introduced.
+const HOMEPAGE_PRICE_PICKS = 2;
+
+function homepagePricePicks(catalog, events, isIndexable, now = Date.now()) {
+  const { primary } = splitArtistsByUpcoming(catalog?.artists, events, now);
+  const picks = [];
+  for (const artist of primary) {
+    if (!isIndexable(artist)) continue;
+    const show = futureShowsForArtist(events, artist.slug, 1)[0];
+    if (show) picks.push({ artist, show });
+    if (picks.length === HOMEPAGE_PRICE_PICKS) break;
+  }
+  return picks;
+}
+
 // Per-page buy path on the three highest-impression comparison guides
 // (2026-11-20: ~27k impressions, 9 guide-page seller clicks in 30 days). Each
 // shows up to three upcoming dates where two or more sellers list a fresh
@@ -2755,6 +2774,14 @@ export function renderGuideBuyPath(route, picks, availability) {
   }
   if (!panels.length) return "";
   return `<section class="section-grid guide-buy-path" aria-labelledby="guideBuyTitle"><div class="section-intro"><h2 id="guideBuyTitle">Compare prices for a real show</h2><p>Upcoming dates where two or more sellers list a price right now. Open each seller and check the final total before you pay. ${anchor("See more shows in the compare hub", "/compare-concert-ticket-prices", "text-link")}.</p></div>${panels.join("")}${renderMoneyDisclosureHtml()}</section>`;
+}
+
+// The artists picked for this request, from the artists file's indexing status
+// (the catalog does not carry it), by the same rule the artist page uses.
+async function homepagePickSlugs(catalog, events, env) {
+  const metaBySlug = new Map((await loadArtistsMeta(env)).filter(Boolean).map((artist) => [slugify(artist.slug), artist]));
+  return homepagePricePicks(catalog, events, (artist) => artistPageIndexable(metaBySlug.get(slugify(artist.slug)), events, artist.slug))
+    .map(({ artist }) => artist.slug);
 }
 
 // /on-sale price answers (2026-10-30): the calendar lists the moments people
@@ -2891,92 +2918,32 @@ export function renderThisWeekTicketsBody(route) {
   )}<div class="action-row">${anchor("Price drops this week", PRICE_MOVERS_PATH, "button button-secondary")}${anchor("Concerts going on sale", ONSALE_CALENDAR_PATH, "button button-secondary")}${anchor("Browse artists", "/artists", "button button-secondary")}</div></section></main>`;
 }
 
-// The homepage's tours: the photographed artists with an indexable page and
-// upcoming dates, in the order the photo list gives.
-async function homeTourList(catalog, events, env) {
-  const metaBySlug = new Map((await loadArtistsMeta(env)).filter(Boolean).map((artist) => [slugify(artist.slug), artist]));
+function renderHomepagePriceAnswers(route, catalog, events, env) {
   const bySlug = new Map((catalog?.artists || []).map((artist) => [artist.slug, artist]));
-  return HOME_TOUR_PHOTOS.map((photo) => ({ photo, artist: bySlug.get(photo.slug) }))
-    .filter(({ photo, artist }) => artist && metaBySlug.has(photo.slug) && !metaBySlug.get(photo.slug).demoted && artistPageIndexable(metaBySlug.get(photo.slug), events, photo.slug))
-    .map(({ photo, artist }) => ({ photo, artist, shows: futureShowsForArtist(events, photo.slug).filter((show) => !eventLifecycleHeld(show)) }))
-    .filter(({ shows }) => shows.length);
-}
-
-function homeAvailability(env) {
-  return {
+  const picks = (route.homePickSlugs || [])
+    .map((slug) => ({ artist: bySlug.get(slug), show: futureShowsForArtist(events, slug, 1)[0] }))
+    .filter(({ artist, show }) => artist && show);
+  if (!picks.length) return "";
+  const availability = {
     seatGeekAvailable: isSeatGeekConfigured(env),
     vividSeatsAvailable: isVividSeatsConfigured(env),
     marketplaceAvailability: Object.fromEntries(IMPACT_MARKETPLACE_PROVIDERS.map((provider) => [provider.slug, isImpactMarketplaceConfigured(env, provider)]))
   };
-}
-
-function renderHomeTours(route, events, env) {
-  const priced = new Map(events.map((event) => [String(event?.id || ""), event]));
-  const availability = homeAvailability(env);
-  const tours = (route.homeTours || [])
-    .map(({ photo, artist, shows }) => {
-      const nights = shows.map((show) => ({ ...show, prices: priced.get(String(show.id || ""))?.prices || [] }));
-      const { rows } = deriveCityDatePrices(nights, { ctaSpecsFor: (show) => serverShowCtaSpecs(show, availability), wasChecked: pricesWereChecked, leaveOutVividNonUs: true });
-      return { photo, artist, tour: homeTour(nights, rows) };
-    })
-    .filter(({ tour }) => tour);
-  return { chartHtml: renderHomeChartHtml(tours.filter(({ tour }) => tour.chart)), cardsHtml: renderHomeTourCardsHtml(tours) };
-}
-
-// Every homepage price names its ticket site and when it was checked.
-const homeCheckedLabel = (site, provider, fetchedAt) => {
-  const age = fetchedAt ? relativeCheckAge(fetchedAt) : "";
-  return `${site}${beforeFeesSuffix(provider)}${age ? `, checked ${age}` : ""}`;
-};
-const homeSellerLabel = (lane) => `on ${homeCheckedLabel(lane.name, lane.provider, lane.fetchedAt)}`;
-
-function renderHomeChartHtml(tours) {
-  if (!tours.length) return "";
-  const buttons = tours.length > 1
-    ? `<div class="hm-pick" role="group" aria-label="Choose a tour">${tours.map(({ artist, photo }, index) => `<button type="button" data-tour-pick="${escapeAttr(artist.slug)}" aria-pressed="${index === 0}"><img src="/photos/${photo.slug}-sm.jpg" alt="" width="32" height="32" />${escapeHtml(artist.name)}</button>`).join("")}</div>`
-    : "";
-  const panels = tours.map(({ artist, tour }, index) => {
-    const { nights, pick, priced, cuts } = tour;
-    const withYear = nightsSpanYears(nights.map((night) => night.show));
-    const day = (show) => formatShowDateServer(show.dateTimeISO, show.timezone);
-    const bestIndex = nights.findIndex((night) => night.best);
-    const best = nights[bestIndex];
-    const bars = nights.map(({ show, lane, height, best: isBest }) => {
-      const cells = [lane ? formatServerPrice(lane.price, lane.currency) : "", day(show), show.city || "", lane ? homeSellerLabel(lane) : "", showAnchorId(show)];
-      return `<i class="${chartStepClass(height || 0.06)}${isBest ? " best" : lane ? "" : " none"}" data-n="${escapeAttr(cells.join("|"))}"></i>`;
-    }).join("");
-    const cutNote = cuts.length ? ` Bars stop at ${escapeHtml(joinNames(cuts.map(({ currency, cap }) => formatServerPrice(Math.round(cap), currency))))}.` : "";
-    return `<div class="hm-tour" data-tour="${escapeAttr(artist.slug)}"${index ? " hidden" : ""}><p class="hm-count">${escapeHtml(`${artist.name}: ${nights.length} nights, ${priced} with a price`)}</p><div class="hm-plot" data-best="${bestIndex}">${bars}</div><p class="hm-axis"><span>${escapeHtml(nightDateLabel(nights[0].show, withYear))}</span><span>${escapeHtml(nightDateLabel(nights[nights.length - 1].show, withYear))}</span></p><a class="hm-cap is-best" href="/artists/${escapeAttr(artist.slug)}#${escapeAttr(showAnchorId(best.show))}"><b>${priceFigureHtml(formatServerPrice(pick.lane.price, pick.lane.currency))}</b><span><strong>Cheapest night we found</strong><span data-cap-when>${escapeHtml([day(best.show), best.show.city].filter(Boolean).join(", "))}</span><small data-cap-seller>${escapeHtml(homeSellerLabel(pick.lane))}</small></span>${NIGHT_CHEVRON}</a><p class="hm-hint"><span data-slide-hint hidden>Slide across the bars to see each night's price.</span>${cutNote}</p></div>`;
-  }).join("");
-  return `<div class="hm-chart" data-home-chart role="group" aria-label="Price of every night, by tour">${buttons}${panels}</div>`;
-}
-
-function renderHomeTourCardsHtml(tours) {
-  if (!tours.length) return "";
-  const cards = tours.map(({ artist, photo, tour }) => {
-    const { pick, nights } = tour;
-    const facts = pick
-      ? `<span class="hm-low">lowest <b>${priceFigureHtml(formatServerPrice(pick.lane.price, pick.lane.currency))}</b></span><small>${escapeHtml([nightDateLabel(nights.find((night) => night.best)?.show, false), nights.find((night) => night.best)?.show.city].filter(Boolean).join(", "))}</small><small>${escapeHtml(homeSellerLabel(pick.lane))}</small>`
-      : `<small>${nights.length} ${nights.length === 1 ? "night" : "nights"}</small>`;
-    return `<li><a href="/artists/${escapeAttr(artist.slug)}"><span class="hm-photo"><img src="/photos/${photo.slug}.jpg" alt="" width="360" height="450" loading="lazy" decoding="async" /></span><strong>${escapeHtml(artist.name)}</strong>${facts}</a></li>`;
-  }).join("");
-  const credits = tours.map(({ artist, photo }) => `${escapeHtml(artist.name)}: <a href="${escapeAttr(photo.page)}" rel="noopener">${escapeHtml(photo.by)}</a>, ${photo.licenceUrl ? `<a href="${escapeAttr(photo.licenceUrl)}" rel="noopener">${escapeHtml(photo.licence)}</a>` : escapeHtml(photo.licence)}`).join("; ");
-  // The class home-next-dates is where shell.js places its "Selling soon" box.
-  return `<section class="hm-sec home-next-dates" aria-labelledby="homeToursTitle"><div class="hm-head"><h2 id="homeToursTitle">Popular tours</h2>${anchor("All artists", HOME_PRIMARY_CTA_HREF, "text-link")}</div><ul class="hm-cards">${cards}</ul><details class="hm-credits"><summary>Photo credits</summary><p>${credits}. Photos are cropped.</p></details></section>`;
-}
-
-// Price-drop tickets: the price-drops page's own rows, one per artist.
-function renderHomeDropsHtml(movers) {
-  const drops = homeDrops(movers);
-  if (!drops.length) return "";
-  const day = (iso) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
-  const cards = drops.map((item) => {
-    const top = Math.max(...item.points);
-    const bars = item.points.map((price, index) => `<i class="${chartStepClass(price / top)}${index === item.points.length - 1 ? " best" : ""}"></i>`).join("");
-    const siteSlug = slugify(item.site);
-    return `<li><a class="hm-stub" href="${escapeAttr(item.path)}"><span class="hm-stub-main"><strong>${escapeHtml(item.artist)}</strong><small>${escapeHtml([day(item.localDate), item.city].filter(Boolean).join(", "))}</small><span class="hm-spark" aria-hidden="true">${bars}</span></span><span class="hm-stub-price"><span class="hm-down">Down ${Math.round(item.dropShare * 100)}%</span><b>${priceFigureHtml(formatServerPrice(item.to, item.currency))}</b><small>was ${escapeHtml(formatServerPrice(item.from, item.currency))} a week earlier</small><small>${escapeHtml(homeCheckedLabel(item.site, siteSlug, item.capturedAt))}</small></span></a></li>`;
-  }).join("");
-  return `<section class="hm-sec" aria-labelledby="homeDropsTitle"><div class="hm-head"><h2 id="homeDropsTitle">Prices that fell this week</h2>${anchor("All price drops", PRICE_MOVERS_PATH, "text-link")}</div><ul class="hm-stubs">${cards}</ul><p class="hm-note">Each compares one site's lowest listed price with its own price about a week earlier. Prices can go back up.</p></section>`;
+  const panels = picks
+    .map(({ artist, show }, index) =>
+      renderArtistNextDatesPriceAnswer(artist, [show], availability, {
+        heading: `Next ${artist.name} date`,
+        caption: `Ticket options for the next ${artist.name} date`,
+        titleId: `homeNextDate${index}`,
+        ctaLocation: "home_answer",
+        // The price caveat is stated once, in the disclosure under the panels.
+        quietSummary: true,
+        cardHrefFor: (cardAnchor) => `/artists/${artist.slug}#${cardAnchor}`
+      })
+    )
+    .filter(Boolean);
+  if (!panels.length) return "";
+  return `<section class="section-grid home-section home-next-dates" aria-label="Next dates with lowest listed prices">${panels.join("")}${renderMoneyDisclosureHtml()}<p class="muted">${anchor("US concerts this week with listed prices", TICKETS_THIS_WEEK_PATH, "text-link")}</p></section>`;
 }
 
 function renderHomepageArtistLinks(catalog, events = [], now = Date.now()) {
@@ -3008,23 +2975,18 @@ function renderHomepageArtistLinks(catalog, events = [], now = Date.now()) {
 // Four rows, not eight: the list was ~600px of near-identical lines on a phone.
 const HOMEPAGE_CITY_RUNS = 4;
 
-function renderHomepageCityRuns(runs, catalog, events, availability) {
+function renderHomepageCityRuns(runs, catalog) {
   const names = new Map((catalog?.artists || []).map((artist) => [artist.slug, artist.name]));
   const items = (runs || []).filter((run) => names.has(run.artistSlug)).slice(0, HOMEPAGE_CITY_RUNS);
   if (!items.length) return "";
-  const rowsHtml = items.map((run) => {
-    const { rows } = deriveCityDatePrices(homeCityRunShows(run, events), { ctaSpecsFor: (show) => serverShowCtaSpecs(show, availability), wasChecked: pricesWereChecked, leaveOutVividNonUs: true });
-    const low = lowestNight(rows);
-    const priceHtml = low ? `<span class="hm-run-price"><span><small>lowest</small> ${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}</span></span>` : "";
-    return `<li><a class="hm-run" href="${escapeAttr(run.path)}"><span><strong>${escapeHtml(`${names.get(run.artistSlug)} in ${run.city}`)}</strong><small>${escapeHtml(`${run.showCount} dates, ${run.country}${low ? `. Lowest ${homeSellerLabel(low.lane)}` : ""}`)}</small></span>${priceHtml}${NIGHT_CHEVRON}</a></li>`;
-  }).join("");
-  return `<section class="hm-sec" aria-labelledby="homeCityRunsTitle"><div class="hm-head"><h2 id="homeCityRunsTitle">Many nights in one city</h2>${anchor("All cities", "/cities", "text-link")}</div><ul class="hm-runs">${rowsHtml}</ul></section>`;
-}
-
-// The dates behind one homepage city run, for its price read and its row.
-function homeCityRunShows(run, events) {
-  const slug = run.path.split("/").pop();
-  return futureShowsForArtist(events, run.artistSlug).filter((show) => citySlug(show.city, show.country) === slug && !eventLifecycleHeld(show));
+  return `<section class="section-grid home-section" aria-labelledby="homeCityRunsTitle"><div class="home-section__head"><h2 id="homeCityRunsTitle">Compare prices by city</h2></div><p class="muted">Several dates in one city, with listed prices from more than one checked ticket site.</p><ul class="guide-link-list">${items
+    .map(
+      (run) =>
+        `<li>${anchor(`${names.get(run.artistSlug)} tickets in ${run.city}`, run.path)} <span class="muted">(${escapeHtml(
+          `${run.showCount} dates · ${run.country}`
+        )})</span></li>`
+    )
+    .join("")}</ul></section>`;
 }
 
 function cityShowCountLabel(count) {
@@ -5231,7 +5193,7 @@ function renderHomepagePriceGuideLinks(directory) {
   return renderPriceGuideLinksHtml(entries, {
     id: "home-price-guides",
     heading: "Ticket prices by artist",
-    intro: "Every upcoming date for one artist, with its listed prices.",
+    intro: "Every upcoming date for one artist on a single page, with each ticket site's listed price and when it was checked.",
     footer: `<p>${anchor("All artist price pages", "/guides#artist-price-guides", "text-link")}</p>`
   });
 }
@@ -10653,21 +10615,20 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
   // second. Search and its results sit in the hero; the artist list is compact;
   // the explainer copy is kept, word for word, in one closed <details> at the
   // foot so it stays in the HTML without pushing the lists down the page.
-  const homeTourHtml = renderHomeTours(route, events, env);
-  return `<main id="mainContent"><div id="ttc-main"><section class="hero-panel hm-hero" aria-labelledby="heroTitle"><div class="hm-hero-in"><div class="hero-copy-block"><h1 class="hero-title" id="heroTitle">${HOME_HEADLINE}</h1><p class="hero-subcopy">${HOME_SUBCOPY}</p><form class="hero-search-form" role="search" aria-label="Search artists, events, and guides"><label class="sr-only" for="site-search">Search by artist, city, country, venue, or tour</label><input class="hero-search-input" type="search" id="site-search" name="q" placeholder="Artist, city or venue" autocomplete="off" spellcheck="false" enterkeyhint="search" /><button class="button button-primary hero-search-submit" type="submit">Search</button></form><section id="search-widget" class="search-section" aria-labelledby="searchSectionTitle" hidden><h2 id="searchSectionTitle" class="home-search-title">Search results</h2><p id="searchWidgetIntro" class="sr-only">Matches from checked artists, upcoming dates, and buying guides.</p><div class="search-results" role="region" aria-label="Search results" aria-live="polite" aria-atomic="false"></div></section><p class="hero-note">${HOME_NOTE}</p></div>${homeTourHtml.chartHtml}</div></section>${homeTourHtml.cardsHtml}${route.homeDropsHtml || ""}<section id="featured-artists" class="section-grid home-section" aria-labelledby="homeArtistsTitle"><div class="home-section__head"><h2 id="homeArtistsTitle">Artists on tour</h2>${anchor(
+  return `<main id="mainContent"><div id="ttc-main"><section class="hero-panel" aria-labelledby="heroTitle"><div class="hero-copy-block"><h1 class="hero-title" id="heroTitle">${HOME_HEADLINE}</h1><p class="hero-subcopy">${HOME_SUBCOPY}</p><form class="hero-search-form" role="search" aria-label="Search artists, events, and guides"><label class="sr-only" for="site-search">Search by artist, city, country, venue, or tour</label><input class="hero-search-input" type="search" id="site-search" name="q" placeholder="Artist, city or venue" aria-label="Search by artist, city, country, venue, or tour" autocomplete="off" spellcheck="false" enterkeyhint="search" /><button class="button button-primary hero-search-submit" type="submit">Search</button></form></div><section id="search-widget" class="search-section" aria-labelledby="searchSectionTitle" hidden><h2 id="searchSectionTitle" class="home-search-title">Search results</h2><p id="searchWidgetIntro" class="sr-only">Matches from checked artists, upcoming dates, and buying guides.</p><div class="search-results" role="region" aria-label="Search results" aria-live="polite" aria-atomic="false"></div></section></section>${renderHomepagePriceAnswers(route, catalog, events, env)}<section id="featured-artists" class="section-grid home-section" aria-labelledby="homeArtistsTitle"><div class="home-section__head"><h2 id="homeArtistsTitle">Artists on tour</h2>${anchor(
     "All artists",
     HOME_PRIMARY_CTA_HREF,
     "text-link"
-  )}</div>${renderHomepageArtistLinks(catalog, events)}${renderHomepageCityRuns(route.homeCityRuns, catalog, events, homeAvailability(env))}${route.thisWeekHtml || ""}<p class="home-browse">${anchor("Cities", "/cities", "text-link")} · ${anchor("Venues", "/venues", "text-link")} · ${anchor("On sale next", ONSALE_CALENDAR_PATH, "text-link")} · ${anchor(`${TOURS_HUB_YEAR} tours`, TOURS_HUB_PATH, "text-link")}</p></section>${renderHomepagePriceGuideLinks(route.priceGuideDirectory)}<section class="section-grid home-section" aria-labelledby="homeBuyingGuidesTitle"><div class="home-section__head"><h2 id="homeBuyingGuidesTitle">Buying guides</h2>${anchor(
+  )}</div>${renderHomepageArtistLinks(catalog, events)}${renderHomepageCityRuns(route.homeCityRuns, catalog)}${route.thisWeekHtml || ""}<p class="home-browse">${anchor("Cities", "/cities", "text-link")} · ${anchor("Venues", "/venues", "text-link")} · ${anchor("On sale next", ONSALE_CALENDAR_PATH, "text-link")} · ${anchor(`${TOURS_HUB_YEAR} tours`, TOURS_HUB_PATH, "text-link")}</p></section>${renderHomepagePriceGuideLinks(route.priceGuideDirectory)}<section class="section-grid home-section" aria-labelledby="homeBuyingGuidesTitle"><div class="home-section__head"><h2 id="homeBuyingGuidesTitle">Buying guides</h2>${anchor(
     "All guides",
     "/guides",
     "text-link"
   )}</div>${renderHomepageGuideLinks()}${
     route.blogPromotable ? `<p class="home-browse">${anchor("Read the blog", BLOG_INDEX_PATH, "text-link")}</p>` : ""
-  }</section><details class="home-more home-about" id="how-it-works"><summary>How Tour Ticket Compare works</summary><div class="card-grid what-you-can-do"><h2 id="whatYouCanDoTitle" class="sr-only">How it works</h2>${HOME_STEPS.map(
+  }</section><details class="home-more home-about" id="how-it-works"><summary>How it works and how the site stays honest</summary><div class="card-grid what-you-can-do"><h2 id="whatYouCanDoTitle" class="sr-only">How it works</h2>${HOME_STEPS.map(
     (step) =>
       `<article class="info-card"><h3>${escapeHtml(step.title)}</h3><p>${escapeHtml(step.body)}</p>${anchor(step.ctaLabel, step.href, "text-link")}</article>`
-  ).join("")}</div><div class="nested-panel trust-section"><h2 id="trustTitle">Independent, with every link checked</h2><p>Tour Ticket Compare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.</p><p>Coverage is strongest in the United States, with selected UK, Europe, and Canada dates.</p><p>Learn more: ${anchor("How it works", "/how-it-works", "text-link")} • ${anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")}</p></div><div class="nested-panel home-faq"><h2 id="homeFaqTitle">FAQ</h2>${HOME_FAQ.map(
+  ).join("")}</div><div class="nested-panel trust-section"><h2 id="trustTitle">How the site stays honest</h2><p>Tour Ticket Compare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.</p><p>Coverage is strongest in the United States, with selected UK, Europe, and Canada dates.</p><p>Learn more: ${anchor("How it works", "/how-it-works", "text-link")} • ${anchor("Affiliate disclosure", "/affiliate-disclosure", "text-link")}</p></div><div class="nested-panel home-faq"><h2 id="homeFaqTitle">FAQ</h2>${HOME_FAQ.map(
     ([question, answer]) => `<h3>${escapeHtml(question)}</h3><p>${escapeHtml(answer)}</p>`
   ).join("")}</div><div class="action-row">${anchor(
     HOME_PRIMARY_CTA_LABEL,
@@ -10852,10 +10813,10 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
     // the preload only moves discovery earlier for the homepage's critical CSS.
     next = next.replace(
       '<link rel="stylesheet" href="/styles.css?v=20261227a" />',
-      '<link rel="preload" as="style" href="/ttc-home.css?v=20261229a" />\n    <link rel="stylesheet" href="/styles.css?v=20261227a" />'
+      '<link rel="preload" as="style" href="/ttc-home.css?v=20261023b" />\n    <link rel="stylesheet" href="/styles.css?v=20261227a" />'
     );
-    next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261229a" /></head>');
-    next = next.replace("</body>", '<script src="/ttc-home.js?v=20261229a" defer></script></body>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/ttc-home.css?v=20261023b" /></head>');
+    next = next.replace("</body>", '<script src="/ttc-home.js?v=20261127a" defer></script></body>');
   }
   return next;
 }
@@ -11365,8 +11326,7 @@ async function renderRequest(context) {
   let tourPriceHistory = new Map();
   let finalListedPrices = new Map();
   let renderEvents = events;
-  let homeTours = null;
-  let homeMoverRowsPromise = null;
+  let homePickSlugs = null;
   let homeCityRuns = null;
   let onsalePicks = null;
   let weekPicks = null;
@@ -11432,14 +11392,13 @@ async function renderRequest(context) {
       guideBuyPicks = guideBuyCandidates(catalog, events, (artist) => artistPageIndexable(guideMeta.get(slugify(artist.slug)), events, artist.slug));
       priceCandidates = guideBuyPicks.map(({ show }) => show);
     } else if (route.path === "/") {
-      homeTours = await homeTourList(catalog, events, env);
-      homeMoverRowsPromise = fetchPriceMoverRows(env?.DEMAND_DB || env?.DB, Date.now(), "", HOME_DROP_READ).catch(() => []);
+      homePickSlugs = await homepagePickSlugs(catalog, events, env);
       const homeMeta = await loadArtistsMeta(env);
       homeCityRuns = deriveHomeCityRuns(
         events,
         homeMeta.filter((artist) => artist && artistPageIndexable(artist, events, slugify(artist.slug))).map((artist) => slugify(artist.slug))
       );
-      priceCandidates = [...homeTours.flatMap(({ shows }) => shows), ...homeCityRuns.slice(0, HOMEPAGE_CITY_RUNS).flatMap((run) => homeCityRunShows(run, events))];
+      priceCandidates = homePickSlugs.map((slug) => futureShowsForArtist(events, slug, 1)[0]).filter(Boolean);
     } else {
       priceCandidates = publishableFutureShows(events, 6);
     }
@@ -11534,14 +11493,7 @@ async function renderRequest(context) {
     (route.path === "/" || route.path === "/guides") &&
     blogIndexIndexable(deriveBlogPosts(await loadBlogContent(env)));
   let renderRoute = promotesBlog ? { ...route, blogPromotable: true } : route;
-  if (homeTours) {
-    const homeSlugs = (await loadArtistsMeta(env)).filter((artist) => artist && !artist.demoted && artistPageIndexable(artist, events, slugify(artist.slug))).map((artist) => slugify(artist.slug));
-    renderRoute = {
-      ...renderRoute,
-      homeTours,
-      homeDropsHtml: renderHomeDropsHtml(derivePriceMovers((await homeMoverRowsPromise) || [], events, catalog, homeSlugs).movers)
-    };
-  }
+  if (homePickSlugs) renderRoute = { ...renderRoute, homePickSlugs };
   if (homeCityRuns?.length) renderRoute = { ...renderRoute, homeCityRuns };
   if (guideBuyPicks?.length) {
     const pricedGuidePicks = guideBuyPicks.map(({ artist, show }) => ({ artist, show: renderEvents.find((event) => String(event?.id || "") === String(show.id || "")) || show }));

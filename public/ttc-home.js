@@ -7,9 +7,9 @@
   "use strict";
 
   // >>> homepage-proposition >>>
-  const HOME_HEADLINE = "Find the cheapest concert tickets";
-  const HOME_SUBCOPY = "Compare prices across tour dates, cities and ticket sellers.";
-  const HOME_NOTE = "Listed prices where available. Fees differ, so check the total on the ticket site.";
+  const HOME_HEADLINE = "Find your show. Compare ticket prices side by side.";
+  const HOME_SUBCOPY =
+    "Pick an artist and date to see each site's listed price, where available, and when it was checked. Confirm the total on the ticket site.";
   const HOME_PRIMARY_CTA_LABEL = "Compare a show";
   const HOME_PRIMARY_CTA_HREF = "/artists";
   const HOME_STEPS = [
@@ -37,7 +37,6 @@
   var proposition = Object.freeze({
     headline: HOME_HEADLINE,
     subcopy: HOME_SUBCOPY,
-    note: HOME_NOTE,
     label: HOME_PRIMARY_CTA_LABEL,
     href: HOME_PRIMARY_CTA_HREF,
     steps: HOME_STEPS
@@ -322,114 +321,7 @@
     container.appendChild(list);
   }
 
-  // The price chart: the server prints every tour's bars and the first is
-  // showing. This lets a visitor pick a tour or slide across its nights, and
-  // moves to the next tour every few seconds until they touch it, pause it,
-  // scroll away or ask for reduced motion.
-  function bootChart() {
-    var chart = document.querySelector("[data-home-chart]");
-    if (!chart) return;
-    var tours = Array.prototype.slice.call(chart.querySelectorAll("[data-tour]"));
-    var picks = Array.prototype.slice.call(chart.querySelectorAll("[data-tour-pick]"));
-    var calm = window.matchMedia("(prefers-reduced-motion: reduce)");
-    var playing = tours.length > 1 && !calm.matches;
-    var held = false;
-    var visible = true;
-    var at = 0;
-    var play = null;
-
-    function stop() { playing = false; paintPlay(); }
-    function paintPlay() {
-      if (!play) return;
-      play.innerHTML = playing
-        ? '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" d="M1 0h3v12H1zM8 0h3v12H8z"/></svg>Pause'
-        : '<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path fill="currentColor" d="M1 0l11 6-11 6z"/></svg>Play';
-      play.setAttribute("aria-label", playing ? "Pause the changing tours" : "Play through the tours");
-    }
-
-    function showNight(tour, index) {
-      var plot = tour.querySelector(".hm-plot");
-      var bars = plot.querySelectorAll("i");
-      var bar = bars[index];
-      if (!bar) return;
-      var cells = bar.dataset.n.split("|");
-      var best = index === Number(plot.dataset.best);
-      bars.forEach(function (node, i) { node.classList.toggle("sel", i === index); });
-      var cap = tour.querySelector(".hm-cap");
-      cap.classList.toggle("is-best", best);
-      cap.href = "/artists/" + tour.dataset.tour + "#" + cells[4];
-      var figure = cap.querySelector("b");
-      var code = /^([A-Z]{3})([\s\u00a0].*)$/.exec(cells[0]);
-      figure.textContent = code ? code[2] : cells[0] || "No price yet";
-      if (code) {
-        var cur = document.createElement("span");
-        cur.className = "cur";
-        cur.textContent = code[1];
-        figure.prepend(cur);
-      }
-      cap.querySelector("strong").hidden = !best;
-      cap.querySelector("[data-cap-when]").textContent = [cells[1], cells[2]].filter(Boolean).join(", ");
-      cap.querySelector("[data-cap-seller]").textContent = cells[3];
-      var slider = plot.querySelector("input");
-      if (slider) slider.setAttribute("aria-valuetext", [cells[1], cells[2], cells[0] || "no price yet", cells[3]].filter(Boolean).join(", "));
-    }
-
-    function showTour(index) {
-      at = index;
-      tours.forEach(function (tour, i) { tour.hidden = i !== index; });
-      picks.forEach(function (button, i) {
-        button.setAttribute("aria-pressed", String(i === index));
-        var row = button.parentNode;
-        if (i === index && row.scrollWidth > row.clientWidth) row.scrollTo({ left: button.offsetLeft - row.offsetLeft - 14, behavior: calm.matches ? "auto" : "smooth" });
-      });
-      var plot = tours[index].querySelector(".hm-plot");
-      var slider = plot.querySelector("input");
-      slider.value = plot.dataset.best;
-      showNight(tours[index], Number(plot.dataset.best));
-      chart.classList.remove("grow");
-      void chart.offsetWidth;
-      chart.classList.add("grow");
-    }
-
-    tours.forEach(function (tour) {
-      var plot = tour.querySelector(".hm-plot");
-      var slider = document.createElement("input");
-      slider.type = "range";
-      slider.min = "0";
-      slider.max = String(plot.querySelectorAll("i").length - 1);
-      slider.value = plot.dataset.best;
-      slider.setAttribute("aria-label", "Nights, in date order");
-      slider.addEventListener("input", function () { stop(); showNight(tour, Number(slider.value)); });
-      plot.appendChild(slider);
-      showNight(tour, Number(plot.dataset.best));
-      var hint = tour.querySelector("[data-slide-hint]");
-      if (hint) hint.hidden = false;
-    });
-    picks.forEach(function (button, index) {
-      button.addEventListener("click", function () { stop(); showTour(index); });
-    });
-    if (tours.length > 1) {
-      play = document.createElement("button");
-      play.type = "button";
-      play.className = "hm-play";
-      play.addEventListener("click", function () { playing = !playing; paintPlay(); });
-      chart.appendChild(play);
-      paintPlay();
-      chart.addEventListener("mouseenter", function () { held = true; });
-      chart.addEventListener("mouseleave", function () { held = false; });
-      if ("IntersectionObserver" in window) new IntersectionObserver(function (entries) { visible = entries[entries.length - 1].isIntersecting; }, { threshold: 0.5 }).observe(chart);
-      window.setInterval(function () {
-        if (!playing || held || !visible || document.hidden) return;
-        // Never move the chart from under a keyboard user.
-        var focus = document.activeElement;
-        if (focus && focus !== play && chart.contains(focus)) return;
-        showTour((at + 1) % tours.length);
-      }, 6000);
-    }
-  }
-
   function boot() {
-    bootChart();
     var main = document.getElementById("ttc-main");
     var form = main && main.querySelector(".hero-search-form");
     var input = form && form.querySelector("input[type=search]");

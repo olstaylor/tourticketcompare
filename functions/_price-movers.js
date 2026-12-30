@@ -48,23 +48,17 @@ const dayDiff = (a, b) => Math.round((dayMs(a) - dayMs(b)) / DAY_MS);
  * Daily rollup rows for the stored top-priority shows, 45 days back. SELECT only.
  * With `artistSlug`, one artist's rows through the (artist_slug, observed_date)
  * index: the whole-table read is about 700k rows, and each artist's price-drop
- * feed was paying it (2026-12-24). With `topRank` and `days`, only that many of
- * the highest-priority shows over that many days, through the per-event index:
- * the homepage's read.
+ * feed was paying it (2026-12-24).
  */
-export async function fetchPriceMoverRows(db, now = Date.now(), artistSlug = "", { topRank = 0, days = 45 } = {}) {
+export async function fetchPriceMoverRows(db, now = Date.now(), artistSlug = "") {
   if (!db || typeof db.prepare !== "function") return [];
   const asOf = new Date(now).toISOString().slice(0, 10);
   const sites = [...PRICE_MOVERS_SITES.keys()];
   const marks = sites.map((_, i) => `?${i + 2}`).join(",");
   const byArtist = artistSlug ? ` AND d.artist_slug = ?${sites.length + 2}` : "";
-  // CROSS JOIN fixes the join order in SQLite: the few priority shows first.
-  const from = topRank
-    ? `show_priority sp CROSS JOIN provider_pricing_daily d ON d.event_id = sp.event_id WHERE sp.rank <= ${Math.trunc(topRank)} AND`
-    : "provider_pricing_daily d JOIN show_priority sp ON sp.event_id = d.event_id WHERE";
   const result = await db
     .prepare(
-      `SELECT d.event_id, d.artist_slug, d.provider, d.source, d.currency, d.observed_date, d.low_price_min, d.low_price_last, d.last_observed_at, sp.rank priority_rank FROM ${from} d.observed_date >= date(?1,'-${Math.trunc(days)} day') AND d.provider IN (${marks})${byArtist} ORDER BY d.event_id, d.provider, d.source, d.currency, d.observed_date`
+      `SELECT d.event_id, d.artist_slug, d.provider, d.source, d.currency, d.observed_date, d.low_price_min, d.low_price_last, d.last_observed_at, sp.rank priority_rank FROM provider_pricing_daily d JOIN show_priority sp ON sp.event_id = d.event_id WHERE d.observed_date >= date(?1,'-45 day') AND d.provider IN (${marks})${byArtist} ORDER BY d.event_id, d.provider, d.source, d.currency, d.observed_date`
     )
     .bind(asOf, ...sites, ...(artistSlug ? [artistSlug] : []))
     .all();
@@ -142,7 +136,6 @@ export function derivePriceMovers(rows, events, catalog, indexableSlugs = null, 
       toDate: trimmed(latest.observed_date),
       capturedAt: new Date(latestAt).toISOString(),
       dropShare: (from - to) / from,
-      points: between.map((row) => Number(row.low_price_last)),
       priorityRank: Number.isFinite(Number(latest.priority_rank)) ? Number(latest.priority_rank) : 9999,
       path: `/artists/${slug}#show-${trimmed(event.id).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "")}`
     });

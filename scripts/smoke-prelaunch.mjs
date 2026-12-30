@@ -31,7 +31,7 @@ const EDGE_CACHEABLE_ROUTES = new Set([
   "/terms"
 ]);
 const expectedH1 = new Map([
-  ["/", "Find the cheapest concert tickets"],
+  ["/", "Find your show. Compare ticket prices side by side."],
   ["/artists", "Tracked artists"],
   ["/cities", "Concerts by city"],
   ["/on-sale", "Concert tickets going on sale"],
@@ -68,8 +68,8 @@ const expectedTitle = new Map([
 ]);
 const homepageDescription = "Compare ticket prices for the show you want. Choose an artist and date, see each ticket site's listed price where available, then check the total.";
 const APP_ASSET_VERSION = "20261229a";
-const TTC_HOME_ASSET_VERSION = "20261229a";
-const TTC_HOME_JS_ASSET_VERSION = "20261229a";
+const TTC_HOME_ASSET_VERSION = "20261023b";
+const TTC_HOME_JS_ASSET_VERSION = "20261127a";
 const TTC_SHELL_ASSET_VERSION = "20261229b";
 const SHELL_SCRIPT_ASSET_VERSION = "20261229a";
 const EXPECTED_CSP = "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com; style-src 'self'; script-src 'self' 'sha256-kHeWCj29Ws6APptXbU360N2/swJwl7jTRo//eaLVdFc=' 'sha256-hiafP48B+IbaRS4eV8ZCLKMYQrIQfcpz4poJ/k9QCwk=' https://*.googletagmanager.com https://utt.impactcdn.com https://emrldtp.cc https://static.cloudflareinsights.com https://www.clarity.ms https://scripts.clarity.ms; connect-src 'self' https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://utt.impactcdn.com https://emrldtp.cc https://cloudflareinsights.com https://*.clarity.ms https://c.bing.com; base-uri 'self'; frame-ancestors 'none'; object-src 'none'";
@@ -1651,8 +1651,8 @@ assert(
   "homepage search order must not depend on the order events-index.json happens to be in",
 );
 assert(!ttcHomeJs.includes("main.replaceChildren") && !ttcHomeJs.includes('getElementById("ttc-main").innerHTML'), "homepage enhancement must not replace the server-rendered visual DOM");
-assert(ttcHomeJs.includes("Find the cheapest concert tickets"), "homepage should lead with the comparison intent");
-assert(ttcHomeJs.includes("check the total on the ticket site."), "homepage should tell fans where the final total is confirmed");
+assert(ttcHomeJs.includes("Find your show. Compare ticket prices side by side."), "homepage should lead with the comparison intent");
+assert(ttcHomeJs.includes("Confirm the total on the ticket site."), "homepage should tell fans where the final total is confirmed");
 assert(!ttcHomeJs.includes("human-checked") && !ttcHomeJs.includes("reviewed by a human"), "homepage should not claim every automated verification is performed by a human");
 assert(!ttcHomeJs.includes("statsSection(DATA)"), "homepage should not render the stale statistics strip");
 assert(!ttcHomeJs.includes("never show live prices"), "homepage should not make an absolute no-price claim that contradicts approved snapshot support");

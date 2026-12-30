@@ -44,6 +44,8 @@ body .tour-page .night-head h2 { margin: 0; font-size: 1.4rem; font-weight: 750;
 .night-filters:has(input) select { flex: 0 1 45%; max-width: 180px; }
 .tour-page .night-key, .tour-page .night-note { margin: 8px 0 10px; max-width: none; font-size: .86rem; line-height: 1.45; color: var(--mut); }
 .night-key span { white-space: nowrap; }
+/* Beside the sort button the first sentence has to wrap on a phone. */
+.night-tools .night-key span:first-child { white-space: normal; }
 .night-key span:first-child { margin-right: 6px; }
 .night-tools { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 6px 0; }
 .tour-page .night-tools .night-key { margin: 0; }

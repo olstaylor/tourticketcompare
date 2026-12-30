@@ -4577,6 +4577,62 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-stick-figure",
     redirectUrl: "https://seatgeek.com/stick-figure-tickets",
     verified: true
+  },
+  "ricardo-arjona:ticketmaster": {
+    artistSlug: "ricardo-arjona",
+    provider: "ticketmaster",
+    linkId: "tm-artist-ricardo-arjona",
+    redirectUrl: "https://www.ticketmaster.com/ricardo-arjona-tickets/artist/759981",
+    verified: true
+  },
+  "ricardo-arjona:seatgeek": {
+    artistSlug: "ricardo-arjona",
+    provider: "seatgeek",
+    linkId: "sg-artist-ricardo-arjona",
+    redirectUrl: "https://seatgeek.com/ricardo-arjona-tickets",
+    verified: true
+  },
+  "judas-priest:ticketmaster": {
+    artistSlug: "judas-priest",
+    provider: "ticketmaster",
+    linkId: "tm-artist-judas-priest",
+    redirectUrl: "https://www.ticketmaster.com/judas-priest-tickets/artist/807246",
+    verified: true
+  },
+  "judas-priest:seatgeek": {
+    artistSlug: "judas-priest",
+    provider: "seatgeek",
+    linkId: "sg-artist-judas-priest",
+    redirectUrl: "https://seatgeek.com/judas-priest-tickets",
+    verified: true
+  },
+  "third-day:ticketmaster": {
+    artistSlug: "third-day",
+    provider: "ticketmaster",
+    linkId: "tm-artist-third-day",
+    redirectUrl: "https://www.ticketmaster.com/third-day-tickets/artist/779803",
+    verified: true
+  },
+  "third-day:seatgeek": {
+    artistSlug: "third-day",
+    provider: "seatgeek",
+    linkId: "sg-artist-third-day",
+    redirectUrl: "https://seatgeek.com/third-day-tickets",
+    verified: true
+  },
+  "for-king-country:ticketmaster": {
+    artistSlug: "for-king-country",
+    provider: "ticketmaster",
+    linkId: "tm-artist-for-king-country",
+    redirectUrl: "https://www.ticketmaster.com/for-king-country-tickets/artist/1696962",
+    verified: true
+  },
+  "for-king-country:seatgeek": {
+    artistSlug: "for-king-country",
+    provider: "seatgeek",
+    linkId: "sg-artist-for-king-country",
+    redirectUrl: "https://seatgeek.com/for-king-country-tickets",
+    verified: true
   }
 };
 

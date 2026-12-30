@@ -542908,5 +542908,4848 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407921",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407921/Sam-Fender-tickets-Wed-May-5-2027-Stumptown-Music-Hall"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-ontario-vv170z_9gkbvfjdw",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-02-26T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900657EB4526EFD",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/ontario-california-toyota-arena-ontario-2027-02-25-8-pm/concert/19000185",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900657EB4526EFD",
+        "discovery_event_id": "vv170Z_9GkBVfJDW",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv170Z_9GkBVfJDW",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-inglewood-vv1k0z_90kg7ywkl",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "Kia Forum",
+    "datetime_iso": "2027-02-27T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900657906E7D4EB",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/inglewood-california-kia-forum-2027-02-26-8-pm/concert/18999550",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900657906E7D4EB",
+        "discovery_event_id": "vv1k0Z_90kG7yWKl",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1k0Z_90kG7yWKl",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-san-jose-g5vyz_9n-d8bc",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "SAP Center at San Jose",
+    "datetime_iso": "2027-03-05T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C006578E1ED0EAD",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/san-jose-california-sap-center-at-san-jose-2027-03-04-8-pm/concert/18999494",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C006578E1ED0EAD",
+        "discovery_event_id": "G5vYZ_9N-D8Bc",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_9N-D8Bc",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-las-vegas-z7r9jz1aaaipv",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Michelob Ultra Arena",
+    "datetime_iso": "2027-03-07T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAIpv",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/las-vegas-nevada-michelob-ultra-arena-at-mandalay-bay-resort-casino-2027-03-06-8-pm/concert/19008690",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAIpv",
+        "discovery_event_id": "Z7r9jZ1AAAIpv",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAIpv",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-west-valley-city-g5vzz_9nj1pxn",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "West Valley City",
+    "country": "United States Of America",
+    "venue": "Canyon View Credit Union Stage at Maverik Center",
+    "datetime_iso": "2027-03-08T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E006578DC2968AA",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-west-valley-city-utah-03-07-2027/event/1E006578DC2968AA",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/west-valley-city-utah-maverik-center-2027-03-07-8-pm/concert/18999528",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-west-valley-city-utah-03-07-2027/event/1E006578DC2968AA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006578DC2968AA",
+        "discovery_event_id": "G5vzZ_9Nj1pxn",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-west-valley-city-utah-03-07-2027/event/1E006578DC2968AA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_9Nj1pxn",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-tucson-1a_zk4ygkd17vwo",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Tucson",
+    "country": "United States Of America",
+    "venue": "Tucson Arena",
+    "datetime_iso": "2027-03-10T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "19006579CA134CA0",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/tucson-arizona-tucson-arena-2027-03-09-8-pm/concert/18999489",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006579CA134CA0",
+        "discovery_event_id": "1A_Zk4yGkd17VwO",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_Zk4yGkd17VwO",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-fort-worth-vvg1yz_9l24pio",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Fort Worth",
+    "country": "United States Of America",
+    "venue": "Ariat Arena",
+    "datetime_iso": "2027-03-13T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C006577CF565A20",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/fort-worth-texas-ariat-arena-2027-03-12-8-pm/concert/19005398",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C006577CF565A20",
+        "discovery_event_id": "vvG1YZ_9L24PIO",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_9L24PIO",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-austin-g5diz_9e20qet",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "Moody Center ATX",
+    "datetime_iso": "2027-03-14T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006579CF91A9FF",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/austin-texas-moody-center-atx-2027-03-13-8-pm/concert/19005910",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006579CF91A9FF",
+        "discovery_event_id": "G5dIZ_9E20QET",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_9E20QET",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Aisle Offer",
+        "start": "2026-12-04T16:00:00Z",
+        "end": "2027-03-14T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-miami-vvg1vz_pr4ppr-",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Miami",
+    "country": "United States Of America",
+    "venue": "Nu Stadium",
+    "datetime_iso": "2027-03-21T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006567955A5BE1",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/miami-florida-miami-freedom-park-2027-03-20-8-pm/concert/18786248",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006567955A5BE1",
+        "discovery_event_id": "vvG1VZ_pr4pPR-",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_pr4pPR-",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-newark-vv1aezk4zgkdgr_fo",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Newark",
+    "country": "United States Of America",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-03-26T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "02006578CC799511",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/newark-new-jersey-prudential-center-2027-03-25-8-pm/concert/18999530",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006578CC799511",
+        "discovery_event_id": "vv1AeZk4zGkdGr_fo",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZk4zGkdGr_fo",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-rosemont-vv1a7zk4ygkdakusx",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Allstate Arena",
+    "datetime_iso": "2027-04-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "04006579C94F6C7E",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/rosemont-illinois-allstate-arena-2027-04-02-8-pm/concert/18999651",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006579C94F6C7E",
+        "discovery_event_id": "vv1A7Zk4yGkdaKUsX",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999651,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/rosemont-illinois-allstate-arena-2027-04-02-8-pm/concert/18999651",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7Zk4yGkdaKUsX",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Preferred Seating",
+        "start": "2026-12-04T16:00:00Z",
+        "end": "2027-04-03T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-hartford-z7r9jz1a7jn1o",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona",
+    "city": "Hartford",
+    "country": "United States Of America",
+    "venue": "PeoplesBank Arena",
+    "datetime_iso": "2027-04-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1A7jN1o",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7jN1o",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/hartford-connecticut-peoplesbank-arena-2027-04-08-8-pm/concert/17741534",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7jN1o",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1A7jN1o",
+        "discovery_event_id": "Z7r9jZ1A7jN1o",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7jN1o",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 17741534,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/hartford-connecticut-peoplesbank-arena-2027-04-08-8-pm/concert/17741534",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1A7jN1o",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-boston-vv177z_pgkmognjo",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "TD Garden",
+    "datetime_iso": "2027-04-10T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0100656DE0D639A0",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/boston-massachusetts-td-garden-2027-04-09-8-pm/concert/18999508",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100656DE0D639A0",
+        "discovery_event_id": "vv177Z_pGkMOgNJO",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999508,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/boston-massachusetts-td-garden-2027-04-09-8-pm/concert/18999508",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_pGkMOgNJO",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-baltimore-16vfz_9jpg7nsk_",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Baltimore",
+    "country": "United States Of America",
+    "venue": "CFG Bank Arena",
+    "datetime_iso": "2027-04-12T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1500657996AB34D9",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/baltimore-maryland-cfg-bank-arena-2027-04-11-8-pm/concert/18999485",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500657996AB34D9",
+        "discovery_event_id": "16vfZ_9JpG7nSK_",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999485,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/baltimore-maryland-cfg-bank-arena-2027-04-11-8-pm/concert/18999485",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16vfZ_9JpG7nSK_",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-duluth-vvg1zz_9xzd9ql",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Duluth",
+    "country": "United States Of America",
+    "venue": "Gas South Arena",
+    "datetime_iso": "2027-04-16T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E006578B8ED76AB",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/duluth-georgia-gas-south-arena-2027-04-15-8-pm/concert/18999614",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E006578B8ED76AB",
+        "discovery_event_id": "vvG1zZ_9xzD9Ql",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999614,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/duluth-georgia-gas-south-arena-2027-04-15-8-pm/concert/18999614",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_9xzD9Ql",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-nashville-g5viz_9xzkhv5",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "Bridgestone Arena",
+    "datetime_iso": "2027-04-17T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006578B84DBD0B",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/nashville-tennessee-bridgestone-arena-2027-04-16-8-pm/concert/18999535",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006578B84DBD0B",
+        "discovery_event_id": "G5viZ_9xzKhV5",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999535,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/nashville-tennessee-bridgestone-arena-2027-04-16-8-pm/concert/18999535",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_9xzKhV5",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-greensboro-g5evz_9xi7ihz",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Greensboro",
+    "country": "United States Of America",
+    "venue": "First Horizon Coliseum",
+    "datetime_iso": "2027-04-19T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D006578AC1286C0",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-18-8-pm/concert/18999521",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006578AC1286C0",
+        "discovery_event_id": "G5eVZ_9xi7IhZ",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999521,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-18-8-pm/concert/18999521",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_9xi7IhZ",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-judas-priest-2027-boston-vv1avzkp7gkdnlvae",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "MGM Music Hall at Fenway",
+    "datetime_iso": "2027-04-29T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "01006584E3AF4242",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-29-7-30-pm/concert/19083242",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "01006584E3AF4242",
+        "discovery_event_id": "vv1AvZkp7GkdNlVae",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AvZkp7GkdNlVae",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-23T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-atlantic-city-vv17fz_bgkneffti",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Atlantic City",
+    "country": "United States Of America",
+    "venue": "Ovation Hall at Ocean Casino Resort",
+    "datetime_iso": "2027-05-01T01:00:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "0200658A82214FE8",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/atlantic-city-new-jersey-ovation-hall-at-ocean-resort-casino-2027-04-30-9-pm/concert/19083243",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200658A82214FE8",
+        "discovery_event_id": "vv17FZ_bGkneFfTI",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_bGkneFfTI",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-24T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-uncasville-g5vvz_bnwbp4j",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Uncasville",
+    "country": "United States Of America",
+    "venue": "Mohegan Sun Arena",
+    "datetime_iso": "2027-05-02T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1D00658AB2EA5566",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/uncasville-connecticut-mohegan-sun-arena-2027-05-02-7-30-pm/concert/19083241",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D00658AB2EA5566",
+        "discovery_event_id": "G5vVZ_bnwBP4J",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_bnwBP4J",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-26T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-youngstown-vv1aazkpfgkd_mqi6",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest:  Only The Strong Survive Tour",
+    "city": "Youngstown",
+    "country": "United States Of America",
+    "venue": "Covelli Centre",
+    "datetime_iso": "2027-05-04T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "05006588D9DDAA07",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/youngstown-ohio-covelli-centre-2027-05-04-7-30-pm/concert/19083244",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "05006588D9DDAA07",
+        "discovery_event_id": "vv1AAZkpFGkd_MQI6",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AAZkpFGkd_MQI6",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-28T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-johnstown-1avbz_bgklqx3vf",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Johnstown",
+    "country": "United States Of America",
+    "venue": "1st SUMMIT ARENA at Cambria County War Memorial",
+    "datetime_iso": "2027-05-05T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1600658ADAF92048",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/johnstown-pennsylvania-1st-summit-arena-at-cambria-county-war-memorial-2027-05-05-7-30-pm/concert/19083245",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600658ADAF92048",
+        "discovery_event_id": "1AvbZ_bGklQX3vF",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_bGklQX3vF",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-29T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-cherokee-g5evz_bemziok",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Cherokee",
+    "country": "United States Of America",
+    "venue": "Harrah's Cherokee Resort Event Center",
+    "datetime_iso": "2027-05-08T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "2D006589EE028813",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/cherokee-north-carolina-harrah-s-cherokee-resort-event-center-2027-05-08-7-30-pm/concert/19083249",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006589EE028813",
+        "discovery_event_id": "G5eVZ_bEmZIOK",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_bEmZIOK",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-02T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-maryland-heights-vv17bz_bgkmn6rif",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive",
+    "city": "Maryland Heights",
+    "country": "United States Of America",
+    "venue": "Saint Louis Music Park",
+    "datetime_iso": "2027-05-11T00:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0600658BA31EFB14",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/maryland-heights-missouri-saint-louis-music-park-2027-05-10-7-30-pm/concert/19083254",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600658BA31EFB14",
+        "discovery_event_id": "vv17bZ_bGkmN6Rif",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_bGkmN6Rif",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-04T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-cincinnati-1apzkpagkdagxgc",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Cincinnati",
+    "country": "United States Of America",
+    "venue": "PNC PAVILION",
+    "datetime_iso": "2027-05-11T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "16006589C533ED6D",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/cincinnati-ohio-pnc-pavilion-2027-05-11-7-30-pm/concert/19083255",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006589C533ED6D",
+        "discovery_event_id": "1ApZkpaGkdAGXgc",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpaGkdAGXgc",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-05T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-indianapolis-vv1kfz_bxbg7wvj9",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Indianapolis",
+    "country": "United States Of America",
+    "venue": "Everwise Amphitheater at White River State Park",
+    "datetime_iso": "2027-05-13T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "0500658898CB4717",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-05-13-7-30-pm/concert/19083258",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0500658898CB4717",
+        "discovery_event_id": "vv1kfZ_bxbG7wVj9",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kfZ_bxbG7wVj9",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-16T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-07T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-charlotte-g5evz_b8twht-",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Truliant Amphitheater",
+    "datetime_iso": "2027-05-15T22:45:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "2D00658429CBCA61",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/charlotte-north-carolina-truliant-amphitheater-2027-05-15-6-45-pm/concert/19083260",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D00658429CBCA61",
+        "discovery_event_id": "G5eVZ_b8twHt-",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_b8twHt-",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-09T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-pikeville-1avbz_bgklnsdzv",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Pikeville",
+    "country": "United States Of America",
+    "venue": "Appalachian Wireless Arena (Formerly Eastern Kentucky Expo Ctr)",
+    "datetime_iso": "2027-05-18T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1600658AEAC43E01",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/pikeville-kentucky-appalachian-wireless-arena-2027-05-18-7-30-pm/concert/19083261",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600658AEAC43E01",
+        "discovery_event_id": "1AvbZ_bGklnsdzv",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083261,
+        "url": "https://seatgeek.com/judas-priest-tickets/pikeville-kentucky-appalachian-wireless-arena-2027-05-18-7-30-pm/concert/19083261",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_bGklnsdzv",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-12T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-saginaw-vv1afzkp6gkdzrfhy",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Saginaw",
+    "country": "United States Of America",
+    "venue": "Dow Event Center",
+    "datetime_iso": "2027-05-19T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "08006587C0BD46F9",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/saginaw-michigan-the-dow-event-center-2027-05-19-7-30-pm/concert/19083262",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "08006587C0BD46F9",
+        "discovery_event_id": "vv1AFZkp6GkdZRfhy",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083262,
+        "url": "https://seatgeek.com/judas-priest-tickets/saginaw-michigan-the-dow-event-center-2027-05-19-7-30-pm/concert/19083262",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AFZkp6GkdZRfhy",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-13T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-toledo-vv1koz_bj9g7bfps",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest -  Only The Strong Survive Tour",
+    "city": "Toledo",
+    "country": "United States Of America",
+    "venue": "Huntington Center",
+    "datetime_iso": "2027-05-21T23:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "0800658997E945B3",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/toledo-ohio-huntington-center-2027-05-21-7-30-pm/concert/19083263",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0800658997E945B3",
+        "discovery_event_id": "vv1kOZ_bJ9G7BfpS",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083263,
+        "url": "https://seatgeek.com/judas-priest-tickets/toledo-ohio-huntington-center-2027-05-21-7-30-pm/concert/19083263",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kOZ_bJ9G7BfpS",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-15T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-moline-vv17bz_bgknqhgt7",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest:  \"Only The Strong Survive\"",
+    "city": "Moline",
+    "country": "United States Of America",
+    "venue": "Vibrant Arena at the Mark",
+    "datetime_iso": "2027-05-24T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0600658A9AF0CFC4",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/moline-illinois-vibrant-arena-at-the-mark-2027-05-23-7-pm/concert/19083266",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600658A9AF0CFC4",
+        "discovery_event_id": "vv17bZ_bGknQHGT7",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083266,
+        "url": "https://seatgeek.com/judas-priest-tickets/moline-illinois-vibrant-arena-at-the-mark-2027-05-23-7-pm/concert/19083266",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_bGknQHGT7",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-17T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-waukee-1kf8vp-9gacgzyu",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "Waukee",
+    "country": "United States Of America",
+    "venue": "Vibrant Music Hall",
+    "datetime_iso": "2027-05-26T00:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "210065857E300C36",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/waukee-iowa-vibrant-music-hall-2027-05-25-7-30-pm/concert/19083270",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "210065857E300C36",
+        "discovery_event_id": "1kF8vP-9GACGZYU",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083270,
+        "url": "https://seatgeek.com/judas-priest-tickets/waukee-iowa-vibrant-music-hall-2027-05-25-7-30-pm/concert/19083270",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kF8vP-9GACGZYU",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-28T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-19T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-west-valley-city-g5vzz_bn3ig7p",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive Tour",
+    "city": "West Valley City",
+    "country": "United States Of America",
+    "venue": "Canyon View Credit Union Stage at Maverik Center",
+    "datetime_iso": "2027-05-28T01:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "1E00658A92A35125",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/west-valley-city-utah-maverik-center-2027-05-27-7-30-pm/concert/19083271",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E00658A92A35125",
+        "discovery_event_id": "G5vzZ_bn3Ig7P",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083271,
+        "url": "https://seatgeek.com/judas-priest-tickets/west-valley-city-utah-maverik-center-2027-05-27-7-30-pm/concert/19083271",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_bn3Ig7P",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T17:00:00Z",
+        "end": "2027-05-21T04:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-reno-1kayvpxbgaglzn8",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Reno",
+    "country": "United States Of America",
+    "venue": "Reno Events Center",
+    "datetime_iso": "2027-05-29T03:00:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "170065898CAF8A90",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/reno-nevada-reno-events-center-2027-05-28-8-pm/concert/19083273",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "170065898CAF8A90",
+        "discovery_event_id": "1kAYvPxbGAGlzn8",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083273,
+        "url": "https://seatgeek.com/judas-priest-tickets/reno-nevada-reno-events-center-2027-05-28-8-pm/concert/19083273",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kAYvPxbGAGlzn8",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-05-22T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-las-vegas-1kayvpxbgacgaub",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest - Only The Strong Survive Tour",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Fontainebleau Las Vegas",
+    "datetime_iso": "2027-05-31T02:30:00Z",
+    "tour_name": "Only The Strong Survive Tour",
+    "ticketmaster_event_id": "170065898ED49358",
+    "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
+    "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-30-7-30-pm/concert/19083240",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "170065898ED49358",
+        "discovery_event_id": "1kAYvPxbGACgaub",
+        "url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19083240,
+        "url": "https://seatgeek.com/judas-priest-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-30-7-30-pm/concert/19083240",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1kAYvPxbGACgaub",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T18:00:00Z",
+        "end": "2027-05-24T05:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-judas-priest-2027-groningen-z698xzbpz1kgsbp1a",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest – Only The Strong Survive",
+    "city": "Groningen",
+    "country": "Netherlands",
+    "venue": "Martiniplaza",
+    "datetime_iso": "2027-06-22T17:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "331625289",
+    "ticketmaster_url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "331625289",
+        "discovery_event_id": "Z698xZbpZ1kGsbP1a",
+        "url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZbpZ1kGsbP1a",
+    "timezone": "Europe/Amsterdam",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-judas-priest-2027-gliwice-z698xzqpz16vztqbfd",
+    "artist_slug": "judas-priest",
+    "artist_name": "Judas Priest",
+    "event_name": "Judas Priest: Only The Strong Survive",
+    "city": "Gliwice",
+    "country": "Poland",
+    "venue": "PreZero Arena Gliwice",
+    "datetime_iso": "2027-07-08T16:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1029698203",
+    "ticketmaster_url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1029698203",
+        "discovery_event_id": "Z698xZQpZ16vZtQbFd",
+        "url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z698xZQpZ16vZtQbFd",
+    "timezone": "Europe/Warsaw",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-clarksville-g5viz_2bd5arp",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Clarksville",
+    "country": "United States Of America",
+    "venue": "F&M Bank Arena",
+    "datetime_iso": "2027-04-02T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B0064FE832C5796",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-clarksville-tennessee-04-01-2027/event/1B0064FE832C5796",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/clarksville-tennessee-f-m-bank-arena-2027-04-01-7-pm/concert/18416398",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-clarksville-tennessee-04-01-2027/event/1B0064FE832C5796",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B0064FE832C5796",
+        "discovery_event_id": "G5viZ_2Bd5Arp",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-clarksville-tennessee-04-01-2027/event/1B0064FE832C5796",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_2Bd5Arp",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-corbin-17aov0g62ml0r5p",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Corbin",
+    "country": "United States Of America",
+    "venue": "The Corbin Arena",
+    "datetime_iso": "2027-04-02T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "160064FDEB92F2E5",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/corbin-kentucky-the-corbin-arena-2027-04-02-7-pm/concert/18415928",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "160064FDEB92F2E5",
+        "discovery_event_id": "17AOv0G62Ml0R5P",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17AOv0G62Ml0R5P",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-fort-wayne-vvg1fz_2ustibp",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Fort Wayne",
+    "country": "United States Of America",
+    "venue": "Allen County War Memorial Coliseum",
+    "datetime_iso": "2027-04-03T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "050064FDB3FEC625",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/fort-wayne-indiana-allen-county-war-memorial-coliseum-2027-04-03-7-pm/concert/18415880",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "050064FDB3FEC625",
+        "discovery_event_id": "vvG1fZ_2USTibP",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1fZ_2USTibP",
+    "timezone": "America/Indiana/Indianapolis",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-saginaw-vvg1oz_2gzyk1u",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Saginaw",
+    "country": "United States Of America",
+    "venue": "Dow Event Center",
+    "datetime_iso": "2027-04-04T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "080064FD78E532B6",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/saginaw-michigan-the-dow-event-center-2027-04-04-7-pm/concert/18415879",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "080064FD78E532B6",
+        "discovery_event_id": "vvG1OZ_2gzyK1U",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1OZ_2gzyK1U",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-port-wentworth-vvg1zz_2duajww",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Port Wentworth",
+    "country": "United States Of America",
+    "venue": "VyStar Pavilion",
+    "datetime_iso": "2027-04-08T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E0064FECD15CCBD",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/port-wentworth-georgia-port-wentworth-amphitheater-2027-04-08-7-pm/concert/18416529",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E0064FECD15CCBD",
+        "discovery_event_id": "vvG1zZ_2DuAjwW",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_2DuAjwW",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Christams 50% Off Offer",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-tampa-vvg1vz_2bgzkqg",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Tampa",
+    "country": "United States Of America",
+    "venue": "Benchmark International Arena",
+    "datetime_iso": "2027-04-09T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D0064FE8CE136B5",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/tampa-florida-benchmark-international-arena-2027-04-09-7-pm/concert/18415853",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D0064FE8CE136B5",
+        "discovery_event_id": "vvG1VZ_2BGzKQg",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_2BGzKQg",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% Off Christmas Offer",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-west-palm-beach-vvg1vz_2dk8iuu",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "West Palm Beach",
+    "country": "United States Of America",
+    "venue": "iTHINK Financial Amphitheatre",
+    "datetime_iso": "2027-04-10T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D0064FED3428DB6",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-04-10-7-pm/concert/18416005",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D0064FED3428DB6",
+        "discovery_event_id": "vvG1VZ_2DK8IUU",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_2DK8IUU",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-tallahassee-17fov0g62uqyw_5",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Tallahassee",
+    "country": "United States Of America",
+    "venue": "Donald L. Tucker Civic Center",
+    "datetime_iso": "2027-04-11T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "220064FD9DE7264B",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/tallahassee-florida-donald-l-tucker-civic-center-2027-04-11-7-pm/concert/18415901",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "220064FD9DE7264B",
+        "discovery_event_id": "17FOv0G62Uqyw_5",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17FOv0G62Uqyw_5",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-charleston-17aov0g62mcxgg_",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Charleston",
+    "country": "United States Of America",
+    "venue": "Charleston Coliseum",
+    "datetime_iso": "2027-04-15T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "160064FDCEF8CD59",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/charleston-west-virginia-charleston-coliseum-convention-center-2027-04-15-7-pm/concert/18415913",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "160064FDCEF8CD59",
+        "discovery_event_id": "17AOv0G62MCXGg_",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17AOv0G62MCXGg_",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Group Offer",
+        "start": "2026-08-14T16:00:00Z",
+        "end": "2027-04-15T23:00:00Z"
+      },
+      {
+        "name": "50% Off Christmas Offer",
+        "start": "2026-12-15T05:01:00Z",
+        "end": "2027-01-01T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-pittsburgh-17aov0g62duuwtv",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Pittsburgh",
+    "country": "United States Of America",
+    "venue": "Petersen Events Center",
+    "datetime_iso": "2027-04-16T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "160064FECDDBDFF4",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/pittsburgh-pennsylvania-petersen-events-center-2027-04-16-7-pm/concert/18415925",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "160064FECDDBDFF4",
+        "discovery_event_id": "17AOv0G62DuUWTV",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "17AOv0G62DuUWTV",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-springfield-z7r9jz1aaa8-s",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day With Very Special Guest Zach Williams & Scout And The Saints",
+    "city": "Springfield",
+    "country": "United States Of America",
+    "venue": "MassMutual Center",
+    "datetime_iso": "2027-04-17T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAA8-s",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/springfield-massachusetts-massmutual-center-2027-04-17-7-pm/concert/18614066",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAA8-s",
+        "discovery_event_id": "Z7r9jZ1AAA8-s",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18614066,
+        "url": "https://seatgeek.com/third-day-tickets/springfield-massachusetts-massmutual-center-2027-04-17-7-pm/concert/18614066",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAA8-s",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-waco-z7r9jz1aav_pf",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Waco",
+    "country": "United States Of America",
+    "venue": "Foster Pavilion",
+    "datetime_iso": "2027-04-23T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAv_pf",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/waco-texas-foster-pavilion-2027-04-22-7-pm/concert/18443361",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAv_pf",
+        "discovery_event_id": "Z7r9jZ1AAv_pf",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18443361,
+        "url": "https://seatgeek.com/third-day-tickets/waco-texas-foster-pavilion-2027-04-22-7-pm/concert/18443361",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv_pf",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-wichita-vvg1bz_2mbywja",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Wichita",
+    "country": "United States Of America",
+    "venue": "INTRUST Bank Arena",
+    "datetime_iso": "2027-04-24T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "060064FDD8E72985",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/wichita-kansas-intrust-bank-arena-2027-04-23-7-pm/concert/18416020",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "060064FDD8E72985",
+        "discovery_event_id": "vvG1bZ_2MbywJA",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18416020,
+        "url": "https://seatgeek.com/third-day-tickets/wichita-kansas-intrust-bank-arena-2027-04-23-7-pm/concert/18416020",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1bZ_2MbywJA",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Friends & Family",
+        "start": "2026-10-05T05:01:00Z",
+        "end": "2027-04-23T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-colorado-springs-z7r9jz1aazivy",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Colorado Springs",
+    "country": "United States Of America",
+    "venue": "Broadmoor World Arena",
+    "datetime_iso": "2027-04-25T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAZIvY",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/colorado-springs-colorado-broadmoor-world-arena-2027-04-24-7-pm/concert/18490504",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAZIvY",
+        "discovery_event_id": "Z7r9jZ1AAZIvY",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18490504,
+        "url": "https://seatgeek.com/third-day-tickets/colorado-springs-colorado-broadmoor-world-arena-2027-04-24-7-pm/concert/18490504",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIvY",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-rio-rancho-g5vzz_2mf8rnj",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Rio Rancho",
+    "country": "United States Of America",
+    "venue": "Rio Rancho Events Center",
+    "datetime_iso": "2027-04-26T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E0064FDC841E8DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/rio-rancho-new-mexico-rio-rancho-events-center-2027-04-25-7-pm/concert/18415852",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E0064FDC841E8DC",
+        "discovery_event_id": "G5vzZ_2MF8rNj",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18415852,
+        "url": "https://seatgeek.com/third-day-tickets/rio-rancho-new-mexico-rio-rancho-events-center-2027-04-25-7-pm/concert/18415852",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_2MF8rNj",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-spokane-z7r9jz1aav__k",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Spokane",
+    "country": "United States Of America",
+    "venue": "Numerica Veterans Arena",
+    "datetime_iso": "2027-05-01T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAv__K",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/spokane-washington-numerica-veterans-arena-2027-04-30-7-pm/concert/18672632",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAv__K",
+        "discovery_event_id": "Z7r9jZ1AAv__K",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18672632,
+        "url": "https://seatgeek.com/third-day-tickets/spokane-washington-numerica-veterans-arena-2027-04-30-7-pm/concert/18672632",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__K",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-kennewick-vvg1hz_2uotu1r",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Kennewick",
+    "country": "United States Of America",
+    "venue": "Toyota Center Kennewick",
+    "datetime_iso": "2027-05-02T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0F0064FD91FF629E",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/kennewick-washington-toyota-center-wa-2027-05-01-7-pm/concert/18415902",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F0064FD91FF629E",
+        "discovery_event_id": "vvG1HZ_2UoTU1r",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18415902,
+        "url": "https://seatgeek.com/third-day-tickets/kennewick-washington-toyota-center-wa-2027-05-01-7-pm/concert/18415902",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_2UoTU1r",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% Off Christmas Offer",
+        "start": "2026-12-15T08:01:00Z",
+        "end": "2027-01-01T07:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-nampa-z7r9jz1aav__a",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day w/ Zach Williams",
+    "city": "Nampa",
+    "country": "United States Of America",
+    "venue": "Ford Idaho Center Arena",
+    "datetime_iso": "2027-05-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAv__A",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/nampa-idaho-ford-idaho-center-2027-05-02-7-pm/concert/18736233",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAv__A",
+        "discovery_event_id": "Z7r9jZ1AAv__A",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18736233,
+        "url": "https://seatgeek.com/third-day-tickets/nampa-idaho-ford-idaho-center-2027-05-02-7-pm/concert/18736233",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__A",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-third-day-2027-brandon-g5viz_2dgzchj",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Brandon",
+    "country": "United States Of America",
+    "venue": "Brandon Amphitheater",
+    "datetime_iso": "2027-05-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B0064FECC00E6DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/brandon-mississippi-brandon-amphitheater-2027-05-08-7-pm/concert/18416321",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B0064FECC00E6DC",
+        "discovery_event_id": "G5viZ_2DGZChj",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18416321,
+        "url": "https://seatgeek.com/third-day-tickets/brandon-mississippi-brandon-amphitheater-2027-05-08-7-pm/concert/18416321",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_2DGZChj",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "50% OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-third-day-2027-beaumont-g5diz_2t-b2ve",
+    "artist_slug": "third-day",
+    "artist_name": "Third Day",
+    "event_name": "Third Day with very special guest Zach Williams & Scout and the Saints",
+    "city": "Beaumont",
+    "country": "United States Of America",
+    "venue": "Doggett Ford Park",
+    "datetime_iso": "2027-05-10T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A0064FFE1E8FD02",
+    "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
+    "seatgeek_url": "https://seatgeek.com/third-day-tickets/beaumont-texas-doggett-ford-park-2027-05-09-7-pm/concert/18415911",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A0064FFE1E8FD02",
+        "discovery_event_id": "G5dIZ_2T-B2Ve",
+        "url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18415911,
+        "url": "https://seatgeek.com/third-day-tickets/beaumont-texas-doggett-ford-park-2027-05-09-7-pm/concert/18415911",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_2T-B2Ve",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "GROUP SALES 4 OR MORE",
+        "start": "2026-08-13T16:00:00Z",
+        "end": "2027-05-10T00:00:00Z"
+      },
+      {
+        "name": "50%OFF CHRISTMAS OFFER",
+        "start": "2026-12-15T06:01:00Z",
+        "end": "2027-01-01T05:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-toronto-1a8zkp6gkdcbm6p",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's 'the most beautiful colours' |The 2027 Arena Tour",
+    "city": "Toronto",
+    "country": "Canada",
+    "venue": "Coca-Cola Coliseum",
+    "datetime_iso": "2027-04-09T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "10006587CE6371D6",
+    "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-toronto-ontario-04-09-2027/event/10006587CE6371D6",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/toronto-canada-coca-cola-coliseum-2027-04-09-7-pm/concert/19052206",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-toronto-ontario-04-09-2027/event/10006587CE6371D6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "10006587CE6371D6",
+        "discovery_event_id": "1A8Zkp6GkdCbM6p",
+        "url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-toronto-ontario-04-09-2027/event/10006587CE6371D6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052206,
+        "url": "https://seatgeek.com/for-king-country-tickets/toronto-canada-coca-cola-coliseum-2027-04-09-7-pm/concert/19052206",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A8Zkp6GkdCbM6p",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-02T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-ottawa-1ad7z_bgktl8orw",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "For King + Country - Ottawa, On, Canada - Td Place",
+    "city": "Ottawa",
+    "country": "Canada",
+    "venue": "The Arena at TD Place",
+    "datetime_iso": "2027-04-10T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3100658A6B411BFD",
+    "ticketmaster_url": "https://www.ticketmaster.ca/for-king-country-ottawa-on-canada-ottawa-ontario-04-10-2027/event/3100658A6B411BFD",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/ottawa-canada-the-arena-at-td-place-2027-04-10-7-pm/concert/19068088",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/for-king-country-ottawa-on-canada-ottawa-ontario-04-10-2027/event/3100658A6B411BFD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3100658A6B411BFD",
+        "discovery_event_id": "1Ad7Z_bGktl8oRW",
+        "url": "https://www.ticketmaster.ca/for-king-country-ottawa-on-canada-ottawa-ontario-04-10-2027/event/3100658A6B411BFD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19068088,
+        "url": "https://seatgeek.com/for-king-country-tickets/ottawa-canada-the-arena-at-td-place-2027-04-10-7-pm/concert/19068088",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Ad7Z_bGktl8oRW",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-03T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-winnipeg-16v7z_brpg7gvep",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's 'the most beautiful colours' |The 2027 Arena Tour",
+    "city": "Winnipeg",
+    "country": "Canada",
+    "venue": "Canada Life Centre",
+    "datetime_iso": "2027-04-14T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1100658796D740A5",
+    "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-winnipeg-manitoba-04-13-2027/event/1100658796D740A5",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/winnipeg-canada-canada-life-centre-2027-04-13-7-pm/concert/19052178",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-winnipeg-manitoba-04-13-2027/event/1100658796D740A5",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1100658796D740A5",
+        "discovery_event_id": "16v7Z_brpG7gVeP",
+        "url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-winnipeg-manitoba-04-13-2027/event/1100658796D740A5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052178,
+        "url": "https://seatgeek.com/for-king-country-tickets/winnipeg-canada-canada-life-centre-2027-04-13-7-pm/concert/19052178",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16v7Z_brpG7gVeP",
+    "timezone": "America/Winnipeg",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-06T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-saskatoon-1aozk4jrajize8c",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING & COUNTRY's 'the most beautiful colours'|The 2027 Arena Tour",
+    "city": "Saskatoon",
+    "country": "Canada",
+    "venue": "SaskTel Centre",
+    "datetime_iso": "2027-04-15T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "11006566789728FD",
+    "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-saskatoon-saskatchewan-04-14-2027/event/11006566789728FD",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/saskatoon-canada-sasktel-centre-2027-04-14-7-pm/concert/18871760",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-saskatoon-saskatchewan-04-14-2027/event/11006566789728FD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "11006566789728FD",
+        "discovery_event_id": "1aoZk4JrajIZe8C",
+        "url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-saskatoon-saskatchewan-04-14-2027/event/11006566789728FD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18871760,
+        "url": "https://seatgeek.com/for-king-country-tickets/saskatoon-canada-sasktel-centre-2027-04-14-7-pm/concert/18871760",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1aoZk4JrajIZe8C",
+    "timezone": "America/Swift_Current",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-07T23:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-edmonton-1f78vp-8_8z7c811",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's the most beautiful colours | The 2027 Arena Tour",
+    "city": "Edmonton",
+    "country": "Canada",
+    "venue": "Rogers Place",
+    "datetime_iso": "2027-04-16T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "110065850650DF99",
+    "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-edmonton-alberta-04-15-2027/event/110065850650DF99",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/edmonton-canada-rogers-place-2027-04-15-7-pm/concert/19064386",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-edmonton-alberta-04-15-2027/event/110065850650DF99",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "110065850650DF99",
+        "discovery_event_id": "1F78vP-8_8Z7C811",
+        "url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-edmonton-alberta-04-15-2027/event/110065850650DF99",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19064386,
+        "url": "https://seatgeek.com/for-king-country-tickets/edmonton-canada-rogers-place-2027-04-15-7-pm/concert/19064386",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1F78vP-8_8Z7C811",
+    "timezone": "America/Edmonton",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-08T23:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-abbotsford-1aozkp7gkd6ltfk",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's 'the most beautiful colours | The 2027 Arena Tour",
+    "city": "Abbotsford",
+    "country": "Canada",
+    "venue": "Rogers Forum",
+    "datetime_iso": "2027-04-18T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "11006584C77E9213",
+    "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-abbotsford-british-columbia-04-17-2027/event/11006584C77E9213",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/abbotsford-canada-rogers-forum-2027-04-17-7-pm/concert/19054445",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-abbotsford-british-columbia-04-17-2027/event/11006584C77E9213",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "11006584C77E9213",
+        "discovery_event_id": "1AoZkp7Gkd6LtFK",
+        "url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-abbotsford-british-columbia-04-17-2027/event/11006584C77E9213",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19054445,
+        "url": "https://seatgeek.com/for-king-country-tickets/abbotsford-canada-rogers-forum-2027-04-17-7-pm/concert/19054445",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AoZkp7Gkd6LtFK",
+    "timezone": "America/Vancouver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T17:00:00Z",
+        "end": "2027-04-11T00:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-calgary-1aozkp6gkehdfi7",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's the most beautiful colours | The 2027 Arena Tour",
+    "city": "Calgary",
+    "country": "Canada",
+    "venue": "Scotiabank Saddledome",
+    "datetime_iso": "2027-04-20T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "11006587BCEC8A04",
+    "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-calgary-alberta-04-19-2027/event/11006587BCEC8A04",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/calgary-canada-scotiabank-saddledome-2027-04-19-7-pm/concert/19052775",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-calgary-alberta-04-19-2027/event/11006587BCEC8A04",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "11006587BCEC8A04",
+        "discovery_event_id": "1AoZkp6GkeHDFI7",
+        "url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-calgary-alberta-04-19-2027/event/11006587BCEC8A04",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052775,
+        "url": "https://seatgeek.com/for-king-country-tickets/calgary-canada-scotiabank-saddledome-2027-04-19-7-pm/concert/19052775",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AoZkp6GkeHDFI7",
+    "timezone": "America/Edmonton",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-12T23:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-des-moines-z7r9jz1aakz8k",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "For King & Country",
+    "city": "Des Moines",
+    "country": "United States Of America",
+    "venue": "Casey's Center",
+    "datetime_iso": "2027-04-23T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkZ8k",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8k",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/des-moines-iowa-casey-s-center-2027-04-22-7-pm/concert/19052144",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8k",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkZ8k",
+        "discovery_event_id": "Z7r9jZ1AAkZ8k",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8k",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052144,
+        "url": "https://seatgeek.com/for-king-country-tickets/des-moines-iowa-casey-s-center-2027-04-22-7-pm/concert/19052144",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8k",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-for-king-country-2027-fargo-vv1kvovpo_gagiuzm",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "Fargo",
+    "country": "United States Of America",
+    "venue": "Scheels Arena",
+    "datetime_iso": "2027-04-24T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "060065819CB36E2E",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-fargo-north-dakota-04-23-2027/event/060065819CB36E2E",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/fargo-north-dakota-scheels-arena-2027-04-23-7-pm/concert/19054124",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-fargo-north-dakota-04-23-2027/event/060065819CB36E2E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "060065819CB36E2E",
+        "discovery_event_id": "vv1kvOvPO_GAGiUzm",
+        "url": "https://www.ticketmaster.com/for-king-country-fargo-north-dakota-04-23-2027/event/060065819CB36E2E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19054124,
+        "url": "https://seatgeek.com/for-king-country-tickets/fargo-north-dakota-scheels-arena-2027-04-23-7-pm/concert/19054124",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kvOvPO_GAGiUzm",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-16T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-sioux-falls-vv1akzkp6gkdva5il",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's 'the most beautiful colours' | 2027 Arena Tour",
+    "city": "Sioux Falls",
+    "country": "United States Of America",
+    "venue": "Denny Sanford PREMIER Center",
+    "datetime_iso": "2027-04-25T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "06006587F414BA2B",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-24-7-pm/concert/19064259",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "06006587F414BA2B",
+        "discovery_event_id": "vv1AkZkp6GkdVA5Il",
+        "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19064259,
+        "url": "https://seatgeek.com/for-king-country-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-24-7-pm/concert/19064259",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AkZkp6GkdVA5Il",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-17T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-omaha-vv17bz_bgknpmteh",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "Omaha",
+    "country": "United States Of America",
+    "venue": "Baxter Arena",
+    "datetime_iso": "2027-04-26T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0600658AA5BBF09B",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-omaha-nebraska-04-25-2027/event/0600658AA5BBF09B",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/omaha-nebraska-baxter-arena-2027-04-25-7-pm/concert/19064594",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-omaha-nebraska-04-25-2027/event/0600658AA5BBF09B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600658AA5BBF09B",
+        "discovery_event_id": "vv17bZ_bGknPmTeh",
+        "url": "https://www.ticketmaster.com/for-king-country-omaha-nebraska-04-25-2027/event/0600658AA5BBF09B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19064594,
+        "url": "https://seatgeek.com/for-king-country-tickets/omaha-nebraska-baxter-arena-2027-04-25-7-pm/concert/19064594",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_bGknPmTeh",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-04-18T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-albany-k7vgf_9dbhhky",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "Albany",
+    "country": "United States Of America",
+    "venue": "MVP Arena",
+    "datetime_iso": "2027-04-29T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0000657ED8F3C1B0",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-albany-new-york-04-29-2027/event/0000657ED8F3C1B0",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/albany-new-york-mvp-arena-2027-04-29-7-pm/concert/19052139",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-albany-new-york-04-29-2027/event/0000657ED8F3C1B0",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0000657ED8F3C1B0",
+        "discovery_event_id": "k7vGF_9DbHHkY",
+        "url": "https://www.ticketmaster.com/for-king-country-albany-new-york-04-29-2027/event/0000657ED8F3C1B0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052139,
+        "url": "https://seatgeek.com/for-king-country-tickets/albany-new-york-mvp-arena-2027-04-29-7-pm/concert/19052139",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7vGF_9DbHHkY",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-22T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-portland-vv1avzk4mgkdbfd7y",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's The Most Beautiful Colours Tour",
+    "city": "Portland",
+    "country": "United States Of America",
+    "venue": "Cross Insurance Arena",
+    "datetime_iso": "2027-04-30T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "01006577FA203130",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-portland-maine-04-30-2027/event/01006577FA203130",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/portland-maine-cross-insurance-arena-2027-04-30-7-pm/concert/19052646",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-portland-maine-04-30-2027/event/01006577FA203130",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "01006577FA203130",
+        "discovery_event_id": "vv1AvZk4MGkdBFd7Y",
+        "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-portland-maine-04-30-2027/event/01006577FA203130",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052646,
+        "url": "https://seatgeek.com/for-king-country-tickets/portland-maine-cross-insurance-arena-2027-04-30-7-pm/concert/19052646",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AvZk4MGkdBFd7Y",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-23T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-rochester-k7vgf_9jmjmvl",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "Rochester",
+    "country": "United States Of America",
+    "venue": "Blue Cross Arena",
+    "datetime_iso": "2027-05-01T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "00006579B79B7D2B",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-rochester-new-york-05-01-2027/event/00006579B79B7D2B",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/rochester-new-york-blue-cross-arena-2027-05-01-7-pm/concert/19052111",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-rochester-new-york-05-01-2027/event/00006579B79B7D2B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "00006579B79B7D2B",
+        "discovery_event_id": "k7vGF_9JMJMVl",
+        "url": "https://www.ticketmaster.com/for-king-country-rochester-new-york-05-01-2027/event/00006579B79B7D2B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052111,
+        "url": "https://seatgeek.com/for-king-country-tickets/rochester-new-york-blue-cross-arena-2027-05-01-7-pm/concert/19052111",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "k7vGF_9JMJMVl",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-24T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-pittsburgh-1apzkpagkdmt_7l",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY The Most Beautiful Colours 2027 Arena Tour",
+    "city": "Pittsburgh",
+    "country": "United States Of America",
+    "venue": "Petersen Events Center",
+    "datetime_iso": "2027-05-02T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "16006589F7FD911F",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/pittsburgh-pennsylvania-petersen-events-center-2027-05-02-7-pm/concert/19053397",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "16006589F7FD911F",
+        "discovery_event_id": "1ApZkpaGkdMT_7L",
+        "url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19053397,
+        "url": "https://seatgeek.com/for-king-country-tickets/pittsburgh-pennsylvania-petersen-events-center-2027-05-02-7-pm/concert/19053397",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1ApZkpaGkdMT_7L",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-25T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-fishers-vv1kv8vpragaguim7",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "Fishers",
+    "country": "United States Of America",
+    "venue": "Fishers Event Center",
+    "datetime_iso": "2027-05-06T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "050065789CDACB84",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/fishers-indiana-fishers-event-center-2027-05-06-7-pm/concert/19068355",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "050065789CDACB84",
+        "discovery_event_id": "vv1kv8vPraGAGUim7",
+        "url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19068355,
+        "url": "https://seatgeek.com/for-king-country-tickets/fishers-indiana-fishers-event-center-2027-05-06-7-pm/concert/19068355",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kv8vPraGAGUim7",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-04-29T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-huntsville-z7r9jz1aakz86",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "For King & Country",
+    "city": "Huntsville",
+    "country": "United States Of America",
+    "venue": "Orion Amphitheater",
+    "datetime_iso": "2027-05-08T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkZ86",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ86",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/huntsville-alabama-orion-amphitheater-2027-05-07-7-30-pm/concert/18829889",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ86",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkZ86",
+        "discovery_event_id": "Z7r9jZ1AAkZ86",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ86",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18829889,
+        "url": "https://seatgeek.com/for-king-country-tickets/huntsville-alabama-orion-amphitheater-2027-05-07-7-30-pm/concert/18829889",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ86",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-for-king-country-2027-macon-vvg1zz_bkrj7mz",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's the most beautiful colours | The 2027 Arena Tour",
+    "city": "Macon",
+    "country": "United States Of America",
+    "venue": "Macon Coliseum",
+    "datetime_iso": "2027-05-08T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E0065819E984DF8",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-macon-georgia-05-08-2027/event/0E0065819E984DF8",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/macon-georgia-macon-coliseum-2027-05-08-7-pm/concert/19052339",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-macon-georgia-05-08-2027/event/0E0065819E984DF8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E0065819E984DF8",
+        "discovery_event_id": "vvG1zZ_bkrJ7Mz",
+        "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-macon-georgia-05-08-2027/event/0E0065819E984DF8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052339,
+        "url": "https://seatgeek.com/for-king-country-tickets/macon-georgia-macon-coliseum-2027-05-08-7-pm/concert/19052339",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_bkrJ7Mz",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-01T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-wilmington-g5evz_bk0jixw",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for King + Country: 'the most beautiful colours' tour",
+    "city": "Wilmington",
+    "country": "United States Of America",
+    "venue": "Live Oak Bank Pavilion",
+    "datetime_iso": "2027-05-09T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D006581A47288BD",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/wilmington-north-carolina-live-oak-bank-pavilion-2027-05-09-7-pm/concert/19067548",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006581A47288BD",
+        "discovery_event_id": "G5eVZ_bk0jIxW",
+        "url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19067548,
+        "url": "https://seatgeek.com/for-king-country-tickets/wilmington-north-carolina-live-oak-bank-pavilion-2027-05-09-7-pm/concert/19067548",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_bk0jIxW",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-02T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-nashville-z7r9jz1aakz8f",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "For King & Country",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "Ascend Amphitheater",
+    "datetime_iso": "2027-05-14T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkZ8F",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8F",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/nashville-tennessee-ascend-amphitheater-2027-05-13-7-pm/concert/19064541",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8F",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkZ8F",
+        "discovery_event_id": "Z7r9jZ1AAkZ8F",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19064541,
+        "url": "https://seatgeek.com/for-king-country-tickets/nashville-tennessee-ascend-amphitheater-2027-05-13-7-pm/concert/19064541",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8F",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-for-king-country-2027-ridgedale-vv1kvovpx3gagln-f",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "Ridgedale",
+    "country": "United States Of America",
+    "venue": "Thunder Ridge Nature Arena",
+    "datetime_iso": "2027-05-15T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "060065892CAEA848",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-ridgedale-missouri-05-14-2027/event/060065892CAEA848",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/ridgedale-missouri-thunder-ridge-nature-arena-2027-05-14-7-pm/concert/19067971",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-ridgedale-missouri-05-14-2027/event/060065892CAEA848",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "060065892CAEA848",
+        "discovery_event_id": "vv1kvOvPx3GAGln-F",
+        "url": "https://www.ticketmaster.com/for-king-country-ridgedale-missouri-05-14-2027/event/060065892CAEA848",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19067971,
+        "url": "https://seatgeek.com/for-king-country-tickets/ridgedale-missouri-thunder-ridge-nature-arena-2027-05-14-7-pm/concert/19067971",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1kvOvPx3GAGln-F",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-07T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-oklahoma-city-vvg1yz_9xum0gd",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "Oklahoma City",
+    "country": "United States Of America",
+    "venue": "Paycom Center",
+    "datetime_iso": "2027-05-16T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C006578B6DE4303",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-oklahoma-city-oklahoma-05-15-2027/event/0C006578B6DE4303",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/oklahoma-city-oklahoma-paycom-center-2027-05-15-7-pm/concert/19052113",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-oklahoma-city-oklahoma-05-15-2027/event/0C006578B6DE4303",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C006578B6DE4303",
+        "discovery_event_id": "vvG1YZ_9xUM0Gd",
+        "url": "https://www.ticketmaster.com/for-king-country-oklahoma-city-oklahoma-05-15-2027/event/0C006578B6DE4303",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052113,
+        "url": "https://seatgeek.com/for-king-country-tickets/oklahoma-city-oklahoma-paycom-center-2027-05-15-7-pm/concert/19052113",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_9xUM0Gd",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-08T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-san-antonio-g5diz_bjtibbk",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY",
+    "city": "San Antonio",
+    "country": "United States Of America",
+    "venue": "Freeman Coliseum",
+    "datetime_iso": "2027-05-17T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006589A9B3A613",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-san-antonio-texas-05-16-2027/event/3A006589A9B3A613",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/san-antonio-texas-freeman-coliseum-2027-05-16-7-pm/concert/19052717",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-san-antonio-texas-05-16-2027/event/3A006589A9B3A613",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006589A9B3A613",
+        "discovery_event_id": "G5dIZ_bJtiBbK",
+        "url": "https://www.ticketmaster.com/for-king-country-san-antonio-texas-05-16-2027/event/3A006589A9B3A613",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052717,
+        "url": "https://seatgeek.com/for-king-country-tickets/san-antonio-texas-freeman-coliseum-2027-05-16-7-pm/concert/19052717",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_bJtiBbK",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-09T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-pensacola-g5viz_9e1ejnb",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for King + Country's the most beautiful colours",
+    "city": "Pensacola",
+    "country": "United States Of America",
+    "venue": "Pensacola Bay Center",
+    "datetime_iso": "2027-05-21T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006579CA9DCABA",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-pensacola-florida-05-20-2027/event/1B006579CA9DCABA",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/pensacola-florida-pensacola-bay-center-2027-05-20-7-pm/concert/19052142",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-pensacola-florida-05-20-2027/event/1B006579CA9DCABA",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006579CA9DCABA",
+        "discovery_event_id": "G5viZ_9E1EjnB",
+        "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-pensacola-florida-05-20-2027/event/1B006579CA9DCABA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19052142,
+        "url": "https://seatgeek.com/for-king-country-tickets/pensacola-florida-pensacola-bay-center-2027-05-20-7-pm/concert/19052142",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_9E1EjnB",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T16:00:00Z",
+        "end": "2027-05-13T22:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-saint-augustine-z7r9jz1aakz8a",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "For King & Country",
+    "city": "Saint Augustine",
+    "country": "United States Of America",
+    "venue": "St Augustine Amphitheatre",
+    "datetime_iso": "2027-05-21T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkZ8a",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8a",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-05-21-7-pm/concert/19053030",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8a",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkZ8a",
+        "discovery_event_id": "Z7r9jZ1AAkZ8a",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8a",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19053030,
+        "url": "https://seatgeek.com/for-king-country-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-05-21-7-pm/concert/19053030",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8a",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-for-king-country-2027-estero-vvg1vz_9e4qinj",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for KING + COUNTRY's 'the most beautiful colours' |The 2027 Arena Tour",
+    "city": "Estero",
+    "country": "United States Of America",
+    "venue": "Hertz Arena",
+    "datetime_iso": "2027-05-22T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006579D57688DC",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-estero-florida-05-22-2027/event/0D006579D57688DC",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/estero-florida-hertz-arena-2027-05-22-7-pm/concert/19052212",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-estero-florida-05-22-2027/event/0D006579D57688DC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006579D57688DC",
+        "discovery_event_id": "vvG1VZ_9E4qINj",
+        "url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-estero-florida-05-22-2027/event/0D006579D57688DC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_9E4qINj",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-15T21:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-for-king-country-2027-west-palm-beach-vvg1vz_bccshqv",
+    "artist_slug": "for-king-country",
+    "artist_name": "For King & Country",
+    "event_name": "for King + Country: 'the most beautiful colours' tour",
+    "city": "West Palm Beach",
+    "country": "United States Of America",
+    "venue": "iTHINK Financial Amphitheatre",
+    "datetime_iso": "2027-05-23T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006583ADC5B741",
+    "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-west-palm-beach-florida-05-23-2027/event/0D006583ADC5B741",
+    "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-05-23-7-pm/concert/19054440",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-west-palm-beach-florida-05-23-2027/event/0D006583ADC5B741",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006583ADC5B741",
+        "discovery_event_id": "vvG1VZ_bCcshqv",
+        "url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-west-palm-beach-florida-05-23-2027/event/0D006583ADC5B741",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_bCcshqv",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-12-18T15:00:00Z",
+        "end": "2027-05-16T21:00:00Z"
+      }
+    ]
   }
 ]

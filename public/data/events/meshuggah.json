@@ -2945,5 +2945,59 @@
       "Luger Norway AS (i OS)"
     ],
     "genre": "Alternative"
+  },
+  {
+    "id": "tm-meshuggah-2027-ft-lauderdale-vvg1vz_4lpb5cp",
+    "artist_slug": "meshuggah",
+    "artist_name": "Meshuggah",
+    "event_name": "Meshuggah: The Forty-Year Anomaly w/ Testament & Blood Incantation",
+    "city": "Ft Lauderdale",
+    "country": "United States Of America",
+    "venue": "FTL War Memorial Auditorium",
+    "datetime_iso": "2027-05-09T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "",
+    "ticketmaster_url": "",
+    "seatgeek_url": "https://seatgeek.com/meshuggah-tickets/fort-lauderdale-florida-ftl-war-memorial-auditorium-2027-05-09-7-pm/concert/18709209",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": null,
+        "discovery_event_id": "vvG1VZ_4lPB5Cp",
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_4lPB5Cp",
+    "official_seller": "seatgeek",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

@@ -85698,5 +85698,65 @@
     "timezone": "America/Los_Angeles",
     "tour_name": "Enjoy the Ride Tour",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-blondshell-2027-dallas-z7r9jz1aa7ug9",
+    "artist_slug": "blondshell",
+    "artist_name": "Blondshell",
+    "country": "United States Of America",
+    "city": "Dallas",
+    "venue": "The Studio at the Bomb Factory",
+    "datetime_iso": "2027-05-26T01:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sienna-spiro-2027-dallas-z7r9jz1aa7-7k",
+    "artist_slug": "sienna-spiro",
+    "artist_name": "Sienna Spiro",
+    "country": "United States Of America",
+    "city": "Dallas",
+    "venue": "The Bomb Factory",
+    "datetime_iso": "2027-08-04T00:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sienna-spiro-2027-portland-z7r9jz1aak9at",
+    "artist_slug": "sienna-spiro",
+    "artist_name": "Sienna Spiro",
+    "country": "United States Of America",
+    "city": "Portland",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-09-06T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-sam-fender-2027-portland-z7r9jz1aak9aj",
+    "artist_slug": "sam-fender",
+    "artist_name": "Sam Fender",
+    "country": "United States Of America",
+    "city": "Portland",
+    "venue": "Stumptown Music Hall - OR",
+    "datetime_iso": "2027-05-06T03:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-meshuggah-2027-ft-lauderdale-vvg1vz_4lpb5cp",
+    "artist_slug": "meshuggah",
+    "artist_name": "Meshuggah",
+    "country": "United States Of America",
+    "city": "Ft Lauderdale",
+    "venue": "FTL War Memorial Auditorium",
+    "datetime_iso": "2027-05-09T23:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760666,
+        "url": "https://seatgeek.com/deftones-tickets/dallas-texas-dos-equis-pavilion-2027-05-05-7-pm/concert/18760666",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861671,
@@ -111,11 +111,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760665,
+        "url": "https://seatgeek.com/deftones-tickets/san-antonio-texas-frost-bank-center-2027-05-06-7-pm/concert/18760665",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861799,
@@ -195,11 +195,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760667,
+        "url": "https://seatgeek.com/deftones-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-05-08-7-pm/concert/18760667",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861725,
@@ -279,11 +279,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760668,
+        "url": "https://seatgeek.com/deftones-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-05-10-7-pm/concert/18760668",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7836128,
@@ -363,11 +363,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760669,
+        "url": "https://seatgeek.com/deftones-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-05-12-7-pm/concert/18760669",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861741,
@@ -447,11 +447,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760670,
+        "url": "https://seatgeek.com/deftones-tickets/wheatland-california-toyota-amphitheatre-2027-05-16-7-pm/concert/18760670",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861747,
@@ -709,11 +709,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760672,
+        "url": "https://seatgeek.com/deftones-tickets/concord-california-toyota-pavilion-at-concord-2027-05-26-7-pm/concert/18760672",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861789,
@@ -793,11 +793,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760677,
+        "url": "https://seatgeek.com/deftones-tickets/auburn-washington-white-river-amphitheatre-2027-05-28-7-pm/concert/18760677",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861713,
@@ -1750,7 +1750,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "Z7r9jZ1AAAF8Z",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAF8Z",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/forest-hills-new-york-forest-hills-stadium-2027-06-17-7-pm/concert/18760681",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-forest-hills-forest-hills-stadium-at-west-side-tennis-club-6-17-2027--concerts-rock/production/7861861",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAF8Z",
@@ -1766,11 +1766,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760681,
+        "url": "https://seatgeek.com/deftones-tickets/forest-hills-new-york-forest-hills-stadium-2027-06-17-7-pm/concert/18760681",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861861,
@@ -1827,7 +1827,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "Z7r9jZ1AAAf3F",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf3F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/forest-hills-new-york-forest-hills-stadium-2027-06-18-6-pm/concert/18784453",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-forest-hills-forest-hills-stadium-at-west-side-tennis-club-6-18-2027/production/7887451",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAf3F",
@@ -1843,11 +1843,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18784453,
+        "url": "https://seatgeek.com/deftones-tickets/forest-hills-new-york-forest-hills-stadium-2027-06-18-6-pm/concert/18784453",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7887451,
@@ -1904,7 +1904,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "10006565F641FB21",
     "ticketmaster_url": "https://www.ticketmaster.ca/deftones-north-american-tour-2027-toronto-ontario-06-20-2027/event/10006565F641FB21",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/toronto-canada-rbc-amphitheatre-2027-06-20-7-pm/concert/18760682",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-toronto-rbc-amphitheatre-6-20-2027/production/7861719",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/deftones-north-american-tour-2027-toronto-ontario-06-20-2027/event/10006565F641FB21",
@@ -1920,11 +1920,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760682,
+        "url": "https://seatgeek.com/deftones-tickets/toronto-canada-rbc-amphitheatre-2027-06-20-7-pm/concert/18760682",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861719,

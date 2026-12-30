@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18633885,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/atlantic-city-new-jersey-hard-rock-live-at-etess-arena-2027-02-19-8-pm/concert/18633885",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7626621,
@@ -103,11 +103,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18634154,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/bethlehem-pennsylvania-wind-creek-event-center-2027-02-20-8-pm/concert/18634154",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7624224,
@@ -179,11 +179,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18868889,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/beaver-dam-kentucky-beaver-dam-amphitheater-2027-04-16-7-pm/concert/18868889",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7921689,
@@ -248,11 +248,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19000593,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/columbus-ohio-ohio-expo-center-state-fair-celeste-center-2027-07-28-7-pm/concert/19000593",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7951659,
@@ -324,11 +324,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036350,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/syracuse-new-york-empower-fcu-amphitheater-at-lakeview-2027-08-20-6-30-pm/concert/19036350",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999322,
@@ -405,11 +405,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036351,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/darien-center-new-york-darien-lake-amphitheater-2027-08-21-6-30-pm/concert/19036351",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999456,
@@ -491,11 +491,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036355,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-08-22-6-30-pm/concert/19036355",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999492,
@@ -577,11 +577,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036354,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/burgettstown-pennsylvania-the-pavilion-at-star-lake-2027-08-27-6-30-pm/concert/19036354",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999560,
@@ -658,11 +658,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036352,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/virginia-beach-virginia-veterans-united-home-loans-amphitheater-at-virginia-beach-2027-08-28-6-30-pm/concert/19036352",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999626,
@@ -744,11 +744,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036353,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-08-29-6-30-pm/concert/19036353",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999758,

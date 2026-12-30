@@ -27,11 +27,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18621735,
+        "url": "https://seatgeek.com/skillet-tickets/shipshewana-indiana-blue-gate-performing-arts-center-2027-02-04-7-30-pm/concert/18621735",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7595470,
@@ -96,11 +96,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18744682,
+        "url": "https://seatgeek.com/skillet-tickets/new-philadelphia-ohio-performing-arts-center-at-kent-state-tuscarawas-2027-02-06-7-30-pm/concert/18744682",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7741142,
@@ -165,11 +165,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19039019,
+        "url": "https://seatgeek.com/skillet-tickets/louisville-kentucky-louisville-palace-2027-03-11-7-pm/concert/19039019",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -246,11 +246,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044678,
+        "url": "https://seatgeek.com/skillet-tickets/chicago-illinois-riviera-theatre-chicago-2027-03-12-7-pm/concert/19044678",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8007660,
@@ -315,11 +315,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037075,
+        "url": "https://seatgeek.com/skillet-tickets/tulsa-oklahoma-tulsa-theater-2027-03-14-7-pm/concert/19037075",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002328,
@@ -384,11 +384,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038712,
+        "url": "https://seatgeek.com/skillet-tickets/park-city-kansas-heartland-credit-union-arena-2027-03-15-7-pm/concert/19038712",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001405,
@@ -444,11 +444,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044677,
+        "url": "https://seatgeek.com/skillet-tickets/west-des-moines-iowa-val-air-ballroom-2027-03-17-7-30-pm/concert/19044677",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8004582,
@@ -513,11 +513,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19040123,
+        "url": "https://seatgeek.com/skillet-tickets/mankato-minnesota-mayo-clinic-health-system-event-center-2027-03-19-7-pm/concert/19040123",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001415,
@@ -589,11 +589,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038105,
+        "url": "https://seatgeek.com/skillet-tickets/la-crosse-wisconsin-la-crosse-center-2027-03-20-7-pm/concert/19038105",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001421,
@@ -665,11 +665,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19042834,
+        "url": "https://seatgeek.com/skillet-tickets/green-bay-wisconsin-epic-event-center-green-bay-2027-03-21-7-pm/concert/19042834",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001103,
@@ -718,7 +718,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzZ-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ-",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/east-moline-illinois-the-rust-belt-2027-03-24-7-pm/concert/19044675",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-east-moline-rust-belt-3-24-2027/production/8007456",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ-",
@@ -734,11 +734,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044675,
+        "url": "https://seatgeek.com/skillet-tickets/east-moline-illinois-the-rust-belt-2027-03-24-7-pm/concert/19044675",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8007456,
@@ -939,7 +939,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzZx",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZx",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/cleveland-ohio-agora-theatre-2027-03-29-7-pm/concert/19044676",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-cleveland-agora-theatre-3-29-2027/production/8004616",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZx",
@@ -955,11 +955,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044676,
+        "url": "https://seatgeek.com/skillet-tickets/cleveland-ohio-agora-theatre-2027-03-29-7-pm/concert/19044676",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8004616,
@@ -1305,7 +1305,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzZN",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZN",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/new-haven-connecticut-college-street-music-hall-2027-04-07-7-pm/concert/19044674",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-new-haven-college-street-music-hall-4-7-2027/production/8007213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZN",
@@ -1321,11 +1321,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044674,
+        "url": "https://seatgeek.com/skillet-tickets/new-haven-connecticut-college-street-music-hall-2027-04-07-7-pm/concert/19044674",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8007213,
@@ -1460,7 +1460,7 @@
     "tour_name": "After The Storm Tour",
     "ticketmaster_event_id": "2D0065790A877B35",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-spartanburg-south-carolina-04-10-2027/event/2D0065790A877B35",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/spartanburg-south-carolina-the-hall-at-spartanburg-memorial-auditorium-2027-04-10-7-pm/concert/19037730",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-spartanburg-south-carolina-04-10-2027/event/2D0065790A877B35",
@@ -1476,11 +1476,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037730,
+        "url": "https://seatgeek.com/skillet-tickets/spartanburg-south-carolina-the-hall-at-spartanburg-memorial-auditorium-2027-04-10-7-pm/concert/19037730",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1536,7 +1536,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "20006583DB955CBE",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-birmingham-alabama-04-14-2027/event/20006583DB955CBE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/birmingham-alabama-avondale-brewing-company-2027-04-14-6-pm/concert/19041392",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-birmingham-alabama-04-14-2027/event/20006583DB955CBE",
@@ -1552,11 +1552,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19041392,
+        "url": "https://seatgeek.com/skillet-tickets/birmingham-alabama-avondale-brewing-company-2027-04-14-6-pm/concert/19041392",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1612,7 +1612,7 @@
     "tour_name": "After the Storm Tour",
     "ticketmaster_event_id": "Z7r9jZ1AAAM3b",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM3b",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/dothan-alabama-dothan-civic-center-2027-04-16-7-pm/concert/19037067",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-dothan-dothan-civic-center-4-16-2027--concerts-alternative/production/8000898",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM3b",
@@ -1628,11 +1628,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037067,
+        "url": "https://seatgeek.com/skillet-tickets/dothan-alabama-dothan-civic-center-2027-04-16-7-pm/concert/19037067",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8000898,
@@ -1681,7 +1681,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0E00657C06A0E8EA",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-atlanta-georgia-04-18-2027/event/0E00657C06A0E8EA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/atlanta-georgia-the-tabernacle-atlanta-2027-04-18-7-pm/concert/19037617",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-atlanta-georgia-04-18-2027/event/0E00657C06A0E8EA",
@@ -1697,11 +1697,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037617,
+        "url": "https://seatgeek.com/skillet-tickets/atlanta-georgia-the-tabernacle-atlanta-2027-04-18-7-pm/concert/19037617",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

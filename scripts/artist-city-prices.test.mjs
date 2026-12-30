@@ -948,6 +948,13 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(text(cards).replace(/\s+/g, " ").includes(`lowest USD ${cheapest}`), "the tour card states the same figure as the chart");
   assert(/<a class="hm-cap is-best" href="\/artists\/harry-styles#show-[^"]+"/.test(chart), "the caption opens that night on the artist page");
   assert(!home.main.includes("/api/out"), "the homepage links to no ticket site directly");
+  // Every quoted price names its ticket site and when it was checked.
+  const quoted = / on [A-Z][A-Za-z ]+(?:,? ?\(?[a-z ]*before fees\)?)?, checked \S/;
+  const chartCells = [...chart.matchAll(/data-n="([^"]*)"/g)].map((m) => m[1].split("|")).filter((cells) => cells[0]);
+  assert(chartCells.length && chartCells.every((cells) => /^on .+, checked \S/.test(cells[3])), `every priced bar carries its site and check time (got ${chartCells.map((cells) => cells[3]).join("; ")})`);
+  assert(/data-cap-seller>on [^<]+, checked /.test(chart), "the chart's caption says who listed the price and when it was checked");
+  assert(quoted.test(text(cards)), `the tour card names the site and check time (got ${text(cards).slice(0, 300)})`);
+  assert(/Lowest on [^<]+, checked /.test(run), `a city run names the site and check time (got ${run})`);
   assert(cards.includes("Photo credits") && cards.includes("creativecommons.org"), "each photo carries its credit and licence");
   const unpriced = await render("/", { events: tourEvents, withDb: false });
   assert(!unpriced.main.includes("data-home-chart") && !/USD\s?\d/.test(text(unpriced.main)), "with no price on record there is no chart and no figure");

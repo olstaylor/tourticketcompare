@@ -97,6 +97,13 @@ assert(deriveToursHubCityRuns(runEvents, ["artist-a"], 2028, NOW_MS).length === 
 const runBody = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, cityRuns: [{ artistSlug: "artist-a", path: "/artists/artist-a/tickets/springfield-united-states", city: "Springfield", country: "United States", showCount: 2, venueCount: 1 }] }, breadcrumb: [] });
 assert(runBody.includes("Longest 2027 city runs") && runBody.includes('href="/artists/artist-a/tickets/springfield-united-states"'), "the page links each city run");
 
+// Price-page links: shown only with three or more guides, name no price, and sit above the artist list.
+const guideEntries = [["artist-a", "Artist A"], ["artist-b", "Artist B"], ["artist-c", "Artist C"]].map(([slug, name]) => ({ slug, name, path: `/artists/${slug}/ticket-prices`, showCount: 5 }));
+const guideBody = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, priceGuides: guideEntries }, breadcrumb: [] });
+assert(guideBody.includes("Compare checked ticket prices:") && guideBody.includes('href="/artists/artist-b/ticket-prices"'), "the hub links the biggest tours' price pages");
+assert(guideBody.indexOf("Compare checked ticket prices:") < guideBody.indexOf("toursHubArtistsTitle"), "the price-page links sit above the artist list");
+assert(!renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, priceGuides: guideEntries.slice(0, 2) }, breadcrumb: [] }).includes("Compare checked ticket prices:"), "fewer than three guides show no link line");
+
 // Only the first six runs sit above the artist list; the rest stay as links in a closed <details>.
 const manyRuns = Array.from({ length: 10 }, (_, i) => ({ artistSlug: "artist-a", path: `/artists/artist-a/tickets/city-${i}-united-states`, city: `City ${i}`, country: "United States", showCount: 10 - i, venueCount: 1 }));
 const manyBody = renderToursHubBody({ path: TOURS_HUB_PATH, hub: { ...hub, cityRuns: manyRuns }, breadcrumb: [] });

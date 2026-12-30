@@ -329,3 +329,28 @@ body .content-page.show-page > .event-alert { margin-top: 32px; padding: 20px 16
 body main:has(> .tour-page) { padding-bottom: 0; }
 body .page-shell:has(.tour-page) { padding-bottom: 8px; }
 body .content-page.tour-page > h1 + .lead { margin-top: -6px; }
+body .content-page.tour-page.artist-city-page > h1 + .lead { margin-top: 6px; }
+body .content-page.tour-page > .guide-provenance { margin-top: 14px; font-size: .88rem; color: var(--mut); }
+/* One artist in one city: a slim price card, then every night in one flat list */
+.artist-city-page .cheap-slim { gap: 12px; padding: 12px 16px; }
+.tour-page .cheap-slim .cheap-price { margin: 0; font-size: 2.2rem; }
+.cheap-slim > div:first-child { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: baseline; gap: 0 14px; }
+.cheap-slim :is(h2, .cheap-basis) { grid-column: 1 / -1; }
+.cheap-slim .cheap-act { padding-top: 12px; }
+@media (max-width: 859px) { .cheap-slim .cheap-act { grid-template-columns: minmax(0, 1fr) auto; gap: 12px; } .cheap-slim .cheap-compare { white-space: nowrap; font-size: .95rem; } .cheap-slim .cheap-act > :only-child, .cheap-slim .cheap-more { grid-column: 1 / -1; } .tour-page .cheap-slim .provider-cta-hero { padding-inline: 6px; } .tour-page .cheap-slim .provider-cta-hero .provider-cta-name { font-size: .98rem; line-height: 1.25; } }
+.tour-page.artist-city-page .night-list { margin-top: 22px; }
+.tour-page .city-night-list .night-key { margin: 0; }
+.city-night-list .nights { margin-top: 10px; border: 1px solid var(--ln); }
+.tour-page .night-venue { margin: 20px 0 0; font-size: 1.02rem; font-weight: 700; }
+.city-night-list .night > details[open] { background: var(--pale); }
+.city-night-list .night-row { min-height: 60px; }
+.city-night-list.with-bars .night-row { grid-template-columns: minmax(0, 1fr) 64px 92px 20px; }
+.night-bar { height: 8px; border-radius: 4px; background: #e7e4dc; overflow: hidden; }
+.night-bar i { display: block; width: var(--at); height: 100%; border-radius: 4px; background: #8fae9d; transform-origin: left; }
+.night-best .night-bar i { background: var(--hot); }
+.night-list.grow .night-bar i { animation: night-bar-grow .6s var(--ease) both; }
+@keyframes night-bar-grow { from { transform: scaleX(0); } }
+.artist-city-page > .nested-panel, .artist-city-page > .event-alert { margin-top: 26px; }
+.tour-page.artist-city-page > .nested-panel li > a { display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 359px) { .cheap-slim .cheap-act { grid-template-columns: minmax(0, 1fr); gap: 0; } }
+@media (min-width: 860px) { .city-night-list.with-bars .night-row { grid-template-columns: minmax(0, 1fr) 260px 120px 20px; gap: 18px; } }

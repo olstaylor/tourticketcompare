@@ -326354,7 +326354,7 @@
     "ticketmaster_event_id": "1610784975",
     "ticketmaster_url": "https://www.ticketmaster.de/event/bryan-adams-roll-with-the-punches-tickets/1610784975?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/bryan-adams-tickets-magdeburg-domplatz-magdeburg-8-13-2027/production/7661286",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/bryan-adams-roll-with-the-punches-tickets/1610784975?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -326376,11 +326376,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7661286,
+        "url": "https://www.vividseats.com/bryan-adams-tickets-magdeburg-domplatz-magdeburg-8-13-2027/production/7661286",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -492603,7 +492603,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAz7x",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
     "seatgeek_url": "https://seatgeek.com/two-door-cinema-club-tickets/portland-oregon-stumptown-music-hall-2027-05-16-7-pm/concert/19031160",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/two-door-cinema-club-tickets-portland-stumptown-music-hall-5-16-2027--concerts-alternative/production/7991773",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7x",
     "last_verified_at": "2026-12-11",
@@ -492625,11 +492625,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7991773,
+        "url": "https://www.vividseats.com/two-door-cinema-club-tickets-portland-stumptown-music-hall-5-16-2027--concerts-alternative/production/7991773",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -496312,7 +496312,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAzje",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
     "seatgeek_url": "https://seatgeek.com/leon-bridges-tickets/portland-oregon-stumptown-music-hall-2027-08-10-7-30-pm/concert/19036274",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-portland-stumptown-music-hall-8-10-2027--concerts-pop/production/7991785",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzje",
     "last_verified_at": "2026-12-13",
@@ -496334,11 +496334,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7991785,
+        "url": "https://www.vividseats.com/leon-bridges-tickets-portland-stumptown-music-hall-8-10-2027--concerts-pop/production/7991785",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -542638,7 +542638,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7UG9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UG9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/blondshell-tickets-dallas-the-studio-at-the-bomb-factory-5-25-2027/production/7760082",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UG9",
     "last_verified_at": null,
@@ -542660,11 +542660,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7760082,
+        "url": "https://www.vividseats.com/blondshell-tickets-dallas-the-studio-at-the-bomb-factory-5-25-2027/production/7760082",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -542707,7 +542707,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7-7k",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-7k",
     "seatgeek_url": "https://seatgeek.com/sienna-spiro-tickets/dallas-texas-the-bomb-factory-dallas-2027-08-03-7-pm/concert/18702005",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-dallas-the-bomb-factory-8-3-2027--concerts-pop/production/7726784",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-7k",
     "last_verified_at": null,
@@ -542729,11 +542729,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7726784,
+        "url": "https://www.vividseats.com/sienna-spiro-tickets-dallas-the-bomb-factory-8-3-2027--concerts-pop/production/7726784",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -542776,7 +542776,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk9at",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9at",
     "seatgeek_url": "https://seatgeek.com/sienna-spiro-tickets/portland-oregon-stumptown-music-hall-2027-09-05-8-pm/concert/19043891",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-portland-stumptown-music-hall-9-5-2027--concerts-pop/production/7991793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9at",
     "last_verified_at": null,
@@ -542798,11 +542798,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991793,
+        "url": "https://www.vividseats.com/sienna-spiro-tickets-portland-stumptown-music-hall-9-5-2027--concerts-pop/production/7991793",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -542853,7 +542853,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk9aJ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9aJ",
     "seatgeek_url": "https://seatgeek.com/sam-fender-tickets/portland-oregon-stumptown-music-hall-2027-05-05-8-pm/concert/19036267",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sam-fender-tickets-portland-stumptown-music-hall-5-5-2027--concerts-alternative/production/7991765",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9aJ",
     "last_verified_at": null,
@@ -542875,11 +542875,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991765,
+        "url": "https://www.vividseats.com/sam-fender-tickets-portland-stumptown-music-hall-5-5-2027--concerts-alternative/production/7991765",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -542922,7 +542922,7 @@
     "ticketmaster_event_id": "0900657EB4526EFD",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/ontario-california-toyota-arena-ontario-2027-02-25-8-pm/concert/19000185",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-ontario-toyota-arena---ca-2-25-2027/production/7956113",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
     "last_verified_at": null,
@@ -542944,11 +542944,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956113,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-ontario-toyota-arena---ca-2-25-2027/production/7956113",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -542975,7 +542975,7 @@
     "ticketmaster_event_id": "0900657906E7D4EB",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/inglewood-california-kia-forum-2027-02-26-8-pm/concert/18999550",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-inglewood-kia-forum-2-26-2027/production/7956099",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
     "last_verified_at": null,
@@ -542997,11 +542997,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956099,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-inglewood-kia-forum-2-26-2027/production/7956099",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543028,7 +543028,7 @@
     "ticketmaster_event_id": "1C006578E1ED0EAD",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/san-jose-california-sap-center-at-san-jose-2027-03-04-8-pm/concert/18999494",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-san-jose-sap-center-3-4-2027/production/7956085",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
     "last_verified_at": null,
@@ -543050,11 +543050,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956085,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-san-jose-sap-center-3-4-2027/production/7956085",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543081,7 +543081,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAIpv",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/las-vegas-nevada-michelob-ultra-arena-at-mandalay-bay-resort-casino-2027-03-06-8-pm/concert/19008690",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-las-vegas-michelob-ultra-arena-at-mandalay-bay-resort-and-casino-3-6-2027/production/7958811",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
     "last_verified_at": null,
@@ -543103,11 +543103,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7958811,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-las-vegas-michelob-ultra-arena-at-mandalay-bay-resort-and-casino-3-6-2027/production/7958811",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543187,7 +543187,7 @@
     "ticketmaster_event_id": "19006579CA134CA0",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/tucson-arizona-tucson-arena-2027-03-09-8-pm/concert/18999489",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-tucson-tucson-convention-center---tucson-arena-3-9-2027/production/7956117",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
     "last_verified_at": null,
@@ -543209,11 +543209,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956117,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-tucson-tucson-convention-center---tucson-arena-3-9-2027/production/7956117",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543240,7 +543240,7 @@
     "ticketmaster_event_id": "0C006577CF565A20",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/fort-worth-texas-ariat-arena-2027-03-12-8-pm/concert/19005398",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-fort-worth-ariat-arena-3-12-2027/production/7956119",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
     "last_verified_at": null,
@@ -543262,11 +543262,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956119,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-fort-worth-ariat-arena-3-12-2027/production/7956119",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543293,7 +543293,7 @@
     "ticketmaster_event_id": "3A006579CF91A9FF",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/austin-texas-moody-center-atx-2027-03-13-8-pm/concert/19005910",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-austin-moody-center-atx-3-13-2027/production/7956103",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
     "last_verified_at": null,
@@ -543315,11 +543315,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956103,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-austin-moody-center-atx-3-13-2027/production/7956103",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543353,7 +543353,7 @@
     "ticketmaster_event_id": "0D006567955A5BE1",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/miami-florida-miami-freedom-park-2027-03-20-8-pm/concert/18786248",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-miami-nu-stadium-3-20-2027/production/7888391",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
     "last_verified_at": null,
@@ -543375,11 +543375,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7888391,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-miami-nu-stadium-3-20-2027/production/7888391",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543406,7 +543406,7 @@
     "ticketmaster_event_id": "02006578CC799511",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/newark-new-jersey-prudential-center-2027-03-25-8-pm/concert/18999530",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-newark-prudential-center-3-25-2027/production/7956141",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
     "last_verified_at": null,
@@ -543428,11 +543428,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956141,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-newark-prudential-center-3-25-2027/production/7956141",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543459,7 +543459,7 @@
     "ticketmaster_event_id": "04006579C94F6C7E",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/rosemont-illinois-allstate-arena-2027-04-02-8-pm/concert/18999651",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-rosemont-allstate-arena-4-2-2027/production/7956083",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
     "last_verified_at": null,
@@ -543481,11 +543481,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956083,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-rosemont-allstate-arena-4-2-2027/production/7956083",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543572,7 +543572,7 @@
     "ticketmaster_event_id": "0100656DE0D639A0",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/boston-massachusetts-td-garden-2027-04-09-8-pm/concert/18999508",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-boston-td-garden-4-9-2027/production/7956077",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
     "last_verified_at": null,
@@ -543594,11 +543594,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956077,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-boston-td-garden-4-9-2027/production/7956077",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543625,7 +543625,7 @@
     "ticketmaster_event_id": "1500657996AB34D9",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/baltimore-maryland-cfg-bank-arena-2027-04-11-8-pm/concert/18999485",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-baltimore-cfg-bank-arena-4-11-2027/production/7956089",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
     "last_verified_at": null,
@@ -543647,11 +543647,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956089,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-baltimore-cfg-bank-arena-4-11-2027/production/7956089",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543678,7 +543678,7 @@
     "ticketmaster_event_id": "0E006578B8ED76AB",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/duluth-georgia-gas-south-arena-2027-04-15-8-pm/concert/18999614",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-duluth-gas-south-arena-4-15-2027/production/7956087",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
     "last_verified_at": null,
@@ -543700,11 +543700,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956087,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-duluth-gas-south-arena-4-15-2027/production/7956087",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543731,7 +543731,7 @@
     "ticketmaster_event_id": "1B006578B84DBD0B",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/nashville-tennessee-bridgestone-arena-2027-04-16-8-pm/concert/18999535",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-nashville-bridgestone-arena-4-16-2027/production/7956131",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
     "last_verified_at": null,
@@ -543753,11 +543753,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956131,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-nashville-bridgestone-arena-4-16-2027/production/7956131",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543784,7 +543784,7 @@
     "ticketmaster_event_id": "2D006578AC1286C0",
     "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
     "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-18-8-pm/concert/18999521",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-greensboro-first-horizon-coliseum-at-greensboro-complex-4-18-2027/production/7956097",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
     "last_verified_at": null,
@@ -543806,11 +543806,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7956097,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-greensboro-first-horizon-coliseum-at-greensboro-complex-4-18-2027/production/7956097",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543837,7 +543837,7 @@
     "ticketmaster_event_id": "01006584E3AF4242",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-04-29-7-30-pm/concert/19083242",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-boston-mgm-music-hall-at-fenway-4-29-2027/production/8049362",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
     "last_verified_at": null,
@@ -543859,11 +543859,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049362,
+        "url": "https://www.vividseats.com/judas-priest-tickets-boston-mgm-music-hall-at-fenway-4-29-2027/production/8049362",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543897,7 +543897,7 @@
     "ticketmaster_event_id": "0200658A82214FE8",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/atlantic-city-new-jersey-ovation-hall-at-ocean-resort-casino-2027-04-30-9-pm/concert/19083243",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-atlantic-city-ovation-hall-at-ocean-casino-resort-4-30-2027/production/8049579",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
     "last_verified_at": null,
@@ -543919,11 +543919,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049579,
+        "url": "https://www.vividseats.com/judas-priest-tickets-atlantic-city-ovation-hall-at-ocean-casino-resort-4-30-2027/production/8049579",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -543957,7 +543957,7 @@
     "ticketmaster_event_id": "1D00658AB2EA5566",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/uncasville-connecticut-mohegan-sun-arena-2027-05-02-7-30-pm/concert/19083241",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-uncasville-mohegan-sun-arena-ct-5-2-2027/production/8049152",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
     "last_verified_at": null,
@@ -543979,11 +543979,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049152,
+        "url": "https://www.vividseats.com/judas-priest-tickets-uncasville-mohegan-sun-arena-ct-5-2-2027/production/8049152",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544017,7 +544017,7 @@
     "ticketmaster_event_id": "05006588D9DDAA07",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/youngstown-ohio-covelli-centre-2027-05-04-7-30-pm/concert/19083244",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-youngstown-covelli-centre---youngstown-5-4-2027--concerts-hard-rock/production/8050772",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
     "last_verified_at": null,
@@ -544039,11 +544039,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8050772,
+        "url": "https://www.vividseats.com/judas-priest-tickets-youngstown-covelli-centre---youngstown-5-4-2027--concerts-hard-rock/production/8050772",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544077,7 +544077,7 @@
     "ticketmaster_event_id": "1600658ADAF92048",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/johnstown-pennsylvania-1st-summit-arena-at-cambria-county-war-memorial-2027-05-05-7-30-pm/concert/19083245",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-johnstown-1st-summit-arena-at-cambria-county-war-memorial-5-5-2027/production/8049364",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
     "last_verified_at": null,
@@ -544099,11 +544099,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049364,
+        "url": "https://www.vividseats.com/judas-priest-tickets-johnstown-1st-summit-arena-at-cambria-county-war-memorial-5-5-2027/production/8049364",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544137,7 +544137,7 @@
     "ticketmaster_event_id": "2D006589EE028813",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/cherokee-north-carolina-harrah-s-cherokee-resort-event-center-2027-05-08-7-30-pm/concert/19083249",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-cherokee-harrahs-cherokee-resort-event-center-5-8-2027/production/8050290",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
     "last_verified_at": null,
@@ -544159,11 +544159,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8050290,
+        "url": "https://www.vividseats.com/judas-priest-tickets-cherokee-harrahs-cherokee-resort-event-center-5-8-2027/production/8050290",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544197,7 +544197,7 @@
     "ticketmaster_event_id": "0600658BA31EFB14",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/maryland-heights-missouri-saint-louis-music-park-2027-05-10-7-30-pm/concert/19083254",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-maryland-heights-saint-louis-music-park-5-10-2027/production/8049370",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
     "last_verified_at": null,
@@ -544219,11 +544219,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049370,
+        "url": "https://www.vividseats.com/judas-priest-tickets-maryland-heights-saint-louis-music-park-5-10-2027/production/8049370",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544257,7 +544257,7 @@
     "ticketmaster_event_id": "16006589C533ED6D",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/cincinnati-ohio-pnc-pavilion-2027-05-11-7-30-pm/concert/19083255",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-cincinnati-pnc-pavilion-5-11-2027/production/8049384",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
     "last_verified_at": null,
@@ -544279,11 +544279,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049384,
+        "url": "https://www.vividseats.com/judas-priest-tickets-cincinnati-pnc-pavilion-5-11-2027/production/8049384",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544317,7 +544317,7 @@
     "ticketmaster_event_id": "0500658898CB4717",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-05-13-7-30-pm/concert/19083258",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-5-13-2027/production/8049146",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
     "last_verified_at": null,
@@ -544339,11 +544339,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049146,
+        "url": "https://www.vividseats.com/judas-priest-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-5-13-2027/production/8049146",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544382,7 +544382,7 @@
     "ticketmaster_event_id": "2D00658429CBCA61",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/charlotte-north-carolina-truliant-amphitheater-2027-05-15-6-45-pm/concert/19083260",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-charlotte-truliant-amphitheater-5-15-2027--concerts-hard-rock/production/8050834",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
     "last_verified_at": null,
@@ -544404,11 +544404,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8050834,
+        "url": "https://www.vividseats.com/judas-priest-tickets-charlotte-truliant-amphitheater-5-15-2027--concerts-hard-rock/production/8050834",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544502,7 +544502,7 @@
     "ticketmaster_event_id": "08006587C0BD46F9",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/saginaw-michigan-the-dow-event-center-2027-05-19-7-30-pm/concert/19083262",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-saginaw-wendler-arena-at-dow-event-center-5-19-2027--concerts-hard-rock/production/8051004",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
     "last_verified_at": null,
@@ -544524,11 +544524,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8051004,
+        "url": "https://www.vividseats.com/judas-priest-tickets-saginaw-wendler-arena-at-dow-event-center-5-19-2027--concerts-hard-rock/production/8051004",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544562,7 +544562,7 @@
     "ticketmaster_event_id": "0800658997E945B3",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/toledo-ohio-huntington-center-2027-05-21-7-30-pm/concert/19083263",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-toledo-huntington-center-5-21-2027/production/8049148",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
     "last_verified_at": null,
@@ -544584,11 +544584,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049148,
+        "url": "https://www.vividseats.com/judas-priest-tickets-toledo-huntington-center-5-21-2027/production/8049148",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544622,7 +544622,7 @@
     "ticketmaster_event_id": "0600658A9AF0CFC4",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/moline-illinois-vibrant-arena-at-the-mark-2027-05-23-7-pm/concert/19083266",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-moline-vibrant-arena-at-the-mark-5-23-2027/production/8049372",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
     "last_verified_at": null,
@@ -544644,11 +544644,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049372,
+        "url": "https://www.vividseats.com/judas-priest-tickets-moline-vibrant-arena-at-the-mark-5-23-2027/production/8049372",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544682,7 +544682,7 @@
     "ticketmaster_event_id": "210065857E300C36",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/waukee-iowa-vibrant-music-hall-2027-05-25-7-30-pm/concert/19083270",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-waukee-vibrant-music-hall-5-25-2027/production/8049380",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
     "last_verified_at": null,
@@ -544704,11 +544704,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8049380,
+        "url": "https://www.vividseats.com/judas-priest-tickets-waukee-vibrant-music-hall-5-25-2027/production/8049380",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544807,7 +544807,7 @@
     "ticketmaster_event_id": "170065898CAF8A90",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/reno-nevada-reno-events-center-2027-05-28-8-pm/concert/19083273",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-reno-reno-events-center-5-28-2027/production/8050226",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
     "last_verified_at": null,
@@ -544829,11 +544829,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8050226,
+        "url": "https://www.vividseats.com/judas-priest-tickets-reno-reno-events-center-5-28-2027/production/8050226",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -544867,7 +544867,7 @@
     "ticketmaster_event_id": "170065898ED49358",
     "ticketmaster_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
     "seatgeek_url": "https://seatgeek.com/judas-priest-tickets/las-vegas-nevada-fontainebleau-at-liv-las-vegas-2027-05-30-7-30-pm/concert/19083240",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-las-vegas-fontainebleau-las-vegas-5-30-2027--concerts-hard-rock/production/8050988",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
     "last_verified_at": null,
@@ -544889,11 +544889,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8050988,
+        "url": "https://www.vividseats.com/judas-priest-tickets-las-vegas-fontainebleau-las-vegas-5-30-2027--concerts-hard-rock/production/8050988",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545086,7 +545086,7 @@
     "ticketmaster_event_id": "160064FDEB92F2E5",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/corbin-kentucky-the-corbin-arena-2027-04-02-7-pm/concert/18415928",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-corbin-the-corbin-arena-4-2-2027--concerts-new-age/production/7368144",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
     "last_verified_at": null,
@@ -545108,11 +545108,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368144,
+        "url": "https://www.vividseats.com/third-day-tickets-corbin-the-corbin-arena-4-2-2027--concerts-new-age/production/7368144",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545146,7 +545146,7 @@
     "ticketmaster_event_id": "050064FDB3FEC625",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/fort-wayne-indiana-allen-county-war-memorial-coliseum-2027-04-03-7-pm/concert/18415880",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-fort-wayne-allen-county-war-memorial-coliseum-4-3-2027--concerts-new-age/production/7368157",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
     "last_verified_at": null,
@@ -545168,11 +545168,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368157,
+        "url": "https://www.vividseats.com/third-day-tickets-fort-wayne-allen-county-war-memorial-coliseum-4-3-2027--concerts-new-age/production/7368157",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545199,7 +545199,7 @@
     "ticketmaster_event_id": "080064FD78E532B6",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/saginaw-michigan-the-dow-event-center-2027-04-04-7-pm/concert/18415879",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-saginaw-huntington-event-park-at-dow-event-center-4-4-2027--concerts-new-age/production/7368166",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
     "last_verified_at": null,
@@ -545221,11 +545221,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368166,
+        "url": "https://www.vividseats.com/third-day-tickets-saginaw-huntington-event-park-at-dow-event-center-4-4-2027--concerts-new-age/production/7368166",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545259,7 +545259,7 @@
     "ticketmaster_event_id": "0E0064FECD15CCBD",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/port-wentworth-georgia-port-wentworth-amphitheater-2027-04-08-7-pm/concert/18416529",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-port-wentworth-vystar-pavilion-4-8-2027--concerts-new-age/production/7368173",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
     "last_verified_at": null,
@@ -545281,11 +545281,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368173,
+        "url": "https://www.vividseats.com/third-day-tickets-port-wentworth-vystar-pavilion-4-8-2027--concerts-new-age/production/7368173",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545319,7 +545319,7 @@
     "ticketmaster_event_id": "0D0064FE8CE136B5",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/tampa-florida-benchmark-international-arena-2027-04-09-7-pm/concert/18415853",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-tampa-benchmark-international-arena-4-9-2027--concerts-new-age/production/7368178",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
     "last_verified_at": null,
@@ -545341,11 +545341,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368178,
+        "url": "https://www.vividseats.com/third-day-tickets-tampa-benchmark-international-arena-4-9-2027--concerts-new-age/production/7368178",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545379,7 +545379,7 @@
     "ticketmaster_event_id": "0D0064FED3428DB6",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-04-10-7-pm/concert/18416005",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-west-palm-beach-ithink-financial-amphitheatre-4-10-2027--concerts-new-age/production/7368182",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
     "last_verified_at": null,
@@ -545401,11 +545401,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368182,
+        "url": "https://www.vividseats.com/third-day-tickets-west-palm-beach-ithink-financial-amphitheatre-4-10-2027--concerts-new-age/production/7368182",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545432,7 +545432,7 @@
     "ticketmaster_event_id": "220064FD9DE7264B",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/tallahassee-florida-donald-l-tucker-civic-center-2027-04-11-7-pm/concert/18415901",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-tallahassee-donald-tucker-center-at-leon-county-civic-center-4-11-2027--concerts-new-age/production/7368195",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
     "last_verified_at": null,
@@ -545454,11 +545454,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368195,
+        "url": "https://www.vividseats.com/third-day-tickets-tallahassee-donald-tucker-center-at-leon-county-civic-center-4-11-2027--concerts-new-age/production/7368195",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545492,7 +545492,7 @@
     "ticketmaster_event_id": "160064FDCEF8CD59",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/charleston-west-virginia-charleston-coliseum-convention-center-2027-04-15-7-pm/concert/18415913",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-charleston-charleston-coliseum-and-convention-center-4-15-2027--concerts-new-age/production/7368207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
     "last_verified_at": null,
@@ -545514,11 +545514,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368207,
+        "url": "https://www.vividseats.com/third-day-tickets-charleston-charleston-coliseum-and-convention-center-4-15-2027--concerts-new-age/production/7368207",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545557,7 +545557,7 @@
     "ticketmaster_event_id": "160064FECDDBDFF4",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/pittsburgh-pennsylvania-petersen-events-center-2027-04-16-7-pm/concert/18415925",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-pittsburgh-petersen-events-center-4-16-2027--concerts-new-age/production/7368213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
     "last_verified_at": null,
@@ -545579,11 +545579,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368213,
+        "url": "https://www.vividseats.com/third-day-tickets-pittsburgh-petersen-events-center-4-16-2027--concerts-new-age/production/7368213",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545610,7 +545610,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA8-s",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/springfield-massachusetts-massmutual-center-2027-04-17-7-pm/concert/18614066",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-springfield-massmutual-center-4-17-2027/production/7368459",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
     "last_verified_at": null,
@@ -545632,11 +545632,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368459,
+        "url": "https://www.vividseats.com/third-day-tickets-springfield-massmutual-center-4-17-2027/production/7368459",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545663,7 +545663,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv_pf",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/waco-texas-foster-pavilion-2027-04-22-7-pm/concert/18443361",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-waco-foster-pavilion-4-22-2027--concerts-new-age/production/7369575",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
     "last_verified_at": null,
@@ -545685,11 +545685,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7369575,
+        "url": "https://www.vividseats.com/third-day-tickets-waco-foster-pavilion-4-22-2027--concerts-new-age/production/7369575",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545716,7 +545716,7 @@
     "ticketmaster_event_id": "060064FDD8E72985",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/wichita-kansas-intrust-bank-arena-2027-04-23-7-pm/concert/18416020",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-wichita-intrust-bank-arena-4-23-2027--concerts-new-age/production/7368215",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
     "last_verified_at": null,
@@ -545738,11 +545738,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368215,
+        "url": "https://www.vividseats.com/third-day-tickets-wichita-intrust-bank-arena-4-23-2027--concerts-new-age/production/7368215",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545776,7 +545776,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZIvY",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/colorado-springs-colorado-broadmoor-world-arena-2027-04-24-7-pm/concert/18490504",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-colorado-springs-broadmoor-world-arena-4-24-2027--concerts-new-age/production/7368224",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
     "last_verified_at": null,
@@ -545798,11 +545798,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368224,
+        "url": "https://www.vividseats.com/third-day-tickets-colorado-springs-broadmoor-world-arena-4-24-2027--concerts-new-age/production/7368224",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545829,7 +545829,7 @@
     "ticketmaster_event_id": "1E0064FDC841E8DC",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/rio-rancho-new-mexico-rio-rancho-events-center-2027-04-25-7-pm/concert/18415852",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-rio-rancho-rio-rancho-events-center-4-25-2027--concerts-new-age/production/7368218",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
     "last_verified_at": null,
@@ -545851,11 +545851,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368218,
+        "url": "https://www.vividseats.com/third-day-tickets-rio-rancho-rio-rancho-events-center-4-25-2027--concerts-new-age/production/7368218",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545882,7 +545882,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv__K",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/spokane-washington-numerica-veterans-arena-2027-04-30-7-pm/concert/18672632",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-spokane-numerica-veterans-arena-4-30-2027/production/7368349",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
     "last_verified_at": null,
@@ -545904,11 +545904,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368349,
+        "url": "https://www.vividseats.com/third-day-tickets-spokane-numerica-veterans-arena-4-30-2027/production/7368349",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545935,7 +545935,7 @@
     "ticketmaster_event_id": "0F0064FD91FF629E",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/kennewick-washington-toyota-center-wa-2027-05-01-7-pm/concert/18415902",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-kennewick-toyota-center---kennewick-5-1-2027/production/7368197",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
     "last_verified_at": null,
@@ -545957,11 +545957,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368197,
+        "url": "https://www.vividseats.com/third-day-tickets-kennewick-toyota-center---kennewick-5-1-2027/production/7368197",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -545995,7 +545995,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv__A",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/nampa-idaho-ford-idaho-center-2027-05-02-7-pm/concert/18736233",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-nampa-ford-idaho-center-arena-5-2-2027/production/7368347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
     "last_verified_at": null,
@@ -546017,11 +546017,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368347,
+        "url": "https://www.vividseats.com/third-day-tickets-nampa-ford-idaho-center-arena-5-2-2027/production/7368347",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -546048,7 +546048,7 @@
     "ticketmaster_event_id": "1B0064FECC00E6DC",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/brandon-mississippi-brandon-amphitheater-2027-05-08-7-pm/concert/18416321",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-brandon-brandon-amphitheater-5-8-2027/production/7368193",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
     "last_verified_at": null,
@@ -546070,11 +546070,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368193,
+        "url": "https://www.vividseats.com/third-day-tickets-brandon-brandon-amphitheater-5-8-2027/production/7368193",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -546108,7 +546108,7 @@
     "ticketmaster_event_id": "3A0064FFE1E8FD02",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/beaumont-texas-doggett-ford-park-2027-05-09-7-pm/concert/18415911",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-beaumont-doggett-ford-park-5-9-2027--concerts-new-age/production/7375185",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
     "last_verified_at": null,
@@ -546130,11 +546130,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7375185,
+        "url": "https://www.vividseats.com/third-day-tickets-beaumont-doggett-ford-park-5-9-2027--concerts-new-age/production/7375185",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

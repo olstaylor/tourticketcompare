@@ -65,7 +65,7 @@
     "ticketmaster_event_id": "160064FDEB92F2E5",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/corbin-kentucky-the-corbin-arena-2027-04-02-7-pm/concert/18415928",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-corbin-the-corbin-arena-4-2-2027--concerts-new-age/production/7368144",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
     "last_verified_at": null,
@@ -87,11 +87,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368144,
+        "url": "https://www.vividseats.com/third-day-tickets-corbin-the-corbin-arena-4-2-2027--concerts-new-age/production/7368144",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -125,7 +125,7 @@
     "ticketmaster_event_id": "050064FDB3FEC625",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/fort-wayne-indiana-allen-county-war-memorial-coliseum-2027-04-03-7-pm/concert/18415880",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-fort-wayne-allen-county-war-memorial-coliseum-4-3-2027--concerts-new-age/production/7368157",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
     "last_verified_at": null,
@@ -147,11 +147,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368157,
+        "url": "https://www.vividseats.com/third-day-tickets-fort-wayne-allen-county-war-memorial-coliseum-4-3-2027--concerts-new-age/production/7368157",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -178,7 +178,7 @@
     "ticketmaster_event_id": "080064FD78E532B6",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/saginaw-michigan-the-dow-event-center-2027-04-04-7-pm/concert/18415879",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-saginaw-huntington-event-park-at-dow-event-center-4-4-2027--concerts-new-age/production/7368166",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
     "last_verified_at": null,
@@ -200,11 +200,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368166,
+        "url": "https://www.vividseats.com/third-day-tickets-saginaw-huntington-event-park-at-dow-event-center-4-4-2027--concerts-new-age/production/7368166",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -238,7 +238,7 @@
     "ticketmaster_event_id": "0E0064FECD15CCBD",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/port-wentworth-georgia-port-wentworth-amphitheater-2027-04-08-7-pm/concert/18416529",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-port-wentworth-vystar-pavilion-4-8-2027--concerts-new-age/production/7368173",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
     "last_verified_at": null,
@@ -260,11 +260,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368173,
+        "url": "https://www.vividseats.com/third-day-tickets-port-wentworth-vystar-pavilion-4-8-2027--concerts-new-age/production/7368173",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -298,7 +298,7 @@
     "ticketmaster_event_id": "0D0064FE8CE136B5",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/tampa-florida-benchmark-international-arena-2027-04-09-7-pm/concert/18415853",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-tampa-benchmark-international-arena-4-9-2027--concerts-new-age/production/7368178",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
     "last_verified_at": null,
@@ -320,11 +320,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368178,
+        "url": "https://www.vividseats.com/third-day-tickets-tampa-benchmark-international-arena-4-9-2027--concerts-new-age/production/7368178",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -358,7 +358,7 @@
     "ticketmaster_event_id": "0D0064FED3428DB6",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-04-10-7-pm/concert/18416005",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-west-palm-beach-ithink-financial-amphitheatre-4-10-2027--concerts-new-age/production/7368182",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
     "last_verified_at": null,
@@ -380,11 +380,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368182,
+        "url": "https://www.vividseats.com/third-day-tickets-west-palm-beach-ithink-financial-amphitheatre-4-10-2027--concerts-new-age/production/7368182",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -411,7 +411,7 @@
     "ticketmaster_event_id": "220064FD9DE7264B",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/tallahassee-florida-donald-l-tucker-civic-center-2027-04-11-7-pm/concert/18415901",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-tallahassee-donald-tucker-center-at-leon-county-civic-center-4-11-2027--concerts-new-age/production/7368195",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
     "last_verified_at": null,
@@ -433,11 +433,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368195,
+        "url": "https://www.vividseats.com/third-day-tickets-tallahassee-donald-tucker-center-at-leon-county-civic-center-4-11-2027--concerts-new-age/production/7368195",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -471,7 +471,7 @@
     "ticketmaster_event_id": "160064FDCEF8CD59",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/charleston-west-virginia-charleston-coliseum-convention-center-2027-04-15-7-pm/concert/18415913",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-charleston-charleston-coliseum-and-convention-center-4-15-2027--concerts-new-age/production/7368207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
     "last_verified_at": null,
@@ -493,11 +493,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368207,
+        "url": "https://www.vividseats.com/third-day-tickets-charleston-charleston-coliseum-and-convention-center-4-15-2027--concerts-new-age/production/7368207",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -536,7 +536,7 @@
     "ticketmaster_event_id": "160064FECDDBDFF4",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/pittsburgh-pennsylvania-petersen-events-center-2027-04-16-7-pm/concert/18415925",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-pittsburgh-petersen-events-center-4-16-2027--concerts-new-age/production/7368213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
     "last_verified_at": null,
@@ -558,11 +558,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368213,
+        "url": "https://www.vividseats.com/third-day-tickets-pittsburgh-petersen-events-center-4-16-2027--concerts-new-age/production/7368213",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -589,7 +589,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA8-s",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/springfield-massachusetts-massmutual-center-2027-04-17-7-pm/concert/18614066",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-springfield-massmutual-center-4-17-2027/production/7368459",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
     "last_verified_at": null,
@@ -611,11 +611,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368459,
+        "url": "https://www.vividseats.com/third-day-tickets-springfield-massmutual-center-4-17-2027/production/7368459",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -642,7 +642,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv_pf",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/waco-texas-foster-pavilion-2027-04-22-7-pm/concert/18443361",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-waco-foster-pavilion-4-22-2027--concerts-new-age/production/7369575",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
     "last_verified_at": null,
@@ -664,11 +664,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7369575,
+        "url": "https://www.vividseats.com/third-day-tickets-waco-foster-pavilion-4-22-2027--concerts-new-age/production/7369575",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -695,7 +695,7 @@
     "ticketmaster_event_id": "060064FDD8E72985",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/wichita-kansas-intrust-bank-arena-2027-04-23-7-pm/concert/18416020",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-wichita-intrust-bank-arena-4-23-2027--concerts-new-age/production/7368215",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
     "last_verified_at": null,
@@ -717,11 +717,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368215,
+        "url": "https://www.vividseats.com/third-day-tickets-wichita-intrust-bank-arena-4-23-2027--concerts-new-age/production/7368215",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -755,7 +755,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAZIvY",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/colorado-springs-colorado-broadmoor-world-arena-2027-04-24-7-pm/concert/18490504",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-colorado-springs-broadmoor-world-arena-4-24-2027--concerts-new-age/production/7368224",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
     "last_verified_at": null,
@@ -777,11 +777,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368224,
+        "url": "https://www.vividseats.com/third-day-tickets-colorado-springs-broadmoor-world-arena-4-24-2027--concerts-new-age/production/7368224",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -808,7 +808,7 @@
     "ticketmaster_event_id": "1E0064FDC841E8DC",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/rio-rancho-new-mexico-rio-rancho-events-center-2027-04-25-7-pm/concert/18415852",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-rio-rancho-rio-rancho-events-center-4-25-2027--concerts-new-age/production/7368218",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
     "last_verified_at": null,
@@ -830,11 +830,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368218,
+        "url": "https://www.vividseats.com/third-day-tickets-rio-rancho-rio-rancho-events-center-4-25-2027--concerts-new-age/production/7368218",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -861,7 +861,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv__K",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/spokane-washington-numerica-veterans-arena-2027-04-30-7-pm/concert/18672632",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-spokane-numerica-veterans-arena-4-30-2027/production/7368349",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
     "last_verified_at": null,
@@ -883,11 +883,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368349,
+        "url": "https://www.vividseats.com/third-day-tickets-spokane-numerica-veterans-arena-4-30-2027/production/7368349",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -914,7 +914,7 @@
     "ticketmaster_event_id": "0F0064FD91FF629E",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/kennewick-washington-toyota-center-wa-2027-05-01-7-pm/concert/18415902",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-kennewick-toyota-center---kennewick-5-1-2027/production/7368197",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
     "last_verified_at": null,
@@ -936,11 +936,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368197,
+        "url": "https://www.vividseats.com/third-day-tickets-kennewick-toyota-center---kennewick-5-1-2027/production/7368197",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -974,7 +974,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv__A",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/nampa-idaho-ford-idaho-center-2027-05-02-7-pm/concert/18736233",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-nampa-ford-idaho-center-arena-5-2-2027/production/7368347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
     "last_verified_at": null,
@@ -996,11 +996,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368347,
+        "url": "https://www.vividseats.com/third-day-tickets-nampa-ford-idaho-center-arena-5-2-2027/production/7368347",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1027,7 +1027,7 @@
     "ticketmaster_event_id": "1B0064FECC00E6DC",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/brandon-mississippi-brandon-amphitheater-2027-05-08-7-pm/concert/18416321",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-brandon-brandon-amphitheater-5-8-2027/production/7368193",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
     "last_verified_at": null,
@@ -1049,11 +1049,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7368193,
+        "url": "https://www.vividseats.com/third-day-tickets-brandon-brandon-amphitheater-5-8-2027/production/7368193",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1087,7 +1087,7 @@
     "ticketmaster_event_id": "3A0064FFE1E8FD02",
     "ticketmaster_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
     "seatgeek_url": "https://seatgeek.com/third-day-tickets/beaumont-texas-doggett-ford-park-2027-05-09-7-pm/concert/18415911",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-day-tickets-beaumont-doggett-ford-park-5-9-2027--concerts-new-age/production/7375185",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
     "last_verified_at": null,
@@ -1109,11 +1109,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7375185,
+        "url": "https://www.vividseats.com/third-day-tickets-beaumont-doggett-ford-park-5-9-2027--concerts-new-age/production/7375185",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

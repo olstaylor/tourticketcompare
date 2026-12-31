@@ -3798,7 +3798,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7-7k",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-7k",
     "seatgeek_url": "https://seatgeek.com/sienna-spiro-tickets/dallas-texas-the-bomb-factory-dallas-2027-08-03-7-pm/concert/18702005",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-dallas-the-bomb-factory-8-3-2027--concerts-pop/production/7726784",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-7k",
     "last_verified_at": null,
@@ -3820,11 +3820,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7726784,
+        "url": "https://www.vividseats.com/sienna-spiro-tickets-dallas-the-bomb-factory-8-3-2027--concerts-pop/production/7726784",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3867,7 +3867,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk9at",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9at",
     "seatgeek_url": "https://seatgeek.com/sienna-spiro-tickets/portland-oregon-stumptown-music-hall-2027-09-05-8-pm/concert/19043891",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-portland-stumptown-music-hall-9-5-2027--concerts-pop/production/7991793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9at",
     "last_verified_at": null,
@@ -3889,11 +3889,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991793,
+        "url": "https://www.vividseats.com/sienna-spiro-tickets-portland-stumptown-music-hall-9-5-2027--concerts-pop/production/7991793",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

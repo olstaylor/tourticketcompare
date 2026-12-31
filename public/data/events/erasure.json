@@ -117,7 +117,7 @@
         "event_id": "8397813",
         "url": "https://www.ticketnetwork.com/en/p/8397813",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -252,6 +252,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8448547",
+        "url": "https://www.ticketnetwork.com/en/p/8448547",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ANZkfzGkdMiv17",
@@ -262,7 +269,8 @@
       "KMJ ENTERTAINMENT LTD"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8448547"
   },
   {
     "id": "tm-erasure-2027-manchester-g5vhz_k6qxkzy",

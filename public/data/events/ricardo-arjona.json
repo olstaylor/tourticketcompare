@@ -46,13 +46,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398408",
+        "url": "https://www.ticketnetwork.com/en/p/8398408",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_9GkBVfJDW",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398408"
   },
   {
     "id": "tm-ricardo-arjona-2027-inglewood-vv1k0z_90kg7ywkl",
@@ -101,6 +109,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398409",
+        "url": "https://www.ticketnetwork.com/en/p/8398409",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k0Z_90kG7yWKl",
@@ -110,7 +125,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398409"
   },
   {
     "id": "tm-ricardo-arjona-2027-san-jose-g5vyz_9n-d8bc",
@@ -159,13 +175,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398410",
+        "url": "https://www.ticketnetwork.com/en/p/8398410",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_9N-D8Bc",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398410"
   },
   {
     "id": "tm-ricardo-arjona-2027-las-vegas-z7r9jz1aaaipv",
@@ -214,12 +238,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8403178",
+        "url": "https://www.ticketnetwork.com/en/p/8403178",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAIpv",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "genre": "World"
+    "genre": "World",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403178"
   },
   {
     "id": "tm-ricardo-arjona-2027-west-valley-city-g5vzz_9nj1pxn",
@@ -268,6 +300,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398411",
+        "url": "https://www.ticketnetwork.com/en/p/8398411",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_9Nj1pxn",
@@ -277,7 +316,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398411"
   },
   {
     "id": "tm-ricardo-arjona-2027-tucson-1a_zk4ygkd17vwo",
@@ -326,6 +366,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398412",
+        "url": "https://www.ticketnetwork.com/en/p/8398412",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4yGkd17VwO",
@@ -335,7 +382,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398412"
   },
   {
     "id": "tm-ricardo-arjona-2027-fort-worth-vvg1yz_9l24pio",
@@ -384,6 +432,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398413",
+        "url": "https://www.ticketnetwork.com/en/p/8398413",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_9L24PIO",
@@ -393,7 +448,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398413"
   },
   {
     "id": "tm-ricardo-arjona-2027-austin-g5diz_9e20qet",
@@ -442,6 +498,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398414",
+        "url": "https://www.ticketnetwork.com/en/p/8398414",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_9E20QET",
@@ -458,7 +521,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398414"
   },
   {
     "id": "tm-ricardo-arjona-2027-miami-vvg1vz_pr4ppr-",
@@ -507,6 +571,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8376622",
+        "url": "https://www.ticketnetwork.com/en/p/8376622",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_pr4pPR-",
@@ -515,7 +586,8 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376622"
   },
   {
     "id": "tm-ricardo-arjona-2027-newark-vv1aezk4zgkdgr_fo",
@@ -564,6 +636,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398415",
+        "url": "https://www.ticketnetwork.com/en/p/8398415",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4zGkdGr_fo",
@@ -573,7 +652,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398415"
   },
   {
     "id": "tm-ricardo-arjona-2027-rosemont-vv1a7zk4ygkdakusx",
@@ -622,6 +702,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398416",
+        "url": "https://www.ticketnetwork.com/en/p/8398416",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4yGkdaKUsX",
@@ -638,7 +725,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398416"
   },
   {
     "id": "tm-ricardo-arjona-2027-hartford-z7r9jz1a7jn1o",
@@ -687,13 +775,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "7419728",
+        "url": "https://www.ticketnetwork.com/en/p/7419728",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7jN1o",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketmaster_status_code": "rescheduled",
-    "genre": "World"
+    "genre": "World",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7419728"
   },
   {
     "id": "tm-ricardo-arjona-2027-boston-vv177z_pgkmognjo",
@@ -742,6 +838,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398417",
+        "url": "https://www.ticketnetwork.com/en/p/8398417",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_pGkMOgNJO",
@@ -751,7 +854,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398417"
   },
   {
     "id": "tm-ricardo-arjona-2027-baltimore-16vfz_9jpg7nsk_",
@@ -800,6 +904,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398418",
+        "url": "https://www.ticketnetwork.com/en/p/8398418",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vfZ_9JpG7nSK_",
@@ -809,7 +920,8 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398418"
   },
   {
     "id": "tm-ricardo-arjona-2027-duluth-vvg1zz_9xzd9ql",
@@ -858,13 +970,21 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398419",
+        "url": "https://www.ticketnetwork.com/en/p/8398419",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9xzD9Ql",
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398419"
   },
   {
     "id": "tm-ricardo-arjona-2027-nashville-g5viz_9xzkhv5",
@@ -913,6 +1033,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398420",
+        "url": "https://www.ticketnetwork.com/en/p/8398420",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9xzKhV5",
@@ -921,7 +1048,8 @@
     "organizer_names": [
       "LOUD AND LIVE"
     ],
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398420"
   },
   {
     "id": "tm-ricardo-arjona-2027-greensboro-g5evz_9xi7ihz",
@@ -970,6 +1098,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398421",
+        "url": "https://www.ticketnetwork.com/en/p/8398421",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_9xi7IhZ",
@@ -979,6 +1114,7 @@
       "LOUD AND LIVE"
     ],
     "ticket_limit": 12,
-    "genre": "Latin"
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398421"
   }
 ]

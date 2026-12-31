@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423819",
+        "url": "https://www.ticketnetwork.com/en/p/8423819",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkp7GkdNlVae",
@@ -62,7 +69,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423819"
   },
   {
     "id": "tm-judas-priest-2027-atlantic-city-vv17fz_bgkneffti",
@@ -111,6 +119,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423820",
+        "url": "https://www.ticketnetwork.com/en/p/8423820",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkneFfTI",
@@ -123,7 +138,8 @@
         "end": "2027-04-24T02:00:00Z"
       }
     ],
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423820"
   },
   {
     "id": "tm-judas-priest-2027-uncasville-g5vvz_bnwbp4j",
@@ -172,6 +188,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423821",
+        "url": "https://www.ticketnetwork.com/en/p/8423821",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bnwBP4J",
@@ -185,7 +208,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423821"
   },
   {
     "id": "tm-judas-priest-2027-youngstown-vv1aazkpfgkd_mqi6",
@@ -234,6 +258,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423822",
+        "url": "https://www.ticketnetwork.com/en/p/8423822",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpFGkd_MQI6",
@@ -249,7 +280,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423822"
   },
   {
     "id": "tm-judas-priest-2027-johnstown-1avbz_bgklqx3vf",
@@ -298,6 +330,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423823",
+        "url": "https://www.ticketnetwork.com/en/p/8423823",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_bGklQX3vF",
@@ -310,7 +349,8 @@
         "end": "2027-04-29T02:00:00Z"
       }
     ],
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423823"
   },
   {
     "id": "tm-judas-priest-2027-cherokee-g5evz_bemziok",
@@ -359,6 +399,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423824",
+        "url": "https://www.ticketnetwork.com/en/p/8423824",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bEmZIOK",
@@ -372,7 +419,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423824"
   },
   {
     "id": "tm-judas-priest-2027-maryland-heights-vv17bz_bgkmn6rif",
@@ -421,6 +469,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423825",
+        "url": "https://www.ticketnetwork.com/en/p/8423825",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGkmN6Rif",
@@ -437,7 +492,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423825"
   },
   {
     "id": "tm-judas-priest-2027-cincinnati-1apzkpagkdagxgc",
@@ -486,6 +542,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423826",
+        "url": "https://www.ticketnetwork.com/en/p/8423826",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpaGkdAGXgc",
@@ -502,7 +565,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423826"
   },
   {
     "id": "tm-judas-priest-2027-indianapolis-vv1kfz_bxbg7wvj9",
@@ -551,6 +615,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423827",
+        "url": "https://www.ticketnetwork.com/en/p/8423827",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_bxbG7wVj9",
@@ -572,7 +643,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423827"
   },
   {
     "id": "tm-judas-priest-2027-charlotte-g5evz_b8twht-",
@@ -621,6 +693,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423829",
+        "url": "https://www.ticketnetwork.com/en/p/8423829",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b8twHt-",
@@ -637,7 +716,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423829"
   },
   {
     "id": "tm-judas-priest-2027-pikeville-1avbz_bgklnsdzv",
@@ -686,6 +766,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423831",
+        "url": "https://www.ticketnetwork.com/en/p/8423831",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_bGklnsdzv",
@@ -698,7 +785,8 @@
         "end": "2027-05-12T02:00:00Z"
       }
     ],
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423831"
   },
   {
     "id": "tm-judas-priest-2027-saginaw-vv1afzkp6gkdzrfhy",
@@ -747,6 +835,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423832",
+        "url": "https://www.ticketnetwork.com/en/p/8423832",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkp6GkdZRfhy",
@@ -759,7 +854,8 @@
         "end": "2027-05-13T02:00:00Z"
       }
     ],
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423832"
   },
   {
     "id": "tm-judas-priest-2027-toledo-vv1koz_bj9g7bfps",
@@ -808,6 +904,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423833",
+        "url": "https://www.ticketnetwork.com/en/p/8423833",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kOZ_bJ9G7BfpS",
@@ -821,7 +924,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423833"
   },
   {
     "id": "tm-judas-priest-2027-moline-vv17bz_bgknqhgt7",
@@ -870,6 +974,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423834",
+        "url": "https://www.ticketnetwork.com/en/p/8423834",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGknQHGT7",
@@ -882,7 +993,8 @@
         "end": "2027-05-17T03:00:00Z"
       }
     ],
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423834"
   },
   {
     "id": "tm-judas-priest-2027-waukee-1kf8vp-9gacgzyu",
@@ -931,6 +1043,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423836",
+        "url": "https://www.ticketnetwork.com/en/p/8423836",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kF8vP-9GACGZYU",
@@ -951,7 +1070,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423836"
   },
   {
     "id": "tm-judas-priest-2027-west-valley-city-g5vzz_bn3ig7p",
@@ -1000,6 +1120,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423838",
+        "url": "https://www.ticketnetwork.com/en/p/8423838",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bn3Ig7P",
@@ -1013,7 +1140,8 @@
       }
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423838"
   },
   {
     "id": "tm-judas-priest-2027-reno-1kayvpxbgaglzn8",
@@ -1062,6 +1190,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423839",
+        "url": "https://www.ticketnetwork.com/en/p/8423839",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAYvPxbGAGlzn8",
@@ -1079,7 +1214,8 @@
       "C3 FESTIVALS"
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423839"
   },
   {
     "id": "tm-judas-priest-2027-las-vegas-1kayvpxbgacgaub",
@@ -1128,6 +1264,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8423840",
+        "url": "https://www.ticketnetwork.com/en/p/8423840",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAYvPxbGACgaub",
@@ -1144,7 +1287,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Metal"
+    "genre": "Metal",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423840"
   },
   {
     "id": "tm-judas-priest-2027-groningen-z698xzbpz1kgsbp1a",

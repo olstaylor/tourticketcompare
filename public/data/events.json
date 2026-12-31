@@ -548476,5 +548476,58 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Pop"
+  },
+  {
+    "id": "tm-hannah-harper-2027-gainesville-z7r9jz1aakbj3",
+    "artist_slug": "hannah-harper",
+    "artist_name": "Hannah Harper",
+    "event_name": "Hannah Harper",
+    "city": "Gainesville",
+    "country": "United States Of America",
+    "venue": "Boot Barn Hall at Bourbon Brothers - GA",
+    "datetime_iso": "2027-05-21T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkbJ3",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkbJ3",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkbJ3",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkbJ3",
+        "discovery_event_id": "Z7r9jZ1AAkbJ3",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkbJ3",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkbJ3",
+    "timezone": "America/New_York",
+    "status": "on-sale"
   }
 ]

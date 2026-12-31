@@ -177,6 +177,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415116",
+        "url": "https://www.ticketliquidator.com/tickets/8415116/For-King-and-Country-tickets-Tue-Apr-13-2027-Canada-Life-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16v7Z_brpG7gVeP",
@@ -191,7 +198,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415116"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415116",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415116/For-King-and-Country-tickets-Tue-Apr-13-2027-Canada-Life-Centre"
   },
   {
     "id": "tm-for-king-country-2027-saskatoon-1aozk4jrajize8c",
@@ -247,6 +255,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415117",
+        "url": "https://www.ticketliquidator.com/tickets/8415117/For-King-and-Country-tickets-Wed-Apr-14-2027-SaskTel-Centre",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1aoZk4JrajIZe8C",
@@ -260,7 +275,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415117"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415117",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415117/For-King-and-Country-tickets-Wed-Apr-14-2027-SaskTel-Centre"
   },
   {
     "id": "tm-for-king-country-2027-edmonton-1f78vp-8_8z7c811",
@@ -316,6 +332,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415118",
+        "url": "https://www.ticketliquidator.com/tickets/8415118/For-King-and-Country-tickets-Thu-Apr-15-2027-Rogers-Place",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1F78vP-8_8Z7C811",
@@ -330,7 +353,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415118"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415118",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415118/For-King-and-Country-tickets-Thu-Apr-15-2027-Rogers-Place"
   },
   {
     "id": "tm-for-king-country-2027-abbotsford-1aozkp7gkd6ltfk",
@@ -386,6 +410,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415119",
+        "url": "https://www.ticketliquidator.com/tickets/8415119/For-King-and-Country-tickets-Sat-Apr-17-2027-Rogers-Forum",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkp7Gkd6LtFK",
@@ -399,7 +430,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415119"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415119",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415119/For-King-and-Country-tickets-Sat-Apr-17-2027-Rogers-Forum"
   },
   {
     "id": "tm-for-king-country-2027-calgary-1aozkp6gkehdfi7",
@@ -455,6 +487,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415120",
+        "url": "https://www.ticketliquidator.com/tickets/8415120/For-King-and-Country-tickets-Mon-Apr-19-2027-Scotiabank-Saddledome",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkp6GkeHDFI7",
@@ -469,7 +508,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415120"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415120",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415120/For-King-and-Country-tickets-Mon-Apr-19-2027-Scotiabank-Saddledome"
   },
   {
     "id": "tm-for-king-country-2027-des-moines-z7r9jz1aakz8k",
@@ -525,12 +565,20 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415615",
+        "url": "https://www.ticketliquidator.com/tickets/8415615/For-King-and-Country-tickets-Thu-Apr-22-2027-Caseys-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8k",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415615"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415615",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415615/For-King-and-Country-tickets-Thu-Apr-22-2027-Caseys-Center"
   },
   {
     "id": "tm-for-king-country-2027-fargo-vv1kvovpo_gagiuzm",
@@ -586,6 +634,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415098",
+        "url": "https://www.ticketliquidator.com/tickets/8415098/For-King-and-Country-tickets-Fri-Apr-23-2027-Scheels-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvPO_GAGiUzm",
@@ -599,7 +654,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415098"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415098",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415098/For-King-and-Country-tickets-Fri-Apr-23-2027-Scheels-Arena"
   },
   {
     "id": "tm-for-king-country-2027-sioux-falls-vv1akzkp6gkdva5il",
@@ -655,6 +711,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415099",
+        "url": "https://www.ticketliquidator.com/tickets/8415099/For-King-and-Country-tickets-Sat-Apr-24-2027-Denny-Sanford-Premier-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkp6GkdVA5Il",
@@ -668,7 +731,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415099"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415099",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415099/For-King-and-Country-tickets-Sat-Apr-24-2027-Denny-Sanford-Premier-Center"
   },
   {
     "id": "tm-for-king-country-2027-omaha-vv17bz_bgknpmteh",
@@ -724,6 +788,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415100",
+        "url": "https://www.ticketliquidator.com/tickets/8415100/For-King-and-Country-tickets-Sun-Apr-25-2027-Baxter-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGknPmTeh",
@@ -737,7 +808,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415100"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415100",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415100/For-King-and-Country-tickets-Sun-Apr-25-2027-Baxter-Arena"
   },
   {
     "id": "tm-for-king-country-2027-albany-k7vgf_9dbhhky",
@@ -793,6 +865,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415101",
+        "url": "https://www.ticketliquidator.com/tickets/8415101/For-King-and-Country-tickets-Thu-Apr-29-2027-MVP-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_9DbHHkY",
@@ -806,7 +885,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415101"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415101",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415101/For-King-and-Country-tickets-Thu-Apr-29-2027-MVP-Arena"
   },
   {
     "id": "tm-for-king-country-2027-portland-vv1avzk4mgkdbfd7y",
@@ -862,6 +942,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415102",
+        "url": "https://www.ticketliquidator.com/tickets/8415102/For-King-and-Country-tickets-Fri-Apr-30-2027-Cross-Insurance-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4MGkdBFd7Y",
@@ -875,7 +962,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415102"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415102",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415102/For-King-and-Country-tickets-Fri-Apr-30-2027-Cross-Insurance-Arena"
   },
   {
     "id": "tm-for-king-country-2027-rochester-k7vgf_9jmjmvl",
@@ -931,6 +1019,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415103",
+        "url": "https://www.ticketliquidator.com/tickets/8415103/For-King-and-Country-tickets-Sat-May-1-2027-Blue-Cross-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_9JMJMVl",
@@ -947,7 +1042,8 @@
       "VENUWORKS CORPORATE"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415103"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415103",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415103/For-King-and-Country-tickets-Sat-May-1-2027-Blue-Cross-Arena"
   },
   {
     "id": "tm-for-king-country-2027-pittsburgh-1apzkpagkdmt_7l",
@@ -1003,6 +1099,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415104",
+        "url": "https://www.ticketliquidator.com/tickets/8415104/For-King-and-Country-tickets-Sun-May-2-2027-Petersen-Events-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpaGkdMT_7L",
@@ -1019,7 +1122,8 @@
       "SMALLBONE MANAGEMENT"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415104"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415104",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415104/For-King-and-Country-tickets-Sun-May-2-2027-Petersen-Events-Center"
   },
   {
     "id": "tm-for-king-country-2027-fishers-vv1kv8vpragaguim7",
@@ -1075,6 +1179,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415105",
+        "url": "https://www.ticketliquidator.com/tickets/8415105/For-King-and-Country-tickets-Thu-May-6-2027-Fishers-Event-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kv8vPraGAGUim7",
@@ -1089,7 +1200,8 @@
     ],
     "ticket_limit": 7,
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415105"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415105",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415105/For-King-and-Country-tickets-Thu-May-6-2027-Fishers-Event-Center"
   },
   {
     "id": "tm-for-king-country-2027-huntsville-z7r9jz1aakz86",
@@ -1145,12 +1257,20 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415616",
+        "url": "https://www.ticketliquidator.com/tickets/8415616/For-King-and-Country-tickets-Fri-May-7-2027-The-Orion-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ86",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415616"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415616",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415616/For-King-and-Country-tickets-Fri-May-7-2027-The-Orion-Amphitheater"
   },
   {
     "id": "tm-for-king-country-2027-macon-vvg1zz_bkrj7mz",
@@ -1206,6 +1326,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415106",
+        "url": "https://www.ticketliquidator.com/tickets/8415106/For-King-and-Country-tickets-Sat-May-8-2027-Macon-Centreplex-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_bkrJ7Mz",
@@ -1219,7 +1346,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415106"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415106",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415106/For-King-and-Country-tickets-Sat-May-8-2027-Macon-Centreplex-Coliseum"
   },
   {
     "id": "tm-for-king-country-2027-wilmington-g5evz_bk0jixw",
@@ -1275,6 +1403,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415107",
+        "url": "https://www.ticketliquidator.com/tickets/8415107/For-King-and-Country-tickets-Sun-May-9-2027-Live-Oak-Bank-Pavilion-At-Riverfront-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bk0jIxW",
@@ -1291,7 +1426,8 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415107"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415107",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415107/For-King-and-Country-tickets-Sun-May-9-2027-Live-Oak-Bank-Pavilion-At-Riverfront-Park"
   },
   {
     "id": "tm-for-king-country-2027-nashville-z7r9jz1aakz8f",
@@ -1347,12 +1483,20 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415617",
+        "url": "https://www.ticketliquidator.com/tickets/8415617/For-King-and-Country-tickets-Thu-May-13-2027-Ascend-Federal-Credit-Union-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8F",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415617"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415617",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415617/For-King-and-Country-tickets-Thu-May-13-2027-Ascend-Federal-Credit-Union-Amphitheater"
   },
   {
     "id": "tm-for-king-country-2027-ridgedale-vv1kvovpx3gagln-f",
@@ -1408,6 +1552,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415108",
+        "url": "https://www.ticketliquidator.com/tickets/8415108/For-King-and-Country-tickets-Fri-May-14-2027-Thunder-Ridge-Nature-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvPx3GAGln-F",
@@ -1424,7 +1575,8 @@
       "SMG"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415108"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415108",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415108/For-King-and-Country-tickets-Fri-May-14-2027-Thunder-Ridge-Nature-Arena"
   },
   {
     "id": "tm-for-king-country-2027-oklahoma-city-vvg1yz_9xum0gd",
@@ -1480,6 +1632,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415109",
+        "url": "https://www.ticketliquidator.com/tickets/8415109/For-King-and-Country-tickets-Sat-May-15-2027-Paycom-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_9xUM0Gd",
@@ -1496,7 +1655,8 @@
       "SMALLBONE MANAGEMENT"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415109"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415109",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415109/For-King-and-Country-tickets-Sat-May-15-2027-Paycom-Center"
   },
   {
     "id": "tm-for-king-country-2027-san-antonio-g5diz_bjtibbk",
@@ -1552,6 +1712,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415110",
+        "url": "https://www.ticketliquidator.com/tickets/8415110/For-King-and-Country-tickets-Sun-May-16-2027-Freeman-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bJtiBbK",
@@ -1568,7 +1735,8 @@
       "COMMUNITY ARENA MANAGEMENT"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415110"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415110",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415110/For-King-and-Country-tickets-Sun-May-16-2027-Freeman-Coliseum"
   },
   {
     "id": "tm-for-king-country-2027-pensacola-g5viz_9e1ejnb",
@@ -1624,6 +1792,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415111",
+        "url": "https://www.ticketliquidator.com/tickets/8415111/For-King-and-Country-tickets-Thu-May-20-2027-Pensacola-Bay-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9E1EjnB",
@@ -1637,7 +1812,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415111"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415111",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415111/For-King-and-Country-tickets-Thu-May-20-2027-Pensacola-Bay-Center"
   },
   {
     "id": "tm-for-king-country-2027-saint-augustine-z7r9jz1aakz8a",
@@ -1693,12 +1869,20 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415618",
+        "url": "https://www.ticketliquidator.com/tickets/8415618/For-King-and-Country-tickets-Fri-May-21-2027-St-Augustine-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8a",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415618"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415618",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415618/For-King-and-Country-tickets-Fri-May-21-2027-St-Augustine-Amphitheatre"
   },
   {
     "id": "tm-for-king-country-2027-estero-vvg1vz_9e4qinj",
@@ -1754,6 +1938,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415112",
+        "url": "https://www.ticketliquidator.com/tickets/8415112/For-King-and-Country-tickets-Sat-May-22-2027-Hertz-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9E4qINj",
@@ -1767,7 +1958,8 @@
       }
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415112"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415112",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415112/For-King-and-Country-tickets-Sat-May-22-2027-Hertz-Arena"
   },
   {
     "id": "tm-for-king-country-2027-west-palm-beach-vvg1vz_bccshqv",
@@ -1823,6 +2015,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415113",
+        "url": "https://www.ticketliquidator.com/tickets/8415113/For-King-and-Country-tickets-Sun-May-23-2027-iTHINK-Financial-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bCcshqv",
@@ -1839,6 +2038,7 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415113"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415113",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415113/For-King-and-Country-tickets-Sun-May-23-2027-iTHINK-Financial-Amphitheatre"
   }
 ]

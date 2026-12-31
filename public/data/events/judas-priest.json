@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423819",
+        "url": "https://www.ticketliquidator.com/tickets/8423819/Judas-Priest-tickets-Thu-Apr-29-2027-MGM-Music-Hall-at-Fenway-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkp7GkdNlVae",
@@ -70,7 +77,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423819"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423819",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423819/Judas-Priest-tickets-Thu-Apr-29-2027-MGM-Music-Hall-at-Fenway-Park"
   },
   {
     "id": "tm-judas-priest-2027-atlantic-city-vv17fz_bgkneffti",
@@ -126,6 +134,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423820",
+        "url": "https://www.ticketliquidator.com/tickets/8423820/Judas-Priest-tickets-Fri-Apr-30-2027-Ovation-Hall-at-Ocean-Resort-Casino",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkneFfTI",
@@ -139,7 +154,8 @@
       }
     ],
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423820"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423820",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423820/Judas-Priest-tickets-Fri-Apr-30-2027-Ovation-Hall-at-Ocean-Resort-Casino"
   },
   {
     "id": "tm-judas-priest-2027-uncasville-g5vvz_bnwbp4j",
@@ -195,6 +211,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423821",
+        "url": "https://www.ticketliquidator.com/tickets/8423821/Judas-Priest-tickets-Sun-May-2-2027-Mohegan-Sun-Arena-CT",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vVZ_bnwBP4J",
@@ -209,7 +232,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423821"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423821",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423821/Judas-Priest-tickets-Sun-May-2-2027-Mohegan-Sun-Arena-CT"
   },
   {
     "id": "tm-judas-priest-2027-youngstown-vv1aazkpfgkd_mqi6",
@@ -265,6 +289,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423822",
+        "url": "https://www.ticketliquidator.com/tickets/8423822/Judas-Priest-tickets-Tue-May-4-2027-Covelli-Centre-Youngstown",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpFGkd_MQI6",
@@ -281,7 +312,8 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423822"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423822",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423822/Judas-Priest-tickets-Tue-May-4-2027-Covelli-Centre-Youngstown"
   },
   {
     "id": "tm-judas-priest-2027-johnstown-1avbz_bgklqx3vf",
@@ -337,6 +369,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423823",
+        "url": "https://www.ticketliquidator.com/tickets/8423823/Judas-Priest-tickets-Wed-May-5-2027-1st-Summit-Arena-at-Cambria-County-War-Memorial",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_bGklQX3vF",
@@ -350,7 +389,8 @@
       }
     ],
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423823"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423823",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423823/Judas-Priest-tickets-Wed-May-5-2027-1st-Summit-Arena-at-Cambria-County-War-Memorial"
   },
   {
     "id": "tm-judas-priest-2027-cherokee-g5evz_bemziok",
@@ -406,6 +446,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423824",
+        "url": "https://www.ticketliquidator.com/tickets/8423824/Judas-Priest-tickets-Sat-May-8-2027-Harrahs-Cherokee-Resort-Event-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bEmZIOK",
@@ -420,7 +467,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423824"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423824",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423824/Judas-Priest-tickets-Sat-May-8-2027-Harrahs-Cherokee-Resort-Event-Center"
   },
   {
     "id": "tm-judas-priest-2027-maryland-heights-vv17bz_bgkmn6rif",
@@ -476,6 +524,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423825",
+        "url": "https://www.ticketliquidator.com/tickets/8423825/Judas-Priest-tickets-Mon-May-10-2027-Saint-Louis-Music-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGkmN6Rif",
@@ -493,7 +548,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423825"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423825",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423825/Judas-Priest-tickets-Mon-May-10-2027-Saint-Louis-Music-Park"
   },
   {
     "id": "tm-judas-priest-2027-cincinnati-1apzkpagkdagxgc",
@@ -549,6 +605,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423826",
+        "url": "https://www.ticketliquidator.com/tickets/8423826/Judas-Priest-tickets-Tue-May-11-2027-PNC-Pavilion-At-The-Riverbend-Music-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpaGkdAGXgc",
@@ -566,7 +629,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423826"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423826",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423826/Judas-Priest-tickets-Tue-May-11-2027-PNC-Pavilion-At-The-Riverbend-Music-Center"
   },
   {
     "id": "tm-judas-priest-2027-indianapolis-vv1kfz_bxbg7wvj9",
@@ -622,6 +686,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423827",
+        "url": "https://www.ticketliquidator.com/tickets/8423827/Judas-Priest-tickets-Thu-May-13-2027-Everwise-Amphitheater-at-White-River-State-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kfZ_bxbG7wVj9",
@@ -644,7 +715,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423827"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423827",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423827/Judas-Priest-tickets-Thu-May-13-2027-Everwise-Amphitheater-at-White-River-State-Park"
   },
   {
     "id": "tm-judas-priest-2027-charlotte-g5evz_b8twht-",
@@ -700,6 +772,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423829",
+        "url": "https://www.ticketliquidator.com/tickets/8423829/Judas-Priest-tickets-Sat-May-15-2027-Truliant-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b8twHt-",
@@ -717,7 +796,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423829"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423829",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423829/Judas-Priest-tickets-Sat-May-15-2027-Truliant-Amphitheater"
   },
   {
     "id": "tm-judas-priest-2027-pikeville-1avbz_bgklnsdzv",
@@ -773,6 +853,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423831",
+        "url": "https://www.ticketliquidator.com/tickets/8423831/Judas-Priest-tickets-Tue-May-18-2027-Appalachian-Wireless-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_bGklnsdzv",
@@ -786,7 +873,8 @@
       }
     ],
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423831"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423831",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423831/Judas-Priest-tickets-Tue-May-18-2027-Appalachian-Wireless-Arena"
   },
   {
     "id": "tm-judas-priest-2027-saginaw-vv1afzkp6gkdzrfhy",
@@ -842,6 +930,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423832",
+        "url": "https://www.ticketliquidator.com/tickets/8423832/Judas-Priest-tickets-Wed-May-19-2027-Wendler-Arena-At-Dow-Event-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AFZkp6GkdZRfhy",
@@ -855,7 +950,8 @@
       }
     ],
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423832"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423832",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423832/Judas-Priest-tickets-Wed-May-19-2027-Wendler-Arena-At-Dow-Event-Center"
   },
   {
     "id": "tm-judas-priest-2027-toledo-vv1koz_bj9g7bfps",
@@ -911,6 +1007,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423833",
+        "url": "https://www.ticketliquidator.com/tickets/8423833/Judas-Priest-tickets-Fri-May-21-2027-Huntington-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kOZ_bJ9G7BfpS",
@@ -925,7 +1028,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423833"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423833",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423833/Judas-Priest-tickets-Fri-May-21-2027-Huntington-Center"
   },
   {
     "id": "tm-judas-priest-2027-moline-vv17bz_bgknqhgt7",
@@ -981,6 +1085,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423834",
+        "url": "https://www.ticketliquidator.com/tickets/8423834/Judas-Priest-tickets-Sun-May-23-2027-Vibrant-Arena-at-The-MARK",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGknQHGT7",
@@ -994,7 +1105,8 @@
       }
     ],
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423834"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423834",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423834/Judas-Priest-tickets-Sun-May-23-2027-Vibrant-Arena-at-The-MARK"
   },
   {
     "id": "tm-judas-priest-2027-waukee-1kf8vp-9gacgzyu",
@@ -1050,6 +1162,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423836",
+        "url": "https://www.ticketliquidator.com/tickets/8423836/Judas-Priest-tickets-Tue-May-25-2027-Vibrant-Music-Hall",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kF8vP-9GACGZYU",
@@ -1071,7 +1190,8 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423836"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423836",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423836/Judas-Priest-tickets-Tue-May-25-2027-Vibrant-Music-Hall"
   },
   {
     "id": "tm-judas-priest-2027-west-valley-city-g5vzz_bn3ig7p",
@@ -1127,6 +1247,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423838",
+        "url": "https://www.ticketliquidator.com/tickets/8423838/Judas-Priest-tickets-Thu-May-27-2027-Maverik-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_bn3Ig7P",
@@ -1141,7 +1268,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423838"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423838",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423838/Judas-Priest-tickets-Thu-May-27-2027-Maverik-Center"
   },
   {
     "id": "tm-judas-priest-2027-reno-1kayvpxbgaglzn8",
@@ -1197,6 +1325,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423839",
+        "url": "https://www.ticketliquidator.com/tickets/8423839/Judas-Priest-tickets-Fri-May-28-2027-Reno-Events-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAYvPxbGAGlzn8",
@@ -1215,7 +1350,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423839"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423839",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423839/Judas-Priest-tickets-Fri-May-28-2027-Reno-Events-Center"
   },
   {
     "id": "tm-judas-priest-2027-las-vegas-1kayvpxbgacgaub",
@@ -1271,6 +1407,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8423840",
+        "url": "https://www.ticketliquidator.com/tickets/8423840/Judas-Priest-tickets-Sun-May-30-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAYvPxbGACgaub",
@@ -1288,7 +1431,8 @@
     ],
     "ticket_limit": 6,
     "genre": "Metal",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423840"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423840",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423840/Judas-Priest-tickets-Sun-May-30-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas"
   },
   {
     "id": "tm-judas-priest-2027-groningen-z698xzbpz1kgsbp1a",

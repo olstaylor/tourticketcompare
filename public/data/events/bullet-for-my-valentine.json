@@ -240,6 +240,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8448544",
+        "url": "https://www.ticketliquidator.com/tickets/8448544/Bullet-For-My-Valentine-tickets-Thu-Feb-25-2027-bp-pulse-LIVE",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ANZkfgGkel7Zmz",
@@ -251,7 +258,8 @@
     ],
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8448544"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8448544",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8448544/Bullet-For-My-Valentine-tickets-Thu-Feb-25-2027-bp-pulse-LIVE"
   },
   {
     "id": "tm-bullet-for-my-valentine-2027-london-16dfz_kqeg7loo3",
@@ -319,7 +327,7 @@
         "event_id": "8297136",
         "url": "https://www.ticketliquidator.com/tickets/8297136/Bullet-For-My-Valentine-tickets-Fri-Feb-26-2027-O2-Arena-London",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       }
     },
@@ -394,7 +402,7 @@
         "event_id": "8297688",
         "url": "https://www.ticketliquidator.com/tickets/8297688/Bullet-For-My-Valentine-tickets-Sat-Feb-27-2027-AO-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "stubhub-international": {

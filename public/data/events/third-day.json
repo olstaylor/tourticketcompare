@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173689",
+        "url": "https://www.ticketliquidator.com/tickets/8173689/Third-Day-tickets-Thu-Apr-1-2027-FM-Bank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_2Bd5Arp",
@@ -62,7 +69,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173689"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173689",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173689/Third-Day-tickets-Thu-Apr-1-2027-FM-Bank-Arena"
   },
   {
     "id": "tm-third-day-2027-corbin-17aov0g62ml0r5p",
@@ -118,6 +126,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173692",
+        "url": "https://www.ticketliquidator.com/tickets/8173692/Third-Day-tickets-Fri-Apr-2-2027-The-Corbin-Arena-KY",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AOv0G62Ml0R5P",
@@ -134,7 +149,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173692"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173692",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173692/Third-Day-tickets-Fri-Apr-2-2027-The-Corbin-Arena-KY"
   },
   {
     "id": "tm-third-day-2027-fort-wayne-vvg1fz_2ustibp",
@@ -190,6 +206,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173695",
+        "url": "https://www.ticketliquidator.com/tickets/8173695/Third-Day-tickets-Sat-Apr-3-2027-Allen-County-War-Memorial-Coliseum",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1fZ_2USTibP",
@@ -199,7 +222,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173695"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173695",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173695/Third-Day-tickets-Sat-Apr-3-2027-Allen-County-War-Memorial-Coliseum"
   },
   {
     "id": "tm-third-day-2027-saginaw-vvg1oz_2gzyk1u",
@@ -255,6 +279,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173696",
+        "url": "https://www.ticketliquidator.com/tickets/8173696/Third-Day-tickets-Sun-Apr-4-2027-Wendler-Arena-At-Dow-Event-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1OZ_2gzyK1U",
@@ -272,7 +303,8 @@
       "SMG"
     ],
     "genre": "Religious",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173696"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173696",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173696/Third-Day-tickets-Sun-Apr-4-2027-Wendler-Arena-At-Dow-Event-Center"
   },
   {
     "id": "tm-third-day-2027-port-wentworth-vvg1zz_2duajww",
@@ -392,6 +424,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173698",
+        "url": "https://www.ticketliquidator.com/tickets/8173698/Third-Day-tickets-Fri-Apr-9-2027-Benchmark-International-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_2BGzKQg",
@@ -408,7 +447,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Religious",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173698"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173698",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173698/Third-Day-tickets-Fri-Apr-9-2027-Benchmark-International-Arena"
   },
   {
     "id": "tm-third-day-2027-west-palm-beach-vvg1vz_2dk8iuu",
@@ -464,6 +504,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173699",
+        "url": "https://www.ticketliquidator.com/tickets/8173699/Third-Day-tickets-Sat-Apr-10-2027-iTHINK-Financial-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_2DK8IUU",
@@ -474,7 +521,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173699"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173699",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173699/Third-Day-tickets-Sat-Apr-10-2027-iTHINK-Financial-Amphitheatre"
   },
   {
     "id": "tm-third-day-2027-tallahassee-17fov0g62uqyw_5",
@@ -530,6 +578,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173700",
+        "url": "https://www.ticketliquidator.com/tickets/8173700/Third-Day-tickets-Sun-Apr-11-2027-Donald-L-Tucker-Civic-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17FOv0G62Uqyw_5",
@@ -546,7 +601,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Religious",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173700"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173700",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173700/Third-Day-tickets-Sun-Apr-11-2027-Donald-L-Tucker-Civic-Center"
   },
   {
     "id": "tm-third-day-2027-charleston-17aov0g62mcxgg_",
@@ -602,6 +658,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173702",
+        "url": "https://www.ticketliquidator.com/tickets/8173702/Third-Day-tickets-Thu-Apr-15-2027-Charleston-Coliseum-Convention-Center-Charleston",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AOv0G62MCXGg_",
@@ -623,7 +686,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173702"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173702",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173702/Third-Day-tickets-Thu-Apr-15-2027-Charleston-Coliseum-Convention-Center-Charleston"
   },
   {
     "id": "tm-third-day-2027-pittsburgh-17aov0g62duuwtv",
@@ -679,6 +743,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173704",
+        "url": "https://www.ticketliquidator.com/tickets/8173704/Third-Day-tickets-Fri-Apr-16-2027-Petersen-Events-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AOv0G62DuUWTV",
@@ -688,7 +759,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173704"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173704",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173704/Third-Day-tickets-Fri-Apr-16-2027-Petersen-Events-Center"
   },
   {
     "id": "tm-third-day-2027-springfield-z7r9jz1aaa8-s",
@@ -744,13 +816,21 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8184784",
+        "url": "https://www.ticketliquidator.com/tickets/8184784/Third-Day-tickets-Sat-Apr-17-2027-Massmutual-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA8-s",
     "timezone": "America/New_York",
     "status": "on-sale",
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184784"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184784",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8184784/Third-Day-tickets-Sat-Apr-17-2027-Massmutual-Center"
   },
   {
     "id": "tm-third-day-2027-waco-z7r9jz1aav_pf",
@@ -806,13 +886,21 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8187139",
+        "url": "https://www.ticketliquidator.com/tickets/8187139/Third-Day-tickets-Thu-Apr-22-2027-Paul-Alejandra-Foster-Pavilion",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv_pf",
     "timezone": "America/Chicago",
     "status": "on-sale",
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8187139"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8187139",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8187139/Third-Day-tickets-Thu-Apr-22-2027-Paul-Alejandra-Foster-Pavilion"
   },
   {
     "id": "tm-third-day-2027-wichita-vvg1bz_2mbywja",
@@ -868,6 +956,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173707",
+        "url": "https://www.ticketliquidator.com/tickets/8173707/Third-Day-tickets-Fri-Apr-23-2027-INTRUST-Bank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1bZ_2MbywJA",
@@ -884,7 +979,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173707"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173707",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173707/Third-Day-tickets-Fri-Apr-23-2027-INTRUST-Bank-Arena"
   },
   {
     "id": "tm-third-day-2027-colorado-springs-z7r9jz1aazivy",
@@ -940,13 +1036,21 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8199448",
+        "url": "https://www.ticketliquidator.com/tickets/8199448/Third-Day-tickets-Sat-Apr-24-2027-Broadmoor-World-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIvY",
     "timezone": "America/Denver",
     "status": "on-sale",
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8199448"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8199448",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8199448/Third-Day-tickets-Sat-Apr-24-2027-Broadmoor-World-Arena"
   },
   {
     "id": "tm-third-day-2027-rio-rancho-g5vzz_2mf8rnj",
@@ -1002,6 +1106,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173709",
+        "url": "https://www.ticketliquidator.com/tickets/8173709/Third-Day-tickets-Sun-Apr-25-2027-Rio-Rancho-Events-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_2MF8rNj",
@@ -1011,7 +1122,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173709"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173709",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173709/Third-Day-tickets-Sun-Apr-25-2027-Rio-Rancho-Events-Center"
   },
   {
     "id": "tm-third-day-2027-spokane-z7r9jz1aav__k",
@@ -1067,13 +1179,21 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8171893",
+        "url": "https://www.ticketliquidator.com/tickets/8171893/Third-Day-tickets-Fri-Apr-30-2027-Numerica-Veterans-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__K",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8171893"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8171893",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8171893/Third-Day-tickets-Fri-Apr-30-2027-Numerica-Veterans-Arena"
   },
   {
     "id": "tm-third-day-2027-kennewick-vvg1hz_2uotu1r",
@@ -1129,6 +1249,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173710",
+        "url": "https://www.ticketliquidator.com/tickets/8173710/Third-Day-tickets-Sat-May-1-2027-Toyota-Center-Kennewick",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_2UoTU1r",
@@ -1146,7 +1273,8 @@
       "AWAKENING EVENTS"
     ],
     "genre": "Religious",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173710"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173710",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173710/Third-Day-tickets-Sat-May-1-2027-Toyota-Center-Kennewick"
   },
   {
     "id": "tm-third-day-2027-nampa-z7r9jz1aav__a",
@@ -1202,13 +1330,21 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8195125",
+        "url": "https://www.ticketliquidator.com/tickets/8195125/Third-Day-tickets-Sun-May-2-2027-Arena-At-Ford-Idaho-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__A",
     "timezone": "America/Denver",
     "status": "on-sale",
     "genre": "Pop",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8195125"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8195125",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8195125/Third-Day-tickets-Sun-May-2-2027-Arena-At-Ford-Idaho-Center"
   },
   {
     "id": "tm-third-day-2027-brandon-g5viz_2dgzchj",
@@ -1264,6 +1400,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8173712",
+        "url": "https://www.ticketliquidator.com/tickets/8173712/Third-Day-tickets-Sat-May-8-2027-Brandon-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_2DGZChj",
@@ -1281,7 +1424,8 @@
       "LIVE NATION MUSIC"
     ],
     "genre": "Religious",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173712"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173712",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173712/Third-Day-tickets-Sat-May-8-2027-Brandon-Amphitheater"
   },
   {
     "id": "tm-third-day-2027-beaumont-g5diz_2t-b2ve",

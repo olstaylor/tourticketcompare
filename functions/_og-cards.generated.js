@@ -56,7 +56,6 @@ export const OG_CARDS = {
   "/artists/banda-ms": {"url":"/og/artists-banda-ms.png","alt":"Tickets & tour dates: Banda MS"},
   "/artists/banda-ms/ticket-prices": {"url":"/og/artists-banda-ms-ticket-prices.png","alt":"Ticket prices: Banda MS"},
   "/artists/barry-manilow": {"url":"/og/artists-barry-manilow.png","alt":"Tickets & tour dates: Barry Manilow"},
-  "/artists/barry-manilow/presale": {"url":"/og/artists-barry-manilow-presale.png","alt":"Presale: Barry Manilow"},
   "/artists/barry-manilow/ticket-prices": {"url":"/og/artists-barry-manilow-ticket-prices.png","alt":"Ticket prices: Barry Manilow"},
   "/artists/barry-manilow/tickets/las-vegas-united-states": {"url":"/og/artists-barry-manilow-tickets-las-vegas-united-states.png","alt":"Tickets: Barry Manilow in Las Vegas"},
   "/artists/beabadoobee": {"url":"/og/artists-beabadoobee.png","alt":"Tickets & tour dates: beabadoobee"},

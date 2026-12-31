@@ -86754,5 +86754,17 @@
     "timezone": "America/New_York",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-hannah-harper-2027-gainesville-z7r9jz1aakbj3",
+    "artist_slug": "hannah-harper",
+    "artist_name": "Hannah Harper",
+    "country": "United States Of America",
+    "city": "Gainesville",
+    "venue": "Boot Barn Hall at Bourbon Brothers - GA",
+    "datetime_iso": "2027-05-21T23:30:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

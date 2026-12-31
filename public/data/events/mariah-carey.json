@@ -477,7 +477,7 @@
     "vividseats_url": "https://www.vividseats.com/mariah-carey-tickets-woodstock-blenheim-palace-7-1-2027/production/7835402",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/mariah-carey-woodstock-01-07-2027/event/37006556B0A284EA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -536,6 +536,13 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8365854",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8365854/Mariah-Carey-tickets-Thu-Jul-1-2027-Blenheim-Palace",
-    "stubhub_international_url": "https://www.stubhub.ie/mariah-carey-tickets-woodstock-blenheim-palace-1-7-2027/event/107680273"
+    "stubhub_international_url": "https://www.stubhub.ie/mariah-carey-tickets-woodstock-blenheim-palace-1-7-2027/event/107680273",
+    "organizer_names": [
+      "MARI",
+      "PWR EVENTS",
+      "CUFFE & TAYLOR (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Pop"
   }
 ]

@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-louisville-kfc-yum-center-6-2-2027/production/7990479",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-louisville-kentucky-06-02-2027/event/1600658497256D54",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -78,7 +78,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407148",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407148/Creed-tickets-Wed-Jun-2-2027-KFC-Yum-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407148/Creed-tickets-Wed-Jun-2-2027-KFC-Yum-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-grand-rapids-vv1koz_b8kg7zq2g",
@@ -96,7 +100,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-grand-rapids-acrisure-amphitheater-6-4-2027--concerts-alternative/production/7990513",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-grand-rapids-michigan-06-04-2027/event/0800658406E1D3CC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -159,7 +163,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407149",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407149/Creed-tickets-Fri-Jun-4-2027-Acrisure-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407149/Creed-tickets-Fri-Jun-4-2027-Acrisure-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-cuyahoga-falls-vv1aazkp7gkdjnrpw",
@@ -177,7 +186,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-cuyahoga-falls-blossom-music-center-6-5-2027/production/7990511",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-cuyahoga-falls-ohio-06-05-2027/event/05006584E68DE972",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -245,7 +254,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407150",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407150/Creed-tickets-Sat-Jun-5-2027-Blossom-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407150/Creed-tickets-Sat-Jun-5-2027-Blossom-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-maryland-heights-vv1kbz_b3pg7mmpt",
@@ -263,7 +277,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-maryland-heights-missouri-06-08-2027/event/0600658496BB75A9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -326,7 +340,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407151",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407151/Creed-tickets-Tue-Jun-8-2027-Hollywood-Casino-Amphitheatre-MO"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407151/Creed-tickets-Tue-Jun-8-2027-Hollywood-Casino-Amphitheatre-MO",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-kansas-city-1a-zkp7gkd7n-ot",
@@ -344,7 +363,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-kansas-city-morton-amphitheater-6-9-2027--concerts-alternative/production/7990517",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-kansas-city-missouri-06-09-2027/event/21006584C48E1829",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -391,7 +410,11 @@
         "start": "2026-12-12T18:00:00Z",
         "end": "2027-06-05T17:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-englewood-z7r9jz1aaau3b",
@@ -409,7 +432,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAU3b",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -460,7 +483,8 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407234",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407234/Creed-tickets-Fri-Jun-11-2027-Fiddlers-Green-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407234/Creed-tickets-Fri-Jun-11-2027-Fiddlers-Green-Amphitheatre",
+    "genre": "Alternative"
   },
   {
     "id": "tm-creed-2027-west-valley-city-g5vzz_bg5irx4",
@@ -478,7 +502,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-west-valley-city-utah-06-13-2027/event/1E0065830BB2F895",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -541,7 +565,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407153",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407153/Creed-tickets-Sun-Jun-13-2027-Utah-First-Credit-Union-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407153/Creed-tickets-Sun-Jun-13-2027-Utah-First-Credit-Union-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-wheatland-g5vyz_buoasgw",
@@ -559,7 +588,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-wheatland-toyota-amphitheatre-6-15-2027--concerts-alternative/production/7990521",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/98-rock-presents-creed-the-one-wheatland-california-06-15-2027/event/1C00658351173D7D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -627,7 +656,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407154",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407154/Creed-tickets-Tue-Jun-15-2027-Toyota-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407154/Creed-tickets-Tue-Jun-15-2027-Toyota-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-mountain-view-g5vyz_boorndw",
@@ -645,7 +679,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-mountain-view-shoreline-amphitheatre---ca-6-16-2027--concerts-alternative/production/7990523",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-mountain-view-california-06-16-2027/event/1C006584607A30FD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -721,7 +755,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407155",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407155/Creed-tickets-Wed-Jun-16-2027-Shoreline-Amphitheatre-CA",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-mountain-view-tickets-6-16-2027/event/107689883"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-mountain-view-tickets-6-16-2027/event/107689883",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-chula-vista-vvg1iz_bccs08u",
@@ -739,7 +778,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-chula-vista-north-island-credit-union-amphitheatre-6-18-2027--concerts-alternative/production/7990525",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-chula-vista-california-06-18-2027/event/0A0065838EC6440D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -810,7 +849,11 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407156",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407156/Creed-tickets-Fri-Jun-18-2027-North-Island-Credit-Union-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-chula-vista-tickets-6-18-2027/event/107691416"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-chula-vista-tickets-6-18-2027/event/107691416",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-san-bernardino-vv1f0z_bge17zd21u",
@@ -828,7 +871,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-san-bernardino-glen-helen-amphitheater-6-19-2027--concerts-alternative/production/7990527",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-san-bernardino-california-06-19-2027/event/0900658302284E9C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -891,7 +934,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407157",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407157/Creed-tickets-Sat-Jun-19-2027-Glen-Helen-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407157/Creed-tickets-Sat-Jun-19-2027-Glen-Helen-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-phoenix-1kk8vp-aga5sffv",
@@ -909,7 +956,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-phoenix-talking-stick-resort-amphitheatre-6-21-2027--concerts-alternative/production/7990529",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-phoenix-arizona-06-21-2027/event/190065849BCD4234",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -980,7 +1027,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407158",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407158/Creed-tickets-Mon-Jun-21-2027-Talking-Stick-Resort-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-phoenix-tickets-6-21-2027/event/107689930"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-phoenix-tickets-6-21-2027/event/107689930",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-austin-g5diz_boyu3ya",
@@ -998,7 +1050,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-austin-moody-center-atx-6-24-2027--concerts-alternative/production/7990531",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-austin-texas-06-24-2027/event/3A00658479D92C09",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1069,7 +1121,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407159",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407159/Creed-tickets-Thu-Jun-24-2027-Moody-Center-ATX",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-austin-tickets-6-24-2027/event/107689884"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-austin-tickets-6-24-2027/event/107689884",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-the-woodlands-g5diz_b3-tanp",
@@ -1087,7 +1144,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-the-woodlands-cynthia-woods-mitchell-pavilion-6-26-2027--concerts-alternative/production/7990533",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-the-woodlands-texas-06-26-2027/event/3A006584A1A458D6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1158,7 +1215,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407160",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407160/Creed-tickets-Sat-Jun-26-2027-The-Cynthia-Woods-Mitchell-Pavilion",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-the-woodlands-tickets-6-26-2027/event/107691433"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-the-woodlands-tickets-6-26-2027/event/107691433",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-dallas-vvg1yz_bkro5m4",
@@ -1176,7 +1238,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-dallas-dos-equis-pavilion-6-27-2027--concerts-alternative/production/7990535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-dallas-texas-06-27-2027/event/0C006584EF44BDD5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1247,7 +1309,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407161",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407161/Creed-tickets-Sun-Jun-27-2027-Dos-Equis-Pavilion",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-dallas-tickets-6-27-2027/event/107689941"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-dallas-tickets-6-27-2027/event/107689941",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-birmingham-1aozkpdgke-zdxx",
@@ -1265,7 +1332,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-birmingham-coca-cola-amphitheater-6-29-2027--concerts-alternative/production/7990537",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-birmingham-alabama-06-29-2027/event/20006583A1E03FBE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1328,7 +1395,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407162",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407162/Creed-tickets-Tue-Jun-29-2027-Coca-Cola-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407162/Creed-tickets-Tue-Jun-29-2027-Coca-Cola-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-atlanta-vvg1zz_bka9lnv",
@@ -1346,7 +1418,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-atlanta-scana-energy-amphitheatre-at-lakewood-6-30-2027--concerts-alternative/production/7990539",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-atlanta-georgia-06-30-2027/event/0E006584C55EB8F4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1409,7 +1481,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407163",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407163/Creed-tickets-Wed-Jun-30-2027-SCANA-Energy-Amphitheatre-at-Lakewood"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407163/Creed-tickets-Wed-Jun-30-2027-SCANA-Energy-Amphitheatre-at-Lakewood",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-tampa-vvg1vz_b2l86fk",
@@ -1427,7 +1504,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-7-2-2027--concerts-alternative/production/7990541",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-tampa-florida-07-02-2027/event/0D006583EB407506",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1490,7 +1567,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407164",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407164/Creed-tickets-Fri-Jul-2-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407164/Creed-tickets-Fri-Jul-2-2027-MidFlorida-Credit-Union-Amphitheatre-At-The-Florida-State-Fairgrounds",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-west-palm-beach-vvg1vz_b3cytro",
@@ -1508,7 +1590,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-west-palm-beach-ithink-financial-amphitheatre-7-3-2027--concerts-alternative/production/7990543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-west-palm-beach-florida-07-03-2027/event/0D006584ADC297A0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1579,7 +1661,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407165",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407165/Creed-tickets-Sat-Jul-3-2027-iTHINK-Financial-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-west-palm-beach-tickets-7-3-2027/event/107691344"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-west-palm-beach-tickets-7-3-2027/event/107691344",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-charlotte-g5evz_b2mmfva",
@@ -1597,7 +1684,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-charlotte-truliant-amphitheater-7-6-2027--concerts-alternative/production/7990545",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-charlotte-north-carolina-07-06-2027/event/2D006583EEDC8045",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1668,7 +1755,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407166",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407166/Creed-tickets-Tue-Jul-6-2027-Truliant-Amphitheater",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-charlotte-tickets-7-6-2027/event/107689947"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-charlotte-tickets-7-6-2027/event/107689947",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-raleigh-g5evz_bcrv_h-",
@@ -1686,7 +1778,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-7-7-2027--concerts-alternative/production/7990547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-raleigh-north-carolina-07-07-2027/event/2D0065839ED19F21",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1749,7 +1841,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407167",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407167/Creed-tickets-Wed-Jul-7-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407167/Creed-tickets-Wed-Jul-7-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-virginia-beach-vv1a8vp-fvu38v8",
@@ -1767,7 +1864,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-7-9-2027--concerts-alternative/production/7990549",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-virginia-beach-virginia-07-09-2027/event/010065848076490F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1830,7 +1927,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407168",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407168/Creed-tickets-Fri-Jul-9-2027-Veterans-United-Home-Loans-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407168/Creed-tickets-Fri-Jul-9-2027-Veterans-United-Home-Loans-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-bristow-1a4zkpdgketnk4d",
@@ -1848,7 +1950,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-bristow-jiffy-lube-live-7-10-2027--concerts-alternative/production/7990551",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-bristow-virginia-07-10-2027/event/15006583A98C657B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1911,7 +2013,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407169",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407169/Creed-tickets-Sat-Jul-10-2027-Jiffy-Lube-Live"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407169/Creed-tickets-Sat-Jul-10-2027-Jiffy-Lube-Live",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-clarkston-vv1afzkpdgkdl4fhj",
@@ -1929,7 +2036,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-clarkston-pine-knob-music-theatre-7-13-2027--concerts-alternative/production/7990553",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-clarkston-michigan-07-13-2027/event/08006583EB548F1C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1992,7 +2099,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407170",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407170/Creed-tickets-Tue-Jul-13-2027-Pine-Knob-Music-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407170/Creed-tickets-Tue-Jul-13-2027-Pine-Knob-Music-Theatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-toronto-1a8zkp7gkeg1b53",
@@ -2010,7 +2122,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-toronto-rbc-amphitheatre-7-17-2027--concerts-alternative/production/7990613",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/creed-the-one-tour-toronto-ontario-07-17-2027/event/10006584B52BA2D2",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2052,7 +2164,15 @@
         "start": "2026-12-12T17:00:00Z",
         "end": "2027-07-13T16:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-RBC",
+      "LIVE NATION CANADA-ROGERS"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-darien-center-k7v17_b3_g7divc",
@@ -2070,7 +2190,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-darien-center-darien-lake-amphitheater-7-18-2027--concerts-alternative/production/7990555",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-darien-center-new-york-07-18-2027/event/0000658499EE806D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2133,7 +2253,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407171",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407171/Creed-tickets-Sun-Jul-18-2027-Darien-Lake-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407171/Creed-tickets-Sun-Jul-18-2027-Darien-Lake-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-burgettstown-1apzkp7gkdpts3r",
@@ -2151,7 +2276,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-burgettstown-the-pavilion-at-star-lake-7-20-2027--concerts-alternative/production/7990557",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-burgettstown-pennsylvania-07-20-2027/event/16006584E5FF149E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2214,7 +2339,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407172",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407172/Creed-tickets-Tue-Jul-20-2027-The-Pavilion-At-Star-Lake"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407172/Creed-tickets-Tue-Jul-20-2027-The-Pavilion-At-Star-Lake",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-wantagh-g5vvz_bcbpkbv",
@@ -2232,7 +2362,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-wantagh-northwell-health-at-jones-beach-theater-7-21-2027--concerts-alternative/production/7990559",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-wantagh-new-york-07-21-2027/event/1D006583BA593EB4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2295,7 +2425,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407173",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407173/Creed-tickets-Wed-Jul-21-2027-Northwell-at-Jones-Beach-Theater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407173/Creed-tickets-Wed-Jul-21-2027-Northwell-at-Jones-Beach-Theater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-mansfield-vv1avzkpdgkdpa3yg",
@@ -2313,7 +2448,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-mansfield-xfinity-center---ma-7-23-2027--concerts-alternative/production/7990561",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-mansfield-massachusetts-07-23-2027/event/01006583D6252E4C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2384,7 +2519,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407174",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407174/Creed-tickets-Fri-Jul-23-2027-Xfinity-Center-MA",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-mansfield-tickets-7-23-2027/event/107689961"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-mansfield-tickets-7-23-2027/event/107689961",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-saratoga-springs-k7vgf_b3e-ngm",
@@ -2402,7 +2542,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-saratoga-springs-albany-med-health-system-at-saratoga-performing-arts-center-7-25-2027--concerts-alternative/production/7990563",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-saratoga-springs-new-york-07-25-2027/event/00006584A786A337",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2465,7 +2605,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407175",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407175/Creed-tickets-Sun-Jul-25-2027-Albany-Med-Health-System-at-SPAC"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407175/Creed-tickets-Sun-Jul-25-2027-Albany-Med-Health-System-at-SPAC",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-hartford-g5vvz_b24naoz",
@@ -2483,7 +2628,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-hartford-the-meadows-music-theatre-7-27-2027--concerts-alternative/production/7990565",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-hartford-connecticut-07-27-2027/event/1D006583D58C5440",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2546,7 +2691,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407176",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407176/Creed-tickets-Tue-Jul-27-2027-The-Meadows-Music-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407176/Creed-tickets-Tue-Jul-27-2027-The-Meadows-Music-Theatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-holmdel-vv1aezkpdgkep0aqy",
@@ -2564,7 +2714,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-holmdel-pnc-bank-arts-center-7-28-2027--concerts-alternative/production/7990615",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-holmdel-new-jersey-07-28-2027/event/02006583A5909779",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2640,7 +2790,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407177",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407177/Creed-tickets-Wed-Jul-28-2027-PNC-Bank-Arts-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/creed-holmdel-tickets-7-28-2027/event/107689888"
+    "stubhub_international_url": "https://www.stubhub.ie/creed-holmdel-tickets-7-28-2027/event/107689888",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-camden-vv1aovp-fga1t7gw",
@@ -2658,7 +2813,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-camden-freedom-mortgage-pavilion-7-30-2027--concerts-alternative/production/7990617",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-camden-new-jersey-07-30-2027/event/020065848AFC4D7D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2721,7 +2876,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407178",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407178/Creed-tickets-Fri-Jul-30-2027-Freedom-Mortgage-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407178/Creed-tickets-Fri-Jul-30-2027-Freedom-Mortgage-Pavilion",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-hershey-vv1aezkp7gkd5wcgc",
@@ -2739,7 +2899,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-hershey-hersheypark-stadium-7-31-2027--concerts-alternative/production/7990567",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-hershey-pennsylvania-07-31-2027/event/02006584CBCADD4E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2802,7 +2962,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407179",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407179/Creed-tickets-Sat-Jul-31-2027-Hersheypark-Stadium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407179/Creed-tickets-Sat-Jul-31-2027-Hersheypark-Stadium",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-cincinnati-1apzkpvgkdkmn2w",
@@ -2820,7 +2985,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-cincinnati-the-farmer-music-center-8-17-2027--concerts-alternative/production/7990569",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-cincinnati-ohio-08-17-2027/event/16006581D3BAA3FD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2878,7 +3043,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407180",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407180/Creed-tickets-Tue-Aug-17-2027-The-Farmer-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407180/Creed-tickets-Tue-Aug-17-2027-The-Farmer-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-milwaukee-vv1a6zkp70xoyzeg8",
@@ -2896,7 +3066,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-milwaukee-wisconsin-08-18-2027/event/07006584922830BF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2943,7 +3113,13 @@
         "start": "2026-12-12T18:00:00Z",
         "end": "2027-08-15T17:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "FRANK PRODUCTIONS",
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-creed-2027-noblesville-vv1kfz_bgeg7vttz",
@@ -2961,7 +3137,7 @@
     "vividseats_url": "https://www.vividseats.com/creed-tickets-noblesville-ruoff-music-center-8-20-2027--concerts-alternative/production/7990573",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-noblesville-indiana-08-20-2027/event/0500658302D3FA78",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3024,6 +3200,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407182",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407182/Creed-tickets-Fri-Aug-20-2027-Ruoff-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407182/Creed-tickets-Fri-Aug-20-2027-Ruoff-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   }
 ]

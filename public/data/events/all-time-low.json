@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-new-york-radio-city-music-hall-2-19-2027/production/7610981",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-new-york-new-york-02-19-2027/event/3C006538EE3C378B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -86,7 +86,11 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294488",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294488/All-Time-Low-tickets-Fri-Feb-19-2027-Radio-City-Music-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-19-2027/event/107670807"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-19-2027/event/107670807",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-new-york-g5dyz_knmksr2",
@@ -104,7 +108,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-new-york-radio-city-music-hall-2-20-2027/production/7626266",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-new-york-new-york-02-20-2027/event/3C006538EE4F378F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -170,7 +174,11 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8296638",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8296638/All-Time-Low-tickets-Sat-Feb-20-2027-Radio-City-Music-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-20-2027/event/107671425"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-new-york-tickets-2-20-2027/event/107671425",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-atlanta-vvg1zz_9njvhb1",
@@ -188,7 +196,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-atlanta-coca-cola-roxy-theatre-7-11-2027--concerts-alternative/production/7979331",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-atlanta-georgia-07-11-2027/event/0E006578E605BE8A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -247,7 +255,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404499",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404499/All-Time-Low-tickets-Sun-Jul-11-2027-Coca-Cola-Roxy",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-atlanta-tickets-7-11-2027/event/107689938"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-atlanta-tickets-7-11-2027/event/107689938",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-charlotte-g5evz_9rzwydu",
@@ -265,7 +278,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-charlotte-skyla-credit-union-amphitheatre-7-13-2027--concerts-alternative/production/7979333",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-charlotte-north-carolina-07-13-2027/event/2D006577B8CB9ECD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -324,7 +337,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404500",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404500/All-Time-Low-tickets-Tue-Jul-13-2027-Skyla-Credit-Union-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-charlotte-tickets-7-13-2027/event/107689945"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-charlotte-tickets-7-13-2027/event/107689945",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-nashville-g5viz_9dlb7ed",
@@ -342,7 +360,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-nashville-the-truth-7-14-2027--concerts-alternative/production/7979335",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-nashville-tennessee-07-14-2027/event/1B00657EEBE849C3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -400,7 +418,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404501",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404501/All-Time-Low-tickets-Wed-Jul-14-2027-The-Truth"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404501/All-Time-Low-tickets-Wed-Jul-14-2027-The-Truth",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-austin-z7r9jz1aaavoy",
@@ -418,7 +440,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-central-east-austin-united-heritage-hall-7-16-2027--concerts-alternative/production/7979409",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAVOy",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -477,7 +499,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404723",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404723/All-Time-Low-tickets-Fri-Jul-16-2027-United-Heritage-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-austin-tickets-7-16-2027/event/107694427"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-austin-tickets-7-16-2027/event/107694427",
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-irving-vvg1yz_b59m6b5",
@@ -495,7 +518,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-irving-pavilion-at-toyota-music-factory-7-17-2027--concerts-alternative/production/7979339",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alt-1037-presents-all-time-low-irving-texas-07-17-2027/event/0C006582D7DC760B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -554,7 +577,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404502",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404502/All-Time-Low-tickets-Sat-Jul-17-2027-The-Pavilion-at-Toyota-Music-Factory",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-irving-tickets-7-17-2027/event/107691420"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-irving-tickets-7-17-2027/event/107691420",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-phoenix-1fk8vpoxooz7gvg8",
@@ -572,7 +600,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-phoenix-arizona-financial-theatre-7-19-2027--concerts-alternative/production/7979341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-phoenix-arizona-07-19-2027/event/190065822460B0BF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -638,7 +666,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404503",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404503/All-Time-Low-tickets-Mon-Jul-19-2027-Arizona-Financial-Theatre",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-phoenix-tickets-7-19-2027/event/107691402"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-phoenix-tickets-7-19-2027/event/107691402",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-los-angeles-vv1aazkpegkey5tyw",
@@ -656,7 +689,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-los-angeles-greek-theatre---los-angeles-7-20-2027--concerts-alternative/production/7979345",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-los-angeles-california-07-20-2027/event/09006582B92E9C3D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -715,7 +748,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404504",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404504/All-Time-Low-tickets-Tue-Jul-20-2027-Greek-Theatre-Los-Angeles-CA",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-los-angeles-tickets-7-20-2027/event/107689949"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-los-angeles-tickets-7-20-2027/event/107689949",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-san-francisco-z7r9jz1aaamb9",
@@ -733,7 +771,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-san-francisco-the-midway---san-francisco-7-21-2027--concerts-alternative/production/7979411",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAMb9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -784,7 +822,8 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8408819",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8408819/All-Time-Low-tickets-Wed-Jul-21-2027-The-Ride-Indoors-At-The-Midway"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8408819/All-Time-Low-tickets-Wed-Jul-21-2027-The-Ride-Indoors-At-The-Midway",
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-portland-z7r9jz1aaazea",
@@ -802,7 +841,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-portland-stumptown-music-hall-7-23-2027--concerts-alternative/production/7991783",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzeA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -853,7 +892,8 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407913",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407913/All-Time-Low-tickets-Fri-Jul-23-2027-Stumptown-Music-Hall"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407913/All-Time-Low-tickets-Fri-Jul-23-2027-Stumptown-Music-Hall",
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-tacoma-z7r9jz1aaav-x",
@@ -871,7 +911,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-tacoma-dune-peninsula-at-point-defiance-park-7-24-2027--concerts-alternative/production/7979413",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAV-x",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -922,7 +962,8 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404726",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404726/All-Time-Low-tickets-Sat-Jul-24-2027-Dune-Peninsula-at-Point-Defiance-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404726/All-Time-Low-tickets-Sat-Jul-24-2027-Dune-Peninsula-at-Point-Defiance-Park",
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-salt-lake-city-z7r9jz1aaaz7v",
@@ -940,7 +981,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7V",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -991,7 +1032,8 @@
     "timezone": "America/Denver",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404727",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404727/All-Time-Low-tickets-Mon-Jul-26-2027-The-Lot-at-The-Complex"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404727/All-Time-Low-tickets-Mon-Jul-26-2027-The-Lot-at-The-Complex",
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-morrison-z7r9jz1aaaz7g",
@@ -1009,7 +1051,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-morrison-red-rocks-amphitheatre-7-27-2027--concerts-alternative/production/7979425",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAz7g",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1068,7 +1110,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404579",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404579/All-Time-Low-tickets-Tue-Jul-27-2027-Red-Rocks-Amphitheatre",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-morrison-tickets-7-27-2027/event/107691429"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-morrison-tickets-7-27-2027/event/107691429",
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-milwaukee-vv1a6zk4vgkd_fyau",
@@ -1086,7 +1129,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-milwaukee-landmark-credit-union-live-7-30-2027--concerts-alternative/production/7979347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-milwaukee-wisconsin-07-30-2027/event/07006574D9539176",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1137,7 +1180,12 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404505",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404505/All-Time-Low-tickets-Fri-Jul-30-2027-Landmark-Credit-Union-Live"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404505/All-Time-Low-tickets-Fri-Jul-30-2027-Landmark-Credit-Union-Live",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-indianapolis-vv16azkpv03za55f81",
@@ -1155,7 +1203,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-7-31-2027--concerts-alternative/production/7979429",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-indianapolis-indiana-07-31-2027/event/05006581912AA7F9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1218,7 +1266,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404506",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404506/All-Time-Low-tickets-Sat-Jul-31-2027-Everwise-Amphitheater-at-White-River-State-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404506/All-Time-Low-tickets-Sat-Jul-31-2027-Everwise-Amphitheater-at-White-River-State-Park",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-sterling-heights-vv17oz_9gkdn49pd",
@@ -1236,7 +1289,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-sterling-heights-michigan-lottery-amphitheatre-at-freedom-hill-8-1-2027--concerts-alternative/production/7979363",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-sterling-heights-michigan-08-01-2027/event/0800657EEA55797B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1287,7 +1340,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404507",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404507/All-Time-Low-tickets-Sun-Aug-1-2027-Michigan-Lottery-Amphitheatre-at-Freedom-Hill"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404507/All-Time-Low-tickets-Sun-Aug-1-2027-Michigan-Lottery-Amphitheatre-at-Freedom-Hill",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-toronto-1a8zkpegketg61g",
@@ -1305,7 +1363,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/all-time-low-presents-so-wrong-toronto-ontario-08-03-2027/event/10006582A9D4728C",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1340,7 +1398,15 @@
     },
     "ticketmaster_discovery_event_id": "1A8ZkpeGketg61G",
     "timezone": "America/Toronto",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION CANADA (LN)",
+      "LIVE NATION MUSIC",
+      "LIVE NATION CANADA-RBC",
+      "LIVE NATION CANADA-ROGERS"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-cleveland-z7r9jz1aaazvx",
@@ -1358,7 +1424,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-cleveland-jacobs-pavilion-at-nautica-8-4-2027--concerts-alternative/production/7979431",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzvx",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1417,7 +1483,8 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404728",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404728/All-Time-Low-tickets-Wed-Aug-4-2027-Jacobs-Pavilion",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-cleveland-tickets-8-4-2027/event/107689933"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-cleveland-tickets-8-4-2027/event/107689933",
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-uncasville-g5vvz_9hhkkci",
@@ -1435,7 +1502,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-uncasville-mohegan-sun-arena-ct-8-6-2027--concerts-alternative/production/7979365",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-uncasville-connecticut-08-06-2027/event/1D006576FC4D33AC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1486,7 +1553,9 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404508",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404508/All-Time-Low-tickets-Fri-Aug-6-2027-Mohegan-Sun-Arena-CT"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404508/All-Time-Low-tickets-Fri-Aug-6-2027-Mohegan-Sun-Arena-CT",
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-boston-vv1a8vpo_gag8mxp",
@@ -1504,7 +1573,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-7-2027--concerts-alternative/production/7979367",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-07-2027/event/010065819C437896",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1570,7 +1639,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404509",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404509/All-Time-Low-tickets-Sat-Aug-7-2027-Leader-Bank-Pavilion",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-boston-tickets-8-7-2027/event/107691428"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-boston-tickets-8-7-2027/event/107691428",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-boston-vv1avzkpvgkebv5a7",
@@ -1588,7 +1662,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-boston-leader-bank-pavilion-8-8-2027/production/8005183",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-boston-massachusetts-08-08-2027/event/01006581BAD0B144",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1646,7 +1720,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412019",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8412019/All-Time-Low-tickets-Sun-Aug-8-2027-Leader-Bank-Pavilion"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8412019/All-Time-Low-tickets-Sun-Aug-8-2027-Leader-Bank-Pavilion",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-pittsburgh-16vbz_bkpg7u7o3",
@@ -1664,7 +1743,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-pittsburgh-citizens-live-at-the-wylie-8-10-2027--concerts-alternative/production/7979369",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/wxdx-presents-all-time-low-presents-pittsburgh-pennsylvania-08-10-2027/event/1600658196D84452",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1715,7 +1794,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404510",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404510/All-Time-Low-tickets-Tue-Aug-10-2027-Citizens-Live-at-The-Wylie"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404510/All-Time-Low-tickets-Tue-Aug-10-2027-Citizens-Live-at-The-Wylie",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-cincinnati-1avbz_9gkbnivto",
@@ -1733,7 +1817,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-cincinnati-andrew-j-brady-music-center-8-11-2027--concerts-alternative/production/7979373",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-cincinnati-ohio-08-11-2027/event/1600657EA3A34A60",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1784,7 +1868,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404511",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404511/All-Time-Low-tickets-Wed-Aug-11-2027-The-Andrew-J-Brady-ICON-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404511/All-Time-Low-tickets-Wed-Aug-11-2027-The-Andrew-J-Brady-ICON-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-philadelphia-vv17fz_9gkm4zeeu",
@@ -1802,7 +1891,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-philadelphia-skyline-stage-at-the-mann-8-13-2027/production/7979329",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-philadelphia-pennsylvania-08-13-2027/event/0200657DD50279CD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1853,7 +1942,12 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404512",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404512/All-Time-Low-tickets-Fri-Aug-13-2027-Highmark-Skyline-Stage-at-The-Mann-Center-For-The-Performing-Arts"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404512/All-Time-Low-tickets-Fri-Aug-13-2027-Highmark-Skyline-Stage-at-The-Mann-Center-For-The-Performing-Arts",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-baltimore-1a4zkpvgkesagtz",
@@ -1871,7 +1965,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-baltimore-cfg-bank-arena-8-14-2027--concerts-alternative/production/7979381",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/all-time-low-presents-so-wrong-baltimore-maryland-08-14-2027/event/15006581B3275A40",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1930,7 +2024,12 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404513",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404513/All-Time-Low-tickets-Sat-Aug-14-2027-CFG-Bank-Arena",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-baltimore-tickets-8-14-2027/event/107689954"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-baltimore-tickets-8-14-2027/event/107689954",
+    "organizer_names": [
+      "THE TOURING CO"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-dublin-16bzkpej6zacc8a8",
@@ -1948,7 +2047,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/all-time-low-presents-so-wrong-dublin-04-09-2027/event/18006582987DDF8F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1983,7 +2082,12 @@
     },
     "ticketmaster_discovery_event_id": "16bZkpeJ6ZACC8a8",
     "timezone": "Europe/London",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AMPHITHEATRE IRELAND",
+      "MCD PRODUCTIONS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-glasgow-1auzkpdgkdrvq7o",
@@ -2001,7 +2105,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-glasgow-ovo-hydro-9-6-2027--concerts-alternative/production/7979393",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-glasgow-06-09-2027/event/36006583EFD1A111",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2044,7 +2148,13 @@
     "ticketmaster_discovery_event_id": "1AUZkpdGkdRVQ7o",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-glasgow-ovo-hydro-arena-glasgow-6-9-2027/event/107691299"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-glasgow-ovo-hydro-arena-glasgow-6-9-2027/event/107691299",
+    "organizer_names": [
+      "DF CONCERTS LIMITED",
+      "SCOTTISH EVENT CAMPUS LIMITED"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-cardiff-1auzkpdgkdvoui9",
@@ -2062,7 +2172,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-cardiff-07-09-2027/event/36006583C1476B17",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2105,7 +2215,13 @@
     "ticketmaster_discovery_event_id": "1AUZkpdGkdvoUi9",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-cardiff-utilita-arena-cardiff-7-9-2027/event/107691296"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-cardiff-utilita-arena-cardiff-7-9-2027/event/107691296",
+    "organizer_names": [
+      "SJM LIMITED (NEW)",
+      "LIVE NATION MUSIC (VENUES) LTD (NEW)"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-birmingham-1anzkp6gkeinowi",
@@ -2123,7 +2239,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027--concerts-alternative/production/7979443",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-birmingham-09-09-2027/event/23006587A88E0CA8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2166,7 +2282,12 @@
     "ticketmaster_discovery_event_id": "1ANZkp6GkeINOwI",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027/event/107691297"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027/event/107691297",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-london-1amzkp6gkei3e72",
@@ -2184,7 +2305,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-london-ovo-arena-wembley-9-10-2027--concerts-alternative/production/7979445",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-london-10-09-2027/event/37006587A848210F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2227,7 +2348,12 @@
     "ticketmaster_discovery_event_id": "1AMZkp6GkeI3e72",
     "timezone": "Europe/London",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-london-ovo-arena-wembley-10-9-2027/event/107691300"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-london-ovo-arena-wembley-10-9-2027/event/107691300",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-all-time-low-2027-manchester-1amzkpdgkeiq4yq",
@@ -2245,7 +2371,7 @@
     "vividseats_url": "https://www.vividseats.com/all-time-low-tickets-manchester-co-op-live-9-11-2027--concerts-alternative/production/7979397",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/all-time-low-manchester-11-09-2027/event/37006583A8695C1D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2304,6 +2430,11 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8404515",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8404515/All-Time-Low-tickets-Sat-Sep-11-2027-Co-Op-Live",
-    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-manchester-co-op-live-11-9-2027/event/107691298"
+    "stubhub_international_url": "https://www.stubhub.ie/all-time-low-tickets-manchester-co-op-live-11-9-2027/event/107691298",
+    "organizer_names": [
+      "SJM LIMITED (NEW)"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   }
 ]

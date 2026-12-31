@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-ontario-toyota-arena---ca-2-25-2027/production/7956113",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -50,7 +50,9 @@
     },
     "ticketmaster_discovery_event_id": "vv170Z_9GkBVfJDW",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-inglewood-vv1k0z_90kg7ywkl",
@@ -68,7 +70,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-inglewood-kia-forum-2-26-2027/production/7956099",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -103,7 +105,12 @@
     },
     "ticketmaster_discovery_event_id": "vv1k0Z_90kG7yWKl",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-san-jose-g5vyz_9n-d8bc",
@@ -121,7 +128,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-san-jose-sap-center-3-4-2027/production/7956085",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -156,7 +163,9 @@
     },
     "ticketmaster_discovery_event_id": "G5vYZ_9N-D8Bc",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-las-vegas-z7r9jz1aaaipv",
@@ -174,7 +183,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-las-vegas-michelob-ultra-arena-at-mandalay-bay-resort-and-casino-3-6-2027/production/7958811",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -209,7 +218,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAIpv",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "World"
   },
   {
     "id": "tm-ricardo-arjona-2027-west-valley-city-g5vzz_9nj1pxn",
@@ -227,7 +237,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-west-valley-city-utah-03-07-2027/event/1E006578DC2968AA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -262,7 +272,12 @@
     },
     "ticketmaster_discovery_event_id": "G5vzZ_9Nj1pxn",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-tucson-1a_zk4ygkd17vwo",
@@ -280,7 +295,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-tucson-tucson-convention-center---tucson-arena-3-9-2027/production/7956117",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -315,7 +330,12 @@
     },
     "ticketmaster_discovery_event_id": "1A_Zk4yGkd17VwO",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-fort-worth-vvg1yz_9l24pio",
@@ -333,7 +353,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-fort-worth-ariat-arena-3-12-2027/production/7956119",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -368,7 +388,12 @@
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_9L24PIO",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-austin-g5diz_9e20qet",
@@ -386,7 +411,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-austin-moody-center-atx-3-13-2027/production/7956103",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -428,7 +453,12 @@
         "start": "2026-12-04T16:00:00Z",
         "end": "2027-03-14T02:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-miami-vvg1vz_pr4ppr-",
@@ -446,7 +476,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-miami-nu-stadium-3-20-2027/production/7888391",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -481,7 +511,11 @@
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_pr4pPR-",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-newark-vv1aezk4zgkdgr_fo",
@@ -499,7 +533,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-newark-prudential-center-3-25-2027/production/7956141",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -534,7 +568,12 @@
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4zGkdGr_fo",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-rosemont-vv1a7zk4ygkdakusx",
@@ -552,7 +591,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-rosemont-allstate-arena-4-2-2027/production/7956083",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -594,7 +633,12 @@
         "start": "2026-12-04T16:00:00Z",
         "end": "2027-04-03T02:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-hartford-z7r9jz1a7jn1o",
@@ -612,7 +656,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7jN1o",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -647,7 +691,9 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7jN1o",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketmaster_status_code": "rescheduled",
+    "genre": "World"
   },
   {
     "id": "tm-ricardo-arjona-2027-boston-vv177z_pgkmognjo",
@@ -665,7 +711,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-boston-td-garden-4-9-2027/production/7956077",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -700,7 +746,12 @@
     },
     "ticketmaster_discovery_event_id": "vv177Z_pGkMOgNJO",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-baltimore-16vfz_9jpg7nsk_",
@@ -718,7 +769,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-baltimore-cfg-bank-arena-4-11-2027/production/7956089",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -753,7 +804,12 @@
     },
     "ticketmaster_discovery_event_id": "16vfZ_9JpG7nSK_",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-duluth-vvg1zz_9xzd9ql",
@@ -771,7 +827,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-duluth-gas-south-arena-4-15-2027/production/7956087",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -806,7 +862,9 @@
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9xzD9Ql",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 12,
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-nashville-g5viz_9xzkhv5",
@@ -824,7 +882,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-nashville-bridgestone-arena-4-16-2027/production/7956131",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -859,7 +917,11 @@
     },
     "ticketmaster_discovery_event_id": "G5viZ_9xzKhV5",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin"
   },
   {
     "id": "tm-ricardo-arjona-2027-greensboro-g5evz_9xi7ihz",
@@ -877,7 +939,7 @@
     "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-greensboro-first-horizon-coliseum-at-greensboro-complex-4-18-2027/production/7956097",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -912,6 +974,11 @@
     },
     "ticketmaster_discovery_event_id": "G5eVZ_9xi7IhZ",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin"
   }
 ]

@@ -2534,7 +2534,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-6-29-2027--concerts-rock/production/8023446",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-06-29-2027/event/17006562F58812DC",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2598,11 +2598,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-31T06:00:00Z"
-      },
-      {
         "name": "VIP Travel Packages Onsale",
         "start": "2026-12-16T18:00:00Z",
         "end": "2027-05-16T05:00:00Z"
@@ -2633,7 +2628,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-1-2027--concerts-rock/production/8023462",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-01-2027/event/17006562F58912DE",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2697,11 +2692,6 @@
     "genre": "Rock",
     "presales": [
       {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-31T06:00:00Z"
-      },
-      {
         "name": "VIP Travel Packages Onsale",
         "start": "2026-12-16T18:00:00Z",
         "end": "2027-05-18T05:00:00Z"
@@ -2732,7 +2722,7 @@
     "vividseats_url": "https://www.vividseats.com/rush---rock-band-tickets-las-vegas-sphere-7-3-2027--concerts-rock/production/8023464",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/rush-elevate-from-the-norm-las-vegas-nevada-07-03-2027/event/17006562F58912E2",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2795,11 +2785,6 @@
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Verizon Shine Featured Venues",
-        "start": "2026-12-16T18:00:00Z",
-        "end": "2026-12-31T06:00:00Z"
-      },
       {
         "name": "VIP Travel Packages Onsale",
         "start": "2026-12-16T18:00:00Z",

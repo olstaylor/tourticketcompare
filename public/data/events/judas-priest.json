@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-boston-mgm-music-hall-at-fenway-4-29-2027/production/8049362",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-boston-massachusetts-04-29-2027/event/01006584E3AF4242",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -57,7 +57,12 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-23T02:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-atlantic-city-vv17fz_bgkneffti",
@@ -75,7 +80,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-atlantic-city-ovation-hall-at-ocean-casino-resort-4-30-2027/production/8049579",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-atlantic-city-new-jersey-04-30-2027/event/0200658A82214FE8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -117,7 +122,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-24T02:00:00Z"
       }
-    ]
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-uncasville-g5vvz_bnwbp4j",
@@ -135,7 +141,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-uncasville-mohegan-sun-arena-ct-5-2-2027/production/8049152",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-uncasville-connecticut-05-02-2027/event/1D00658AB2EA5566",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -177,7 +183,9 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-26T02:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-youngstown-vv1aazkpfgkd_mqi6",
@@ -195,7 +203,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-youngstown-covelli-centre---youngstown-5-4-2027--concerts-hard-rock/production/8050772",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-youngstown-ohio-05-04-2027/event/05006588D9DDAA07",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -237,7 +245,11 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-28T02:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-johnstown-1avbz_bgklqx3vf",
@@ -255,7 +267,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-johnstown-1st-summit-arena-at-cambria-county-war-memorial-5-5-2027/production/8049364",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-johnstown-pennsylvania-05-05-2027/event/1600658ADAF92048",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -297,7 +309,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-29T02:00:00Z"
       }
-    ]
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-cherokee-g5evz_bemziok",
@@ -315,7 +328,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-cherokee-harrahs-cherokee-resort-event-center-5-8-2027/production/8050290",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cherokee-north-carolina-05-08-2027/event/2D006589EE028813",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -357,7 +370,9 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-02T02:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-maryland-heights-vv17bz_bgkmn6rif",
@@ -375,7 +390,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-maryland-heights-saint-louis-music-park-5-10-2027/production/8049370",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-maryland-heights-missouri-05-10-2027/event/0600658BA31EFB14",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -417,7 +432,12 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-05-04T03:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-cincinnati-1apzkpagkdagxgc",
@@ -435,7 +455,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-cincinnati-pnc-pavilion-5-11-2027/production/8049384",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-cincinnati-ohio-05-11-2027/event/16006589C533ED6D",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -477,7 +497,12 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-05T02:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-indianapolis-vv1kfz_bxbg7wvj9",
@@ -495,7 +520,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-5-13-2027/production/8049146",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-indianapolis-indiana-05-13-2027/event/0500658898CB4717",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -542,7 +567,12 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-07T02:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-charlotte-g5evz_b8twht-",
@@ -560,7 +590,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-charlotte-truliant-amphitheater-5-15-2027--concerts-hard-rock/production/8050834",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-charlotte-north-carolina-05-15-2027/event/2D00658429CBCA61",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -602,7 +632,12 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-09T02:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-pikeville-1avbz_bgklnsdzv",
@@ -620,7 +655,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-pikeville-kentucky-05-18-2027/event/1600658AEAC43E01",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -662,7 +697,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-12T02:00:00Z"
       }
-    ]
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-saginaw-vv1afzkp6gkdzrfhy",
@@ -680,7 +716,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-saginaw-wendler-arena-at-dow-event-center-5-19-2027--concerts-hard-rock/production/8051004",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-saginaw-michigan-05-19-2027/event/08006587C0BD46F9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -722,7 +758,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-13T02:00:00Z"
       }
-    ]
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-toledo-vv1koz_bj9g7bfps",
@@ -740,7 +777,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-toledo-huntington-center-5-21-2027/production/8049148",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-toledo-ohio-05-21-2027/event/0800658997E945B3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -782,7 +819,9 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-15T02:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-moline-vv17bz_bgknqhgt7",
@@ -800,7 +839,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-moline-vibrant-arena-at-the-mark-5-23-2027/production/8049372",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-moline-illinois-05-23-2027/event/0600658A9AF0CFC4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -842,7 +881,8 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-05-17T03:00:00Z"
       }
-    ]
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-waukee-1kf8vp-9gacgzyu",
@@ -860,7 +900,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-waukee-vibrant-music-hall-5-25-2027/production/8049380",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-waukee-iowa-05-25-2027/event/210065857E300C36",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -907,7 +947,11 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-05-19T03:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-west-valley-city-g5vzz_bn3ig7p",
@@ -925,7 +969,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-west-valley-city-utah-05-27-2027/event/1E00658A92A35125",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -967,7 +1011,9 @@
         "start": "2026-12-18T17:00:00Z",
         "end": "2027-05-21T04:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-reno-1kayvpxbgaglzn8",
@@ -985,7 +1031,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-reno-reno-events-center-5-28-2027/production/8050226",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-reno-nevada-05-28-2027/event/170065898CAF8A90",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1027,7 +1073,13 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-05-22T05:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "CAESARS ENTERTAINMENT",
+      "C3 FESTIVALS"
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-las-vegas-1kayvpxbgacgaub",
@@ -1045,7 +1097,7 @@
     "vividseats_url": "https://www.vividseats.com/judas-priest-tickets-las-vegas-fontainebleau-las-vegas-5-30-2027--concerts-hard-rock/production/8050988",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/judas-priest-only-the-strong-survive-las-vegas-nevada-05-30-2027/event/170065898ED49358",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1087,7 +1139,12 @@
         "start": "2026-12-18T18:00:00Z",
         "end": "2027-05-24T05:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Metal"
   },
   {
     "id": "tm-judas-priest-2027-groningen-z698xzbpz1kgsbp1a",
@@ -1105,8 +1162,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.nl/event/judas-priest--only-the-strong-survive-tickets/331625289?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "331625289",
@@ -1140,7 +1197,11 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZbpZ1kGsbP1a",
     "timezone": "Europe/Amsterdam",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "SPOT Groningen"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-judas-priest-2027-gliwice-z698xzqpz16vztqbfd",
@@ -1158,8 +1219,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.pl/event/judas-priest-only-the-strong-survive-tickets/1029698203?language=en-us",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1029698203",
@@ -1193,6 +1254,10 @@
     },
     "ticketmaster_discovery_event_id": "Z698xZQpZ16vZtQbFd",
     "timezone": "Europe/Warsaw",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "Live Nation sp. z o.o."
+    ],
+    "genre": "Rock"
   }
 ]

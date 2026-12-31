@@ -269,7 +269,7 @@
     "vividseats_url": "https://www.vividseats.com/nickelback-tickets-grand-rapids-van-andel-arena-2-10-2027--concerts-rock/production/7678960",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-grand-rapids-michigan-02-10-2027/event/08006545D5525CC2",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -336,11 +336,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8314932",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8314932/Nickelback-tickets-Wed-Feb-10-2027-Van-Andel-Arena",
     "presales": [
-      {
-        "name": "Verizon Shine Select Seats",
-        "start": "2026-10-16T14:00:00Z",
-        "end": "2026-12-31T03:00:00Z"
-      },
       {
         "name": "VIP Packages Public Onsale",
         "start": "2026-10-16T14:00:00Z",

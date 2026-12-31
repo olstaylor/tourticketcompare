@@ -15,7 +15,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-toronto-ontario-04-09-2027/event/10006587CE6371D6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -57,7 +57,9 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-02T21:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 10,
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-ottawa-1ad7z_bgktl8orw",
@@ -75,7 +77,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-country-ottawa-on-canada-ottawa-ontario-04-10-2027/event/3100658A6B411BFD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -117,7 +119,9 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-03T21:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-winnipeg-16v7z_brpg7gvep",
@@ -135,7 +139,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-winnipeg-manitoba-04-13-2027/event/1100658796D740A5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -177,7 +181,9 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-06T22:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 12,
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-saskatoon-1aozk4jrajize8c",
@@ -195,7 +201,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-saskatoon-saskatchewan-04-14-2027/event/11006566789728FD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -237,7 +243,8 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-04-07T23:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-edmonton-1f78vp-8_8z7c811",
@@ -255,7 +262,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-edmonton-alberta-04-15-2027/event/110065850650DF99",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -297,7 +304,9 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-04-08T23:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-abbotsford-1aozkp7gkd6ltfk",
@@ -315,7 +324,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-abbotsford-british-columbia-04-17-2027/event/11006584C77E9213",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -357,7 +366,8 @@
         "start": "2026-12-18T17:00:00Z",
         "end": "2027-04-11T00:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-calgary-1aozkp6gkehdfi7",
@@ -375,7 +385,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-calgary-alberta-04-19-2027/event/11006587BCEC8A04",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -417,7 +427,9 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-04-12T23:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 8,
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-des-moines-z7r9jz1aakz8k",
@@ -488,7 +500,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-fargo-north-dakota-04-23-2027/event/060065819CB36E2E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -530,7 +542,8 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-04-16T22:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-sioux-falls-vv1akzkp6gkdva5il",
@@ -548,7 +561,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -590,7 +603,8 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-04-17T22:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-omaha-vv17bz_bgknpmteh",
@@ -608,7 +622,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-omaha-nebraska-04-25-2027/event/0600658AA5BBF09B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -650,7 +664,8 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-04-18T22:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-albany-k7vgf_9dbhhky",
@@ -668,7 +683,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-albany-new-york-04-29-2027/event/0000657ED8F3C1B0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -710,7 +725,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-22T21:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-portland-vv1avzk4mgkdbfd7y",
@@ -728,7 +744,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-portland-maine-04-30-2027/event/01006577FA203130",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -770,7 +786,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-23T21:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-rochester-k7vgf_9jmjmvl",
@@ -788,7 +805,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-rochester-new-york-05-01-2027/event/00006579B79B7D2B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -830,7 +847,11 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-24T21:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "VENUWORKS CORPORATE"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-pittsburgh-1apzkpagkdmt_7l",
@@ -848,7 +869,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -890,7 +911,11 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-25T21:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "SMALLBONE MANAGEMENT"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-fishers-vv1kv8vpragaguim7",
@@ -908,7 +933,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -950,7 +975,9 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-04-29T21:00:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 7,
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-huntsville-z7r9jz1aakz86",
@@ -1021,7 +1048,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-macon-georgia-05-08-2027/event/0E0065819E984DF8",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1063,7 +1090,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-01T21:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-wilmington-g5evz_bk0jixw",
@@ -1081,7 +1109,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1123,7 +1151,11 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-02T21:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-nashville-z7r9jz1aakz8f",
@@ -1194,7 +1226,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-ridgedale-missouri-05-14-2027/event/060065892CAEA848",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1236,7 +1268,11 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-05-07T22:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "SMG"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-oklahoma-city-vvg1yz_9xum0gd",
@@ -1254,7 +1290,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-oklahoma-city-oklahoma-05-15-2027/event/0C006578B6DE4303",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1296,7 +1332,11 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-05-08T22:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "SMALLBONE MANAGEMENT"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-san-antonio-g5diz_bjtibbk",
@@ -1314,7 +1354,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-san-antonio-texas-05-16-2027/event/3A006589A9B3A613",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1356,7 +1396,11 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-05-09T22:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "COMMUNITY ARENA MANAGEMENT"
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-pensacola-g5viz_9e1ejnb",
@@ -1374,7 +1418,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-pensacola-florida-05-20-2027/event/1B006579CA9DCABA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1416,7 +1460,8 @@
         "start": "2026-12-18T16:00:00Z",
         "end": "2027-05-13T22:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-saint-augustine-z7r9jz1aakz8a",
@@ -1487,7 +1532,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-estero-florida-05-22-2027/event/0D006579D57688DC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1529,7 +1574,8 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-15T21:00:00Z"
       }
-    ]
+    ],
+    "genre": "Pop"
   },
   {
     "id": "tm-for-king-country-2027-west-palm-beach-vvg1vz_bccshqv",
@@ -1547,7 +1593,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-west-palm-beach-florida-05-23-2027/event/0D006583ADC5B741",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1589,6 +1635,10 @@
         "start": "2026-12-18T15:00:00Z",
         "end": "2027-05-16T21:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Pop"
   }
 ]

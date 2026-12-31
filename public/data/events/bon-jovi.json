@@ -1227,7 +1227,7 @@
     "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-atlanta-truist-park-7-24-2027/production/7945672",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-atlanta-georgia-07-24-2027/event/0E006575C0CD8BD7",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1309,7 +1309,8 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8395157",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8395157/Bon-Jovi-tickets-Sat-Jul-24-2027-Truist-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-atlanta-tickets-7-24-2027/event/107690366"
+    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-atlanta-tickets-7-24-2027/event/107690366",
+    "genre": "Rock"
   },
   {
     "id": "tm-bon-jovi-2027-nashville-g5viz_bk7d0nm",
@@ -1327,7 +1328,7 @@
     "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-nashville-nissan-stadium-7-31-2027--concerts-rock/production/7952027",
     "source_type": "ticketmaster",
     "source_url": "",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1410,6 +1411,11 @@
     "official_seller": "seatgeek",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8397576",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8397576/Bon-Jovi-tickets-Sat-Jul-31-2027-New-Nissan-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-nashville-tickets-7-31-2027/event/107690368"
+    "stubhub_international_url": "https://www.stubhub.ie/bon-jovi-nashville-tickets-7-31-2027/event/107690368",
+    "organizer_names": [
+      "LIVE NATION MUSIC",
+      "LIVE NATION 3PE EVENT"
+    ],
+    "genre": "Rock"
   }
 ]

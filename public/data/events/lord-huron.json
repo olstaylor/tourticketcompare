@@ -1252,7 +1252,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-vancouver-orpheum-theatre---vancouver-1-5-2027/production/7382806",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/an-evening-with-lord-huron-vancouver-british-columbia-01-05-2027/event/110064FE965F4E12",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1310,13 +1310,6 @@
       "LIVE NATION CANADA-ROGERS",
       "LIVE NATION CANADA-RBC"
     ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T17:00:00Z",
-        "end": "2026-12-30T05:00:00Z"
-      }
-    ],
     "ticket_limit": 4,
     "genre": "Rock"
   },
@@ -1336,7 +1329,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-vancouver-orpheum-theatre---vancouver-1-6-2027/production/7382804",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/an-evening-with-lord-huron-vancouver-british-columbia-01-06-2027/event/110064FE968C4E40",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1393,13 +1386,6 @@
       "LIVE NATION MUSIC",
       "LIVE NATION CANADA-ROGERS",
       "LIVE NATION CANADA-RBC"
-    ],
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T17:00:00Z",
-        "end": "2026-12-31T05:00:00Z"
-      }
     ],
     "ticket_limit": 4,
     "genre": "Rock"

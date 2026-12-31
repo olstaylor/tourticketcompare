@@ -2428,7 +2428,7 @@
     "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-boston-fenway-park-7-27-2027--concerts-rock/production/7962241",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAANvA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -2487,6 +2487,10 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8399962",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8399962/Foo-Fighters-tickets-Tue-Jul-27-2027-Fenway-Park",
-    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-boston-tickets-7-27-2027/event/107690859"
+    "stubhub_international_url": "https://www.stubhub.ie/foo-fighters-boston-tickets-7-27-2027/event/107690859",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Alternative"
   }
 ]

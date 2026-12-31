@@ -1071,6 +1071,7 @@ export const OG_CARDS = {
   "/venues/state-farm-arena-atlanta": {"url":"/og/venues-state-farm-arena-atlanta.png","alt":"Concerts at: State Farm Arena"},
   "/venues/state-theatre-portland": {"url":"/og/venues-state-theatre-portland.png","alt":"Concerts at: State Theatre"},
   "/venues/strawberry-arena-stockholm": {"url":"/og/venues-strawberry-arena-stockholm.png","alt":"Concerts at: Strawberry Arena"},
+  "/venues/stumptown-music-hall-or-portland": {"url":"/og/venues-stumptown-music-hall-or-portland.png","alt":"Concerts at: Stumptown Music Hall - OR"},
   "/venues/t-mobile-center-kansas-city": {"url":"/og/venues-t-mobile-center-kansas-city.png","alt":"Concerts at: T-Mobile Center"},
   "/venues/tacoma-dome-tacoma": {"url":"/og/venues-tacoma-dome-tacoma.png","alt":"Concerts at: Tacoma Dome"},
   "/venues/talking-stick-resort-amphitheatre-phoenix": {"url":"/og/venues-talking-stick-resort-amphitheatre-phoenix.png","alt":"Concerts at: Talking Stick Resort Amphitheatre"},

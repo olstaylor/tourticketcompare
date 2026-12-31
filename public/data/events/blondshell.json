@@ -1857,7 +1857,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7UG9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UG9",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/blondshell-tickets-dallas-the-studio-at-the-bomb-factory-5-25-2027/production/7760082",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7UG9",
     "last_verified_at": null,
@@ -1879,11 +1879,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7760082,
+        "url": "https://www.vividseats.com/blondshell-tickets-dallas-the-studio-at-the-bomb-factory-5-25-2027/production/7760082",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

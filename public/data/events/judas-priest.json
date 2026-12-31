@@ -60,6 +60,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693001",
+        "url": "https://www.stubhub.ie/judas-priest-boston-tickets-4-29-2027/event/107693001",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkp7GkdNlVae",
@@ -78,7 +85,8 @@
     "ticket_limit": 6,
     "genre": "Metal",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423819",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423819/Judas-Priest-tickets-Thu-Apr-29-2027-MGM-Music-Hall-at-Fenway-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423819/Judas-Priest-tickets-Thu-Apr-29-2027-MGM-Music-Hall-at-Fenway-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/judas-priest-boston-tickets-4-29-2027/event/107693001"
   },
   {
     "id": "tm-judas-priest-2027-atlantic-city-vv17fz_bgkneffti",
@@ -141,6 +149,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693570",
+        "url": "https://www.stubhub.ie/judas-priest-atlantic-city-tickets-4-30-2027/event/107693570",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17FZ_bGkneFfTI",
@@ -155,7 +170,8 @@
     ],
     "genre": "Metal",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423820",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423820/Judas-Priest-tickets-Fri-Apr-30-2027-Ovation-Hall-at-Ocean-Resort-Casino"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423820/Judas-Priest-tickets-Fri-Apr-30-2027-Ovation-Hall-at-Ocean-Resort-Casino",
+    "stubhub_international_url": "https://www.stubhub.ie/judas-priest-atlantic-city-tickets-4-30-2027/event/107693570"
   },
   {
     "id": "tm-judas-priest-2027-uncasville-g5vvz_bnwbp4j",
@@ -531,6 +547,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693574",
+        "url": "https://www.stubhub.ie/judas-priest-maryland-heights-tickets-5-10-2027/event/107693574",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGkmN6Rif",
@@ -549,7 +572,8 @@
     "ticket_limit": 6,
     "genre": "Metal",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423825",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423825/Judas-Priest-tickets-Mon-May-10-2027-Saint-Louis-Music-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423825/Judas-Priest-tickets-Mon-May-10-2027-Saint-Louis-Music-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/judas-priest-maryland-heights-tickets-5-10-2027/event/107693574"
   },
   {
     "id": "tm-judas-priest-2027-cincinnati-1apzkpagkdagxgc",
@@ -612,6 +636,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693111",
+        "url": "https://www.stubhub.ie/judas-priest-cincinnati-tickets-5-11-2027/event/107693111",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpaGkdAGXgc",
@@ -630,7 +661,8 @@
     "ticket_limit": 6,
     "genre": "Metal",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423826",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423826/Judas-Priest-tickets-Tue-May-11-2027-PNC-Pavilion-At-The-Riverbend-Music-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423826/Judas-Priest-tickets-Tue-May-11-2027-PNC-Pavilion-At-The-Riverbend-Music-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/judas-priest-cincinnati-tickets-5-11-2027/event/107693111"
   },
   {
     "id": "tm-judas-priest-2027-indianapolis-vv1kfz_bxbg7wvj9",
@@ -779,6 +811,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693131",
+        "url": "https://www.stubhub.ie/judas-priest-charlotte-tickets-5-15-2027/event/107693131",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_b8twHt-",
@@ -797,7 +836,8 @@
     "ticket_limit": 6,
     "genre": "Metal",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423829",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423829/Judas-Priest-tickets-Sat-May-15-2027-Truliant-Amphitheater"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423829/Judas-Priest-tickets-Sat-May-15-2027-Truliant-Amphitheater",
+    "stubhub_international_url": "https://www.stubhub.ie/judas-priest-charlotte-tickets-5-15-2027/event/107693131"
   },
   {
     "id": "tm-judas-priest-2027-pikeville-1avbz_bgklnsdzv",
@@ -1332,6 +1372,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693554",
+        "url": "https://www.stubhub.ie/judas-priest-reno-tickets-5-28-2027/event/107693554",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAYvPxbGAGlzn8",
@@ -1351,7 +1398,8 @@
     "ticket_limit": 6,
     "genre": "Metal",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423839",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423839/Judas-Priest-tickets-Fri-May-28-2027-Reno-Events-Center"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423839/Judas-Priest-tickets-Fri-May-28-2027-Reno-Events-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/judas-priest-reno-tickets-5-28-2027/event/107693554"
   },
   {
     "id": "tm-judas-priest-2027-las-vegas-1kayvpxbgacgaub",
@@ -1414,6 +1462,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693121",
+        "url": "https://www.stubhub.ie/judas-priest-las-vegas-tickets-5-30-2027/event/107693121",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1kAYvPxbGACgaub",
@@ -1432,7 +1487,8 @@
     "ticket_limit": 6,
     "genre": "Metal",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8423840",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423840/Judas-Priest-tickets-Sun-May-30-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8423840/Judas-Priest-tickets-Sun-May-30-2027-BleauLive-Theater-At-Fontainebleau-Las-Vegas",
+    "stubhub_international_url": "https://www.stubhub.ie/judas-priest-las-vegas-tickets-5-30-2027/event/107693121"
   },
   {
     "id": "tm-judas-priest-2027-groningen-z698xzbpz1kgsbp1a",

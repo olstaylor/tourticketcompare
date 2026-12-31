@@ -2022,6 +2022,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693616",
+        "url": "https://www.stubhub.ie/for-king-and-country-west-palm-beach-tickets-5-23-2027/event/107693616",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bCcshqv",
@@ -2039,6 +2046,7 @@
     ],
     "genre": "Pop",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415113",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415113/For-King-and-Country-tickets-Sun-May-23-2027-iTHINK-Financial-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415113/For-King-and-Country-tickets-Sun-May-23-2027-iTHINK-Financial-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/for-king-and-country-west-palm-beach-tickets-5-23-2027/event/107693616"
   }
 ]

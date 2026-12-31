@@ -221,6 +221,7 @@ export const OG_CARDS = {
   "/artists/foo-fighters/tickets/mountain-view-united-states": {"url":"/og/artists-foo-fighters-tickets-mountain-view-united-states.png","alt":"Tickets: Foo Fighters in Mountain View"},
   "/artists/for-king-country": {"url":"/og/artists-for-king-country.png","alt":"Tickets & tour dates: For King & Country"},
   "/artists/for-king-country/presale": {"url":"/og/artists-for-king-country-presale.png","alt":"Presale: For King & Country"},
+  "/artists/for-king-country/ticket-prices": {"url":"/og/artists-for-king-country-ticket-prices.png","alt":"Ticket prices: For King & Country"},
   "/artists/foreigner": {"url":"/og/artists-foreigner.png","alt":"Tickets & tour dates: Foreigner"},
   "/artists/foreigner/presale": {"url":"/og/artists-foreigner-presale.png","alt":"Presale: Foreigner"},
   "/artists/foreigner/ticket-prices": {"url":"/og/artists-foreigner-ticket-prices.png","alt":"Ticket prices: Foreigner"},

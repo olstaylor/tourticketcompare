@@ -170,6 +170,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415116",
+        "url": "https://www.ticketnetwork.com/en/p/8415116",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16v7Z_brpG7gVeP",
@@ -183,7 +190,8 @@
       }
     ],
     "ticket_limit": 12,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415116"
   },
   {
     "id": "tm-for-king-country-2027-saskatoon-1aozk4jrajize8c",
@@ -232,6 +240,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415117",
+        "url": "https://www.ticketnetwork.com/en/p/8415117",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1aoZk4JrajIZe8C",
@@ -244,7 +259,8 @@
         "end": "2027-04-07T23:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415117"
   },
   {
     "id": "tm-for-king-country-2027-edmonton-1f78vp-8_8z7c811",
@@ -293,6 +309,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415118",
+        "url": "https://www.ticketnetwork.com/en/p/8415118",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1F78vP-8_8Z7C811",
@@ -306,7 +329,8 @@
       }
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415118"
   },
   {
     "id": "tm-for-king-country-2027-abbotsford-1aozkp7gkd6ltfk",
@@ -355,6 +379,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415119",
+        "url": "https://www.ticketnetwork.com/en/p/8415119",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkp7Gkd6LtFK",
@@ -367,7 +398,8 @@
         "end": "2027-04-11T00:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415119"
   },
   {
     "id": "tm-for-king-country-2027-calgary-1aozkp6gkehdfi7",
@@ -416,6 +448,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415120",
+        "url": "https://www.ticketnetwork.com/en/p/8415120",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AoZkp6GkeHDFI7",
@@ -429,7 +468,8 @@
       }
     ],
     "ticket_limit": 8,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415120"
   },
   {
     "id": "tm-for-king-country-2027-des-moines-z7r9jz1aakz8k",
@@ -478,11 +518,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415615",
+        "url": "https://www.ticketnetwork.com/en/p/8415615",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8k",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415615"
   },
   {
     "id": "tm-for-king-country-2027-fargo-vv1kvovpo_gagiuzm",
@@ -531,6 +579,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415098",
+        "url": "https://www.ticketnetwork.com/en/p/8415098",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvPO_GAGiUzm",
@@ -543,7 +598,8 @@
         "end": "2027-04-16T22:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415098"
   },
   {
     "id": "tm-for-king-country-2027-sioux-falls-vv1akzkp6gkdva5il",
@@ -592,6 +648,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415099",
+        "url": "https://www.ticketnetwork.com/en/p/8415099",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkp6GkdVA5Il",
@@ -604,7 +667,8 @@
         "end": "2027-04-17T22:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415099"
   },
   {
     "id": "tm-for-king-country-2027-omaha-vv17bz_bgknpmteh",
@@ -653,6 +717,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415100",
+        "url": "https://www.ticketnetwork.com/en/p/8415100",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17bZ_bGknPmTeh",
@@ -665,7 +736,8 @@
         "end": "2027-04-18T22:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415100"
   },
   {
     "id": "tm-for-king-country-2027-albany-k7vgf_9dbhhky",
@@ -714,6 +786,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415101",
+        "url": "https://www.ticketnetwork.com/en/p/8415101",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_9DbHHkY",
@@ -726,7 +805,8 @@
         "end": "2027-04-22T21:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415101"
   },
   {
     "id": "tm-for-king-country-2027-portland-vv1avzk4mgkdbfd7y",
@@ -775,6 +855,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415102",
+        "url": "https://www.ticketnetwork.com/en/p/8415102",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZk4MGkdBFd7Y",
@@ -787,7 +874,8 @@
         "end": "2027-04-23T21:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415102"
   },
   {
     "id": "tm-for-king-country-2027-rochester-k7vgf_9jmjmvl",
@@ -836,6 +924,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415103",
+        "url": "https://www.ticketnetwork.com/en/p/8415103",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_9JMJMVl",
@@ -851,7 +946,8 @@
     "organizer_names": [
       "VENUWORKS CORPORATE"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415103"
   },
   {
     "id": "tm-for-king-country-2027-pittsburgh-1apzkpagkdmt_7l",
@@ -900,6 +996,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415104",
+        "url": "https://www.ticketnetwork.com/en/p/8415104",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpaGkdMT_7L",
@@ -915,7 +1018,8 @@
     "organizer_names": [
       "SMALLBONE MANAGEMENT"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415104"
   },
   {
     "id": "tm-for-king-country-2027-fishers-vv1kv8vpragaguim7",
@@ -964,6 +1068,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415105",
+        "url": "https://www.ticketnetwork.com/en/p/8415105",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kv8vPraGAGUim7",
@@ -977,7 +1088,8 @@
       }
     ],
     "ticket_limit": 7,
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415105"
   },
   {
     "id": "tm-for-king-country-2027-huntsville-z7r9jz1aakz86",
@@ -1026,11 +1138,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415616",
+        "url": "https://www.ticketnetwork.com/en/p/8415616",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ86",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415616"
   },
   {
     "id": "tm-for-king-country-2027-macon-vvg1zz_bkrj7mz",
@@ -1079,6 +1199,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415106",
+        "url": "https://www.ticketnetwork.com/en/p/8415106",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_bkrJ7Mz",
@@ -1091,7 +1218,8 @@
         "end": "2027-05-01T21:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415106"
   },
   {
     "id": "tm-for-king-country-2027-wilmington-g5evz_bk0jixw",
@@ -1140,6 +1268,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415107",
+        "url": "https://www.ticketnetwork.com/en/p/8415107",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bk0jIxW",
@@ -1155,7 +1290,8 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415107"
   },
   {
     "id": "tm-for-king-country-2027-nashville-z7r9jz1aakz8f",
@@ -1204,11 +1340,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415617",
+        "url": "https://www.ticketnetwork.com/en/p/8415617",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8F",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415617"
   },
   {
     "id": "tm-for-king-country-2027-ridgedale-vv1kvovpx3gagln-f",
@@ -1257,6 +1401,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415108",
+        "url": "https://www.ticketnetwork.com/en/p/8415108",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kvOvPx3GAGln-F",
@@ -1272,7 +1423,8 @@
     "organizer_names": [
       "SMG"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415108"
   },
   {
     "id": "tm-for-king-country-2027-oklahoma-city-vvg1yz_9xum0gd",
@@ -1321,6 +1473,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415109",
+        "url": "https://www.ticketnetwork.com/en/p/8415109",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_9xUM0Gd",
@@ -1336,7 +1495,8 @@
     "organizer_names": [
       "SMALLBONE MANAGEMENT"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415109"
   },
   {
     "id": "tm-for-king-country-2027-san-antonio-g5diz_bjtibbk",
@@ -1385,6 +1545,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415110",
+        "url": "https://www.ticketnetwork.com/en/p/8415110",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_bJtiBbK",
@@ -1400,7 +1567,8 @@
     "organizer_names": [
       "COMMUNITY ARENA MANAGEMENT"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415110"
   },
   {
     "id": "tm-for-king-country-2027-pensacola-g5viz_9e1ejnb",
@@ -1449,6 +1617,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415111",
+        "url": "https://www.ticketnetwork.com/en/p/8415111",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9E1EjnB",
@@ -1461,7 +1636,8 @@
         "end": "2027-05-13T22:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415111"
   },
   {
     "id": "tm-for-king-country-2027-saint-augustine-z7r9jz1aakz8a",
@@ -1510,11 +1686,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415618",
+        "url": "https://www.ticketnetwork.com/en/p/8415618",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAkZ8a",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415618"
   },
   {
     "id": "tm-for-king-country-2027-estero-vvg1vz_9e4qinj",
@@ -1563,6 +1747,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415112",
+        "url": "https://www.ticketnetwork.com/en/p/8415112",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_9E4qINj",
@@ -1575,7 +1766,8 @@
         "end": "2027-05-15T21:00:00Z"
       }
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415112"
   },
   {
     "id": "tm-for-king-country-2027-west-palm-beach-vvg1vz_bccshqv",
@@ -1624,6 +1816,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415113",
+        "url": "https://www.ticketnetwork.com/en/p/8415113",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_bCcshqv",
@@ -1639,6 +1838,7 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415113"
   }
 ]

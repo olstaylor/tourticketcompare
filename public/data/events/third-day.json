@@ -46,6 +46,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173689",
+        "url": "https://www.ticketnetwork.com/en/p/8173689",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_2Bd5Arp",
@@ -54,7 +61,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173689"
   },
   {
     "id": "tm-third-day-2027-corbin-17aov0g62ml0r5p",
@@ -103,6 +111,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173692",
+        "url": "https://www.ticketnetwork.com/en/p/8173692",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AOv0G62Ml0R5P",
@@ -118,7 +133,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173692"
   },
   {
     "id": "tm-third-day-2027-fort-wayne-vvg1fz_2ustibp",
@@ -167,6 +183,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173695",
+        "url": "https://www.ticketnetwork.com/en/p/8173695",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1fZ_2USTibP",
@@ -175,7 +198,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173695"
   },
   {
     "id": "tm-third-day-2027-saginaw-vvg1oz_2gzyk1u",
@@ -224,6 +248,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173696",
+        "url": "https://www.ticketnetwork.com/en/p/8173696",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1OZ_2gzyK1U",
@@ -240,7 +271,8 @@
       "AWAKENING EVENTS",
       "SMG"
     ],
-    "genre": "Religious"
+    "genre": "Religious",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173696"
   },
   {
     "id": "tm-third-day-2027-port-wentworth-vvg1zz_2duajww",
@@ -353,6 +385,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173698",
+        "url": "https://www.ticketnetwork.com/en/p/8173698",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_2BGzKQg",
@@ -368,7 +407,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious"
+    "genre": "Religious",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173698"
   },
   {
     "id": "tm-third-day-2027-west-palm-beach-vvg1vz_2dk8iuu",
@@ -417,6 +457,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173699",
+        "url": "https://www.ticketnetwork.com/en/p/8173699",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_2DK8IUU",
@@ -426,7 +473,8 @@
       "LIVE NATION MUSIC",
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173699"
   },
   {
     "id": "tm-third-day-2027-tallahassee-17fov0g62uqyw_5",
@@ -475,6 +523,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173700",
+        "url": "https://www.ticketnetwork.com/en/p/8173700",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17FOv0G62Uqyw_5",
@@ -490,7 +545,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious"
+    "genre": "Religious",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173700"
   },
   {
     "id": "tm-third-day-2027-charleston-17aov0g62mcxgg_",
@@ -539,6 +595,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173702",
+        "url": "https://www.ticketnetwork.com/en/p/8173702",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AOv0G62MCXGg_",
@@ -559,7 +622,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173702"
   },
   {
     "id": "tm-third-day-2027-pittsburgh-17aov0g62duuwtv",
@@ -608,6 +672,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173704",
+        "url": "https://www.ticketnetwork.com/en/p/8173704",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "17AOv0G62DuUWTV",
@@ -616,7 +687,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173704"
   },
   {
     "id": "tm-third-day-2027-springfield-z7r9jz1aaa8-s",
@@ -665,12 +737,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8184784",
+        "url": "https://www.ticketnetwork.com/en/p/8184784",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA8-s",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8184784"
   },
   {
     "id": "tm-third-day-2027-waco-z7r9jz1aav_pf",
@@ -719,12 +799,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8187139",
+        "url": "https://www.ticketnetwork.com/en/p/8187139",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv_pf",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8187139"
   },
   {
     "id": "tm-third-day-2027-wichita-vvg1bz_2mbywja",
@@ -773,6 +861,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173707",
+        "url": "https://www.ticketnetwork.com/en/p/8173707",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1bZ_2MbywJA",
@@ -788,7 +883,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173707"
   },
   {
     "id": "tm-third-day-2027-colorado-springs-z7r9jz1aazivy",
@@ -837,12 +933,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8199448",
+        "url": "https://www.ticketnetwork.com/en/p/8199448",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIvY",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8199448"
   },
   {
     "id": "tm-third-day-2027-rio-rancho-g5vzz_2mf8rnj",
@@ -891,6 +995,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173709",
+        "url": "https://www.ticketnetwork.com/en/p/8173709",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_2MF8rNj",
@@ -899,7 +1010,8 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173709"
   },
   {
     "id": "tm-third-day-2027-spokane-z7r9jz1aav__k",
@@ -948,12 +1060,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8171893",
+        "url": "https://www.ticketnetwork.com/en/p/8171893",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__K",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8171893"
   },
   {
     "id": "tm-third-day-2027-kennewick-vvg1hz_2uotu1r",
@@ -1002,6 +1122,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173710",
+        "url": "https://www.ticketnetwork.com/en/p/8173710",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_2UoTU1r",
@@ -1018,7 +1145,8 @@
       "VENUWORKS CORPORATE",
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious"
+    "genre": "Religious",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173710"
   },
   {
     "id": "tm-third-day-2027-nampa-z7r9jz1aav__a",
@@ -1067,12 +1195,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8195125",
+        "url": "https://www.ticketnetwork.com/en/p/8195125",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__A",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "genre": "Pop"
+    "genre": "Pop",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8195125"
   },
   {
     "id": "tm-third-day-2027-brandon-g5viz_2dgzchj",
@@ -1121,6 +1257,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8173712",
+        "url": "https://www.ticketnetwork.com/en/p/8173712",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_2DGZChj",
@@ -1137,7 +1280,8 @@
       "AWAKENING EVENTS",
       "LIVE NATION MUSIC"
     ],
-    "genre": "Religious"
+    "genre": "Religious",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173712"
   },
   {
     "id": "tm-third-day-2027-beaumont-g5diz_2t-b2ve",

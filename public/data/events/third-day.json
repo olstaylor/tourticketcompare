@@ -431,6 +431,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107667126",
+        "url": "https://www.stubhub.ie/third-day-tampa-tickets-4-9-2027/event/107667126",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_2BGzKQg",
@@ -448,7 +455,8 @@
     ],
     "genre": "Religious",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173698",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173698/Third-Day-tickets-Fri-Apr-9-2027-Benchmark-International-Arena"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173698/Third-Day-tickets-Fri-Apr-9-2027-Benchmark-International-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/third-day-tampa-tickets-4-9-2027/event/107667126"
   },
   {
     "id": "tm-third-day-2027-west-palm-beach-vvg1vz_2dk8iuu",
@@ -511,6 +519,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107667127",
+        "url": "https://www.stubhub.ie/third-day-west-palm-beach-tickets-4-10-2027/event/107667127",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_2DK8IUU",
@@ -522,7 +537,8 @@
     ],
     "genre": "Rock",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8173699",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173699/Third-Day-tickets-Sat-Apr-10-2027-iTHINK-Financial-Amphitheatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8173699/Third-Day-tickets-Sat-Apr-10-2027-iTHINK-Financial-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/third-day-west-palm-beach-tickets-4-10-2027/event/107667127"
   },
   {
     "id": "tm-third-day-2027-tallahassee-17fov0g62uqyw_5",

@@ -1223,7 +1223,7 @@
     "tour_name": "Forever Tour",
     "ticketmaster_event_id": "0E006575C0CD8BD7",
     "ticketmaster_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-atlanta-georgia-07-24-2027/event/0E006575C0CD8BD7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/bon-jovi-tickets/atlanta-georgia-truist-park-2027-07-24-7-pm/concert/18998254",
     "vividseats_url": "https://www.vividseats.com/bon-jovi-tickets-atlanta-truist-park-7-24-2027/production/7945672",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/bon-jovi-forever-tour-atlanta-georgia-07-24-2027/event/0E006575C0CD8BD7",
@@ -1239,11 +1239,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18998254,
+        "url": "https://seatgeek.com/bon-jovi-tickets/atlanta-georgia-truist-park-2027-07-24-7-pm/concert/18998254",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7945672,

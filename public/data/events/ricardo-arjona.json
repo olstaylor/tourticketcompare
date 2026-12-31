@@ -53,6 +53,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398408",
+        "url": "https://www.ticketliquidator.com/tickets/8398408/Ricardo-Arjona-tickets-Thu-Feb-25-2027-Toyota-Arena-Ontario",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv170Z_9GkBVfJDW",
@@ -60,7 +67,8 @@
     "status": "on-sale",
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398408"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398408",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398408/Ricardo-Arjona-tickets-Thu-Feb-25-2027-Toyota-Arena-Ontario"
   },
   {
     "id": "tm-ricardo-arjona-2027-inglewood-vv1k0z_90kg7ywkl",
@@ -116,6 +124,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398409",
+        "url": "https://www.ticketliquidator.com/tickets/8398409/Ricardo-Arjona-tickets-Fri-Feb-26-2027-The-Kia-Forum",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1k0Z_90kG7yWKl",
@@ -126,7 +141,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398409"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398409",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398409/Ricardo-Arjona-tickets-Fri-Feb-26-2027-The-Kia-Forum"
   },
   {
     "id": "tm-ricardo-arjona-2027-san-jose-g5vyz_9n-d8bc",
@@ -182,6 +198,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398410",
+        "url": "https://www.ticketliquidator.com/tickets/8398410/Ricardo-Arjona-tickets-Thu-Mar-4-2027-SAP-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_9N-D8Bc",
@@ -189,7 +212,8 @@
     "status": "on-sale",
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398410"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398410",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398410/Ricardo-Arjona-tickets-Thu-Mar-4-2027-SAP-Center"
   },
   {
     "id": "tm-ricardo-arjona-2027-las-vegas-z7r9jz1aaaipv",
@@ -245,13 +269,21 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8403178",
+        "url": "https://www.ticketliquidator.com/tickets/8403178/Ricardo-Arjona-tickets-Sat-Mar-6-2027-Michelob-ULTRA-Arena-At-Mandalay-Bay",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAIpv",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "genre": "World",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403178"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403178",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8403178/Ricardo-Arjona-tickets-Sat-Mar-6-2027-Michelob-ULTRA-Arena-At-Mandalay-Bay"
   },
   {
     "id": "tm-ricardo-arjona-2027-west-valley-city-g5vzz_9nj1pxn",
@@ -307,6 +339,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398411",
+        "url": "https://www.ticketliquidator.com/tickets/8398411/Ricardo-Arjona-tickets-Sun-Mar-7-2027-Maverik-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vzZ_9Nj1pxn",
@@ -317,7 +356,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398411"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398411",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398411/Ricardo-Arjona-tickets-Sun-Mar-7-2027-Maverik-Center"
   },
   {
     "id": "tm-ricardo-arjona-2027-tucson-1a_zk4ygkd17vwo",
@@ -373,6 +413,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398412",
+        "url": "https://www.ticketliquidator.com/tickets/8398412/Ricardo-Arjona-tickets-Tue-Mar-9-2027-Tucson-Arena-At-Tucson-Convention-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A_Zk4yGkd17VwO",
@@ -383,7 +430,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398412"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398412",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398412/Ricardo-Arjona-tickets-Tue-Mar-9-2027-Tucson-Arena-At-Tucson-Convention-Center"
   },
   {
     "id": "tm-ricardo-arjona-2027-fort-worth-vvg1yz_9l24pio",
@@ -439,6 +487,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398413",
+        "url": "https://www.ticketliquidator.com/tickets/8398413/Ricardo-Arjona-tickets-Fri-Mar-12-2027-Ariat-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_9L24PIO",
@@ -449,7 +504,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398413"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398413",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398413/Ricardo-Arjona-tickets-Fri-Mar-12-2027-Ariat-Arena"
   },
   {
     "id": "tm-ricardo-arjona-2027-austin-g5diz_9e20qet",
@@ -505,6 +561,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398414",
+        "url": "https://www.ticketliquidator.com/tickets/8398414/Ricardo-Arjona-tickets-Sat-Mar-13-2027-Moody-Center-ATX",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_9E20QET",
@@ -522,7 +585,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398414"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398414",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398414/Ricardo-Arjona-tickets-Sat-Mar-13-2027-Moody-Center-ATX"
   },
   {
     "id": "tm-ricardo-arjona-2027-miami-vvg1vz_pr4ppr-",
@@ -578,6 +642,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8376622",
+        "url": "https://www.ticketliquidator.com/tickets/8376622/Ricardo-Arjona-tickets-Sat-Mar-20-2027-Nu-Stadium-at-Miami-Freedom-Park",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_pr4pPR-",
@@ -587,7 +658,8 @@
       "LOUD AND LIVE"
     ],
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376622"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376622",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376622/Ricardo-Arjona-tickets-Sat-Mar-20-2027-Nu-Stadium-at-Miami-Freedom-Park"
   },
   {
     "id": "tm-ricardo-arjona-2027-newark-vv1aezk4zgkdgr_fo",
@@ -643,6 +715,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398415",
+        "url": "https://www.ticketliquidator.com/tickets/8398415/Ricardo-Arjona-tickets-Thu-Mar-25-2027-Prudential-Center",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZk4zGkdGr_fo",
@@ -653,7 +732,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398415"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398415",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398415/Ricardo-Arjona-tickets-Thu-Mar-25-2027-Prudential-Center"
   },
   {
     "id": "tm-ricardo-arjona-2027-rosemont-vv1a7zk4ygkdakusx",
@@ -709,6 +789,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398416",
+        "url": "https://www.ticketliquidator.com/tickets/8398416/Ricardo-Arjona-tickets-Fri-Apr-2-2027-Allstate-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7Zk4yGkdaKUsX",
@@ -726,7 +813,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398416"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398416",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398416/Ricardo-Arjona-tickets-Fri-Apr-2-2027-Allstate-Arena"
   },
   {
     "id": "tm-ricardo-arjona-2027-hartford-z7r9jz1a7jn1o",
@@ -782,6 +870,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "7419728",
+        "url": "https://www.ticketliquidator.com/tickets/7419728/Ricardo-Arjona-tickets-Thu-Apr-8-2027-PeoplesBank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1A7jN1o",
@@ -789,7 +884,8 @@
     "status": "on-sale",
     "ticketmaster_status_code": "rescheduled",
     "genre": "World",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7419728"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7419728",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7419728/Ricardo-Arjona-tickets-Thu-Apr-8-2027-PeoplesBank-Arena"
   },
   {
     "id": "tm-ricardo-arjona-2027-boston-vv177z_pgkmognjo",
@@ -845,6 +941,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398417",
+        "url": "https://www.ticketliquidator.com/tickets/8398417/Ricardo-Arjona-tickets-Fri-Apr-9-2027-TD-Garden",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_pGkMOgNJO",
@@ -855,7 +958,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398417"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398417",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398417/Ricardo-Arjona-tickets-Fri-Apr-9-2027-TD-Garden"
   },
   {
     "id": "tm-ricardo-arjona-2027-baltimore-16vfz_9jpg7nsk_",
@@ -911,6 +1015,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398418",
+        "url": "https://www.ticketliquidator.com/tickets/8398418/Ricardo-Arjona-tickets-Sun-Apr-11-2027-CFG-Bank-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16vfZ_9JpG7nSK_",
@@ -921,7 +1032,8 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398418"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398418",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398418/Ricardo-Arjona-tickets-Sun-Apr-11-2027-CFG-Bank-Arena"
   },
   {
     "id": "tm-ricardo-arjona-2027-duluth-vvg1zz_9xzd9ql",
@@ -977,6 +1089,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398419",
+        "url": "https://www.ticketliquidator.com/tickets/8398419/Ricardo-Arjona-tickets-Thu-Apr-15-2027-Gas-South-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9xzD9Ql",
@@ -984,7 +1103,8 @@
     "status": "on-sale",
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398419"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398419",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398419/Ricardo-Arjona-tickets-Thu-Apr-15-2027-Gas-South-Arena"
   },
   {
     "id": "tm-ricardo-arjona-2027-nashville-g5viz_9xzkhv5",
@@ -1040,6 +1160,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398420",
+        "url": "https://www.ticketliquidator.com/tickets/8398420/Ricardo-Arjona-tickets-Fri-Apr-16-2027-Bridgestone-Arena",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_9xzKhV5",
@@ -1049,7 +1176,8 @@
       "LOUD AND LIVE"
     ],
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398420"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398420",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398420/Ricardo-Arjona-tickets-Fri-Apr-16-2027-Bridgestone-Arena"
   },
   {
     "id": "tm-ricardo-arjona-2027-greensboro-g5evz_9xi7ihz",
@@ -1105,6 +1233,13 @@
         "verified": true,
         "last_verified_at": "2026-12-31",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398421",
+        "url": "https://www.ticketliquidator.com/tickets/8398421/Ricardo-Arjona-tickets-Sun-Apr-18-2027-First-Horizon-Coliseum-At-Greensboro-Complex",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_9xi7IhZ",
@@ -1115,6 +1250,7 @@
     ],
     "ticket_limit": 12,
     "genre": "Latin",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398421"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398421",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398421/Ricardo-Arjona-tickets-Sun-Apr-18-2027-First-Horizon-Coliseum-At-Greensboro-Complex"
   }
 ]

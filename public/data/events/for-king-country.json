@@ -1499,11 +1499,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19052212,
+        "url": "https://seatgeek.com/for-king-country-tickets/estero-florida-hertz-arena-2027-05-22-7-pm/concert/19052212",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1559,11 +1559,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19054440,
+        "url": "https://seatgeek.com/for-king-country-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-05-23-7-pm/concert/19054440",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

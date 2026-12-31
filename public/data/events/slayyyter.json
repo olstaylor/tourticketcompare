@@ -2849,8 +2849,8 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.pl/event/slayyyter-wort-man-in-the-world-tour-tickets/1422514017?language=en-us",
-    "last_verified_at": "2026-12-30",
-    "verification_status": "needs_recheck",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
         "event_id": "1422514017",

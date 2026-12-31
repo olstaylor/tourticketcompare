@@ -15,7 +15,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-clarksville-tennessee-04-01-2027/event/1B0064FE832C5796",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -50,7 +50,11 @@
     },
     "ticketmaster_discovery_event_id": "G5viZ_2Bd5Arp",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-corbin-17aov0g62ml0r5p",
@@ -68,7 +72,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-corbin-the-corbin-arena-4-2-2027--concerts-new-age/production/7368144",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-corbin-kentucky-04-02-2027/event/160064FDEB92F2E5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -110,7 +114,11 @@
         "start": "2026-12-15T05:01:00Z",
         "end": "2027-01-01T04:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-fort-wayne-vvg1fz_2ustibp",
@@ -128,7 +136,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-fort-wayne-allen-county-war-memorial-coliseum-4-3-2027--concerts-new-age/production/7368157",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-fort-wayne-indiana-04-03-2027/event/050064FDB3FEC625",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -163,7 +171,11 @@
     },
     "ticketmaster_discovery_event_id": "vvG1fZ_2USTibP",
     "timezone": "America/Indiana/Indianapolis",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-saginaw-vvg1oz_2gzyk1u",
@@ -181,7 +193,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-saginaw-huntington-event-park-at-dow-event-center-4-4-2027--concerts-new-age/production/7368166",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-saginaw-michigan-04-04-2027/event/080064FD78E532B6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -223,7 +235,12 @@
         "start": "2026-12-15T05:01:00Z",
         "end": "2027-01-01T04:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS",
+      "SMG"
+    ],
+    "genre": "Religious"
   },
   {
     "id": "tm-third-day-2027-port-wentworth-vvg1zz_2duajww",
@@ -241,7 +258,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-port-wentworth-vystar-pavilion-4-8-2027--concerts-new-age/production/7368173",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-port-wentworth-georgia-04-08-2027/event/0E0064FECD15CCBD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -283,7 +300,11 @@
         "start": "2026-12-15T05:01:00Z",
         "end": "2027-01-01T04:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-tampa-vvg1vz_2bgzkqg",
@@ -301,7 +322,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-tampa-benchmark-international-arena-4-9-2027--concerts-new-age/production/7368178",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tampa-florida-04-09-2027/event/0D0064FE8CE136B5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -343,7 +364,11 @@
         "start": "2026-12-15T05:01:00Z",
         "end": "2027-01-01T04:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Religious"
   },
   {
     "id": "tm-third-day-2027-west-palm-beach-vvg1vz_2dk8iuu",
@@ -361,7 +386,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-west-palm-beach-ithink-financial-amphitheatre-4-10-2027--concerts-new-age/production/7368182",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-west-palm-beach-florida-04-10-2027/event/0D0064FED3428DB6",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -396,7 +421,12 @@
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_2DK8IUU",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "LIVE NATION MUSIC",
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-tallahassee-17fov0g62uqyw_5",
@@ -414,7 +444,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-tallahassee-donald-tucker-center-at-leon-county-civic-center-4-11-2027--concerts-new-age/production/7368195",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-tallahassee-florida-04-11-2027/event/220064FD9DE7264B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -456,7 +486,11 @@
         "start": "2026-12-15T05:01:00Z",
         "end": "2027-01-01T04:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Religious"
   },
   {
     "id": "tm-third-day-2027-charleston-17aov0g62mcxgg_",
@@ -474,7 +508,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-charleston-charleston-coliseum-and-convention-center-4-15-2027--concerts-new-age/production/7368207",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-charleston-west-virginia-04-15-2027/event/160064FDCEF8CD59",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -521,7 +555,11 @@
         "start": "2026-12-15T05:01:00Z",
         "end": "2027-01-01T04:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-pittsburgh-17aov0g62duuwtv",
@@ -539,7 +577,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-pittsburgh-petersen-events-center-4-16-2027--concerts-new-age/production/7368213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-pittsburgh-pennsylvania-04-16-2027/event/160064FECDDBDFF4",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -574,7 +612,11 @@
     },
     "ticketmaster_discovery_event_id": "17AOv0G62DuUWTV",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-springfield-z7r9jz1aaa8-s",
@@ -592,7 +634,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-springfield-massmutual-center-4-17-2027/production/7368459",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA8-s",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -627,7 +669,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA8-s",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-third-day-2027-waco-z7r9jz1aav_pf",
@@ -645,7 +688,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-waco-foster-pavilion-4-22-2027--concerts-new-age/production/7369575",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv_pf",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -680,7 +723,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv_pf",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-third-day-2027-wichita-vvg1bz_2mbywja",
@@ -698,7 +742,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-wichita-intrust-bank-arena-4-23-2027--concerts-new-age/production/7368215",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-wichita-kansas-04-23-2027/event/060064FDD8E72985",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -740,7 +784,11 @@
         "start": "2026-10-05T05:01:00Z",
         "end": "2027-04-23T04:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-colorado-springs-z7r9jz1aazivy",
@@ -758,7 +806,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-colorado-springs-broadmoor-world-arena-4-24-2027--concerts-new-age/production/7368224",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZIvY",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -793,7 +841,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZIvY",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-third-day-2027-rio-rancho-g5vzz_2mf8rnj",
@@ -811,7 +860,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-rio-rancho-rio-rancho-events-center-4-25-2027--concerts-new-age/production/7368218",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-rio-rancho-new-mexico-04-25-2027/event/1E0064FDC841E8DC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -846,7 +895,11 @@
     },
     "ticketmaster_discovery_event_id": "G5vzZ_2MF8rNj",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-third-day-2027-spokane-z7r9jz1aav__k",
@@ -864,7 +917,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-spokane-numerica-veterans-arena-4-30-2027/production/7368349",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__K",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -899,7 +952,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__K",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-third-day-2027-kennewick-vvg1hz_2uotu1r",
@@ -917,7 +971,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-kennewick-toyota-center---kennewick-5-1-2027/production/7368197",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-kennewick-washington-05-01-2027/event/0F0064FD91FF629E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -959,7 +1013,12 @@
         "start": "2026-12-15T08:01:00Z",
         "end": "2027-01-01T07:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "VENUWORKS CORPORATE",
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Religious"
   },
   {
     "id": "tm-third-day-2027-nampa-z7r9jz1aav__a",
@@ -977,7 +1036,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-nampa-ford-idaho-center-arena-5-2-2027/production/7368347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv__A",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1012,7 +1071,8 @@
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv__A",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "genre": "Pop"
   },
   {
     "id": "tm-third-day-2027-brandon-g5viz_2dgzchj",
@@ -1030,7 +1090,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-brandon-brandon-amphitheater-5-8-2027/production/7368193",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-brandon-mississippi-05-08-2027/event/1B0064FECC00E6DC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1072,7 +1132,12 @@
         "start": "2026-12-15T06:01:00Z",
         "end": "2027-01-01T05:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS",
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Religious"
   },
   {
     "id": "tm-third-day-2027-beaumont-g5diz_2t-b2ve",
@@ -1090,7 +1155,7 @@
     "vividseats_url": "https://www.vividseats.com/third-day-tickets-beaumont-doggett-ford-park-5-9-2027--concerts-new-age/production/7375185",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-day-with-very-special-guest-beaumont-texas-05-09-2027/event/3A0064FFE1E8FD02",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1137,6 +1202,10 @@
         "start": "2026-12-15T06:01:00Z",
         "end": "2027-01-01T05:59:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "AWAKENING EVENTS"
+    ],
+    "genre": "Religious"
   }
 ]

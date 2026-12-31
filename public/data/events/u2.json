@@ -3335,7 +3335,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3395,7 +3395,12 @@
     "official_seller": "seatgeek",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387547",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387547/U2-tickets-Fri-Aug-20-2027-MT-Bank-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-baltimore-tickets-8-20-2027/event/107684837"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-baltimore-tickets-8-20-2027/event/107684837",
+    "organizer_names": [
+      "LIVE NATION MUSIC",
+      "LIVE NATION 3PE EVENT"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-u2-2027-baltimore-1a4zkpegkdkhqem",
@@ -3413,7 +3418,7 @@
     "vividseats_url": "https://www.vividseats.com/u2-tickets-baltimore-mt-bank-stadium-8-22-2027/production/7969530",
     "source_type": "ticketmaster",
     "source_url": "",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3473,7 +3478,12 @@
     "official_seller": "seatgeek",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8400694",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8400694/U2-tickets-Sun-Aug-22-2027-MT-Bank-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-baltimore-tickets-8-22-2027/event/107691506"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-baltimore-tickets-8-22-2027/event/107691506",
+    "organizer_names": [
+      "LIVE NATION MUSIC",
+      "LIVE NATION 3PE EVENT"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-u2-2027-arlington-vvg1yz_9rednyh",
@@ -3491,7 +3501,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3551,6 +3561,11 @@
     "official_seller": "seatgeek",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8387558",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8387558/U2-tickets-Mon-Sep-27-2027-ATT-Stadium",
-    "stubhub_international_url": "https://www.stubhub.ie/u2-arlington-tickets-9-27-2027/event/107684842"
+    "stubhub_international_url": "https://www.stubhub.ie/u2-arlington-tickets-9-27-2027/event/107684842",
+    "organizer_names": [
+      "LIVE NATION MUSIC",
+      "LIVE NATION 3PE EVENT"
+    ],
+    "genre": "Rock"
   }
 ]

@@ -1027,7 +1027,7 @@
     "vividseats_url": "https://www.vividseats.com/the-eagles-tickets-las-vegas-sphere-1-8-2027--concerts-adult-contemporary/production/7726271",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-01-08-2027/event/17006542EDDFB8F3",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1088,13 +1088,6 @@
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
-    "presales": [
-      {
-        "name": "On The List VIP Package Onsale",
-        "start": "2026-10-30T17:00:00Z",
-        "end": "2026-12-30T06:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332074",
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-8-2027/event/107675877",
     "ticket_limit": 8,
@@ -1116,7 +1109,7 @@
     "vividseats_url": "https://www.vividseats.com/the-eagles-tickets-las-vegas-sphere-1-9-2027--concerts-adult-contemporary/production/7726273",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/eagles-live-at-sphere-las-vegas-nevada-01-09-2027/event/17006542EE15B950",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1176,13 +1169,6 @@
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8332075/The-Eagles-tickets-Sat-Jan-9-2027-Sphere",
     "organizer_names": [
       "LIVE NATION MUSIC"
-    ],
-    "presales": [
-      {
-        "name": "On The List VIP Package Onsale",
-        "start": "2026-10-30T17:00:00Z",
-        "end": "2026-12-31T06:00:00Z"
-      }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332075",
     "stubhub_international_url": "https://www.stubhub.ie/eagles-las-vegas-tickets-1-9-2027/event/107678064",

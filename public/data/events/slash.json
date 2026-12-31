@@ -401,7 +401,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-reno-grand-theatre-at-grand-sierra-resort-4-23-2027/production/7642385",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-reno-nevada-04-23-2027/event/17006541A2E8C0B3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -459,7 +459,9 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303474",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303474/Slash-tickets-Fri-Apr-23-2027-Grand-Sierra-Theatre"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303474/Slash-tickets-Fri-Apr-23-2027-Grand-Sierra-Theatre",
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-los-angeles-vv170z_kgkzb-pis",
@@ -477,7 +479,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-los-angeles-the-wiltern-4-26-2027/production/7642535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-26-2027/event/0900653E3A865B31",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -543,7 +545,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303441",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303441/Slash-tickets-Mon-Apr-26-2027-The-Wiltern",
-    "stubhub_international_url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-26-2027/event/107672580"
+    "stubhub_international_url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-26-2027/event/107672580",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-los-angeles-vv170z_kgkzbhar_",
@@ -561,7 +568,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-los-angeles-the-wiltern-4-27-2027/production/7642379",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-27-2027/event/0900653E3AF05BD9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -627,7 +634,12 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303442",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303442/Slash-tickets-Tue-Apr-27-2027-The-Wiltern",
-    "stubhub_international_url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-27-2027/event/107672579"
+    "stubhub_international_url": "https://www.stubhub.ie/slash-los-angeles-tickets-4-27-2027/event/107672579",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-del-mar-vvg1iz_fkkzbqb",
@@ -645,7 +657,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-tickets-del-mar-the-sound---del-mar-4-29-2027--concerts-rock/production/7645768",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-del-mar-california-04-29-2027/event/0A006541930186BA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -703,7 +715,8 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303484",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303484/Slash-tickets-Thu-Apr-29-2027-The-Sound-At-The-Del-Mar-Fairgrounds"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303484/Slash-tickets-Thu-Apr-29-2027-The-Sound-At-The-Del-Mar-Fairgrounds",
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-denver-g5vzz_fkmpyjd",
@@ -721,7 +734,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-denver-fillmore-auditorium-denver-5-2-2027/production/7644671",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-denver-colorado-05-02-2027/event/1E006541AE5B9983",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -779,7 +792,12 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303447",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303447/Slash-tickets-Sun-May-2-2027-Fillmore-Auditorium-Colorado"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303447/Slash-tickets-Sun-May-2-2027-Fillmore-Auditorium-Colorado",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-kansas-city-z7r9jz1aae90u",
@@ -797,7 +815,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-kansas-city-the-midland-theatre-5-4-2027--concerts-hard-rock/production/7645936",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe90U",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -848,7 +866,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303486",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303486/Slash-tickets-Tue-May-4-2027-The-Midland-Theatre-MO"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303486/Slash-tickets-Tue-May-4-2027-The-Midland-Theatre-MO",
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-west-des-moines-z7r9jz1aae9_u",
@@ -866,7 +885,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-west-des-moines-val-air-ballroom-5-5-2027--concerts-hard-rock/production/7645930",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe9_U",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -917,7 +936,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303487",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303487/Slash-tickets-Wed-May-5-2027-Val-Air-Ballroom"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303487/Slash-tickets-Wed-May-5-2027-Val-Air-Ballroom",
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-windsor-1f7zvp884kz7uugc",
@@ -935,7 +955,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-windsor-the-colosseum-at-caesars-windsor-5-7-2027/production/7642485",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-windsor-ontario-05-07-2027/event/100065410553CCBD",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -977,7 +997,9 @@
         "start": "2026-11-27T08:00:00Z",
         "end": "2027-01-01T04:59:00Z"
       }
-    ]
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-niagara-falls-1avzz_kgkbuxfgy",
@@ -995,7 +1017,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-niagara-falls-olg-stage-at-fallsview-casino-5-8-2027/production/7642519",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-niagara-falls-ontario-05-08-2027/event/1000653E8DF94D79",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1030,7 +1052,9 @@
     },
     "ticketmaster_discovery_event_id": "1AvZZ_KGkBuXfgy",
     "timezone": "America/Toronto",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-boston-vv177z_kgkdfkwrm",
@@ -1048,7 +1072,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-boston-citizens-house-of-blues-boston-5-10-2027/production/7642637",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-boston-massachusetts-05-10-2027/event/0100653ED44FDBEE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1114,7 +1138,11 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303455",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303455/Slash-tickets-Mon-May-10-2027-Citizens-House-Of-Blues-Boston",
-    "stubhub_international_url": "https://www.stubhub.ie/slash-boston-tickets-5-10-2027/event/107672578"
+    "stubhub_international_url": "https://www.stubhub.ie/slash-boston-tickets-5-10-2027/event/107672578",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-new-york-g5diz_kbsujiv",
@@ -1132,7 +1160,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-new-york-beacon-theatre-5-12-2027/production/7642381",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-new-york-new-york-05-12-2027/event/3B00653EB1366B01",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1203,7 +1231,11 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303489",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303489/Slash-tickets-Wed-May-12-2027-Beacon-Theatre-NY",
-    "stubhub_international_url": "https://www.stubhub.ie/slash-new-york-tickets-5-12-2027/event/107672577"
+    "stubhub_international_url": "https://www.stubhub.ie/slash-new-york-tickets-5-12-2027/event/107672577",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-nashville-z7r9jz1aaekbz",
@@ -1221,7 +1253,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-tickets-nashville-ryman-auditorium-5-17-2027/production/7644385",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeKbZ",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1272,7 +1304,11 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303460",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303460/Slash-tickets-Mon-May-17-2027-Ryman-Auditorium"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303460/Slash-tickets-Mon-May-17-2027-Ryman-Auditorium",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-saint-louis-1kf8vp88ga1okpo",
@@ -1290,7 +1326,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1348,7 +1384,11 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303490",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303490/Slash-tickets-Wed-May-19-2027-The-Factory-Chesterfield"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303490/Slash-tickets-Wed-May-19-2027-The-Factory-Chesterfield",
+    "organizer_names": [
+      "WME AGENCY"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-slash-2027-dusseldorf-z698xzc2z16vongy8s",
@@ -1366,7 +1406,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/slash-featuring-myles-kennedy--the-conspirators-tickets/1463339433?language=en-us",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1409,7 +1449,11 @@
     "ticketmaster_discovery_event_id": "Z698xZC2Z16voNGy8S",
     "timezone": "Europe/Berlin",
     "status": "on-sale",
-    "stubhub_international_url": "https://www.stubhub.ie/slash-tickets-dusseldorf-mitsubishi-electric-halle-28-6-2027/event/107672572"
+    "stubhub_international_url": "https://www.stubhub.ie/slash-tickets-dusseldorf-mitsubishi-electric-halle-28-6-2027/event/107672572",
+    "organizer_names": [
+      "prime entertainment GmbH"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "sg-slash-2027-norman-18632497",

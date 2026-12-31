@@ -1031,7 +1031,7 @@
     "vividseats_url": "https://www.vividseats.com/cody-jinks-tickets-boise-outlaw-field-at-the-idaho-botanical-garden-6-19-2027/production/7835520",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cody-jinks-the-tonedeaf-hippies-the-boise-idaho-06-19-2027/event/1E006564D5F8557B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1089,6 +1089,7 @@
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8363067",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8363067/Cody-Jinks-tickets-Sat-Jun-19-2027-Outlaw-Field-at-The-Idaho-Botanical-Garden"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8363067/Cody-Jinks-tickets-Sat-Jun-19-2027-Outlaw-Field-at-The-Idaho-Botanical-Garden",
+    "genre": "Country"
   }
 ]

@@ -3801,7 +3801,7 @@
     "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-dallas-the-bomb-factory-8-3-2027--concerts-pop/production/7726784",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7-7k",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3852,7 +3852,8 @@
     "timezone": "America/Chicago",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332293",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8332293/Sienna-Spiro-tickets-Tue-Aug-3-2027-The-Bomb-Factory"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8332293/Sienna-Spiro-tickets-Tue-Aug-3-2027-The-Bomb-Factory",
+    "genre": "Pop"
   },
   {
     "id": "tm-sienna-spiro-2027-portland-z7r9jz1aak9at",
@@ -3870,7 +3871,7 @@
     "vividseats_url": "https://www.vividseats.com/sienna-spiro-tickets-portland-stumptown-music-hall-9-5-2027--concerts-pop/production/7991793",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk9at",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -3929,6 +3930,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8407873",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8407873/Sienna-Spiro-tickets-Sun-Sep-5-2027-Stumptown-Music-Hall",
-    "stubhub_international_url": "https://www.stubhub.ie/sienna-spiro-portland-tickets-9-5-2027/event/107693092"
+    "stubhub_international_url": "https://www.stubhub.ie/sienna-spiro-portland-tickets-9-5-2027/event/107693092",
+    "genre": "Pop"
   }
 ]

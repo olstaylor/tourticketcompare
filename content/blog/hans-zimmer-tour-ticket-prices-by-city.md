@@ -2,9 +2,9 @@
 title: "Hans Zimmer tour tickets: listed prices city by city"
 seo_title: "Hans Zimmer tour ticket prices by city"
 description: "Hans Zimmer tour: the next date in 26 cities, $73.60 in Orlando at the low end, $319.70 in Chicago at the high end."
-summary: "TicketNetwork's lowest listed price for the next Hans Zimmer date in each of 26 cities, each figure with the time it was captured. Snapshots 31 December 2026."
+summary: "TicketNetwork's lowest listed price for the next Hans Zimmer date in each of 26 cities, each figure with the time it was captured. Snapshots 1 January 2027."
 date: 2026-10-24
-updated: 2026-12-31
+updated: 2027-01-01
 status: published
 tags:
   - tour-data
@@ -14,38 +14,38 @@ related_guides:
   - primary-vs-resale-concert-tickets
 ---
 
-Hans Zimmer's Hans Zimmer Live – The Next Level has 30 dates that Tour Ticket Compare tracks. In the United States, 26 cities had a recent listed price on TicketNetwork. The next date in Orlando was listed at $73.60 at the low end, and the next date in Chicago at $319.70 at the high end, 4.3 times as much. The median city was listed at $146.63.
+Hans Zimmer's Hans Zimmer Live – The Next Level has 30 dates that Tour Ticket Compare tracks. In the United States, 26 cities had a recent listed price on TicketNetwork. The next date in Orlando was listed at $73.60 at the low end, and the next date in Chicago at $319.70 at the high end, 4.3 times as much. The median city was listed at $144.33.
 
 ## Hans Zimmer ticket prices by city
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Orlando](/artists/hans-zimmer/tickets/orlando-united-states) | 11 March 2027 | Kia Center | $73.60 | TicketNetwork | 31 December, 20:11 UTC |
-| [Portland](/artists/hans-zimmer/tickets/portland-united-states) | 11 April 2027 | Moda Center | $93.15 | TicketNetwork | 31 December, 20:11 UTC |
-| [Oklahoma City](/artists/hans-zimmer/tickets/oklahoma-city-united-states) | 21 March 2027 | Paycom Center | $101.20 | TicketNetwork | 31 December, 20:11 UTC |
-| [Hartford](/artists/hans-zimmer/tickets/hartford-united-states) | 17 February 2027 | PeoplesBank Arena | $109.25 | TicketNetwork | 31 December, 20:11 UTC |
-| [Nashville](/artists/hans-zimmer/tickets/nashville-united-states) | 17 March 2027 | Bridgestone Arena | $109.25 | TicketNetwork | 31 December, 20:11 UTC |
-| [Cincinnati](/artists/hans-zimmer/tickets/cincinnati-united-states) | 7 March 2027 | Heritage Bank Center | $110.40 | TicketNetwork | 31 December, 20:11 UTC |
-| [Tampa](/artists/hans-zimmer/tickets/tampa-united-states) | 14 March 2027 | Benchmark International Arena | $113.85 | TicketNetwork | 31 December, 20:11 UTC |
-| [Detroit](/artists/hans-zimmer/tickets/detroit-united-states) | 3 March 2027 | Little Caesars Arena | $120.75 | TicketNetwork | 31 December, 20:11 UTC |
-| [Phoenix](/artists/hans-zimmer/tickets/phoenix-united-states) | 30 March 2027 | Mortgage Matchup Center | $123.05 | TicketNetwork | 31 December, 20:11 UTC |
-| [Charlotte](/artists/hans-zimmer/tickets/charlotte-united-states) | 9 March 2027 | Spectrum Center | $131.10 | TicketNetwork | 31 December, 20:11 UTC |
-| [Denver](/artists/hans-zimmer/tickets/denver-united-states) | 25 March 2027 | Ball Arena | $143.75 | TicketNetwork | 31 December, 20:11 UTC |
-| [Belmont Park](/artists/hans-zimmer/tickets/belmont-park-united-states) | 19 February 2027 | UBS Arena | $144.90 | TicketNetwork | 31 December, 20:11 UTC |
-| [Miami](/artists/hans-zimmer/tickets/miami-united-states) | 13 March 2027 | Kaseya Center | $146.05 | TicketNetwork | 31 December, 20:11 UTC |
-| [Sacramento](/artists/hans-zimmer/tickets/sacramento-united-states) | 5 April 2027 | Golden 1 Center | $147.20 | TicketNetwork | 31 December, 20:11 UTC |
-| [Atlanta](/artists/hans-zimmer/tickets/atlanta-united-states) | 16 March 2027 | State Farm Arena | $148.35 | TicketNetwork | 31 December, 20:11 UTC |
-| [Philadelphia](/artists/hans-zimmer/tickets/philadelphia-united-states) | 23 February 2027 | Xfinity Mobile Arena | $149.50 | TicketNetwork | 31 December, 20:11 UTC |
-| [Kansas City](/artists/hans-zimmer/tickets/kansas-city-united-states) | 19 March 2027 | T-Mobile Center | $154.10 | TicketNetwork | 31 December, 20:11 UTC |
-| [Fort Worth](/artists/hans-zimmer/tickets/fort-worth-united-states) | 22 March 2027 | Ariat Arena | $161 | TicketNetwork | 31 December, 20:11 UTC |
-| [Seattle](/artists/hans-zimmer/tickets/seattle-united-states) | 9 April 2027 | Climate Pledge Arena | $201.25 | TicketNetwork | 31 December, 20:11 UTC |
-| [Los Angeles](/artists/hans-zimmer/tickets/los-angeles-united-states) | 1 April 2027 | Crypto.com Arena | $226.55 | TicketNetwork | 31 December, 20:11 UTC |
-| [Boston](/artists/hans-zimmer/tickets/boston-united-states) | 24 February 2027 | TD Garden | $240.35 | TicketNetwork | 31 December, 20:11 UTC |
-| [Anaheim](/artists/hans-zimmer/tickets/anaheim-united-states) | 2 April 2027 | Honda Center | $243.80 | TicketNetwork | 31 December, 20:11 UTC |
-| [San Francisco](/artists/hans-zimmer/tickets/san-francisco-united-states) | 4 April 2027 | Chase Center | $244.95 | TicketNetwork | 31 December, 20:11 UTC |
-| [Newark](/artists/hans-zimmer/tickets/newark-united-states) | 21 February 2027 | Prudential Center | $249.55 | TicketNetwork | 31 December, 20:11 UTC |
-| [Salt Lake City](/artists/hans-zimmer/tickets/salt-lake-city-united-states) | 27 March 2027 | Delta Center | $272.55 | TicketNetwork | 31 December, 20:11 UTC |
-| [Chicago](/artists/hans-zimmer/tickets/chicago-united-states) | 5 March 2027 | United Center | $319.70 | TicketNetwork | 31 December, 20:11 UTC |
+| [Orlando](/artists/hans-zimmer/tickets/orlando-united-states) | 11 March 2027 | Kia Center | $73.60 | TicketNetwork | 1 January, 20:26 UTC |
+| [Portland](/artists/hans-zimmer/tickets/portland-united-states) | 11 April 2027 | Moda Center | $93.15 | TicketNetwork | 1 January, 20:26 UTC |
+| [Oklahoma City](/artists/hans-zimmer/tickets/oklahoma-city-united-states) | 21 March 2027 | Paycom Center | $101.20 | TicketNetwork | 1 January, 20:26 UTC |
+| [Hartford](/artists/hans-zimmer/tickets/hartford-united-states) | 17 February 2027 | PeoplesBank Arena | $109.25 | TicketNetwork | 1 January, 20:26 UTC |
+| [Nashville](/artists/hans-zimmer/tickets/nashville-united-states) | 17 March 2027 | Bridgestone Arena | $109.25 | TicketNetwork | 1 January, 20:26 UTC |
+| [Cincinnati](/artists/hans-zimmer/tickets/cincinnati-united-states) | 7 March 2027 | Heritage Bank Center | $110.40 | TicketNetwork | 1 January, 20:26 UTC |
+| [Tampa](/artists/hans-zimmer/tickets/tampa-united-states) | 14 March 2027 | Benchmark International Arena | $113.85 | TicketNetwork | 1 January, 20:26 UTC |
+| [Detroit](/artists/hans-zimmer/tickets/detroit-united-states) | 3 March 2027 | Little Caesars Arena | $120.75 | TicketNetwork | 1 January, 20:26 UTC |
+| [Phoenix](/artists/hans-zimmer/tickets/phoenix-united-states) | 30 March 2027 | Mortgage Matchup Center | $123.05 | TicketNetwork | 1 January, 20:26 UTC |
+| [Philadelphia](/artists/hans-zimmer/tickets/philadelphia-united-states) | 23 February 2027 | Xfinity Mobile Arena | $128.80 | TicketNetwork | 1 January, 20:26 UTC |
+| [Charlotte](/artists/hans-zimmer/tickets/charlotte-united-states) | 9 March 2027 | Spectrum Center | $131.10 | TicketNetwork | 1 January, 20:26 UTC |
+| [Atlanta](/artists/hans-zimmer/tickets/atlanta-united-states) | 16 March 2027 | State Farm Arena | $141.45 | TicketNetwork | 1 January, 20:26 UTC |
+| [Denver](/artists/hans-zimmer/tickets/denver-united-states) | 25 March 2027 | Ball Arena | $143.75 | TicketNetwork | 1 January, 20:26 UTC |
+| [Belmont Park](/artists/hans-zimmer/tickets/belmont-park-united-states) | 19 February 2027 | UBS Arena | $144.90 | TicketNetwork | 1 January, 20:26 UTC |
+| [Miami](/artists/hans-zimmer/tickets/miami-united-states) | 13 March 2027 | Kaseya Center | $146.05 | TicketNetwork | 1 January, 20:26 UTC |
+| [Sacramento](/artists/hans-zimmer/tickets/sacramento-united-states) | 5 April 2027 | Golden 1 Center | $147.20 | TicketNetwork | 1 January, 20:26 UTC |
+| [Kansas City](/artists/hans-zimmer/tickets/kansas-city-united-states) | 19 March 2027 | T-Mobile Center | $154.10 | TicketNetwork | 1 January, 20:26 UTC |
+| [Fort Worth](/artists/hans-zimmer/tickets/fort-worth-united-states) | 22 March 2027 | Ariat Arena | $161 | TicketNetwork | 1 January, 20:26 UTC |
+| [Seattle](/artists/hans-zimmer/tickets/seattle-united-states) | 9 April 2027 | Climate Pledge Arena | $201.25 | TicketNetwork | 1 January, 20:26 UTC |
+| [Los Angeles](/artists/hans-zimmer/tickets/los-angeles-united-states) | 1 April 2027 | Crypto.com Arena | $230 | TicketNetwork | 1 January, 20:26 UTC |
+| [Boston](/artists/hans-zimmer/tickets/boston-united-states) | 24 February 2027 | TD Garden | $240.35 | TicketNetwork | 1 January, 20:26 UTC |
+| [Anaheim](/artists/hans-zimmer/tickets/anaheim-united-states) | 2 April 2027 | Honda Center | $243.80 | TicketNetwork | 1 January, 20:26 UTC |
+| [Newark](/artists/hans-zimmer/tickets/newark-united-states) | 21 February 2027 | Prudential Center | $253 | TicketNetwork | 1 January, 20:26 UTC |
+| [San Francisco](/artists/hans-zimmer/tickets/san-francisco-united-states) | 4 April 2027 | Chase Center | $265.65 | TicketNetwork | 1 January, 20:26 UTC |
+| [Salt Lake City](/artists/hans-zimmer/tickets/salt-lake-city-united-states) | 27 March 2027 | Delta Center | $272.55 | TicketNetwork | 1 January, 20:26 UTC |
+| [Chicago](/artists/hans-zimmer/tickets/chicago-united-states) | 5 March 2027 | United Center | $319.70 | TicketNetwork | 1 January, 20:26 UTC |
 
 Each figure is the lowest listed price on TicketNetwork for the next date in that city, so a city with several dates shows only its first. Cities are ordered from the lowest listed price to the highest. Open a city to see every date there.
 
@@ -55,29 +55,29 @@ Vivid Seats also had a recent listed price for the next date in 23 of these citi
 
 | City | Next date | Venue | Lowest listed | Site | Captured |
 |---|---|---|---|---|---|
-| [Hartford](/artists/hans-zimmer/tickets/hartford-united-states) | 17 February 2027 | PeoplesBank Arena | $105 | Vivid Seats | 31 December, 20:11 UTC |
-| [Belmont Park](/artists/hans-zimmer/tickets/belmont-park-united-states) | 19 February 2027 | UBS Arena | $133 | Vivid Seats | 31 December, 20:11 UTC |
-| [Newark](/artists/hans-zimmer/tickets/newark-united-states) | 21 February 2027 | Prudential Center | $201 | Vivid Seats | 31 December, 20:11 UTC |
-| [Philadelphia](/artists/hans-zimmer/tickets/philadelphia-united-states) | 23 February 2027 | Xfinity Mobile Arena | $157 | Vivid Seats | 31 December, 20:11 UTC |
-| [Boston](/artists/hans-zimmer/tickets/boston-united-states) | 24 February 2027 | TD Garden | $194 | Vivid Seats | 31 December, 20:11 UTC |
-| [Detroit](/artists/hans-zimmer/tickets/detroit-united-states) | 3 March 2027 | Little Caesars Arena | $121 | Vivid Seats | 31 December, 20:11 UTC |
-| [Chicago](/artists/hans-zimmer/tickets/chicago-united-states) | 5 March 2027 | United Center | $257 | Vivid Seats | 31 December, 20:11 UTC |
-| [Charlotte](/artists/hans-zimmer/tickets/charlotte-united-states) | 9 March 2027 | Spectrum Center | $122 | Vivid Seats | 31 December, 20:11 UTC |
-| [Orlando](/artists/hans-zimmer/tickets/orlando-united-states) | 11 March 2027 | Kia Center | $131 | Vivid Seats | 31 December, 20:11 UTC |
-| [Miami](/artists/hans-zimmer/tickets/miami-united-states) | 13 March 2027 | Kaseya Center | $119 | Vivid Seats | 31 December, 20:11 UTC |
-| [Tampa](/artists/hans-zimmer/tickets/tampa-united-states) | 14 March 2027 | Benchmark International Arena | $127 | Vivid Seats | 31 December, 20:11 UTC |
-| [Atlanta](/artists/hans-zimmer/tickets/atlanta-united-states) | 16 March 2027 | State Farm Arena | $170 | Vivid Seats | 31 December, 20:11 UTC |
-| [Nashville](/artists/hans-zimmer/tickets/nashville-united-states) | 17 March 2027 | Bridgestone Arena | $106 | Vivid Seats | 31 December, 20:11 UTC |
-| [Kansas City](/artists/hans-zimmer/tickets/kansas-city-united-states) | 19 March 2027 | T-Mobile Center | $115 | Vivid Seats | 31 December, 20:11 UTC |
-| [Oklahoma City](/artists/hans-zimmer/tickets/oklahoma-city-united-states) | 21 March 2027 | Paycom Center | $114 | Vivid Seats | 31 December, 20:11 UTC |
-| [Denver](/artists/hans-zimmer/tickets/denver-united-states) | 25 March 2027 | Ball Arena | $157 | Vivid Seats | 31 December, 20:11 UTC |
-| [Salt Lake City](/artists/hans-zimmer/tickets/salt-lake-city-united-states) | 27 March 2027 | Delta Center | $217 | Vivid Seats | 31 December, 20:11 UTC |
-| [Phoenix](/artists/hans-zimmer/tickets/phoenix-united-states) | 30 March 2027 | Mortgage Matchup Center | $115 | Vivid Seats | 31 December, 20:11 UTC |
-| [Anaheim](/artists/hans-zimmer/tickets/anaheim-united-states) | 2 April 2027 | Honda Center | $197 | Vivid Seats | 31 December, 20:11 UTC |
-| [San Francisco](/artists/hans-zimmer/tickets/san-francisco-united-states) | 4 April 2027 | Chase Center | $238 | Vivid Seats | 31 December, 20:11 UTC |
-| [Sacramento](/artists/hans-zimmer/tickets/sacramento-united-states) | 5 April 2027 | Golden 1 Center | $115 | Vivid Seats | 31 December, 20:11 UTC |
-| [Seattle](/artists/hans-zimmer/tickets/seattle-united-states) | 9 April 2027 | Climate Pledge Arena | $206 | Vivid Seats | 31 December, 20:11 UTC |
-| [Portland](/artists/hans-zimmer/tickets/portland-united-states) | 11 April 2027 | Moda Center | $106 | Vivid Seats | 31 December, 20:11 UTC |
+| [Hartford](/artists/hans-zimmer/tickets/hartford-united-states) | 17 February 2027 | PeoplesBank Arena | $105 | Vivid Seats | 1 January, 19:57 UTC |
+| [Belmont Park](/artists/hans-zimmer/tickets/belmont-park-united-states) | 19 February 2027 | UBS Arena | $133 | Vivid Seats | 1 January, 19:57 UTC |
+| [Newark](/artists/hans-zimmer/tickets/newark-united-states) | 21 February 2027 | Prudential Center | $203 | Vivid Seats | 1 January, 19:57 UTC |
+| [Philadelphia](/artists/hans-zimmer/tickets/philadelphia-united-states) | 23 February 2027 | Xfinity Mobile Arena | $157 | Vivid Seats | 1 January, 19:57 UTC |
+| [Boston](/artists/hans-zimmer/tickets/boston-united-states) | 24 February 2027 | TD Garden | $194 | Vivid Seats | 1 January, 19:57 UTC |
+| [Detroit](/artists/hans-zimmer/tickets/detroit-united-states) | 3 March 2027 | Little Caesars Arena | $121 | Vivid Seats | 1 January, 19:57 UTC |
+| [Chicago](/artists/hans-zimmer/tickets/chicago-united-states) | 5 March 2027 | United Center | $257 | Vivid Seats | 1 January, 19:57 UTC |
+| [Charlotte](/artists/hans-zimmer/tickets/charlotte-united-states) | 9 March 2027 | Spectrum Center | $122 | Vivid Seats | 1 January, 19:57 UTC |
+| [Orlando](/artists/hans-zimmer/tickets/orlando-united-states) | 11 March 2027 | Kia Center | $131 | Vivid Seats | 1 January, 19:57 UTC |
+| [Miami](/artists/hans-zimmer/tickets/miami-united-states) | 13 March 2027 | Kaseya Center | $119 | Vivid Seats | 1 January, 19:57 UTC |
+| [Tampa](/artists/hans-zimmer/tickets/tampa-united-states) | 14 March 2027 | Benchmark International Arena | $127 | Vivid Seats | 1 January, 19:57 UTC |
+| [Atlanta](/artists/hans-zimmer/tickets/atlanta-united-states) | 16 March 2027 | State Farm Arena | $165 | Vivid Seats | 1 January, 19:57 UTC |
+| [Nashville](/artists/hans-zimmer/tickets/nashville-united-states) | 17 March 2027 | Bridgestone Arena | $104 | Vivid Seats | 1 January, 19:57 UTC |
+| [Kansas City](/artists/hans-zimmer/tickets/kansas-city-united-states) | 19 March 2027 | T-Mobile Center | $115 | Vivid Seats | 1 January, 19:57 UTC |
+| [Oklahoma City](/artists/hans-zimmer/tickets/oklahoma-city-united-states) | 21 March 2027 | Paycom Center | $114 | Vivid Seats | 1 January, 19:57 UTC |
+| [Denver](/artists/hans-zimmer/tickets/denver-united-states) | 25 March 2027 | Ball Arena | $159 | Vivid Seats | 1 January, 19:57 UTC |
+| [Salt Lake City](/artists/hans-zimmer/tickets/salt-lake-city-united-states) | 27 March 2027 | Delta Center | $217 | Vivid Seats | 1 January, 19:57 UTC |
+| [Phoenix](/artists/hans-zimmer/tickets/phoenix-united-states) | 30 March 2027 | Mortgage Matchup Center | $115 | Vivid Seats | 1 January, 19:57 UTC |
+| [Anaheim](/artists/hans-zimmer/tickets/anaheim-united-states) | 2 April 2027 | Honda Center | $197 | Vivid Seats | 1 January, 19:57 UTC |
+| [San Francisco](/artists/hans-zimmer/tickets/san-francisco-united-states) | 4 April 2027 | Chase Center | $257 | Vivid Seats | 1 January, 19:57 UTC |
+| [Sacramento](/artists/hans-zimmer/tickets/sacramento-united-states) | 5 April 2027 | Golden 1 Center | $118 | Vivid Seats | 1 January, 19:57 UTC |
+| [Seattle](/artists/hans-zimmer/tickets/seattle-united-states) | 9 April 2027 | Climate Pledge Arena | $210 | Vivid Seats | 1 January, 19:57 UTC |
+| [Portland](/artists/hans-zimmer/tickets/portland-united-states) | 11 April 2027 | Moda Center | $106 | Vivid Seats | 1 January, 19:57 UTC |
 
 ## How this was worked out
 

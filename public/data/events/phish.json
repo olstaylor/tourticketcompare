@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "3B00653D12D41F7C",
     "ticketmaster_url": "https://www.ticketmaster.com/phish-new-york-new-york-12-30-2026/event/3B00653D12D41F7C",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/phish-tickets-new-york-madison-square-garden-12-30-2026--concerts-rock/production/7666267",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/phish-new-york-new-york-12-30-2026/event/3B00653D12D41F7C",
     "last_verified_at": "2026-11-07",
@@ -34,11 +34,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7666267,
-        "url": "https://www.vividseats.com/phish-tickets-new-york-madison-square-garden-12-30-2026--concerts-rock/production/7666267",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -118,7 +118,7 @@
         "event_id": 7666269,
         "url": "https://www.vividseats.com/phish-tickets-new-york-madison-square-garden-12-31-2026--concerts-rock/production/7666269",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -199,7 +199,7 @@
         "event_id": 7666271,
         "url": "https://www.vividseats.com/phish-tickets-new-york-madison-square-garden-1-1-2027--concerts-rock/production/7666271",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -280,7 +280,7 @@
         "event_id": 7666273,
         "url": "https://www.vividseats.com/phish-tickets-new-york-madison-square-garden-1-2-2027--concerts-rock/production/7666273",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {

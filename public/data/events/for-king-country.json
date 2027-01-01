@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "10006587CE6371D6",
     "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-toronto-ontario-04-09-2027/event/10006587CE6371D6",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/toronto-canada-coca-cola-coliseum-2027-04-09-7-pm/concert/19052206",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-toronto-coca-cola-coliseum-4-9-2027--concerts-adult-contemporary/production/8025909",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-toronto-ontario-04-09-2027/event/10006587CE6371D6",
     "last_verified_at": "2026-12-31",
@@ -34,11 +34,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025909,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-toronto-coca-cola-coliseum-4-9-2027--concerts-adult-contemporary/production/8025909",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -136,7 +136,7 @@
     "ticketmaster_event_id": "1100658796D740A5",
     "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-winnipeg-manitoba-04-13-2027/event/1100658796D740A5",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/winnipeg-canada-canada-life-centre-2027-04-13-7-pm/concert/19052178",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-winnipeg-canada-life-centre-4-13-2027--concerts-adult-contemporary/production/8025953",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-winnipeg-manitoba-04-13-2027/event/1100658796D740A5",
     "last_verified_at": "2026-12-31",
@@ -158,11 +158,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025953,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-winnipeg-canada-life-centre-4-13-2027--concerts-adult-contemporary/production/8025953",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -214,7 +214,7 @@
     "ticketmaster_event_id": "11006566789728FD",
     "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-saskatoon-saskatchewan-04-14-2027/event/11006566789728FD",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/saskatoon-canada-sasktel-centre-2027-04-14-7-pm/concert/18871760",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-saskatoon-sasktel-centre-4-14-2027/production/7871921",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-saskatoon-saskatchewan-04-14-2027/event/11006566789728FD",
     "last_verified_at": "2026-12-31",
@@ -236,11 +236,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7871921,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-saskatoon-sasktel-centre-4-14-2027/production/7871921",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -291,7 +291,7 @@
     "ticketmaster_event_id": "110065850650DF99",
     "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-edmonton-alberta-04-15-2027/event/110065850650DF99",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/edmonton-canada-rogers-place-2027-04-15-7-pm/concert/19064386",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-edmonton-rogers-place-4-15-2027--concerts-adult-contemporary/production/8025955",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-edmonton-alberta-04-15-2027/event/110065850650DF99",
     "last_verified_at": "2026-12-31",
@@ -313,11 +313,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025955,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-edmonton-rogers-place-4-15-2027--concerts-adult-contemporary/production/8025955",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -369,7 +369,7 @@
     "ticketmaster_event_id": "11006584C77E9213",
     "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-abbotsford-british-columbia-04-17-2027/event/11006584C77E9213",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/abbotsford-canada-rogers-forum-2027-04-17-7-pm/concert/19054445",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-abbotsford-rogers-forum-4-17-2027--concerts-adult-contemporary/production/8025957",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-abbotsford-british-columbia-04-17-2027/event/11006584C77E9213",
     "last_verified_at": "2026-12-31",
@@ -391,11 +391,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025957,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-abbotsford-rogers-forum-4-17-2027--concerts-adult-contemporary/production/8025957",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -446,7 +446,7 @@
     "ticketmaster_event_id": "11006587BCEC8A04",
     "ticketmaster_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-calgary-alberta-04-19-2027/event/11006587BCEC8A04",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/calgary-canada-scotiabank-saddledome-2027-04-19-7-pm/concert/19052775",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-calgary-scotiabank-saddledome-4-19-2027--concerts-adult-contemporary/production/8025959",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/for-king-countrys-the-most-beautiful-calgary-alberta-04-19-2027/event/11006587BCEC8A04",
     "last_verified_at": "2026-12-31",
@@ -468,11 +468,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025959,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-calgary-scotiabank-saddledome-4-19-2027--concerts-adult-contemporary/production/8025959",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -593,7 +593,7 @@
     "ticketmaster_event_id": "060065819CB36E2E",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-fargo-north-dakota-04-23-2027/event/060065819CB36E2E",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/fargo-north-dakota-scheels-arena-2027-04-23-7-pm/concert/19054124",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-fargo-scheels-arena-4-23-2027--concerts-adult-contemporary/production/8025891",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-fargo-north-dakota-04-23-2027/event/060065819CB36E2E",
     "last_verified_at": "2026-12-31",
@@ -615,11 +615,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025891,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-fargo-scheels-arena-4-23-2027--concerts-adult-contemporary/production/8025891",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -670,7 +670,7 @@
     "ticketmaster_event_id": "06006587F414BA2B",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/sioux-falls-south-dakota-denny-sanford-premier-center-2027-04-24-7-pm/concert/19064259",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-sioux-falls-denny-sanford-premier-center-4-24-2027/production/8025412",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-sioux-falls-south-dakota-04-24-2027/event/06006587F414BA2B",
     "last_verified_at": "2026-12-31",
@@ -692,11 +692,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025412,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-sioux-falls-denny-sanford-premier-center-4-24-2027/production/8025412",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -747,7 +747,7 @@
     "ticketmaster_event_id": "0600658AA5BBF09B",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-omaha-nebraska-04-25-2027/event/0600658AA5BBF09B",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/omaha-nebraska-baxter-arena-2027-04-25-7-pm/concert/19064594",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-omaha-baxter-arena-4-25-2027/production/8025372",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-omaha-nebraska-04-25-2027/event/0600658AA5BBF09B",
     "last_verified_at": "2026-12-31",
@@ -769,11 +769,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025372,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-omaha-baxter-arena-4-25-2027/production/8025372",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -824,7 +824,7 @@
     "ticketmaster_event_id": "0000657ED8F3C1B0",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-albany-new-york-04-29-2027/event/0000657ED8F3C1B0",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/albany-new-york-mvp-arena-2027-04-29-7-pm/concert/19052139",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-albany-mvp-arena-4-29-2027/production/8025368",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-albany-new-york-04-29-2027/event/0000657ED8F3C1B0",
     "last_verified_at": "2026-12-31",
@@ -846,11 +846,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025368,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-albany-mvp-arena-4-29-2027/production/8025368",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -901,7 +901,7 @@
     "ticketmaster_event_id": "01006577FA203130",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-portland-maine-04-30-2027/event/01006577FA203130",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/portland-maine-cross-insurance-arena-2027-04-30-7-pm/concert/19052646",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-portland-cross-insurance-arena-4-30-2027--concerts-adult-contemporary/production/8025893",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-portland-maine-04-30-2027/event/01006577FA203130",
     "last_verified_at": "2026-12-31",
@@ -923,11 +923,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025893,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-portland-cross-insurance-arena-4-30-2027--concerts-adult-contemporary/production/8025893",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -978,7 +978,7 @@
     "ticketmaster_event_id": "00006579B79B7D2B",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-rochester-new-york-05-01-2027/event/00006579B79B7D2B",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/rochester-new-york-blue-cross-arena-2027-05-01-7-pm/concert/19052111",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-rochester-blue-cross-arena-5-1-2027/production/8025316",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-rochester-new-york-05-01-2027/event/00006579B79B7D2B",
     "last_verified_at": "2026-12-31",
@@ -1000,11 +1000,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025316,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-rochester-blue-cross-arena-5-1-2027/production/8025316",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1058,7 +1058,7 @@
     "ticketmaster_event_id": "16006589F7FD911F",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/pittsburgh-pennsylvania-petersen-events-center-2027-05-02-7-pm/concert/19053397",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-pittsburgh-petersen-events-center-5-2-2027/production/8025278",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-pittsburgh-pennsylvania-05-02-2027/event/16006589F7FD911F",
     "last_verified_at": "2026-12-31",
@@ -1080,11 +1080,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025278,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-pittsburgh-petersen-events-center-5-2-2027/production/8025278",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1138,7 +1138,7 @@
     "ticketmaster_event_id": "050065789CDACB84",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/fishers-indiana-fishers-event-center-2027-05-06-7-pm/concert/19068355",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-fishers-fishers-event-center-5-6-2027--concerts-adult-contemporary/production/8025895",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-fishers-indiana-05-06-2027/event/050065789CDACB84",
     "last_verified_at": "2026-12-31",
@@ -1160,11 +1160,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025895,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-fishers-fishers-event-center-5-6-2027--concerts-adult-contemporary/production/8025895",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1216,7 +1216,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkZ86",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ86",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/huntsville-alabama-orion-amphitheater-2027-05-07-7-30-pm/concert/18829889",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-huntsville-orion-amphitheater-5-7-2027--concerts-adult-contemporary/production/7881650",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ86",
     "last_verified_at": null,
@@ -1238,11 +1238,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7881650,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-huntsville-orion-amphitheater-5-7-2027--concerts-adult-contemporary/production/7881650",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1285,7 +1285,7 @@
     "ticketmaster_event_id": "0E0065819E984DF8",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-macon-georgia-05-08-2027/event/0E0065819E984DF8",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/macon-georgia-macon-coliseum-2027-05-08-7-pm/concert/19052339",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-macon-macon-coliseum-5-8-2027--concerts-adult-contemporary/production/8025897",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-macon-georgia-05-08-2027/event/0E0065819E984DF8",
     "last_verified_at": "2026-12-31",
@@ -1307,11 +1307,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025897,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-macon-macon-coliseum-5-8-2027--concerts-adult-contemporary/production/8025897",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1362,7 +1362,7 @@
     "ticketmaster_event_id": "2D006581A47288BD",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/wilmington-north-carolina-live-oak-bank-pavilion-2027-05-09-7-pm/concert/19067548",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-wilmington-live-oak-bank-pavilion-5-9-2027/production/8025258",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-wilmington-north-carolina-05-09-2027/event/2D006581A47288BD",
     "last_verified_at": "2026-12-31",
@@ -1384,11 +1384,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025258,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-wilmington-live-oak-bank-pavilion-5-9-2027/production/8025258",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1442,7 +1442,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkZ8F",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8F",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/nashville-tennessee-ascend-amphitheater-2027-05-13-7-pm/concert/19064541",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-nashville-ascend-amphitheater-5-13-2027/production/8024982",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8F",
     "last_verified_at": null,
@@ -1464,11 +1464,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8024982,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-nashville-ascend-amphitheater-5-13-2027/production/8024982",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1511,7 +1511,7 @@
     "ticketmaster_event_id": "060065892CAEA848",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-ridgedale-missouri-05-14-2027/event/060065892CAEA848",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/ridgedale-missouri-thunder-ridge-nature-arena-2027-05-14-7-pm/concert/19067971",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-ridgedale-thunder-ridge-nature-arena-5-14-2027/production/8025222",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-ridgedale-missouri-05-14-2027/event/060065892CAEA848",
     "last_verified_at": "2026-12-31",
@@ -1533,11 +1533,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025222,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-ridgedale-thunder-ridge-nature-arena-5-14-2027/production/8025222",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1591,7 +1591,7 @@
     "ticketmaster_event_id": "0C006578B6DE4303",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-oklahoma-city-oklahoma-05-15-2027/event/0C006578B6DE4303",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/oklahoma-city-oklahoma-paycom-center-2027-05-15-7-pm/concert/19052113",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-oklahoma-city-paycom-center-5-15-2027/production/8025202",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-oklahoma-city-oklahoma-05-15-2027/event/0C006578B6DE4303",
     "last_verified_at": "2026-12-31",
@@ -1613,11 +1613,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025202,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-oklahoma-city-paycom-center-5-15-2027/production/8025202",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1671,7 +1671,7 @@
     "ticketmaster_event_id": "3A006589A9B3A613",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-san-antonio-texas-05-16-2027/event/3A006589A9B3A613",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/san-antonio-texas-freeman-coliseum-2027-05-16-7-pm/concert/19052717",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-san-antonio-freeman-coliseum-5-16-2027--concerts-adult-contemporary/production/8025899",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-san-antonio-texas-05-16-2027/event/3A006589A9B3A613",
     "last_verified_at": "2026-12-31",
@@ -1693,11 +1693,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025899,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-san-antonio-freeman-coliseum-5-16-2027--concerts-adult-contemporary/production/8025899",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1897,7 +1897,7 @@
     "ticketmaster_event_id": "0D006579D57688DC",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-estero-florida-05-22-2027/event/0D006579D57688DC",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/estero-florida-hertz-arena-2027-05-22-7-pm/concert/19052212",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-estero-hertz-arena-5-22-2027/production/8025168",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-countrys-the-most-beautiful-estero-florida-05-22-2027/event/0D006579D57688DC",
     "last_verified_at": "2026-12-31",
@@ -1919,11 +1919,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025168,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-estero-hertz-arena-5-22-2027/production/8025168",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1974,7 +1974,7 @@
     "ticketmaster_event_id": "0D006583ADC5B741",
     "ticketmaster_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-west-palm-beach-florida-05-23-2027/event/0D006583ADC5B741",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/west-palm-beach-florida-ithink-financial-amphitheatre-2027-05-23-7-pm/concert/19054440",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-west-palm-beach-ithink-financial-amphitheatre-5-23-2027/production/8025170",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/for-king-country-the-most-beautiful-west-palm-beach-florida-05-23-2027/event/0D006583ADC5B741",
     "last_verified_at": "2026-12-31",
@@ -1996,11 +1996,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025170,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-west-palm-beach-ithink-financial-amphitheatre-5-23-2027/production/8025170",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

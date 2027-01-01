@@ -768,7 +768,7 @@
         "event_id": 7375754,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-12-31-2026/production/7375754",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -916,7 +916,7 @@
         "event_id": 7653292,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-brandon-brandon-amphitheater-4-17-2027/production/7653292",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1005,7 +1005,7 @@
         "event_id": 7653362,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-southaven-bankplus-amphitheater-at-snowden-grove-4-20-2027/production/7653362",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1094,7 +1094,7 @@
         "event_id": 7653342,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-huntsville-orion-amphitheater-4-21-2027/production/7653342",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1164,7 +1164,7 @@
         "event_id": 7653609,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-atlanta-synovus-bank-amphitheater-at-chastain-park-4-23-2027/production/7653609",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1227,7 +1227,7 @@
     "ticketmaster_event_id": "0E006523AB2DBC1D",
     "ticketmaster_url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-savannah-georgia-04-24-2027/event/0E006523AB2DBC1D",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-savannah-enmarket-arena-4-24-2027--concerts-rb/production/7654458",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-savannah-georgia-04-24-2027/event/0E006523AB2DBC1D",
     "last_verified_at": "2026-11-22",
@@ -1249,11 +1249,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7654458,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-savannah-enmarket-arena-4-24-2027--concerts-rb/production/7654458",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1343,7 +1343,7 @@
         "event_id": 7653384,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-columbia-township-auditorium-4-27-2027/production/7653384",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1411,7 +1411,7 @@
     "ticketmaster_event_id": "1B006522CD78DCF7",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-knoxville-tennessee-04-28-2027/event/1B006522CD78DCF7",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-knoxville-tennessee-theatre-4-28-2027/production/7653486",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-knoxville-tennessee-04-28-2027/event/1B006522CD78DCF7",
     "last_verified_at": "2026-11-07",
@@ -1433,11 +1433,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7653486,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-knoxville-tennessee-theatre-4-28-2027/production/7653486",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1522,7 +1522,7 @@
         "event_id": 7653448,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-charlotte-skyla-credit-union-amphitheatre-4-30-2027/production/7653448",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1767,7 +1767,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAZuE",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZuE",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/pompano-beach-florida-pompano-beach-amphitheater-2027-04-13-7-30-pm/concert/18755932",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-pompano-beach-pompano-beach-amphitheatre-4-13-2027--concerts-rb/production/7804066",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAZuE",
     "last_verified_at": "2026-11-07",
@@ -1789,11 +1789,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7804066,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-pompano-beach-pompano-beach-amphitheatre-4-13-2027--concerts-rb/production/7804066",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1837,7 +1837,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkeZv",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/selbyville-delaware-freeman-arts-pavilion-2027-06-29-7-pm/concert/19040875",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-selbyville-freeman-arts-pavilion-6-29-2027--concerts-rb/production/7999520",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkeZv",
     "last_verified_at": "2026-12-13",
@@ -1859,11 +1859,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7999520,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-selbyville-freeman-arts-pavilion-6-29-2027--concerts-rb/production/7999520",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1996,7 +1996,7 @@
     "ticketmaster_event_id": "05006587BAC955F7",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-indianapolis-indiana-06-11-2027/event/05006587BAC955F7",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-06-11-7-30-pm/concert/19079397",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-6-11-2027/production/8041681",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-indianapolis-indiana-06-11-2027/event/05006587BAC955F7",
     "last_verified_at": "2026-12-19",
@@ -2018,11 +2018,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041681,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-6-11-2027/production/8041681",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2082,7 +2082,7 @@
     "ticketmaster_event_id": "16006584BD10CD74",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-cincinnati-ohio-06-12-2027/event/16006584BD10CD74",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/cincinnati-ohio-pnc-pavilion-2027-06-12-8-pm/concert/19079396",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-cincinnati-pnc-pavilion-6-12-2027--concerts-rb/production/8041713",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-cincinnati-ohio-06-12-2027/event/16006584BD10CD74",
     "last_verified_at": "2026-12-19",
@@ -2104,11 +2104,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041713,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-cincinnati-pnc-pavilion-6-12-2027--concerts-rb/production/8041713",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2164,7 +2164,7 @@
     "ticketmaster_event_id": "16006584CCF0E5F3",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-huber-heights-ohio-06-15-2027/event/16006584CCF0E5F3",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/huber-heights-ohio-rose-music-center-at-the-heights-2027-06-15-8-pm/concert/19079399",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-huber-heights-rose-music-center-at-the-heights-6-15-2027--concerts-rb/production/8041715",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-huber-heights-ohio-06-15-2027/event/16006584CCF0E5F3",
     "last_verified_at": "2026-12-19",
@@ -2186,11 +2186,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041715,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-huber-heights-rose-music-center-at-the-heights-6-15-2027--concerts-rb/production/8041715",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2234,7 +2234,7 @@
     "ticketmaster_event_id": "0500658B6ABA2523",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-cuyahoga-falls-ohio-06-16-2027/event/0500658B6ABA2523",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-06-16-8-pm/concert/19079400",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-cuyahoga-falls-blossom-music-center-6-16-2027/production/8041695",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-cuyahoga-falls-ohio-06-16-2027/event/0500658B6ABA2523",
     "last_verified_at": "2026-12-19",
@@ -2256,11 +2256,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041695,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-cuyahoga-falls-blossom-music-center-6-16-2027/production/8041695",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2323,7 +2323,7 @@
     "ticketmaster_event_id": "08006589F12CB618",
     "ticketmaster_url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-detroit-michigan-06-19-2027/event/08006589F12CB618",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/detroit-michigan-fox-theatre-detroit-2027-06-19-8-pm/concert/19079401",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-detroit-fox-theatre-detroit-6-19-2027--concerts-rb/production/8041721",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-earth-wind-fire-detroit-michigan-06-19-2027/event/08006589F12CB618",
     "last_verified_at": "2026-12-19",
@@ -2345,11 +2345,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041721,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-detroit-fox-theatre-detroit-6-19-2027--concerts-rb/production/8041721",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2412,7 +2412,7 @@
     "ticketmaster_event_id": "1D006584A2DA36A5",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-wantagh-new-york-06-24-2027/event/1D006584A2DA36A5",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/wantagh-new-york-northwell-health-at-jones-beach-theater-2027-06-24-8-pm/concert/19079404",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-wantagh-northwell-health-at-jones-beach-theater-6-24-2027/production/8041693",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-wantagh-new-york-06-24-2027/event/1D006584A2DA36A5",
     "last_verified_at": "2026-12-19",
@@ -2434,11 +2434,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041693,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-wantagh-northwell-health-at-jones-beach-theater-6-24-2027/production/8041693",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2526,7 +2526,7 @@
         "event_id": 8041673,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-25-2027/production/8041673",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2632,7 +2632,7 @@
         "event_id": 8041675,
         "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-new-york-beacon-theatre-6-26-2027/production/8041675",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2713,7 +2713,7 @@
     "ticketmaster_event_id": "1D006588D94E62EB",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-uncasville-connecticut-06-30-2027/event/1D006588D94E62EB",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/uncasville-connecticut-mohegan-sun-arena-2027-06-30-7-30-pm/concert/19079414",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-uncasville-mohegan-sun-arena-ct-6-30-2027--concerts-rb/production/8041723",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-uncasville-connecticut-06-30-2027/event/1D006588D94E62EB",
     "last_verified_at": "2026-12-19",
@@ -2735,11 +2735,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041723,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-uncasville-mohegan-sun-arena-ct-6-30-2027--concerts-rb/production/8041723",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2799,7 +2799,7 @@
     "ticketmaster_event_id": "19006588C19D585B",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-phoenix-arizona-08-17-2027/event/19006588C19D585B",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/phoenix-arizona-arizona-financial-theatre-2027-08-17-7-30-pm/concert/19079415",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-phoenix-arizona-financial-theatre-8-17-2027--concerts-rb/production/8041725",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-phoenix-arizona-08-17-2027/event/19006588C19D585B",
     "last_verified_at": "2026-12-19",
@@ -2821,11 +2821,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041725,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-phoenix-arizona-financial-theatre-8-17-2027--concerts-rb/production/8041725",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3051,7 +3051,7 @@
     "ticketmaster_event_id": "0F006582973F586A",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-bend-oregon-09-01-2027/event/0F006582973F586A",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/bend-oregon-hayden-homes-amphitheater-2027-09-01-8-pm/concert/19079419",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-bend-hayden-homes-amphitheater-9-1-2027--concerts-rb/production/8041819",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-bend-oregon-09-01-2027/event/0F006582973F586A",
     "last_verified_at": "2026-12-19",
@@ -3073,11 +3073,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041819,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-bend-hayden-homes-amphitheater-9-1-2027--concerts-rb/production/8041819",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3132,7 +3132,7 @@
     "ticketmaster_event_id": "1C0065849905A929",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-lincoln-california-09-04-2027/event/1C0065849905A929",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/lincoln-california-the-venue-at-thunder-valley-casino-resort-2027-09-04-8-pm/concert/19079423",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-lincoln-the-venue-at-thunder-valley-casino-resort-9-4-2027--concerts-rb/production/8041821",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-lincoln-california-09-04-2027/event/1C0065849905A929",
     "last_verified_at": "2026-12-19",
@@ -3154,11 +3154,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041821,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-lincoln-the-venue-at-thunder-valley-casino-resort-9-4-2027--concerts-rb/production/8041821",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3218,7 +3218,7 @@
     "ticketmaster_event_id": "1C00658107894427",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-berkeley-california-09-05-2027/event/1C00658107894427",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/berkeley-california-the-greek-theatre-at-u-c-berkeley-2027-09-05-7-pm/concert/19079426",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-berkeley-greek-theatre---berkeley-9-5-2027--concerts-rb/production/8041827",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-berkeley-california-09-05-2027/event/1C00658107894427",
     "last_verified_at": "2026-12-19",
@@ -3240,11 +3240,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041827,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-berkeley-greek-theatre---berkeley-9-5-2027--concerts-rb/production/8041827",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3312,7 +3312,7 @@
     "ticketmaster_event_id": "09006588E6E8CB30",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-paso-robles-california-09-08-2027/event/09006588E6E8CB30",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/paso-robles-california-vina-robles-amphitheatre-2027-09-08-8-pm/concert/19079429",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-paso-robles-vina-robles-amphitheatre-9-8-2027--concerts-rb/production/8041833",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-paso-robles-california-09-08-2027/event/09006588E6E8CB30",
     "last_verified_at": "2026-12-19",
@@ -3334,11 +3334,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041833,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-paso-robles-vina-robles-amphitheatre-9-8-2027--concerts-rb/production/8041833",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3385,7 +3385,7 @@
     "ticketmaster_event_id": "0A0065818E0D3A02",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-14-2027/event/0A0065818E0D3A02",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/temecula-california-pechanga-resort-casino-2027-09-14-7-30-pm/concert/19079428",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-temecula-pechanga-resort-casino-9-14-2027--concerts-rb/production/8041843",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-14-2027/event/0A0065818E0D3A02",
     "last_verified_at": "2026-12-19",
@@ -3407,11 +3407,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041843,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-temecula-pechanga-resort-casino-9-14-2027--concerts-rb/production/8041843",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3474,7 +3474,7 @@
     "ticketmaster_event_id": "0A0065818E123A0E",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-15-2027/event/0A0065818E123A0E",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/temecula-california-pechanga-resort-casino-2027-09-15-8-pm/concert/19079430",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-temecula-pechanga-resort-casino-9-15-2027--concerts-rb/production/8041851",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-temecula-california-09-15-2027/event/0A0065818E123A0E",
     "last_verified_at": "2026-12-19",
@@ -3496,11 +3496,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041851,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-temecula-pechanga-resort-casino-9-15-2027--concerts-rb/production/8041851",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3563,7 +3563,7 @@
     "ticketmaster_event_id": "09006588B7808ED1",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-rancho-mirage-california-09-17-2027/event/09006588B7808ED1",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/rancho-mirage-california-agua-caliente-casino-rancho-mirage-2027-09-17-8-pm/concert/19079431",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-rancho-mirage-the-show---agua-caliente-casino-9-17-2027--concerts-rb/production/8041859",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-rancho-mirage-california-09-17-2027/event/09006588B7808ED1",
     "last_verified_at": "2026-12-19",
@@ -3585,11 +3585,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041859,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-rancho-mirage-the-show---agua-caliente-casino-9-17-2027--concerts-rb/production/8041859",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3641,7 +3641,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAzr6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzr6",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/kansas-city-missouri-starlight-theatre-2027-06-08-8-pm/concert/19079394",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-kansas-city-starlight-theatre-6-8-2027/production/8041659",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzr6",
     "last_verified_at": "2026-12-19",
@@ -3663,11 +3663,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041659,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-kansas-city-starlight-theatre-6-8-2027/production/8041659",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3719,7 +3719,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7ed",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7ed",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/lenox-massachusetts-tanglewood-music-center-2027-07-02-7-pm/concert/19045500",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-lenox-koussevitzky-music-shed-at-tanglewood-7-2-2027/production/8008179",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7ed",
     "last_verified_at": "2026-12-19",
@@ -3741,11 +3741,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8008179,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-lenox-koussevitzky-music-shed-at-tanglewood-7-2-2027/production/8008179",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3773,7 +3773,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7e7",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7e7",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/albuquerque-new-mexico-sandia-casino-amphitheater-2027-08-20-7-pm/concert/19079444",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-albuquerque-sandia-resort-and-casino-8-20-2027--concerts-rb/production/8041959",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7e7",
     "last_verified_at": "2026-12-19",
@@ -3795,11 +3795,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041959,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-albuquerque-sandia-resort-and-casino-8-20-2027--concerts-rb/production/8041959",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3843,7 +3843,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7ek",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7ek",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/colorado-springs-colorado-ford-amphitheater-colorado-springs-2027-08-21-7-pm/concert/19079446",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-colorado-springs-ford-amphitheater-8-21-2027--concerts-rb/production/8041943",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7ek",
     "last_verified_at": "2026-12-19",
@@ -3865,11 +3865,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041943,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-colorado-springs-ford-amphitheater-8-21-2027--concerts-rb/production/8041943",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3913,7 +3913,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7e6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7e6",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/morrison-colorado-red-rocks-amphitheatre-2027-08-23-7-pm/concert/19079448",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-morrison-red-rocks-amphitheatre-8-23-2027--concerts-rb/production/8041949",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7e6",
     "last_verified_at": "2026-12-19",
@@ -3935,11 +3935,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041949,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-morrison-red-rocks-amphitheatre-8-23-2027--concerts-rb/production/8041949",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

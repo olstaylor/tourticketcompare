@@ -779,11 +779,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8178925",
-        "url": "https://www.ticketnetwork.com/en/p/8178925",
-        "verified": true,
-        "last_verified_at": "2026-12-31",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107672613",
@@ -796,7 +796,7 @@
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAZwqd",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8178925",
+    "ticketnetwork_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/earth-wind-fire-thackerville-tickets-12-31-2026/event/107672613",
     "genre": "R&B"
   },
@@ -859,7 +859,7 @@
         "event_id": "8262219",
         "url": "https://www.ticketnetwork.com/en/p/8262219",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -930,7 +930,7 @@
         "event_id": "8307212",
         "url": "https://www.ticketnetwork.com/en/p/8307212",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1026,7 +1026,7 @@
         "event_id": "8307213",
         "url": "https://www.ticketnetwork.com/en/p/8307213",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1108,7 +1108,7 @@
         "event_id": "8310384",
         "url": "https://www.ticketnetwork.com/en/p/8310384",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1178,7 +1178,7 @@
         "event_id": "8307214",
         "url": "https://www.ticketnetwork.com/en/p/8307214",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1266,7 +1266,7 @@
         "event_id": "8307215",
         "url": "https://www.ticketnetwork.com/en/p/8307215",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1352,7 +1352,7 @@
         "event_id": "8307216",
         "url": "https://www.ticketnetwork.com/en/p/8307216",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1440,7 +1440,7 @@
         "event_id": "8307217",
         "url": "https://www.ticketnetwork.com/en/p/8307217",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1526,7 +1526,7 @@
         "event_id": "8307218",
         "url": "https://www.ticketnetwork.com/en/p/8307218",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1634,7 +1634,7 @@
         "event_id": "8307219",
         "url": "https://www.ticketnetwork.com/en/p/8307219",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticombo": {
@@ -1725,7 +1725,7 @@
         "event_id": "8310351",
         "url": "https://www.ticketnetwork.com/en/p/8310351",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1796,7 +1796,7 @@
         "event_id": "8355694",
         "url": "https://www.ticketnetwork.com/en/p/8355694",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1866,7 +1866,7 @@
         "event_id": "8406579",
         "url": "https://www.ticketnetwork.com/en/p/8406579",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1936,7 +1936,7 @@
         "event_id": "8419478",
         "url": "https://www.ticketnetwork.com/en/p/8419478",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2025,7 +2025,7 @@
         "event_id": "8419479",
         "url": "https://www.ticketnetwork.com/en/p/8419479",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2111,7 +2111,7 @@
         "event_id": "8419480",
         "url": "https://www.ticketnetwork.com/en/p/8419480",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2263,7 +2263,7 @@
         "event_id": "8419482",
         "url": "https://www.ticketnetwork.com/en/p/8419482",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2352,7 +2352,7 @@
         "event_id": "8419484",
         "url": "https://www.ticketnetwork.com/en/p/8419484",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2441,7 +2441,7 @@
         "event_id": "8419485",
         "url": "https://www.ticketnetwork.com/en/p/8419485",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2530,7 +2530,7 @@
         "event_id": "8419486",
         "url": "https://www.ticketnetwork.com/en/p/8419486",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2636,7 +2636,7 @@
         "event_id": "8419487",
         "url": "https://www.ticketnetwork.com/en/p/8419487",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2742,7 +2742,7 @@
         "event_id": "8419488",
         "url": "https://www.ticketnetwork.com/en/p/8419488",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2828,7 +2828,7 @@
         "event_id": "8419489",
         "url": "https://www.ticketnetwork.com/en/p/8419489",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -2922,7 +2922,7 @@
         "event_id": "8419490",
         "url": "https://www.ticketnetwork.com/en/p/8419490",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3002,7 +3002,7 @@
         "event_id": "8419491",
         "url": "https://www.ticketnetwork.com/en/p/8419491",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3080,7 +3080,7 @@
         "event_id": "8419493",
         "url": "https://www.ticketnetwork.com/en/p/8419493",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3161,7 +3161,7 @@
         "event_id": "8419494",
         "url": "https://www.ticketnetwork.com/en/p/8419494",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3247,7 +3247,7 @@
         "event_id": "8419496",
         "url": "https://www.ticketnetwork.com/en/p/8419496",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3414,7 +3414,7 @@
         "event_id": "8419498",
         "url": "https://www.ticketnetwork.com/en/p/8419498",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3503,7 +3503,7 @@
         "event_id": "8419499",
         "url": "https://www.ticketnetwork.com/en/p/8419499",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3592,7 +3592,7 @@
         "event_id": "8419500",
         "url": "https://www.ticketnetwork.com/en/p/8419500",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3670,7 +3670,7 @@
         "event_id": "8419477",
         "url": "https://www.ticketnetwork.com/en/p/8419477",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -3802,7 +3802,7 @@
         "event_id": "8424215",
         "url": "https://www.ticketnetwork.com/en/p/8424215",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3872,7 +3872,7 @@
         "event_id": "8419501",
         "url": "https://www.ticketnetwork.com/en/p/8419501",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -3942,7 +3942,7 @@
         "event_id": "8419502",
         "url": "https://www.ticketnetwork.com/en/p/8419502",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {

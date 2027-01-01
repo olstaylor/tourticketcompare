@@ -1937,7 +1937,7 @@
         "event_id": "8365092",
         "url": "https://www.ticketnetwork.com/en/p/8365092",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2019,7 +2019,7 @@
         "event_id": "8365093",
         "url": "https://www.ticketnetwork.com/en/p/8365093",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -2098,11 +2098,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8396179",
-        "url": "https://www.ticketnetwork.com/en/p/8396179",
-        "verified": true,
-        "last_verified_at": "2026-12-31",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8396179",
@@ -2131,7 +2131,7 @@
     "status": "on-sale",
     "ticket_limit": 8,
     "genre": "Rock",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8396179",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8396179/Journey-tickets-Thu-Dec-31-2026-The-Chelsea-The-Cosmopolitan-of-Las-Vegas",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/journey-2612312145",
     "stubhub_international_url": "https://www.stubhub.ie/journey-las-vegas-tickets-12-31-2026/event/107693517"

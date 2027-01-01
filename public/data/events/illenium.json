@@ -260,11 +260,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8294522",
-        "url": "https://www.ticketnetwork.com/en/p/8294522",
-        "verified": true,
-        "last_verified_at": "2026-12-31",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8294522",
@@ -284,7 +284,7 @@
     "ticketmaster_discovery_event_id": "G5vYZ_KjPaQe2",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294522",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294522/Illenium-tickets-Thu-Dec-31-2026-Bill-Graham-Civic-Auditorium",
     "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
     "organizer_names": [
@@ -345,7 +345,7 @@
         "event_id": "8342892",
         "url": "https://www.ticketnetwork.com/en/p/8342892",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -503,7 +503,7 @@
         "event_id": "8410803",
         "url": "https://www.ticketnetwork.com/en/p/8410803",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

@@ -274,11 +274,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107672779",
-        "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
-        "verified": true,
-        "last_verified_at": "2026-12-31",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_KjPaQe2",
@@ -286,7 +286,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
+    "stubhub_international_url": "",
     "organizer_names": [
       "ANOTHER PLANET"
     ],
@@ -359,7 +359,7 @@
         "event_id": "107690949",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

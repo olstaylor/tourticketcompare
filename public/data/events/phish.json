@@ -143,11 +143,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107672200",
-        "url": "https://www.stubhub.ie/phish-new-york-tickets-12-31-2026/event/107672200",
-        "verified": true,
-        "last_verified_at": "2026-12-31",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5diZ_KV3MvXa",
@@ -155,7 +155,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/phish-new-york-tickets-12-31-2026/event/107672200",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -227,7 +227,7 @@
         "event_id": "107672780",
         "url": "https://www.stubhub.ie/phish-new-york-tickets-1-1-2027/event/107672780",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -308,7 +308,7 @@
         "event_id": "107672781",
         "url": "https://www.stubhub.ie/phish-new-york-tickets-1-2-2027/event/107672781",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

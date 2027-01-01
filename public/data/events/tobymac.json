@@ -654,7 +654,7 @@
     "vividseats_url": "https://www.vividseats.com/tobymac-tickets-tampa-benchmark-international-arena-2-4-2027/production/7491804",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-tampa-florida-02-04-2027/event/0D006519D92EA2FC",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -717,14 +717,7 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "50% Off Christmas Offer",
-        "start": "2026-12-15T05:01:00Z",
-        "end": "2027-01-01T04:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-tobymac-2027-sunrise-z7r9jz1aav8xe",
@@ -901,7 +894,7 @@
     "vividseats_url": "https://www.vividseats.com/tobymac-tickets-estero-hertz-arena-2-7-2027/production/7491829",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-estero-florida-02-07-2027/event/0D006518CDC6A6D0",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -964,14 +957,7 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "50% Off Christmas Offer",
-        "start": "2026-12-15T05:01:00Z",
-        "end": "2027-01-01T04:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-tobymac-2027-pensacola-g5viz_o9zokbz",
@@ -1210,7 +1196,7 @@
     "vividseats_url": "https://www.vividseats.com/tobymac-tickets-columbus-nationwide-arena-2-18-2027/production/7491821",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-columbus-ohio-02-18-2027/event/05006518DC7A1551",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1265,14 +1251,7 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "50% Off Christmas Offer",
-        "start": "2026-12-15T05:01:00Z",
-        "end": "2027-01-01T04:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-tobymac-2027-norfolk-z7r9jz1aav8r3",
@@ -1579,7 +1558,7 @@
     "vividseats_url": "https://www.vividseats.com/tobymac-tickets-knoxville-thompson-boling-arena-at-food-city-center-2-28-2027--concerts-adult-contemporary/production/7492562",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-knoxville-tennessee-02-28-2027/event/1B006519D1C0177D",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1636,11 +1615,6 @@
         "name": "Groups",
         "start": "2026-09-10T16:00:00Z",
         "end": "2027-02-28T04:59:00Z"
-      },
-      {
-        "name": "50% Off Christmas Offer",
-        "start": "2026-12-15T05:01:00Z",
-        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "organizer_names": [
@@ -1737,7 +1711,7 @@
     "vividseats_url": "https://www.vividseats.com/tobymac-tickets-fishers-fishers-event-center-3-5-2027--concerts-adult-contemporary/production/7492523",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-fishers-indiana-03-05-2027/event/05006515C676EDEE",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1793,19 +1767,7 @@
       "AWAKENING EVENTS"
     ],
     "ticket_limit": 8,
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "Holiday Deals Offer",
-        "start": "2026-11-16T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
-      },
-      {
-        "name": "50% off Christmas Offer",
-        "start": "2026-12-15T05:01:00Z",
-        "end": "2027-01-01T04:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-tobymac-2027-cape-girardeau-z7r9jz1aav8-f",
@@ -1966,7 +1928,7 @@
     "vividseats_url": "https://www.vividseats.com/tobymac-tickets-austin-moody-center-atx-3-11-2027/production/7491794",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-austin-texas-03-11-2027/event/3A006519DF89EF83",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2031,11 +1993,6 @@
         "name": "Group Offer",
         "start": "2026-09-21T05:01:00Z",
         "end": "2027-03-12T01:00:00Z"
-      },
-      {
-        "name": "50% OFF CHRISTMAS OFFER",
-        "start": "2026-12-15T06:01:00Z",
-        "end": "2027-01-01T05:59:00Z"
       }
     ],
     "organizer_names": [
@@ -2202,7 +2159,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-saint-louis-missouri-03-20-2027/event/06006519CD409316",
-    "last_verified_at": "2026-12-09",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2258,14 +2215,7 @@
     "ticket_limit": 24,
     "genre": "Religious",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8239105",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8239105/TobyMac-tickets-Sat-Mar-20-2027-Chaifetz-Arena",
-    "presales": [
-      {
-        "name": "50% Off Christmas Offer",
-        "start": "2026-12-15T06:01:00Z",
-        "end": "2027-01-01T05:59:00Z"
-      }
-    ]
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8239105/TobyMac-tickets-Sat-Mar-20-2027-Chaifetz-Arena"
   },
   {
     "id": "tm-tobymac-2027-fairfax-1a4zkf_gkd7dmjf",
@@ -2648,7 +2598,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-sioux-falls-south-dakota-03-16-2027/event/06006319C4C95295",
-    "last_verified_at": "2026-12-10",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2704,14 +2654,7 @@
     "organizer_names": [
       "AWAKENING EVENTS"
     ],
-    "genre": "Religious",
-    "presales": [
-      {
-        "name": "50% OFF CHRISTMAS OFFER",
-        "start": "2026-12-15T06:01:00Z",
-        "end": "2027-01-01T05:59:00Z"
-      }
-    ]
+    "genre": "Religious"
   },
   {
     "id": "tm-tobymac-2027-goshen-z7r9jz1aak3_-",

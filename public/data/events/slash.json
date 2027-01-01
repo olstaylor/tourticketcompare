@@ -955,7 +955,7 @@
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-windsor-the-colosseum-at-caesars-windsor-5-7-2027/production/7642485",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/slash-ft-myles-kennedy-and-the-windsor-ontario-05-07-2027/event/100065410553CCBD",
-    "last_verified_at": "2026-12-31",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -991,13 +991,6 @@
     "ticketmaster_discovery_event_id": "1F7ZvP884KZ7uuGC",
     "timezone": "America/Toronto",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "2 for 1 Tickets Special Offer",
-        "start": "2026-11-27T08:00:00Z",
-        "end": "2027-01-01T04:59:00Z"
-      }
-    ],
     "ticket_limit": 8,
     "genre": "Rock"
   },

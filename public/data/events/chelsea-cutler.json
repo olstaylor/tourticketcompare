@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/chelsea-cutler-tickets-charleston-charleston-music-hall-2-1-2027/production/7637072",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/chelsea-cutler-is-this-the-end-charleston-south-carolina-02-01-2027/event/2D00653E8D0F6ADA",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -70,11 +70,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-10-09T14:00:00Z",
         "end": "2027-01-26T03:00:00Z"
-      },
-      {
-        "name": "Holiday Ticket Offer",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
       }
     ],
     "organizer_names": [

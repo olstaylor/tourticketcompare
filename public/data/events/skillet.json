@@ -1429,7 +1429,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-nashville-the-truth-4-9-2027--concerts-alternative/production/8002296",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-nashville-tennessee-04-09-2027/event/1B006581BB32AB81",
-    "last_verified_at": "2026-12-31",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1489,11 +1489,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-04-03T03:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Holiday Promo",
-        "start": "2026-12-14T16:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411295",

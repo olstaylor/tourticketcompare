@@ -681,7 +681,7 @@
     "event_name": "VNV Nation",
     "city": "Mesa",
     "country": "United States Of America",
-    "venue": "Nile Theater",
+    "venue": "Nile Theater - AZ",
     "datetime_iso": "2027-03-19T03:00:00Z",
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A7qp8U",
@@ -690,7 +690,7 @@
     "vividseats_url": "https://www.vividseats.com/vnv-nation-tickets-mesa-nile-theater---mesa-3-18-2027--concerts-rock/production/7235020",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7qp8U",
-    "last_verified_at": "2026-10-15",
+    "last_verified_at": "2027-01-01",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {

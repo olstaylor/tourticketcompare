@@ -136,11 +136,11 @@
         "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8311024",
-        "url": "https://www.ticketliquidator.com/tickets/8311024/Phish-tickets-Thu-Dec-31-2026-Madison-Square-Garden",
-        "verified": true,
-        "last_verified_at": "2026-12-31",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107672200",
@@ -154,7 +154,7 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketnetwork_url": "",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8311024/Phish-tickets-Thu-Dec-31-2026-Madison-Square-Garden",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/phish-new-york-tickets-12-31-2026/event/107672200",
     "organizer_names": [
       "LIVE NATION MUSIC"
@@ -220,7 +220,7 @@
         "event_id": "8311025",
         "url": "https://www.ticketliquidator.com/tickets/8311025/Phish-tickets-Fri-Jan-1-2027-Madison-Square-Garden",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -301,7 +301,7 @@
         "event_id": "8311027",
         "url": "https://www.ticketliquidator.com/tickets/8311027/Phish-tickets-Sat-Jan-2-2027-Madison-Square-Garden",
         "verified": true,
-        "last_verified_at": "2026-12-31",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {

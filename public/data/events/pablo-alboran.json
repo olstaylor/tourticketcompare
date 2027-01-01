@@ -53,12 +53,20 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8231316",
+        "url": "https://www.ticketliquidator.com/tickets/8231316/Pablo-Alboran-tickets-Sat-Feb-6-2027-Kaseya-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8VoXwm3",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231316"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231316",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231316/Pablo-Alboran-tickets-Sat-Feb-6-2027-Kaseya-Center"
   },
   {
     "id": "tm-pablo-alboran-2027-orlando-16efz_o19g7c-tb",
@@ -114,12 +122,20 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8231317",
+        "url": "https://www.ticketliquidator.com/tickets/8231317/Pablo-Alboran-tickets-Sun-Feb-7-2027-Kia-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16eFZ_o19G7c-Tb",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231317"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231317",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231317/Pablo-Alboran-tickets-Sun-Feb-7-2027-Kia-Center"
   },
   {
     "id": "tm-pablo-alboran-2027-atlanta-vvg1zz_o9dnpzh",
@@ -175,6 +191,13 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8231318",
+        "url": "https://www.ticketliquidator.com/tickets/8231318/Pablo-Alboran-tickets-Tue-Feb-9-2027-Coca-Cola-Roxy",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_o9DNpZh",
@@ -187,7 +210,8 @@
         "end": "2027-01-03T03:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231318"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231318",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231318/Pablo-Alboran-tickets-Tue-Feb-9-2027-Coca-Cola-Roxy"
   },
   {
     "id": "tm-pablo-alboran-2027-new-york-g5dyz_8mcawto",
@@ -243,6 +267,13 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8231319",
+        "url": "https://www.ticketliquidator.com/tickets/8231319/Pablo-Alboran-tickets-Thu-Feb-11-2027-Radio-City-Music-Hall",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_8McAwto",
@@ -255,7 +286,8 @@
         "end": "2027-02-12T02:00:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231319"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231319",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231319/Pablo-Alboran-tickets-Thu-Feb-11-2027-Radio-City-Music-Hall"
   },
   {
     "id": "tm-pablo-alboran-2027-washington-1avfz_8gkdey1kj",
@@ -311,6 +343,13 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8231324",
+        "url": "https://www.ticketliquidator.com/tickets/8231324/Pablo-Alboran-tickets-Sun-Feb-14-2027-DAR-Constitution-Hall",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_8GkDEy1kJ",
@@ -323,7 +362,8 @@
         "end": "2027-01-03T04:59:00Z"
       }
     ],
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231324"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231324",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231324/Pablo-Alboran-tickets-Sun-Feb-14-2027-DAR-Constitution-Hall"
   },
   {
     "id": "tm-pablo-alboran-2027-inglewood-vvg1iz_gldncuz",
@@ -379,12 +419,20 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8231325",
+        "url": "https://www.ticketliquidator.com/tickets/8231325/Pablo-Alboran-tickets-Thu-Feb-18-2027-YouTube-Theater-at-Hollywood-Park",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_GldncUz",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231325"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231325",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231325/Pablo-Alboran-tickets-Thu-Feb-18-2027-YouTube-Theater-at-Hollywood-Park"
   },
   {
     "id": "tm-pablo-alboran-2027-houston-g5diz_82l5mfb",
@@ -440,12 +488,20 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8231326",
+        "url": "https://www.ticketliquidator.com/tickets/8231326/Pablo-Alboran-tickets-Sat-Feb-20-2027-713-Music-Hall",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_82L5mfb",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231326"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231326",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8231326/Pablo-Alboran-tickets-Sat-Feb-20-2027-713-Music-Hall"
   },
   {
     "id": "tm-pablo-alboran-2027-grand-prairie-z7r9jz1aav4fj",
@@ -501,11 +557,19 @@
         "verified": true,
         "last_verified_at": "2027-01-01",
         "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8238122",
+        "url": "https://www.ticketliquidator.com/tickets/8238122/Pablo-Alboran-tickets-Sun-Feb-21-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv4FJ",
     "timezone": "America/Chicago",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238122"
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238122",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238122/Pablo-Alboran-tickets-Sun-Feb-21-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie"
   }
 ]

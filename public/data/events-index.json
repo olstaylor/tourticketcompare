@@ -86766,5 +86766,101 @@
     "timezone": "America/New_York",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-miami-vvg1vz_8voxwm3",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "Miami",
+    "venue": "Kaseya Center",
+    "datetime_iso": "2027-02-07T01:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "GLOBAL TOUR KM0",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-orlando-16efz_o19g7c-tb",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "Orlando",
+    "venue": "Kia Center",
+    "datetime_iso": "2027-02-08T00:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "GLOBAL TOUR KM0",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-atlanta-vvg1zz_o9dnpzh",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "Atlanta",
+    "venue": "Coca-Cola Roxy",
+    "datetime_iso": "2027-02-10T01:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "GLOBAL TOUR KM0",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-new-york-g5dyz_8mcawto",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "New York",
+    "venue": "Radio City Music Hall",
+    "datetime_iso": "2027-02-12T01:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "GLOBAL TOUR KM0",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-washington-1avfz_8gkdey1kj",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "Washington",
+    "venue": "DAR Constitution Hall",
+    "datetime_iso": "2027-02-15T01:00:00Z",
+    "timezone": "America/New_York",
+    "tour_name": "",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-inglewood-vvg1iz_gldncuz",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "Inglewood",
+    "venue": "YouTube Theater",
+    "datetime_iso": "2027-02-19T04:00:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "GLOBAL TOUR KM0",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-houston-g5diz_82l5mfb",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "Houston",
+    "venue": "713 Music Hall",
+    "datetime_iso": "2027-02-21T02:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "GLOBAL TOUR KM0",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-grand-prairie-z7r9jz1aav4fj",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "country": "United States Of America",
+    "city": "Grand Prairie",
+    "venue": "Texas Trust CU Theatre",
+    "datetime_iso": "2027-02-22T02:00:00Z",
+    "timezone": "America/Chicago",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

@@ -4633,6 +4633,20 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-for-king-country",
     redirectUrl: "https://seatgeek.com/for-king-country-tickets",
     verified: true
+  },
+  "pablo-alboran:ticketmaster": {
+    artistSlug: "pablo-alboran",
+    provider: "ticketmaster",
+    linkId: "tm-artist-pablo-alboran",
+    redirectUrl: "https://www.ticketmaster.com/pablo-alboran-tickets/artist/1948520",
+    verified: true
+  },
+  "pablo-alboran:seatgeek": {
+    artistSlug: "pablo-alboran",
+    provider: "seatgeek",
+    linkId: "sg-artist-pablo-alboran",
+    redirectUrl: "https://seatgeek.com/pablo-alboran-tickets",
+    verified: true
   }
 };
 

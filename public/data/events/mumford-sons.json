@@ -70,7 +70,7 @@
     "ticketmaster_event_id": "11006565CAE78CD3",
     "ticketmaster_url": "https://www.ticketmaster.ca/mumford-sons-stampede-concert-series-calgary-alberta-07-12-2027/event/11006565CAE78CD3",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/mumford-and-sons-tickets-calgary-scotiabank-saddledome-7-12-2027--concerts-rock/production/7833249",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/mumford-sons-stampede-concert-series-calgary-alberta-07-12-2027/event/11006565CAE78CD3",
     "last_verified_at": "2026-11-14",
@@ -92,11 +92,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7833249,
+        "url": "https://www.vividseats.com/mumford-and-sons-tickets-calgary-scotiabank-saddledome-7-12-2027--concerts-rock/production/7833249",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

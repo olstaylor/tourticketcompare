@@ -144,7 +144,7 @@
     "ticketmaster_event_id": "1C006562854C590F",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-stockton-california-04-02-2027/event/1C006562854C590F",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/stockton-california-bob-hope-theatre-2027-04-02-8-pm/concert/18745902",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-stockton-bob-hope-theatre---ca-4-2-2027/production/7813849",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-stockton-california-04-02-2027/event/1C006562854C590F",
     "last_verified_at": "2026-12-27",
@@ -166,11 +166,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7813849,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-stockton-bob-hope-theatre---ca-4-2-2027/production/7813849",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -221,7 +221,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7tA9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tA9",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/denver-colorado-bellco-theatre-2027-04-09-8-pm/concert/18723862",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-denver-bellco-theatre-at-colorado-convention-center-4-9-2027/production/7760737",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tA9",
     "last_verified_at": "2026-11-29",
@@ -243,11 +243,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7760737,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-denver-bellco-theatre-at-colorado-convention-center-4-9-2027/production/7760737",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -293,7 +293,7 @@
     "ticketmaster_event_id": "1E0065578CAE2FE4",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-salt-lake-city-utah-04-10-2027/event/1E0065578CAE2FE4",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/salt-lake-city-utah-the-union-event-center-salt-lake-city-2027-04-10-8-pm/concert/18723469",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-salt-lake-city-the-union-event-center---salt-lake-city-4-10-2027--concerts-pop/production/7757289",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-salt-lake-city-utah-04-10-2027/event/1E0065578CAE2FE4",
     "last_verified_at": "2026-12-05",
@@ -315,11 +315,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757289,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-salt-lake-city-the-union-event-center---salt-lake-city-4-10-2027--concerts-pop/production/7757289",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -384,7 +384,7 @@
     "ticketmaster_event_id": "11006556D606F8A2",
     "ticketmaster_url": "https://www.ticketmaster.ca/jesse-joy-el-amor-de-mexico-vancouver-british-columbia-04-12-2027/event/11006556D606F8A2",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/vancouver-canada-queen-elizabeth-theatre-vancouver-2027-04-12-8-pm/concert/18723485",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-vancouver-queen-elizabeth-theatre---vancouver-4-12-2027--concerts-pop/production/7757388",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/jesse-joy-el-amor-de-mexico-vancouver-british-columbia-04-12-2027/event/11006556D606F8A2",
     "last_verified_at": "2026-11-29",
@@ -406,11 +406,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757388,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-vancouver-queen-elizabeth-theatre---vancouver-4-12-2027--concerts-pop/production/7757388",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -468,7 +468,7 @@
     "ticketmaster_event_id": "0F006556BC11D88F",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-seattle-washington-04-13-2027/event/0F006556BC11D88F",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/seattle-washington-paramount-theatre-wa-2027-04-13-8-pm/concert/18723473",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-seattle-paramount-theatre-seattle-4-13-2027--concerts-pop/production/7757295",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-seattle-washington-04-13-2027/event/0F006556BC11D88F",
     "last_verified_at": "2026-11-29",
@@ -490,11 +490,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757295,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-seattle-paramount-theatre-seattle-4-13-2027--concerts-pop/production/7757295",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -554,7 +554,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7tAx",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tAx",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/portland-oregon-keller-auditorium-2027-04-14-7-pm/concert/18723487",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-portland-keller-auditorium-4-14-2027/production/7759059",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tAx",
     "last_verified_at": "2026-11-29",
@@ -576,11 +576,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7759059,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-portland-keller-auditorium-4-14-2027/production/7759059",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -712,7 +712,7 @@
     "ticketmaster_event_id": "0A006556A685B207",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/inglewood-california-youtube-theater-2027-04-17-8-pm/concert/18723471",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-inglewood-youtube-theater-4-17-2027--concerts-pop/production/7757313",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-inglewood-california-04-17-2027/event/0A006556A685B207",
     "last_verified_at": "2026-11-29",
@@ -734,11 +734,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757313,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-inglewood-youtube-theater-4-17-2027--concerts-pop/production/7757313",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -806,7 +806,7 @@
     "ticketmaster_event_id": "0A006553D964B840",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-san-diego-california-04-18-2027/event/0A006553D964B840",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/san-diego-california-petco-park-2027-04-18-7-pm/concert/18723474",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-san-diego-petco-park-4-18-2027--concerts-pop/production/7757319",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-san-diego-california-04-18-2027/event/0A006553D964B840",
     "last_verified_at": "2026-12-04",
@@ -828,11 +828,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757319,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-san-diego-petco-park-4-18-2027--concerts-pop/production/7757319",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -892,7 +892,7 @@
     "ticketmaster_event_id": "19006557BCC892F0",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-phoenix-arizona-04-23-2027/event/19006557BCC892F0",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/phoenix-arizona-arizona-financial-theatre-2027-04-23-8-pm/concert/18723472",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-phoenix-arizona-financial-theatre-4-23-2027--concerts-pop/production/7757324",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-phoenix-arizona-04-23-2027/event/19006557BCC892F0",
     "last_verified_at": "2026-12-12",
@@ -914,11 +914,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757324,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-phoenix-arizona-financial-theatre-4-23-2027--concerts-pop/production/7757324",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -983,7 +983,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7tA0",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tA0",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/austin-texas-austin-city-limits-live-at-the-moody-theater-2027-04-27-7-pm/concert/18723489",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-austin-austin-city-limits-live-at-the-moody-theater-4-27-2027/production/7758608",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tA0",
     "last_verified_at": "2026-11-29",
@@ -1005,11 +1005,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7758608,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-austin-austin-city-limits-live-at-the-moody-theater-4-27-2027/production/7758608",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1047,7 +1047,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7I0V",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7I0V",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/san-antonio-texas-boeing-center-at-tech-port-2027-04-28-7-pm/concert/18723491",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jessie-and-joy-tickets-san-antonio-boeing-center-at-tech-port-4-28-2027/production/7757925",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7I0V",
     "last_verified_at": "2026-11-29",
@@ -1069,11 +1069,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757925,
+        "url": "https://www.vividseats.com/jessie-and-joy-tickets-san-antonio-boeing-center-at-tech-port-4-28-2027/production/7757925",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1119,7 +1119,7 @@
     "ticketmaster_event_id": "0C006557B2E49245",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-irving-texas-04-30-2027/event/0C006557B2E49245",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/irving-texas-the-pavilion-at-toyota-music-factory-2027-04-30-8-pm/concert/18723481",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-irving-pavilion-at-toyota-music-factory-4-30-2027--concerts-pop/production/7757332",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-irving-texas-04-30-2027/event/0C006557B2E49245",
     "last_verified_at": "2026-11-29",
@@ -1141,11 +1141,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757332,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-irving-pavilion-at-toyota-music-factory-4-30-2027--concerts-pop/production/7757332",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1205,7 +1205,7 @@
     "ticketmaster_event_id": "3A006556E2018A54",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-hidalgo-texas-05-01-2027/event/3A006556E2018A54",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/hidalgo-texas-payne-arena-2027-05-01-8-pm/concert/18723482",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-hidalgo-payne-arena-5-1-2027--concerts-pop/production/7757356",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-hidalgo-texas-05-01-2027/event/3A006556E2018A54",
     "last_verified_at": "2026-12-04",
@@ -1227,11 +1227,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757356,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-hidalgo-payne-arena-5-1-2027--concerts-pop/production/7757356",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1295,7 +1295,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7tAt",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tAt",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/sugar-land-texas-smart-financial-centre-2027-05-02-7-pm/concert/18723493",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-sugar-land-smart-financial-centre-5-2-2027/production/7757209",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7tAt",
     "last_verified_at": null,
@@ -1317,11 +1317,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7757209,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-sugar-land-smart-financial-centre-5-2-2027/production/7757209",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1372,7 +1372,7 @@
     "ticketmaster_event_id": "0400655CC003A66D",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-y-joy-el-amor-de-rosemont-illinois-05-07-2027/event/0400655CC003A66D",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/rosemont-illinois-rosemont-theatre-2027-05-07-8-pm/concert/18743940",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-rosemont-rosemont-theatre-5-7-2027/production/7803373",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-y-joy-el-amor-de-rosemont-illinois-05-07-2027/event/0400655CC003A66D",
     "last_verified_at": "2026-12-27",
@@ -1394,11 +1394,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7803373,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-rosemont-rosemont-theatre-5-7-2027/production/7803373",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1442,7 +1442,7 @@
     "ticketmaster_event_id": "2D00655DC180D2DE",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-charlotte-north-carolina-05-13-2027/event/2D00655DC180D2DE",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/charlotte-north-carolina-ovens-auditorium-2027-05-13-8-pm/concert/18743975",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-charlotte-ovens-auditorium-5-13-2027/production/7802163",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joys-el-amor-de-mexico-charlotte-north-carolina-05-13-2027/event/2D00655DC180D2DE",
     "last_verified_at": "2026-11-29",
@@ -1464,11 +1464,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7802163,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-charlotte-ovens-auditorium-5-13-2027/production/7802163",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1513,7 +1513,7 @@
     "ticketmaster_event_id": "0D00655FDF38A0A0",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/miami-florida-james-l-knight-center-2027-05-14-8-pm/concert/18740959",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-miami-james-knight-center-5-14-2027/production/7802638",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-miami-florida-05-14-2027/event/0D00655FDF38A0A0",
     "last_verified_at": "2026-11-29",
@@ -1535,11 +1535,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7802638,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-miami-james-knight-center-5-14-2027/production/7802638",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1583,7 +1583,7 @@
     "ticketmaster_event_id": "00006563DE08CD7C",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/new-york-new-york-united-palace-theatre-2027-05-30-7-pm/concert/18741196",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-new-york-united-palace-theatre-5-30-2027/production/7806170",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-new-york-new-york-05-30-2027/event/00006563DE08CD7C",
     "last_verified_at": "2026-12-27",
@@ -1605,11 +1605,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7806170,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-new-york-united-palace-theatre-5-30-2027/production/7806170",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1653,7 +1653,7 @@
     "ticketmaster_event_id": "00006563E0BFD12F",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/elizabeth-new-jersey-ritz-theatre-performing-arts-center-2027-06-04-8-pm/concert/18741009",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-elizabeth-ritz-theatre---nj-6-4-2027/production/7808352",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-elizabeth-new-jersey-06-04-2027/event/00006563E0BFD12F",
     "last_verified_at": "2026-12-27",
@@ -1675,11 +1675,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7808352,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-elizabeth-ritz-theatre---nj-6-4-2027/production/7808352",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1815,7 +1815,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAKxp",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKxp",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/las-vegas-nevada-the-theater-at-virgin-hotels-2027-09-17-8-pm/concert/18870615",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-9-17-2027/production/7871079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAKxp",
     "last_verified_at": null,
@@ -1837,11 +1837,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7871079,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-las-vegas-the-theater-at-virgin-hotels-las-vegas-9-17-2027/production/7871079",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1884,7 +1884,7 @@
     "ticketmaster_event_id": "0C006581D5AE6264",
     "ticketmaster_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
     "seatgeek_url": "https://seatgeek.com/jesse-joy-tickets/el-paso-texas-abraham-chavez-theatre-2027-04-25-8-pm/concert/19031082",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jesse-and-joy-tickets-el-paso-abraham-chavez-theatre-4-25-2027/production/7993596",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jesse-joy-el-amor-de-mexico-el-paso-texas-04-25-2027/event/0C006581D5AE6264",
     "last_verified_at": "2026-12-10",
@@ -1906,11 +1906,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7993596,
+        "url": "https://www.vividseats.com/jesse-and-joy-tickets-el-paso-abraham-chavez-theatre-4-25-2027/production/7993596",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -552,7 +552,7 @@
     "ticketmaster_event_id": "3E00658ADEB361E0",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dan-shay-birmingham-04-05-2027/event/3E00658ADEB361E0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dan-and-shay-tickets-birmingham-o2-academy---birmingham-5-4-2027/production/8048073",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dan-shay-birmingham-04-05-2027/event/3E00658ADEB361E0",
     "last_verified_at": "2026-12-19",
@@ -574,11 +574,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8048073,
+        "url": "https://www.vividseats.com/dan-and-shay-tickets-birmingham-o2-academy---birmingham-5-4-2027/production/8048073",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -748,7 +748,7 @@
     "ticketmaster_event_id": "1F00658AFACC7D97",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/dan-shay-london-09-05-2027/event/1F00658AFACC7D97",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dan-and-shay-tickets-london-the-roundhouse-london-5-9-2027/production/8048395",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/dan-shay-london-09-05-2027/event/1F00658AFACC7D97",
     "last_verified_at": "2026-12-19",
@@ -770,11 +770,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8048395,
+        "url": "https://www.vividseats.com/dan-and-shay-tickets-london-the-roundhouse-london-5-9-2027/production/8048395",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

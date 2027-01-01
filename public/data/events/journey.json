@@ -2119,11 +2119,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107693517",
-        "url": "https://www.stubhub.ie/journey-las-vegas-tickets-12-31-2026/event/107693517",
-        "verified": true,
-        "last_verified_at": "2026-12-31",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A9Zk4yGkeYhGMz",
@@ -2134,6 +2134,6 @@
     "ticketnetwork_url": "",
     "ticketliquidator_url": "",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/journey-2612312145",
-    "stubhub_international_url": "https://www.stubhub.ie/journey-las-vegas-tickets-12-31-2026/event/107693517"
+    "stubhub_international_url": ""
   }
 ]

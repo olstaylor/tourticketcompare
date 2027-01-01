@@ -46,11 +46,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8231316",
+        "url": "https://www.ticketnetwork.com/en/p/8231316",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1VZ_8VoXwm3",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231316"
   },
   {
     "id": "tm-pablo-alboran-2027-orlando-16efz_o19g7c-tb",
@@ -99,11 +107,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8231317",
+        "url": "https://www.ticketnetwork.com/en/p/8231317",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "16eFZ_o19G7c-Tb",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231317"
   },
   {
     "id": "tm-pablo-alboran-2027-atlanta-vvg1zz_o9dnpzh",
@@ -152,6 +168,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8231318",
+        "url": "https://www.ticketnetwork.com/en/p/8231318",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_o9DNpZh",
@@ -163,7 +186,8 @@
         "start": "2026-12-23T15:00:00Z",
         "end": "2027-01-03T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231318"
   },
   {
     "id": "tm-pablo-alboran-2027-new-york-g5dyz_8mcawto",
@@ -212,6 +236,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8231319",
+        "url": "https://www.ticketnetwork.com/en/p/8231319",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dYZ_8McAwto",
@@ -223,7 +254,8 @@
         "start": "2026-08-28T12:00:00Z",
         "end": "2027-02-12T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231319"
   },
   {
     "id": "tm-pablo-alboran-2027-washington-1avfz_8gkdey1kj",
@@ -272,6 +304,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8231324",
+        "url": "https://www.ticketnetwork.com/en/p/8231324",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvfZ_8GkDEy1kJ",
@@ -283,7 +322,8 @@
         "start": "2026-12-23T08:00:00Z",
         "end": "2027-01-03T04:59:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231324"
   },
   {
     "id": "tm-pablo-alboran-2027-inglewood-vvg1iz_gldncuz",
@@ -332,11 +372,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8231325",
+        "url": "https://www.ticketnetwork.com/en/p/8231325",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_GldncUz",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231325"
   },
   {
     "id": "tm-pablo-alboran-2027-houston-g5diz_82l5mfb",
@@ -385,11 +433,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8231326",
+        "url": "https://www.ticketnetwork.com/en/p/8231326",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_82L5mfb",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8231326"
   },
   {
     "id": "tm-pablo-alboran-2027-grand-prairie-z7r9jz1aav4fj",
@@ -438,10 +494,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8238122",
+        "url": "https://www.ticketnetwork.com/en/p/8238122",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAv4FJ",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238122"
   }
 ]

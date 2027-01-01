@@ -397,7 +397,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "17006541A2E8C0B3",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-reno-nevada-04-23-2027/event/17006541A2E8C0B3",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/reno-nevada-grand-sierra-resort-2027-04-23-8-pm/concert/18642513",
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-reno-grand-theatre-at-grand-sierra-resort-4-23-2027/production/7642385",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-reno-nevada-04-23-2027/event/17006541A2E8C0B3",
@@ -413,11 +413,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642513,
+        "url": "https://seatgeek.com/slash-tickets/reno-nevada-grand-sierra-resort-2027-04-23-8-pm/concert/18642513",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7642385,
@@ -653,7 +653,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0A006541930186BA",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-del-mar-california-04-29-2027/event/0A006541930186BA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/del-mar-california-the-sound-del-mar-2027-04-29-8-pm/concert/18642512",
     "vividseats_url": "https://www.vividseats.com/slash-tickets-del-mar-the-sound---del-mar-4-29-2027--concerts-rock/production/7645768",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-del-mar-california-04-29-2027/event/0A006541930186BA",
@@ -669,11 +669,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642512,
+        "url": "https://seatgeek.com/slash-tickets/del-mar-california-the-sound-del-mar-2027-04-29-8-pm/concert/18642512",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7645768,
@@ -730,7 +730,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1E006541AE5B9983",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-denver-colorado-05-02-2027/event/1E006541AE5B9983",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/denver-colorado-fillmore-auditorium-denver-2027-05-02-6-30-pm/concert/18642522",
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-denver-fillmore-auditorium-denver-5-2-2027/production/7644671",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-denver-colorado-05-02-2027/event/1E006541AE5B9983",
@@ -746,11 +746,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642522,
+        "url": "https://seatgeek.com/slash-tickets/denver-colorado-fillmore-auditorium-denver-2027-05-02-6-30-pm/concert/18642522",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7644671,

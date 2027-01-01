@@ -30,7 +30,7 @@
         "event_id": 18702716,
         "url": "https://seatgeek.com/mei-semones-tickets/cambridge-massachusetts-the-sinclair-cambridge-2027-02-24-8-pm/concert/18702716",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -100,7 +100,7 @@
         "event_id": 18850382,
         "url": "https://seatgeek.com/mei-semones-tickets/portland-maine-space-gallery-2027-02-25-8-pm/concert/18850382",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -585,7 +585,7 @@
         "event_id": 18870576,
         "url": "https://seatgeek.com/mei-semones-tickets/atlanta-georgia-terminal-west-2027-04-11-8-pm/concert/18870576",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -655,7 +655,7 @@
         "event_id": 18638869,
         "url": "https://seatgeek.com/mei-semones-tickets/houston-texas-white-oak-music-hall-upstairs-2027-04-16-7-pm/concert/18638869",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -957,7 +957,7 @@
         "event_id": 18637753,
         "url": "https://seatgeek.com/mei-semones-tickets/vancouver-canada-commodore-ballroom-2027-04-27-7-pm/concert/18637753",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1042,7 +1042,7 @@
         "event_id": 18637789,
         "url": "https://seatgeek.com/mei-semones-tickets/seattle-washington-neptune-theatre-wa-2027-04-28-8-pm/concert/18637789",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1403,7 +1403,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1600653DA7E17C98",
     "ticketmaster_url": "https://www.ticketmaster.com/mei-semones-pittsburgh-pennsylvania-05-08-2027/event/1600653DA7E17C98",
-    "seatgeek_url": "https://seatgeek.com/mei-semones-tickets/pittsburgh-pennsylvania-spirit-hall-pittsburgh-2027-05-08-7-pm/concert/18638032",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/mei-semones-tickets-pittsburgh-spirit-hall-5-8-2027/production/7629289",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mei-semones-pittsburgh-pennsylvania-05-08-2027/event/1600653DA7E17C98",
@@ -1419,11 +1419,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18638032,
-        "url": "https://seatgeek.com/mei-semones-tickets/pittsburgh-pennsylvania-spirit-hall-pittsburgh-2027-05-08-7-pm/concert/18638032",
-        "verified": true,
-        "last_verified_at": "2026-12-26",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7629289,

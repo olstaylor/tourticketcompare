@@ -9392,6 +9392,32 @@
         "primary-vs-resale-concert-tickets",
         "how-to-avoid-overpaying-for-concert-tickets"
       ]
+    },
+    {
+      "slug": "pablo-alboran",
+      "name": "Pablo Alboran",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Pablo Alboran artist ticket information",
+      "factual_summary": "Pablo Alboran is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Pablo Alboran page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Pablo Alboran Tickets & Tour Dates | Tour Ticket Compare",
+      "meta_description": "Pablo Alboran tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Pablo Alboran tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is Tour Ticket Compare official?",
+          "answer": "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
     }
   ],
   "tours": [],
@@ -18789,6 +18815,34 @@
       "last_checked_at": "2026-12-30",
       "disclosure_required": true,
       "url": "https://seatgeek.com/for-king-country-tickets"
+    },
+    {
+      "link_id": "tm-artist-pablo-alboran",
+      "artist_slug": "pablo-alboran",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2027-01-01",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/pablo-alboran-tickets/artist/1948520"
+    },
+    {
+      "link_id": "sg-artist-pablo-alboran",
+      "artist_slug": "pablo-alboran",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2027-01-01",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/pablo-alboran-tickets"
     }
   ],
   "safety_rules": [

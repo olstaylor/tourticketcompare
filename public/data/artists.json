@@ -4406,5 +4406,19 @@
     "promotion_source": "auto",
     "auto_promoted_at": "2026-12-30",
     "auto_promoted_major": true
+  },
+  {
+    "slug": "pablo-alboran",
+    "name": "Pablo Alboran",
+    "short_description": "World act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2027-01-01",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2027-01-01"
   }
 ]

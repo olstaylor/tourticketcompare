@@ -549326,5 +549326,450 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "genre": "Country"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-miami-vvg1vz_8voxwm3",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "PABLO ALBORAN - GLOBAL TOUR KM0",
+    "city": "Miami",
+    "country": "United States Of America",
+    "venue": "Kaseya Center",
+    "datetime_iso": "2027-02-07T01:00:00Z",
+    "tour_name": "GLOBAL TOUR KM0",
+    "ticketmaster_event_id": "0D00650D11FB2B92",
+    "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-miami-florida-02-06-2027/event/0D00650D11FB2B92",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/miami-florida-kaseya-center-2027-02-06-8-pm/concert/18528091",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-miami-florida-02-06-2027/event/0D00650D11FB2B92",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D00650D11FB2B92",
+        "discovery_event_id": "vvG1VZ_8VoXwm3",
+        "url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-miami-florida-02-06-2027/event/0D00650D11FB2B92",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_8VoXwm3",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-orlando-16efz_o19g7c-tb",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "PABLO ALBORAN - GLOBAL TOUR KM0",
+    "city": "Orlando",
+    "country": "United States Of America",
+    "venue": "Kia Center",
+    "datetime_iso": "2027-02-08T00:00:00Z",
+    "tour_name": "GLOBAL TOUR KM0",
+    "ticketmaster_event_id": "2200651297B61FD8",
+    "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-orlando-florida-02-07-2027/event/2200651297B61FD8",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/orlando-florida-kia-center-2027-02-07-7-pm/concert/18528090",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-orlando-florida-02-07-2027/event/2200651297B61FD8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2200651297B61FD8",
+        "discovery_event_id": "16eFZ_o19G7c-Tb",
+        "url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-orlando-florida-02-07-2027/event/2200651297B61FD8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16eFZ_o19G7c-Tb",
+    "timezone": "America/New_York",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-atlanta-vvg1zz_o9dnpzh",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "PABLO ALBORAN - GLOBAL TOUR KM0",
+    "city": "Atlanta",
+    "country": "United States Of America",
+    "venue": "Coca-Cola Roxy",
+    "datetime_iso": "2027-02-10T01:00:00Z",
+    "tour_name": "GLOBAL TOUR KM0",
+    "ticketmaster_event_id": "0E006515FB8D601B",
+    "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-atlanta-georgia-02-09-2027/event/0E006515FB8D601B",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/atlanta-georgia-coca-cola-roxy-theatre-2027-02-09-8-pm/concert/18528089",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-atlanta-georgia-02-09-2027/event/0E006515FB8D601B",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E006515FB8D601B",
+        "discovery_event_id": "vvG1zZ_o9DNpZh",
+        "url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-atlanta-georgia-02-09-2027/event/0E006515FB8D601B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_o9DNpZh",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-23T15:00:00Z",
+        "end": "2027-01-03T03:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-pablo-alboran-2027-new-york-g5dyz_8mcawto",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "PABLO ALBORAN - GLOBAL TOUR KM0",
+    "city": "New York",
+    "country": "United States Of America",
+    "venue": "Radio City Music Hall",
+    "datetime_iso": "2027-02-12T01:00:00Z",
+    "tour_name": "GLOBAL TOUR KM0",
+    "ticketmaster_event_id": "3C00650DED172A51",
+    "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-new-york-new-york-02-11-2027/event/3C00650DED172A51",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/new-york-new-york-radio-city-music-hall-2027-02-11-8-pm/concert/18528092",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-new-york-new-york-02-11-2027/event/3C00650DED172A51",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3C00650DED172A51",
+        "discovery_event_id": "G5dYZ_8McAwto",
+        "url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-new-york-new-york-02-11-2027/event/3C00650DED172A51",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dYZ_8McAwto",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Chase Cardholder Preferred Tickets",
+        "start": "2026-08-28T12:00:00Z",
+        "end": "2027-02-12T02:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-pablo-alboran-2027-washington-1avfz_8gkdey1kj",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "PABLO ALBORAN- Global Tour KM0",
+    "city": "Washington",
+    "country": "United States Of America",
+    "venue": "DAR Constitution Hall",
+    "datetime_iso": "2027-02-15T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1500650EE7E4A1A6",
+    "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-washington-district-of-columbia-02-14-2027/event/1500650EE7E4A1A6",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/washington-district-of-columbia-dar-constitution-hall-2027-02-14-8-pm/concert/18528088",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-washington-district-of-columbia-02-14-2027/event/1500650EE7E4A1A6",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500650EE7E4A1A6",
+        "discovery_event_id": "1AvfZ_8GkDEy1kJ",
+        "url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-washington-district-of-columbia-02-14-2027/event/1500650EE7E4A1A6",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvfZ_8GkDEy1kJ",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Holiday Offer",
+        "start": "2026-12-23T08:00:00Z",
+        "end": "2027-01-03T04:59:00Z"
+      }
+    ]
+  },
+  {
+    "id": "tm-pablo-alboran-2027-inglewood-vvg1iz_gldncuz",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "PABLO ALBORAN - GLOBAL TOUR KM0",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "YouTube Theater",
+    "datetime_iso": "2027-02-19T04:00:00Z",
+    "tour_name": "GLOBAL TOUR KM0",
+    "ticketmaster_event_id": "0A0064CAC3AADDB8",
+    "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/inglewood-california-youtube-theater-2027-02-18-8-pm/concert/18528087",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A0064CAC3AADDB8",
+        "discovery_event_id": "vvG1IZ_GldncUz",
+        "url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_GldncUz",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-houston-g5diz_82l5mfb",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "PABLO ALBORAN - GLOBAL TOUR KM0",
+    "city": "Houston",
+    "country": "United States Of America",
+    "venue": "713 Music Hall",
+    "datetime_iso": "2027-02-21T02:00:00Z",
+    "tour_name": "GLOBAL TOUR KM0",
+    "ticketmaster_event_id": "3A006503DF2EE518",
+    "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-houston-texas-02-20-2027/event/3A006503DF2EE518",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/houston-texas-713-music-hall-2027-02-20-8-pm/concert/18528099",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-houston-texas-02-20-2027/event/3A006503DF2EE518",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006503DF2EE518",
+        "discovery_event_id": "G5dIZ_82L5mfb",
+        "url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-houston-texas-02-20-2027/event/3A006503DF2EE518",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_82L5mfb",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-pablo-alboran-2027-grand-prairie-z7r9jz1aav4fj",
+    "artist_slug": "pablo-alboran",
+    "artist_name": "Pablo Alboran",
+    "event_name": "Pablo Alboran",
+    "city": "Grand Prairie",
+    "country": "United States Of America",
+    "venue": "Texas Trust CU Theatre",
+    "datetime_iso": "2027-02-22T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAv4FJ",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4FJ",
+    "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-02-21-7-pm/concert/18528100",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4FJ",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAv4FJ",
+        "discovery_event_id": "Z7r9jZ1AAv4FJ",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4FJ",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv4FJ",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

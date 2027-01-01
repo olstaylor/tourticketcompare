@@ -2024,7 +2024,7 @@
     "vividseats_url": "https://www.vividseats.com/daughtry-tickets-denver-paramount-theatre-denver-2-10-2027/production/7623890",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/daughtry-20-years-unplugged-tour-denver-colorado-02-10-2027/event/1E006538C0C1DE9E",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2081,11 +2081,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-10-02T16:00:00Z",
         "end": "2027-02-04T05:00:00Z"
-      },
-      {
-        "name": "2 Pack Ticket Offer",
-        "start": "2026-11-27T17:00:00Z",
-        "end": "2027-01-01T05:00:00Z"
       }
     ],
     "organizer_names": [

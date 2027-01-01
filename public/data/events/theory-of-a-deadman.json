@@ -623,7 +623,7 @@
     "vividseats_url": "https://www.vividseats.com/theory-of-a-deadman-tickets-gloucester-hard-rock-hotel-and-casino-ottawa-3-11-2027/production/7532230",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/theory-of-a-deadman-the-northern-ottawa-ontario-03-11-2027/event/31006523BBD99024",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -669,11 +669,6 @@
         "name": "Amex Preferred Tickets",
         "start": "2026-09-11T14:00:00Z",
         "end": "2027-02-26T03:00:00Z"
-      },
-      {
-        "name": "2026 Holiday Promotion",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
       }
     ],
     "ticket_limit": 6,
@@ -696,7 +691,7 @@
     "vividseats_url": "https://www.vividseats.com/theory-of-a-deadman-tickets-rama-casino-rama-3-12-2027/production/7532425",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/theory-of-a-deadman-the-northern-rama-ontario-03-12-2027/event/10006523A8A58D08",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -732,13 +727,6 @@
     "ticketmaster_discovery_event_id": "1A8ZkfNGkeItbVF",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "presales": [
-      {
-        "name": "Ticket Deals Offer",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
-      }
-    ],
     "ticket_limit": 6,
     "genre": "Rock"
   },
@@ -819,7 +807,7 @@
     "vividseats_url": "https://www.vividseats.com/theory-of-a-deadman-tickets-windsor-the-colosseum-at-caesars-windsor-3-17-2027/production/7519353",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/theory-of-a-deadman-the-northern-windsor-ontario-03-17-2027/event/1000651FD69D54F8",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -859,14 +847,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 6,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "2 for 1 Tickets Special Offer",
-        "start": "2026-11-27T08:00:00Z",
-        "end": "2027-01-01T04:59:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-theory-of-a-deadman-2027-thunder-bay-1avzz_ogkrpopru",

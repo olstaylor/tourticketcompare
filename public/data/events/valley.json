@@ -1577,7 +1577,7 @@
     "vividseats_url": "https://www.vividseats.com/valley-the-band-tickets-nashville-brooklyn-bowl---nashville-3-10-2027--concerts-rock/production/7579396",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/valley-do-you-need-to-be-nashville-tennessee-03-10-2027/event/1B00652BDE776355",
-    "last_verified_at": "2026-12-18",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1630,11 +1630,6 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8272774",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8272774/Valley-Band-tickets-Wed-Mar-10-2027-Brooklyn-Bowl-Nashville",
     "presales": [
-      {
-        "name": "T-Mobile® Concert Perks",
-        "start": "2026-09-25T15:00:00Z",
-        "end": "2027-01-01T05:59:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-09-25T15:00:00Z",
@@ -2130,7 +2125,7 @@
     "vividseats_url": "https://www.vividseats.com/valley-the-band-tickets-toronto-massey-hall---allied-music-centre-3-20-2027--concerts-rock/production/7579953",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/valley-do-you-need-to-be-toronto-ontario-03-20-2027/event/1000652EE7F895D1",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2171,11 +2166,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-25T14:00:00Z",
         "end": "2027-03-13T04:55:00Z"
-      },
-      {
-        "name": "2026 Holiday Promotion",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
       }
     ],
     "organizer_names": [

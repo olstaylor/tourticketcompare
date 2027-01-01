@@ -831,7 +831,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-airborne-toxic-event-las-vegas-nevada-06-03-2027/event/170064A274718CB8",
-    "last_verified_at": "2026-11-17",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -896,14 +896,7 @@
     ],
     "stubhub_international_url": "https://www.stubhub.ie/the-airborne-toxic-event-las-vegas-tickets-6-3-2027/event/107676279",
     "ticket_limit": 8,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Holiday offer",
-        "start": "2026-11-27T18:00:00Z",
-        "end": "2027-01-01T06:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-the-airborne-toxic-event-2027-san-diego-vvg1iz_a0ap_1u",
@@ -1224,7 +1217,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-airborne-toxic-event-the-way-sacramento-california-06-15-2027/event/1C0064A8AC204C0F",
-    "last_verified_at": "2026-11-12",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1281,14 +1274,7 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Ticketmaster's Holiday Gift Guide",
-        "start": "2026-11-27T18:00:00Z",
-        "end": "2027-01-01T06:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-the-airborne-toxic-event-2027-san-luis-obispo-z7r9jz1a70w-f",

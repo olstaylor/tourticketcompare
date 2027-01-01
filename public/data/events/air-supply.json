@@ -1798,7 +1798,7 @@
     "vividseats_url": "https://www.vividseats.com/air-supply-tickets-rama-casino-rama-3-5-2027/production/7594407",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/air-supply-with-special-guest-glass-rama-ontario-03-05-2027/event/1000652A92247C74",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1839,11 +1839,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-09-25T16:00:00Z",
         "end": "2027-02-27T03:00:00Z"
-      },
-      {
-        "name": "Ticket Deals Offer",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -1933,7 +1928,7 @@
     "vividseats_url": "https://www.vividseats.com/air-supply-tickets-windsor-the-colosseum-at-caesars-windsor-3-7-2027--concerts-pop/production/7559692",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/air-supply-a-matter-of-time-windsor-ontario-03-07-2027/event/1000652A197A3080",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1977,11 +1972,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-09-18T14:00:00Z",
         "end": "2027-02-27T03:00:00Z"
-      },
-      {
-        "name": "2 for 1 Tickets Special Offer",
-        "start": "2026-11-27T08:00:00Z",
-        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "ticket_limit": 6,
@@ -2222,7 +2212,7 @@
     "vividseats_url": "https://www.vividseats.com/air-supply-tickets-wallingford-toyota-oakdale-theatre-1-31-2027/production/7833895",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-wallingford-connecticut-01-31-2027/event/1D00655CE3E34A7E",
-    "last_verified_at": "2026-11-14",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2278,11 +2268,6 @@
     "ticket_limit": 8,
     "genre": "Pop",
     "presales": [
-      {
-        "name": "Citi® Cardmember Preferred Tickets",
-        "start": "2026-11-13T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
-      },
       {
         "name": "VIP Package Onsale",
         "start": "2026-11-13T15:00:00Z",

@@ -217,7 +217,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-edmonton-rogers-place-1-29-2027/production/7658547",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-edmonton-alberta-01-29-2027/event/1100653DD6A6D925",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -276,14 +276,7 @@
       "LIVE NATION CANADA-ROGERS"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Simple Plan Boxing Week Deal",
-        "start": "2026-12-26T15:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-simple-plan-2027-calgary-1av7z_kgkd2pi5n",
@@ -301,7 +294,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-calgary-scotiabank-saddledome-1-31-2027/production/7658543",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-calgary-alberta-01-31-2027/event/1100653ECF5AC2E3",
-    "last_verified_at": "2026-12-17",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -360,14 +353,7 @@
       "LIVE NATION CANADA-RBC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "Simple Plan Boxing Week Deal",
-        "start": "2026-12-26T15:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-simple-plan-2027-saskatoon-1av7z_kgkmkzc1-",
@@ -385,7 +371,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-saskatoon-sasktel-centre-2-1-2027/production/7658273",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-saskatoon-saskatchewan-02-01-2027/event/1100653DD302D2A1",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -448,11 +434,6 @@
         "name": "Amex Reserved Tickets",
         "start": "2026-10-09T16:00:00Z",
         "end": "2027-01-19T04:00:00Z"
-      },
-      {
-        "name": "Boxing Week Deal",
-        "start": "2026-12-26T15:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
       }
     ],
     "ticket_limit": 8,
@@ -474,7 +455,7 @@
     "vividseats_url": "https://www.vividseats.com/simple-plan-tickets-winnipeg-canada-life-centre-2-2-2027/production/7658692",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/simple-plan-bigger-than-you-think-winnipeg-manitoba-02-02-2027/event/11006542800E35EF",
-    "last_verified_at": "2026-12-19",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -535,11 +516,6 @@
     "ticket_limit": 8,
     "genre": "Rock",
     "presales": [
-      {
-        "name": "Simple Plan - Boxing Week Deal",
-        "start": "2026-12-26T14:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
-      },
       {
         "name": "Boxing Day Ticket Sale",
         "start": "2026-12-26T15:00:00Z",

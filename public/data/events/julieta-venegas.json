@@ -160,7 +160,7 @@
     "vividseats_url": "https://www.vividseats.com/julieta-venegas-tickets-maricopa-harrahs-ak-chin-casino-resort-3-13-2027/production/7690079",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/julieta-venegas-nortena-us-tour-2027-maricopa-arizona-03-13-2027/event/1900654991D159BC",
-    "last_verified_at": "2026-11-30",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -213,14 +213,7 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8318816",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8318816/Julieta-Venegas-tickets-Sat-Mar-13-2027-Harrahs-Phoenix-Ak-Chin",
     "ticket_limit": 8,
-    "genre": "Latin",
-    "presales": [
-      {
-        "name": "2 for 1 Ticket Offer",
-        "start": "2026-11-27T17:00:00Z",
-        "end": "2027-01-01T05:00:00Z"
-      }
-    ]
+    "genre": "Latin"
   },
   {
     "id": "tm-julieta-venegas-2027-tucson-1a_zk46gkdo5grh",

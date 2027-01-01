@@ -438,7 +438,7 @@
     "vividseats_url": "https://www.vividseats.com/kenny-chesney-tickets-pittsburgh-acrisure-stadium-5-29-2027/production/7557270",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-pittsburgh-pennsylvania-05-29-2027/event/16006522D835C49F",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -515,11 +515,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-25T14:00:00Z",
         "end": "2027-05-08T21:00:00Z"
-      },
-      {
-        "name": "Ticket Deals",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2027-01-01T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -975,7 +970,7 @@
     "vividseats_url": "https://www.vividseats.com/kenny-chesney-tickets-milwaukee-american-family-field-7-10-2027/production/7557296",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-milwaukee-wisconsin-07-10-2027/event/07006529C8079684",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1039,11 +1034,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-25T15:00:00Z",
         "end": "2027-06-19T22:00:00Z"
-      },
-      {
-        "name": "More Ticket Deals",
-        "start": "2026-11-27T16:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
       }
     ],
     "organizer_names": [
@@ -1070,7 +1060,7 @@
     "vividseats_url": "https://www.vividseats.com/kenny-chesney-tickets-denver-empower-field-at-mile-high-7-17-2027/production/7557284",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-denver-colorado-07-17-2027/event/1E006524C7364439",
-    "last_verified_at": "2026-11-07",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1127,11 +1117,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-25T16:00:00Z",
         "end": "2027-06-26T23:00:00Z"
-      },
-      {
-        "name": "Ticket Deals",
-        "start": "2026-11-27T17:00:00Z",
-        "end": "2027-01-01T05:00:00Z"
       }
     ],
     "organizer_names": [
@@ -1155,7 +1140,7 @@
     "vividseats_url": "https://www.vividseats.com/kenny-chesney-tickets-kansas-city-arrowhead-stadium-7-24-2027/production/7557278",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-kansas-city-missouri-07-24-2027/event/06006522C6B1C471",
-    "last_verified_at": "2026-11-10",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1212,11 +1197,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-09-25T15:00:00Z",
         "end": "2027-07-03T22:00:00Z"
-      },
-      {
-        "name": "More Ticket Deals Offer",
-        "start": "2026-11-27T16:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
       }
     ],
     "organizer_names": [

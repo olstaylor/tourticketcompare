@@ -2086,7 +2086,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-gossett-tickets-kansas-city-uptown-theater-kansas-city-5-7-2027--concerts-country-and-folk/production/7644413",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-gossett-the-ramblin-tour-2027-kansas-city-missouri-05-07-2027/event/0600653CAC1880E7",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2141,11 +2141,6 @@
         "name": "Citi® Cardmember Preferred Tickets",
         "start": "2026-10-06T15:00:00Z",
         "end": "2027-04-17T04:59:00Z"
-      },
-      {
-        "name": "Holiday Promo",
-        "start": "2026-11-27T12:00:00Z",
-        "end": "2027-01-01T05:59:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303663",
@@ -2173,7 +2168,7 @@
     "vividseats_url": "https://www.vividseats.com/dylan-gossett-tickets-la-vista-astro-theater-5-8-2027/production/7644180",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-gossett-the-ramblin-tour-2027-la-vista-nebraska-05-08-2027/event/2000653C96F82664",
-    "last_verified_at": "2026-11-11",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2228,13 +2223,6 @@
     ],
     "ticket_limit": 8,
     "genre": "Country",
-    "presales": [
-      {
-        "name": "TM Holiday Offer",
-        "start": "2026-11-27T06:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
-      }
-    ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8303664",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8303664/Dylan-Gossett-tickets-Sat-May-8-2027-The-Astro-NE"
   },

@@ -151,7 +151,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAeAA4",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeAA4",
-    "seatgeek_url": "https://seatgeek.com/calvin-harris-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2026-12-31-10-30-pm/concert/18701921",
+    "seatgeek_url": "",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeAA4",
@@ -167,11 +167,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18701921,
-        "url": "https://seatgeek.com/calvin-harris-tickets/las-vegas-nevada-xs-nightclub-at-encore-5-2026-12-31-10-30-pm/concert/18701921",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": null,

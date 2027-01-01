@@ -475,7 +475,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0900653E3A865B31",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-26-2027/event/0900653E3A865B31",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/los-angeles-california-the-wiltern-2027-04-26-7-pm/concert/18642514",
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-los-angeles-the-wiltern-4-26-2027/production/7642535",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-26-2027/event/0900653E3A865B31",
@@ -491,11 +491,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642514,
+        "url": "https://seatgeek.com/slash-tickets/los-angeles-california-the-wiltern-2027-04-26-7-pm/concert/18642514",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7642535,
@@ -564,7 +564,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0900653E3AF05BD9",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-27-2027/event/0900653E3AF05BD9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/los-angeles-california-the-wiltern-2027-04-27-7-pm/concert/18642511",
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-los-angeles-the-wiltern-4-27-2027/production/7642379",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-los-angeles-california-04-27-2027/event/0900653E3AF05BD9",
@@ -580,11 +580,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642511,
+        "url": "https://seatgeek.com/slash-tickets/los-angeles-california-the-wiltern-2027-04-27-7-pm/concert/18642511",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7642379,
@@ -1061,7 +1061,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0100653ED44FDBEE",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-boston-massachusetts-05-10-2027/event/0100653ED44FDBEE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/boston-massachusetts-citizens-house-of-blues-boston-2027-05-10-7-pm/concert/18642531",
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-boston-citizens-house-of-blues-boston-5-10-2027/production/7642637",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-featuring-myles-kennedy-and-the-boston-massachusetts-05-10-2027/event/0100653ED44FDBEE",
@@ -1077,11 +1077,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642531,
+        "url": "https://seatgeek.com/slash-tickets/boston-massachusetts-citizens-house-of-blues-boston-2027-05-10-7-pm/concert/18642531",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7642637,
@@ -1149,7 +1149,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3B00653EB1366B01",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-new-york-new-york-05-12-2027/event/3B00653EB1366B01",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/new-york-new-york-beacon-theatre-2027-05-12-8-pm/concert/18642534",
     "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-new-york-beacon-theatre-5-12-2027/production/7642381",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-the-conspirators-new-york-new-york-05-12-2027/event/3B00653EB1366B01",
@@ -1165,11 +1165,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642534,
+        "url": "https://seatgeek.com/slash-tickets/new-york-new-york-beacon-theatre-2027-05-12-8-pm/concert/18642534",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7642381,

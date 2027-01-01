@@ -90,7 +90,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "39006529C1B25D7C",
     "ticketmaster_url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-31-2026/event/39006529C1B25D7C",
-    "seatgeek_url": "https://seatgeek.com/alex-warren-tickets/las-vegas-nevada-the-colosseum-at-caesars-palace-2026-12-31-8-pm/concert/18590188",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-las-vegas-the-colosseum-at-caesars-palace-12-31-2026/production/7553149",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-31-2026/event/39006529C1B25D7C",
@@ -106,11 +106,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18590188,
-        "url": "https://seatgeek.com/alex-warren-tickets/las-vegas-nevada-the-colosseum-at-caesars-palace-2026-12-31-8-pm/concert/18590188",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7553149,
@@ -2736,7 +2736,7 @@
         "event_id": 18773531,
         "url": "https://seatgeek.com/alex-warren-tickets/des-moines-iowa-casey-s-center-2027-04-20-7-45-pm/concert/18773531",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {

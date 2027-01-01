@@ -742,7 +742,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAZwqd",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZwqd",
-    "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2026-12-31-8-pm/concert/18409857",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-thackerville-lucas-oil-live-at-winstar-world-casino-12-31-2026/production/7375754",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAZwqd",
@@ -758,11 +758,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18409857,
-        "url": "https://seatgeek.com/earth-wind-fire-tickets/thackerville-oklahoma-lucas-oil-live-at-winstar-world-casino-and-resort-2026-12-31-8-pm/concert/18409857",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7375754,
@@ -831,7 +831,7 @@
         "event_id": 18689366,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/west-palm-beach-florida-kravis-center-dreyfoos-hall-2027-03-06-7-pm/concert/18689366",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2807,7 +2807,7 @@
         "event_id": 19079415,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/phoenix-arizona-arizona-financial-theatre-2027-08-17-7-30-pm/concert/19079415",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2901,7 +2901,7 @@
         "event_id": 19079416,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/west-valley-city-utah-maverik-center-2027-08-25-7-30-pm/concert/19079416",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3059,7 +3059,7 @@
         "event_id": 19079419,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/bend-oregon-hayden-homes-amphitheater-2027-09-01-8-pm/concert/19079419",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3140,7 +3140,7 @@
         "event_id": 19079423,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/lincoln-california-the-venue-at-thunder-valley-casino-resort-2027-09-04-8-pm/concert/19079423",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3226,7 +3226,7 @@
         "event_id": 19079426,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/berkeley-california-the-greek-theatre-at-u-c-berkeley-2027-09-05-7-pm/concert/19079426",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3320,7 +3320,7 @@
         "event_id": 19079429,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/paso-robles-california-vina-robles-amphitheatre-2027-09-08-8-pm/concert/19079429",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3393,7 +3393,7 @@
         "event_id": 19079428,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/temecula-california-pechanga-resort-casino-2027-09-14-7-30-pm/concert/19079428",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3482,7 +3482,7 @@
         "event_id": 19079430,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/temecula-california-pechanga-resort-casino-2027-09-15-8-pm/concert/19079430",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -3571,7 +3571,7 @@
         "event_id": 19079431,
         "url": "https://seatgeek.com/earth-wind-fire-tickets/rancho-mirage-california-agua-caliente-casino-rancho-mirage-2027-09-17-8-pm/concert/19079431",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {

@@ -92,7 +92,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "3B00653D12DC1F89",
     "ticketmaster_url": "https://www.ticketmaster.com/phish-new-york-new-york-12-31-2026/event/3B00653D12DC1F89",
-    "seatgeek_url": "https://seatgeek.com/phish-tickets/new-york-new-york-madison-square-garden-2026-12-31-7-30-pm/concert/18659385",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/phish-tickets-new-york-madison-square-garden-12-31-2026--concerts-rock/production/7666269",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/phish-new-york-new-york-12-31-2026/event/3B00653D12DC1F89",
@@ -108,11 +108,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18659385,
-        "url": "https://seatgeek.com/phish-tickets/new-york-new-york-madison-square-garden-2026-12-31-7-30-pm/concert/18659385",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7666269,
@@ -192,7 +192,7 @@
         "event_id": 18659382,
         "url": "https://seatgeek.com/phish-tickets/new-york-new-york-madison-square-garden-2027-01-01-7-30-pm/concert/18659382",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -273,7 +273,7 @@
         "event_id": 18659384,
         "url": "https://seatgeek.com/phish-tickets/new-york-new-york-madison-square-garden-2027-01-02-7-30-pm/concert/18659384",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {

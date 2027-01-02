@@ -32,7 +32,7 @@ import { impactMarketplaceRuntimeConfig } from "./_impact-marketplace-config.js"
 import { canonicalLocationPath, deriveVenues, findVenue, venueSlug } from "./_venues.js";
 import { citySlug, deriveCities, findCity, metroSlugRedirect, normalizeCountry, rawCitySlug } from "./_cities.js";
 import { deriveArtistCities, deriveIndexableArtistCities, findArtistCity, artistCityFootprint } from "./_artist-cities.js";
-import { cheapestAcrossDates, deriveCityDatePrices } from "./_artist-city-prices.js";
+import { cheapestAcrossDates, deriveCityDatePrices, rankableRows } from "./_artist-city-prices.js";
 import { beforeFeesSuffix } from "./_price-wording.js";
 import { barScale, groupNights, lowestNight, nightPrice } from "./_tour-nights.js";
 import { faceValueLineHtml } from "./_face-values.js";
@@ -8362,11 +8362,14 @@ function renderNightListHtml(artist, shows, rows, options) {
           return `<i class="${height ? (String(show.id || "") === bestShowId ? "best" : "") : "none"} ${chartStepClass(height || 0.06)}"></i>`;
         }).join("")}</span>`
       : "";
-    const priced = group.shows.some((show) => !eventLifecycleHeld(show) && hasApprovedServerPriceSnapshot(show));
+    const openShows = group.shows.filter((show) => !eventLifecycleHeld(show));
+    const links = openShows.map((show) => isIndexableArtist && show.id ? serverShowCtaSpecs(show, availability) : []);
+    const linked = artistChecks.length > 0 || links.some((specs) => specs.length);
+    const priced = openShows.some((show, index) => hasApprovedServerPriceSnapshot(show) && links[index].some((spec) => spec.priceAmount));
     const allHeld = group.shows.every((show) => eventLifecycleHeld(show));
     const priceHtml = low
       ? `${single ? "" : "<small>lowest</small> "}${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}${low.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? "<small class=\"city-fee\">before fees</small>" : ""}`
-      : `<small>${priced ? "Compare prices" : allHeld ? "Not on sale" : anyPrice ? "No price right now" : "See sellers"}</small>`;
+      : `<small>${priced ? "Compare prices" : allHeld ? "Not on sale" : !linked ? "No ticket link yet" : anyPrice ? "No price right now" : "See sellers"}</small>`;
     const count = `${group.shows.length} ${single ? "night" : "nights"}`;
     const span = nightSpanLabel(group.shows, withYear);
     const twin = cityCount.get(group.city.toLowerCase()) > 1 && group.city && group.venue;
@@ -8441,9 +8444,10 @@ function renderCityNightListHtml(artist, shows, rows, { isIndexableArtist, avail
 function renderCheapestNightHtml(artist, shows, rows, { availability, eventLinkFor, city = null }) {
   const none = { html: "", showId: "" };
   const showById = new Map(shows.map((show) => [String(show.id || ""), show]));
-  const picks = cheapestAcrossDates(rows).slice(0, 2);
+  const ranked = rankableRows(rows);
+  const picks = cheapestAcrossDates(ranked).slice(0, 2);
   // One priced night is not "the cheapest": it is stated as the one price.
-  const priced = rows.filter((row) => row.checked && row.lanes.length);
+  const priced = ranked.filter((row) => row.checked && row.lanes.length);
   const lead = picks[0] || (priced.length === 1 && priced[0].claim ? { row: priced[0], lane: priced[0].claim, pricedDates: 1 } : null);
   if (!lead) return none;
   const { row, lane } = lead;
@@ -8479,7 +8483,7 @@ function renderCheapestNightHtml(artist, shows, rows, { availability, eventLinkF
     extra.push(`<li><a href="#${escapeAttr(showAnchorId(at))}"><span>${escapeHtml(label)}</span> <b>${escapeHtml(formatServerPrice(pick.lane.price, pick.lane.currency))}</b> <span>${escapeHtml([nightDateLabel(at, false), at.city].filter(Boolean).join(", "))}${escapeHtml(beforeFeesSuffix(pick.lane.provider))}</span></a></li>`);
   };
   if (picks.length) {
-    const inRegion = (test) => cheapestAcrossDates(rows.filter((item) => test(showById.get(item.showId)?.country)))[0];
+    const inRegion = (test) => cheapestAcrossDates(ranked.filter((item) => test(showById.get(item.showId)?.country)))[0];
     addLine("US and Canada:", inRegion(isUsOrCanada));
     addLine("UK and Ireland:", inRegion(isUkOrIreland));
     if (picks[1]) addLine(`Listed in ${picks[1].currency}:`, picks[1]);
@@ -8487,7 +8491,8 @@ function renderCheapestNightHtml(artist, shows, rows, { availability, eventLinkF
   // A StubHub figure further down can be a smaller number than the headline;
   // say why it is not the cheapest before a visitor meets it.
   const smallerStubhub = STUBHUB_FEE_TEST && lane.provider !== STUBHUB_SLUG && rows.some((item) => item.currency === lane.currency && item.lanes.some((other) => other.provider === STUBHUB_SLUG && other.price < lane.price));
-  const scope = `${lead.pricedDates > 1 ? `Lowest of ${lead.pricedDates} priced nights on the sites we check.` : "The only night with a price on the sites we check."}${smallerStubhub && !city ? " StubHub's lower figures are before fees, about 27% more when we checked on 21 Dec." : ""}`;
+  const vividLeftOut = ranked.length < rows.length;
+  const scope = `${lead.pricedDates > 1 ? `Lowest of ${lead.pricedDates} priced nights on the sites we check.` : `The only night with a price${vividLeftOut ? " we can compare" : ""} on the sites we check.`}${smallerStubhub && !city ? " StubHub's lower figures are before fees, about 27% more when we checked on 21 Dec." : ""}${vividLeftOut ? " Vivid Seats prices outside the US and Canada are left out: its fees there aren't confirmed." : ""}`;
   const html = `<section class="cheap${city ? " cheap-slim" : ""}" aria-labelledby="artistCheapestTitle"><div><h2 id="artistCheapestTitle">${lead.pricedDates > 1 ? (city ? escapeHtml(`Cheapest ${artist.name} tickets in ${city.name}`) : "Cheapest night we found") : "Price we found"}</h2><p class="cheap-price">${priceFigureHtml(amount)}</p><p class="cheap-where"><strong>${escapeHtml(date)}</strong>${place ? `, ${escapeHtml(place)}` : ""}</p><p class="cheap-basis">on ${escapeHtml(lane.name)}. ${fee}, ${fee === "Says fees are included" ? "but" : "so"} check the total. ${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}.${city ? ` ${escapeHtml(scope)}` : ""}</p></div><div class="cheap-act">${button}${compareHtml}${city ? "" : `<p class="cheap-basis">${escapeHtml(scope)}</p>`}${extra.length ? `<ul class="cheap-more">${extra.join("")}</ul>` : ""}</div></section>`;
   return { html, showId: row.showId };
 }
@@ -10794,20 +10799,20 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   }
   // The artist page's city and night list has its own stylesheet and script.
   if (next.includes("data-night-list")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230d" /></head>');
-    next = next.replace("</body>", '<script src="/tour-page.js?v=20261230c" defer></script></body>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102b" /></head>');
+    next = next.replace("</body>", '<script src="/tour-page.js?v=20270102b" defer></script></body>');
   }
   // Pages in the same style without a night list: the on-sale calendar, price
   // guides and articles.
   if (next.includes("data-tour-style") && !next.includes("data-night-list")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230d" /></head>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102b" /></head>');
   }
   if (next.includes("data-onsale-page")) {
     next = next.replace("</body>", '<script src="/on-sale.js?v=20261230a" defer></script></body>');
   }
   // The show page shares that stylesheet and has a small script for its price bar.
   if (next.includes("data-show-page")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20261230d" /></head>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102b" /></head>');
     next = next.replace("</body>", '<script src="/show-page.js?v=20261229a" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,

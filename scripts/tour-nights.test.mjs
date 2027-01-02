@@ -4,7 +4,7 @@
 import assert from "node:assert/strict";
 import { barScale, groupNights, lowestNight, nightPrice } from "../functions/_tour-nights.js";
 import { derivePriceGauge } from "../functions/_event-price-range.js";
-import { deriveCityDatePrices } from "../functions/_artist-city-prices.js";
+import { cheapestAcrossDates, deriveCityDatePrices } from "../functions/_artist-city-prices.js";
 
 const show = (id, city, venue, prices, country = "United States") => ({ id, city, venue, country, dateTimeISO: `2027-04-${id.padStart(2, "0")}T20:00:00Z`, prices });
 const specs = (item) => Object.entries(item.prices).map(([provider, [price, currency = "USD"]]) => ({ provider, name: provider, href: "/api/out?x", priceAmount: String(price), priceAsOf: "x", lane: { price, currency, fetchedAt: "2026-12-29T00:00:00Z" } }));
@@ -33,6 +33,16 @@ assert.equal(lowestNight([rows[0], rows[2]]), null, "a night that cannot be name
 assert.equal(lowestNight([rows[3]]), null, "no price, no figure");
 const euro = rowsFor([show("7", "Glendale", "Dome", { ticketnetwork: [10, "EUR"] })])[0];
 assert.equal(lowestNight([rows[0], euro]), null, "currencies are never compared");
+
+// Vivid Seats outside the US and Canada is not ranked against other sellers'
+// nights, even where it is a night's only price (Erasure, 2 Jan 2027).
+const vividOnly = [show("8", "London", "Arena", { "vivid-seats": [95] }, "United Kingdom"), show("9", "London", "Arena", { "vivid-seats": [90] }, "United Kingdom")];
+const abroad = rowsFor([...vividOnly, show("10", "London", "Arena", { ticketnetwork: [130] }, "United Kingdom"), show("11", "Paris", "Hall", { ticketnetwork: [140] }, "France")]);
+assert.equal(nightPrice(abroad[0])?.price, 95, "the one seller on a night is still shown");
+assert.equal(lowestNight(abroad.slice(0, 3)), null, "a city mixing the two names no lowest");
+assert.equal(lowestNight(abroad.slice(0, 2))?.price, 90, "Vivid Seats alone is ranked with itself");
+assert.deepEqual(cheapestAcrossDates(abroad).map((pick) => [pick.lane.price, pick.pricedDates]), [[130, 2]], "the cheapest night comes from the prices that can be compared");
+assert.equal(cheapestAcrossDates(rowsFor(vividOnly))[0].lane.price, 90, "a tour priced by Vivid Seats alone keeps its cheapest night");
 
 const scale = barScale(rows);
 assert.equal(scale.height(rows[5]), 1, "the dearest night fills the bar");

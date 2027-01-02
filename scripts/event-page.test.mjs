@@ -657,15 +657,15 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   // City cards: one "details" link. The artist-page link keeps its fragment
   // and is named for what it adds.
   const cityCard = card(pages.get(CITY_PATH).html, PRICED.id);
-  assert((text(cityCard).match(/Compare ticket options/gi) || []).length === 1, "a city card carries a single details link");
+  assert((cityCard.match(/show-details-link/g) || []).length === 1, "a city card carries a single details link");
   // A single-date city has no indexable artist-city page, so its card keeps the
   // artist-page link, deep-linked to the date, now named "All <artist> dates".
   const { citySlug } = await load("functions/_cities.js");
   const single = await render(`/cities/${citySlug(DUSSELDORF.city, DUSSELDORF.country)}`);
   const singleCard = card(single.html, DUSSELDORF.id);
   assert(single.status === 200 && detailsLinkOf(singleCard) === pathOf(DUSSELDORF), "a single-date city card links its event page");
-  assert(singleCard.includes(`href="/artists/${ARTIST.slug}#show-${DUSSELDORF.id}">All ${ARTIST.name} dates</a>`), "and keeps its artist-page deep link, renamed");
-  assert((text(singleCard).match(/Compare ticket options/gi) || []).length === 1, "with a single details link");
+  assert(single.html.includes(`href="/artists/${ARTIST.slug}#show-${DUSSELDORF.id}">All ${ARTIST.name} dates</a>`), "and its row keeps the artist-page deep link, renamed");
+  assert((singleCard.match(/show-details-link/g) || []).length === 1, "with a single details link");
 
   // Every link any parent emits renders 200 and is noindex,follow.
   for (const link of new Set([...pages.values()].flatMap((page) => detailsLinks(page.html)))) {

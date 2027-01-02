@@ -1987,7 +1987,7 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102g") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102g") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
+assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102h") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102h") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
 // Every date is in the HTML, in a city row that opens without JavaScript.
 {
   const nights = (serverMorganWithSeatGeek.text.match(/<article class="night[ "]/g) || []).length;
@@ -4056,29 +4056,17 @@ assert(cityDetail.text.includes('"@type":"Place"'), "city detail page should emi
 // The templated city FAQ was removed, so its FAQPage mirror goes with it:
 // structured data never describes content the page does not show.
 assert(!cityDetail.text.includes('"@type":"FAQPage"'), "city detail page should not emit FAQPage structured data without a visible FAQ");
-assert(!cityDetail.text.includes("<details>"), "city detail page should not render a templated FAQ");
+assert(!cityDetail.text.replace(/<article class="night[\s\S]*?<\/article>/g, "").includes("<details>"), "city detail page should not render a templated FAQ");
 assert(/href="\/artists\/[a-z0-9-]+#show-/.test(cityDetail.text), "city detail page should deep-link to artist show cards");
 assert(
   extractCanonical(cityDetail.text) === `https://tourticketcompare.com/cities/${cityDetailSlug}`,
   "city detail canonical should point to the city route"
 );
-// Compact rows (2026-12-09): within each venue group only the first
-// LOCATION_FULL_CARDS_PER_GROUP dates carry seller buttons; later dates with
-// their own page carry the lowest-listed line and a link to that page.
-{
-  const groups = cityDetail.text.split("data-show-group").slice(1);
-  for (const group of groups) {
-    const cards = group.split('<article class="info-card show-card').slice(1);
-    cards.forEach((card, index) => {
-      if (index >= 3 && card.includes("data-event-page-link")) {
-        assert(!card.includes('class="provider-cta-group"'), "city board dates past the first three in a venue group render compact");
-      }
-    });
-    cards.slice(0, 3).forEach((card) => {
-      assert(!card.includes("Ticket options for this date are on its own page."), "the first three dates in a city venue group keep full cards");
-    });
-  }
-}
+// One row per artist and venue; each night opens to its own sellers (29 Dec 2026).
+assert(
+  cityDetail.text.includes("data-night-list") && cityDetail.text.includes('<details class="city"') && !cityDetail.text.includes("data-show-group"),
+  "city detail page should list its dates in artist rows"
+);
 const missingCity = await routeResponse("/cities/no-such-city-anywhere-xyz", cityEnv);
 assert(missingCity.response.status === 404, "unknown city slug should return 404");
 const citySitemap = await sitemapLocs(cityEnv);
@@ -4105,7 +4093,7 @@ const venueDetail = await routeResponse(`/venues/${venueDetailSlug}`, venueEnv);
 assert(venueDetail.response.status === 200, `/venues/${venueDetailSlug} should return 200`);
 assert(venueDetail.text.includes('"@type":"MusicVenue"'), "venue detail page should emit MusicVenue structured data");
 assert(!venueDetail.text.includes('"@type":"FAQPage"'), "venue detail page should not emit FAQPage structured data without a visible FAQ");
-assert(!venueDetail.text.includes("<details>"), "venue detail page should not render a templated FAQ");
+assert(!venueDetail.text.replace(/<article class="night[\s\S]*?<\/article>/g, "").includes("<details>"), "venue detail page should not render a templated FAQ");
 assert(
   venueDetail.text.includes(`By <a class="text-link" href="/about">Tour Ticket Compare</a>`),
   "venue detail page should show the site byline"

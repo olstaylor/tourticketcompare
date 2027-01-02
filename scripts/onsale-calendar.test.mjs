@@ -95,6 +95,11 @@ assert(html.includes("PDT"), "an on-sale time is shown in the venue's local zone
 assert(html.includes("Just went on sale"), "the recent window renders when it has dates");
 assert(!/cheapest|lowest price|sold out|selling fast/i.test(html), "the page makes no banned price or availability claim");
 
+// artist-a has two sales on the first day, an hour apart: the opening answer
+// gives one time, so it counts only the dates that go on sale at that time.
+const nextSale = (html.match(/<section class="cheap onsale-next"[\s\S]*?<\/section>/) || [])[0] || "";
+assert(/1 date in Springfield\./.test(nextSale), `the next sale counts only the dates sharing its time (got ${nextSale.replace(/<[^>]+>/g, " ")})`);
+
 const empty = renderOnsaleCalendarBody({ path: "/on-sale", calendar: deriveOnsaleCalendar([]), breadcrumb: [] });
 assert(empty.includes("Nothing here goes on general sale") && !empty.includes("Just went on sale"), "an empty calendar renders a short empty state");
 

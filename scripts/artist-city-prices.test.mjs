@@ -1047,10 +1047,17 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   assert(/<p class="location-summary">3 upcoming shows in Springfield, United States: 1 artist at 1 venue, [^<]+\.<\/p>/.test(page.main), "the city page opens with its one summary sentence under the title, not stat boxes");
   assert(text(page.main).split("3 upcoming shows").length === 2, "the summary sentence is said once, not again below the dates");
   assert(!/class="glance"/.test(page.main), "the city page no longer renders stat boxes");
-  const groupCards = page.main.slice(page.main.indexOf("data-show-group"));
-  assert(/<p class="provider-cta-lowest"><strong>Lowest listed: USD\s[\d.,]+<\/strong>/.test(groupCards), "a city date priced by two sellers carries the shared lowest-listed line that the phone row reads");
-  assert(/\/artist-board\.js/.test(page.html), "the city page loads the board script that builds the closed rows");
+  const row = (page.main.match(/<details class="city"[\s\S]*?<\/summary>/) || [])[0] || "";
+  assert(/<small>lowest<\/small> .*182/.test(row), `a closed city row shows its nights' lowest listed price (got ${text(row)})`);
+  assert(/<details class="city"(?![^>]* open)/.test(page.main), "city rows start closed");
+  assert(/\/tour-page\.js/.test(page.html) && !/\/artist-board\.js/.test(page.html), "the city page loads the script its rows use, not the card board's");
   assert(!/class="glance"/.test((await render(`/cities/${RUN_CITY_SLUG}`, { withDb: false })).main), "the summary line does not depend on prices");
+  // An artist under review shows no seller, so no price either.
+  const reviewCity = await render(`/cities/${RUN_CITY_SLUG}`, {
+    artists: artistsMeta.map((artist) => (String(artist?.slug) === ARTIST.slug ? { ...artist, indexing_status: "review_required" } : artist))
+  });
+  const reviewRows = (reviewCity.main.match(/<details class="city"[\s\S]*<\/details>/) || [])[0] || "";
+  assert(reviewRows.includes("still being checked") && !/182|Compare prices|See sellers/.test(text(reviewRows)) && !reviewRows.includes("/api/out"), `an artist under review shows no price in the city list (got ${text(reviewRows).slice(0, 300)})`);
 }
 
 // ── the artist page snippet quotes its next date, never a tour-wide minimum ──

@@ -283,20 +283,11 @@ const PRICE_UNAVAILABLE_NOTE = "No listed price yet.";
 for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artists/${ARTIST.slug}`]) {
   const { status, html } = await render(pathname, fakeDb());
   assert(status === 200, `${pathname} renders`);
-  // City and venue boards render compact rows after the first dates of each
-  // venue group (2026-12-09): no seller buttons and no price notes, only the
-  // lowest listed line and a link to the date's own page. The notes below are
-  // checked on every full card; the artist page renders every date in full.
+  // Every date of an artist, city or venue list renders in full, with its
+  // sellers and price notes inside its own row (29 Dec 2026).
   const compactIds = new Set([...html.matchAll(/data-event-id="([^"]+)" data-card-compact/g)].map((m) => m[1]));
   const full = (event) => !compactIds.has(String(event.id));
-  if (pathname.startsWith("/artists/")) assert(compactIds.size === 0, `${pathname}: artist boards render no compact rows`);
-  else assert(compactIds.size > 0, `${pathname}: later dates in a venue group render compact rows`);
-  for (const id of compactIds) {
-    const at = html.indexOf(`data-event-id="${id}" data-card-compact`);
-    const row = html.slice(html.lastIndexOf("<article", at), html.indexOf("</article>", at));
-    assert(row.includes("show-card"), `${pathname}: compact row ${id} is found`);
-    assert(!/provider-cta-group|No listed price|Last seen/.test(row), `${pathname}: a compact row carries no seller button and no price note`);
-  }
+  assert(compactIds.size === 0, `${pathname}: no compact rows`);
 
   if (full(PRICED)) {
   const priced = card(html, PRICED.id);

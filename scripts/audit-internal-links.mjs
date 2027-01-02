@@ -284,7 +284,7 @@ for (const city of cities) {
   const requiredCopy = [
     ">Tour Ticket Compare</a>",
     `Checked tour dates only, not every event in ${city.city}.`,
-    "Upcoming dates",
+    "Who's playing",
     `Compare tickets for a ${city.city} concert`
   ];
   for (const marker of requiredCopy) {
@@ -343,7 +343,7 @@ for (const venue of venues) {
   for (const marker of [
     ">Tour Ticket Compare</a>",
     `Checked tour dates only, not every event at ${venue.venue}.`,
-    "Upcoming dates",
+    "Who's playing",
     `Getting tickets at ${venue.venue}`
   ]) {
     if (!mainText.includes(marker)) problems.push(`venue quality: ${path} is missing "${marker}"`);

@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "39006529C1AA5D7A",
     "ticketmaster_url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-30-2026/event/39006529C1AA5D7A",
     "seatgeek_url": "https://seatgeek.com/alex-warren-tickets/las-vegas-nevada-the-colosseum-at-caesars-palace-2026-12-30-8-pm/concert/18590187",
-    "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-las-vegas-the-colosseum-at-caesars-palace-12-30-2026/production/7553175",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-30-2026/event/39006529C1AA5D7A",
     "last_verified_at": "2026-11-07",
@@ -30,15 +30,15 @@
         "event_id": 18590187,
         "url": "https://seatgeek.com/alex-warren-tickets/las-vegas-nevada-the-colosseum-at-caesars-palace-2026-12-30-8-pm/concert/18590187",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7553175,
-        "url": "https://www.vividseats.com/alex-warren-tickets-las-vegas-the-colosseum-at-caesars-palace-12-30-2026/production/7553175",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -48,33 +48,33 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8264076",
-        "url": "https://www.ticketnetwork.com/en/p/8264076",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107669462",
-        "url": "https://www.stubhub.ie/alex-warren-las-vegas-tickets-12-30-2026/event/107669462",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8264076",
-        "url": "https://www.ticketliquidator.com/tickets/8264076/Alex-Warren-tickets-Wed-Dec-30-2026-The-Colosseum-At-Caesars-Palace",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AyZkftGkdvnPgB",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8264076",
-    "stubhub_international_url": "https://www.stubhub.ie/alex-warren-las-vegas-tickets-12-30-2026/event/107669462",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8264076/Alex-Warren-tickets-Wed-Dec-30-2026-The-Colosseum-At-Caesars-Palace",
+    "ticketnetwork_url": "",
+    "stubhub_international_url": "",
+    "ticketliquidator_url": "",
     "ticket_limit": 10,
     "genre": "Pop"
   },
@@ -90,7 +90,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "39006529C1B25D7C",
     "ticketmaster_url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-31-2026/event/39006529C1B25D7C",
-    "seatgeek_url": "https://seatgeek.com/alex-warren-tickets/las-vegas-nevada-the-colosseum-at-caesars-palace-2026-12-31-8-pm/concert/18590188",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-las-vegas-the-colosseum-at-caesars-palace-12-31-2026/production/7553149",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alex-warren-live-in-las-vegas-las-vegas-nevada-12-31-2026/event/39006529C1B25D7C",
@@ -106,17 +106,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18590188,
-        "url": "https://seatgeek.com/alex-warren-tickets/las-vegas-nevada-the-colosseum-at-caesars-palace-2026-12-31-8-pm/concert/18590188",
-        "verified": true,
-        "last_verified_at": "2026-12-25",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7553149,
         "url": "https://www.vividseats.com/alex-warren-tickets-las-vegas-the-colosseum-at-caesars-palace-12-31-2026/production/7553149",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -127,25 +127,25 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8264077",
-        "url": "https://www.ticketnetwork.com/en/p/8264077",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107668643",
-        "url": "https://www.stubhub.ie/alex-warren-las-vegas-tickets-12-31-2026/event/107668643",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8264077",
-        "url": "https://www.ticketliquidator.com/tickets/8264077/Alex-Warren-tickets-Thu-Dec-31-2026-The-Colosseum-At-Caesars-Palace",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticombo": {
         "event_id": null,
@@ -158,9 +158,9 @@
     "ticketmaster_discovery_event_id": "1AyZkftGkdviPgH",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8264077",
-    "stubhub_international_url": "https://www.stubhub.ie/alex-warren-las-vegas-tickets-12-31-2026/event/107668643",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8264077/Alex-Warren-tickets-Thu-Dec-31-2026-The-Colosseum-At-Caesars-Palace",
+    "ticketnetwork_url": "",
+    "stubhub_international_url": "",
+    "ticketliquidator_url": "",
     "ticket_limit": 10,
     "genre": "Pop",
     "ticombo_url": "https://www.ticombo.com/en/discover/event/alex-warren-2612312000"
@@ -203,7 +203,7 @@
         "event_id": 7620233,
         "url": "https://www.vividseats.com/alex-warren-tickets-cardiff-blackweir-fields-6-20-2027/production/7620233",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -217,7 +217,7 @@
         "event_id": "107670719",
         "url": "https://www.stubhub.ie/alex-warren-tickets-cardiff-blackweir-fields-20-6-2027/event/107670719",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -270,7 +270,7 @@
         "event_id": 7620223,
         "url": "https://www.vividseats.com/alex-warren-tickets-belfast-ormeau-park-6-21-2027/production/7620223",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -284,7 +284,7 @@
         "event_id": "107670720",
         "url": "https://www.stubhub.ie/alex-warren-tickets-belfast-ormeau-park-21-6-2027/event/107670720",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -393,7 +393,7 @@
         "event_id": 7620219,
         "url": "https://www.vividseats.com/alex-warren-tickets-glasgow-glasgow-green-6-25-2027/production/7620219",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -407,7 +407,7 @@
         "event_id": "107671364",
         "url": "https://www.stubhub.ie/alex-warren-tickets-glasgow-glasgow-green-25-6-2027/event/107671364",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -460,7 +460,7 @@
         "event_id": 7755843,
         "url": "https://www.vividseats.com/alex-warren-tickets-woodstock-blenheim-palace-6-27-2027/production/7755843",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -474,21 +474,21 @@
         "event_id": "8345707",
         "url": "https://www.ticketnetwork.com/en/p/8345707",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107676110",
         "url": "https://www.stubhub.ie/alex-warren-tickets-woodstock-blenheim-palace-27-6-2027/event/107676110",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8345707",
         "url": "https://www.ticketliquidator.com/tickets/8345707/Alex-Warren-tickets-Sun-Jun-27-2027-Blenheim-Palace",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -544,7 +544,7 @@
         "event_id": 7620049,
         "url": "https://www.vividseats.com/alex-warren-tickets-scarborough-scarborough-open-air-theatre-6-30-2027/production/7620049",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -558,21 +558,21 @@
         "event_id": "8295164",
         "url": "https://www.ticketnetwork.com/en/p/8295164",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107670721",
         "url": "https://www.stubhub.ie/alex-warren-tickets-scarborough-scarborough-open-air-theatre-30-6-2027/event/107670721",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8295164",
         "url": "https://www.ticketliquidator.com/tickets/8295164/Alex-Warren-tickets-Wed-Jun-30-2027-Scarborough-Open-Air-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -627,7 +627,7 @@
         "event_id": 7755831,
         "url": "https://www.vividseats.com/alex-warren-tickets-manchester-heaton-park-7-2-2027/production/7755831",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -641,21 +641,21 @@
         "event_id": "8345708",
         "url": "https://www.ticketnetwork.com/en/p/8345708",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107678237",
         "url": "https://www.stubhub.ie/alex-warren-tickets-manchester-heaton-park-2-7-2027/event/107678237",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8345708",
         "url": "https://www.ticketliquidator.com/tickets/8345708/Alex-Warren-tickets-Fri-Jul-2-2027-Heaton-Park",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -709,7 +709,7 @@
         "event_id": 7620071,
         "url": "https://www.vividseats.com/alex-warren-tickets-london-crystal-palace-park-7-3-2027/production/7620071",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -723,21 +723,21 @@
         "event_id": "8294337",
         "url": "https://www.ticketnetwork.com/en/p/8294337",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107671362",
         "url": "https://www.stubhub.ie/alex-warren-tickets-london-crystal-palace-park-3-7-2027/event/107671362",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8294337",
         "url": "https://www.ticketliquidator.com/tickets/8294337/Alex-Warren-tickets-Sat-Jul-3-2027-Crystal-Palace-Park",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -786,7 +786,7 @@
         "event_id": 18773517,
         "url": "https://seatgeek.com/alex-warren-tickets/oklahoma-city-oklahoma-paycom-center-2027-04-05-7-45-pm/concert/18773517",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -807,14 +807,14 @@
         "event_id": "8369843",
         "url": "https://www.ticketliquidator.com/tickets/8369843/Alex-Warren-tickets-Mon-Apr-5-2027-Paycom-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369843",
         "url": "https://www.ticketnetwork.com/en/p/8369843",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -867,14 +867,14 @@
         "event_id": 18773519,
         "url": "https://seatgeek.com/alex-warren-tickets/north-little-rock-arkansas-simmons-bank-arena-2027-04-06-7-30-pm/concert/18773519",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870957,
         "url": "https://www.vividseats.com/alex-warren-tickets-north-little-rock-simmons-bank-arena-4-6-2027--concerts-pop/production/7870957",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -888,14 +888,14 @@
         "event_id": "8369845",
         "url": "https://www.ticketliquidator.com/tickets/8369845/Alex-Warren-tickets-Tue-Apr-6-2027-Simmons-Bank-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369845",
         "url": "https://www.ticketnetwork.com/en/p/8369845",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -948,14 +948,14 @@
         "event_id": 18773520,
         "url": "https://seatgeek.com/alex-warren-tickets/hollywood-florida-hard-rock-live-hollywood-2027-04-09-7-30-pm/concert/18773520",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870959,
         "url": "https://www.vividseats.com/alex-warren-tickets-hollywood-hard-rock-live---seminole-hard-rock-hotel-and-casino-4-9-2027--concerts-pop/production/7870959",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -969,21 +969,21 @@
         "event_id": "8369846",
         "url": "https://www.ticketliquidator.com/tickets/8369846/Alex-Warren-tickets-Fri-Apr-9-2027-Hard-Rock-Live-At-The-Seminole-Hard-Rock-Hotel-Casino-Hollywood",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369846",
         "url": "https://www.ticketnetwork.com/en/p/8369846",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107681053",
         "url": "https://www.stubhub.ie/alex-warren-hollywood-tickets-4-9-2027/event/107681053",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1034,14 +1034,14 @@
         "event_id": 18773516,
         "url": "https://seatgeek.com/alex-warren-tickets/orlando-florida-kia-center-2027-04-10-7-30-pm/concert/18773516",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870963,
         "url": "https://www.vividseats.com/alex-warren-tickets-orlando-kia-center-4-10-2027--concerts-pop/production/7870963",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1055,21 +1055,21 @@
         "event_id": "8369847",
         "url": "https://www.ticketliquidator.com/tickets/8369847/Alex-Warren-tickets-Sat-Apr-10-2027-Kia-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369847",
         "url": "https://www.ticketnetwork.com/en/p/8369847",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107681054",
         "url": "https://www.stubhub.ie/alex-warren-orlando-tickets-4-10-2027/event/107681054",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1123,14 +1123,14 @@
         "event_id": 18773518,
         "url": "https://seatgeek.com/alex-warren-tickets/tampa-florida-benchmark-international-arena-2027-04-12-7-30-pm/concert/18773518",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870965,
         "url": "https://www.vividseats.com/alex-warren-tickets-tampa-benchmark-international-arena-4-12-2027--concerts-pop/production/7870965",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1144,21 +1144,21 @@
         "event_id": "8369848",
         "url": "https://www.ticketliquidator.com/tickets/8369848/Alex-Warren-tickets-Mon-Apr-12-2027-Benchmark-International-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369848",
         "url": "https://www.ticketnetwork.com/en/p/8369848",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107681055",
         "url": "https://www.stubhub.ie/alex-warren-tampa-tickets-4-12-2027/event/107681055",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1212,14 +1212,14 @@
         "event_id": 18773515,
         "url": "https://seatgeek.com/alex-warren-tickets/jacksonville-florida-vystar-veterans-memorial-arena-2027-04-13-7-30-pm/concert/18773515",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870967,
         "url": "https://www.vividseats.com/alex-warren-tickets-jacksonville-vystar-veterans-memorial-arena-4-13-2027--concerts-pop/production/7870967",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1233,21 +1233,21 @@
         "event_id": "8369849",
         "url": "https://www.ticketliquidator.com/tickets/8369849/Alex-Warren-tickets-Tue-Apr-13-2027-VyStar-Veterans-Memorial-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369849",
         "url": "https://www.ticketnetwork.com/en/p/8369849",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107681058",
         "url": "https://www.stubhub.ie/alex-warren-jacksonville-tickets-4-13-2027/event/107681058",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1285,7 +1285,7 @@
     "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-knoxville-thompson-boling-arena-at-food-city-center-4-15-2027--concerts-pop/production/7870969",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alex-warren-finding-more-family-on-knoxville-tennessee-04-15-2027/event/1B00656B6EEC3580",
-    "last_verified_at": "2026-12-08",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1300,14 +1300,14 @@
         "event_id": 18773526,
         "url": "https://seatgeek.com/alex-warren-tickets/knoxville-tennessee-thompson-boling-arena-at-food-city-center-2027-04-15-7-30-pm/concert/18773526",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870969,
         "url": "https://www.vividseats.com/alex-warren-tickets-knoxville-thompson-boling-arena-at-food-city-center-4-15-2027--concerts-pop/production/7870969",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1321,14 +1321,14 @@
         "event_id": "8369850",
         "url": "https://www.ticketliquidator.com/tickets/8369850/Alex-Warren-tickets-Thu-Apr-15-2027-Thompson-Boling-Arena-at-Food-City-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369850",
         "url": "https://www.ticketnetwork.com/en/p/8369850",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1344,11 +1344,6 @@
         "name": "VIP Package Onsale",
         "start": "2026-11-20T15:00:00Z",
         "end": "2027-04-08T21:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-12-07T16:00:00Z",
-        "end": "2027-01-01T04:59:00Z"
       }
     ],
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8369850/Alex-Warren-tickets-Thu-Apr-15-2027-Thompson-Boling-Arena-at-Food-City-Center",
@@ -1385,14 +1380,14 @@
         "event_id": 18773527,
         "url": "https://seatgeek.com/alex-warren-tickets/louisville-kentucky-kfc-yum-center-2027-04-16-7-30-pm/concert/18773527",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7870971,
         "url": "https://www.vividseats.com/alex-warren-tickets-louisville-kfc-yum-center-4-16-2027--concerts-pop/production/7870971",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1406,14 +1401,14 @@
         "event_id": "8369851",
         "url": "https://www.ticketliquidator.com/tickets/8369851/Alex-Warren-tickets-Fri-Apr-16-2027-KFC-Yum-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369851",
         "url": "https://www.ticketnetwork.com/en/p/8369851",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1465,7 +1460,7 @@
         "event_id": 18773530,
         "url": "https://seatgeek.com/alex-warren-tickets/saint-louis-missouri-enterprise-center-2027-04-18-7-30-pm/concert/18773530",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1486,14 +1481,14 @@
         "event_id": "8369852",
         "url": "https://www.ticketnetwork.com/en/p/8369852",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8369852",
         "url": "https://www.ticketliquidator.com/tickets/8369852/Alex-Warren-tickets-Sun-Apr-18-2027-Enterprise-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1553,7 +1548,7 @@
         "event_id": 7870989,
         "url": "https://www.vividseats.com/alex-warren-tickets-sioux-falls-denny-sanford-premier-center-4-21-2027--concerts-pop/production/7870989",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1567,14 +1562,14 @@
         "event_id": "8369854",
         "url": "https://www.ticketliquidator.com/tickets/8369854/Alex-Warren-tickets-Wed-Apr-21-2027-Denny-Sanford-Premier-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369854",
         "url": "https://www.ticketnetwork.com/en/p/8369854",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1634,7 +1629,7 @@
         "event_id": 7871097,
         "url": "https://www.vividseats.com/alex-warren-tickets-winnipeg-canada-life-centre-4-23-2027--concerts-pop/production/7871097",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1648,14 +1643,14 @@
         "event_id": "8369857",
         "url": "https://www.ticketliquidator.com/tickets/8369857/Alex-Warren-tickets-Fri-Apr-23-2027-Canada-Life-Centre",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369857",
         "url": "https://www.ticketnetwork.com/en/p/8369857",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1718,7 +1713,7 @@
         "event_id": 7870993,
         "url": "https://www.vividseats.com/alex-warren-tickets-grand-rapids-van-andel-arena-4-26-2027--concerts-pop/production/7870993",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1732,14 +1727,14 @@
         "event_id": "8369859",
         "url": "https://www.ticketliquidator.com/tickets/8369859/Alex-Warren-tickets-Mon-Apr-26-2027-Van-Andel-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369859",
         "url": "https://www.ticketnetwork.com/en/p/8369859",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1799,7 +1794,7 @@
         "event_id": 7870997,
         "url": "https://www.vividseats.com/alex-warren-tickets-columbus-nationwide-arena-4-28-2027--concerts-pop/production/7870997",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1813,14 +1808,14 @@
         "event_id": "8369861",
         "url": "https://www.ticketliquidator.com/tickets/8369861/Alex-Warren-tickets-Wed-Apr-28-2027-Nationwide-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369861",
         "url": "https://www.ticketnetwork.com/en/p/8369861",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1880,7 +1875,7 @@
         "event_id": 7871099,
         "url": "https://www.vividseats.com/alex-warren-tickets-hamilton-td-coliseum-4-30-2027--concerts-pop/production/7871099",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2015,7 +2010,7 @@
         "event_id": 7871107,
         "url": "https://www.vividseats.com/alex-warren-tickets-quebec-city-videotron-centre-5-2-2027--concerts-pop/production/7871107",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2029,14 +2024,14 @@
         "event_id": "8369867",
         "url": "https://www.ticketliquidator.com/tickets/8369867/Alex-Warren-tickets-Sun-May-2-2027-Centre-Videotron",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369867",
         "url": "https://www.ticketnetwork.com/en/p/8369867",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2097,7 +2092,7 @@
         "event_id": 7871007,
         "url": "https://www.vividseats.com/alex-warren-tickets-albany-mvp-arena-5-4-2027--concerts-pop/production/7871007",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2111,14 +2106,14 @@
         "event_id": "8369868",
         "url": "https://www.ticketliquidator.com/tickets/8369868/Alex-Warren-tickets-Tue-May-4-2027-MVP-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369868",
         "url": "https://www.ticketnetwork.com/en/p/8369868",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2178,7 +2173,7 @@
         "event_id": 7871023,
         "url": "https://www.vividseats.com/alex-warren-tickets-elmont-ubs-arena-5-5-2027--concerts-pop/production/7871023",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2192,21 +2187,21 @@
         "event_id": "8369869",
         "url": "https://www.ticketnetwork.com/en/p/8369869",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8369869",
         "url": "https://www.ticketliquidator.com/tickets/8369869/Alex-Warren-tickets-Wed-May-5-2027-UBS-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107681059",
         "url": "https://www.stubhub.ie/alex-warren-elmont-tickets-5-5-2027/event/107681059",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2267,7 +2262,7 @@
         "event_id": 7871039,
         "url": "https://www.vividseats.com/alex-warren-tickets-baltimore-cfg-bank-arena-5-7-2027--concerts-pop/production/7871039",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2281,14 +2276,14 @@
         "event_id": "8369870",
         "url": "https://www.ticketliquidator.com/tickets/8369870/Alex-Warren-tickets-Fri-May-7-2027-CFG-Bank-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369870",
         "url": "https://www.ticketnetwork.com/en/p/8369870",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2341,14 +2336,14 @@
         "event_id": 18773556,
         "url": "https://seatgeek.com/alex-warren-tickets/uncasville-connecticut-mohegan-sun-arena-2027-05-08-7-30-pm/concert/18773556",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7871059,
         "url": "https://www.vividseats.com/alex-warren-tickets-uncasville-mohegan-sun-arena-ct-5-8-2027--concerts-pop/production/7871059",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2362,14 +2357,14 @@
         "event_id": "8369871",
         "url": "https://www.ticketliquidator.com/tickets/8369871/Alex-Warren-tickets-Sat-May-8-2027-Mohegan-Sun-Arena-CT",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369871",
         "url": "https://www.ticketnetwork.com/en/p/8369871",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2419,14 +2414,14 @@
         "event_id": 18773557,
         "url": "https://seatgeek.com/alex-warren-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-05-11-7-40-pm/concert/18773557",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7871075,
         "url": "https://www.vividseats.com/alex-warren-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-5-11-2027--concerts-pop/production/7871075",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2440,14 +2435,14 @@
         "event_id": "8369872",
         "url": "https://www.ticketliquidator.com/tickets/8369872/Alex-Warren-tickets-Tue-May-11-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369872",
         "url": "https://www.ticketnetwork.com/en/p/8369872",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2507,7 +2502,7 @@
         "event_id": 7871087,
         "url": "https://www.vividseats.com/alex-warren-tickets-charleston-credit-one-stadium-5-12-2027--concerts-pop/production/7871087",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2521,14 +2516,14 @@
         "event_id": "8369873",
         "url": "https://www.ticketliquidator.com/tickets/8369873/Alex-Warren-tickets-Wed-May-12-2027-Credit-One-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369873",
         "url": "https://www.ticketnetwork.com/en/p/8369873",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2580,14 +2575,14 @@
         "event_id": 18773562,
         "url": "https://seatgeek.com/alex-warren-tickets/noblesville-indiana-ruoff-music-center-2027-05-14-7-30-pm/concert/18773562",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7871089,
         "url": "https://www.vividseats.com/alex-warren-tickets-noblesville-ruoff-music-center-5-14-2027--concerts-pop/production/7871089",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2601,14 +2596,14 @@
         "event_id": "8369874",
         "url": "https://www.ticketliquidator.com/tickets/8369874/Alex-Warren-tickets-Fri-May-14-2027-Ruoff-Music-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369874",
         "url": "https://www.ticketnetwork.com/en/p/8369874",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2660,14 +2655,14 @@
         "event_id": 18773565,
         "url": "https://seatgeek.com/alex-warren-tickets/birmingham-alabama-coca-cola-amphitheater-2027-05-16-7-30-pm/concert/18773565",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7871093,
         "url": "https://www.vividseats.com/alex-warren-tickets-birmingham-coca-cola-amphitheater-5-16-2027--concerts-pop/production/7871093",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2681,14 +2676,14 @@
         "event_id": "8369875",
         "url": "https://www.ticketliquidator.com/tickets/8369875/Alex-Warren-tickets-Sun-May-16-2027-Coca-Cola-Amphitheater-at-the-BJCC",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369875",
         "url": "https://www.ticketnetwork.com/en/p/8369875",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2741,7 +2736,7 @@
         "event_id": 18773531,
         "url": "https://seatgeek.com/alex-warren-tickets/des-moines-iowa-casey-s-center-2027-04-20-7-45-pm/concert/18773531",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -2762,14 +2757,14 @@
         "event_id": "8369853",
         "url": "https://www.ticketliquidator.com/tickets/8369853/Alex-Warren-tickets-Tue-Apr-20-2027-Caseys-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369853",
         "url": "https://www.ticketnetwork.com/en/p/8369853",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2821,7 +2816,7 @@
         "event_id": 7870991,
         "url": "https://www.vividseats.com/alex-warren-tickets-madison-kohl-center-4-25-2027--concerts-pop/production/7870991",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2835,14 +2830,14 @@
         "event_id": "8369858",
         "url": "https://www.ticketliquidator.com/tickets/8369858/Alex-Warren-tickets-Sun-Apr-25-2027-Kohl-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8369858",
         "url": "https://www.ticketnetwork.com/en/p/8369858",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -2948,7 +2943,7 @@
         "event_id": 7620105,
         "url": "https://www.vividseats.com/alex-warren-tickets-exeter-powderham-castle-6-26-2027/production/7620105",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -2962,7 +2957,7 @@
         "event_id": "107671365",
         "url": "https://www.stubhub.ie/alex-warren-tickets-exeter-powderham-castle-26-6-2027/event/107671365",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

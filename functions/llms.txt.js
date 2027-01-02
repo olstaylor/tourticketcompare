@@ -11,7 +11,7 @@ import { deriveIndexablePriceGuides } from "./_price-guides.js";
 import { deriveIndexablePresalePages } from "./_presales.js";
 import { resolveEventLocalDate } from "./_event-local-date.js";
 import { eventIndexingPilotFor } from "./[[path]].js";
-import { eventLifecycleHeld } from "./_route-indexability.js";
+import { eventLifecycleHeld, canonicalTwinTarget } from "./_route-indexability.js";
 import { deriveToursHub, TOURS_HUB_PATH } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { WORTH_WAITING_PATH, WORTH_WAITING_INDEXABLE } from "./_worth-waiting.js";
@@ -102,8 +102,8 @@ async function loadIndexableLocations(env, indexableArtistSlugs = []) {
     if (!Array.isArray(events)) return { cities: [], venues: [], artistCities: [], priceGuides: [], presalePages: [], onsale: null };
     return {
       onsale: deriveOnsaleCalendar(events),
-      cities: deriveCities(events).filter((city) => city.indexable),
-      venues: deriveVenues(events).filter((venue) => venue.indexable),
+      cities: deriveCities(events).filter((city) => city.indexable && !canonicalTwinTarget(`/cities/${city.slug}`)),
+      venues: deriveVenues(events).filter((venue) => venue.indexable && !canonicalTwinTarget(`/venues/${venue.slug}`)),
       artistCities: deriveIndexableArtistCities(events, indexableArtistSlugs),
       priceGuides: deriveIndexablePriceGuides(events, indexableArtistSlugs),
       presalePages: deriveIndexablePresalePages(events, indexableArtistSlugs)

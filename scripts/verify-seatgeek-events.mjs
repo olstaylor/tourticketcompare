@@ -31,7 +31,8 @@
 //      after a confirmed-gone id lookup (404/410) or a confirmed content
 //      mismatch, AND a successful (HTTP 2xx) discovery query found no
 //      qualifying replacement. Transient API failures (5xx/network/parse)
-//      leave the event untouched; auth/config failures (401/403) abort the
+//      leave the event untouched; auth/config failures (401, or a 403 that
+//      outlasts the rate-limit retries) abort the
 //      whole run with exit 1 and no writes — an outage or expired client id
 //      must never mass-clear valid links.
 //
@@ -55,6 +56,7 @@
 //   node scripts/verify-seatgeek-events.mjs --self-test      (offline tests)
 // Options: --event-id <exact-id> (repeatable; overrides broad selection),
 //          --add-only (positive matches; never clear or unverify),
+//          --missing (only events with no SeatGeek link; one call each),
 //          --limit N, --max-api-calls N, --delay-ms N, --recheck-days N,
 //          --json, --log-path <path>
 
@@ -328,7 +330,8 @@ export function selectEvents(events, registryBySlug, options, now = new Date()) 
     const sgLink = event?.provider_links?.seatgeek;
     const verified = sgLink?.verified === true;
     const stale = verified && daysSince(sgLink?.last_verified_at, now) >= options.recheckDays;
-    const wanted = options.eventIds || status === "needs_recheck" || (storedUrl && !verified) || stale;
+    // --missing: only events with no link yet, whatever their status (new artists).
+    const wanted = options.eventIds || (options.missing ? !storedUrl && !verified : status === "needs_recheck" || (storedUrl && !verified) || stale);
     if (!wanted) continue;
     const registry = registryBySlug.get(slug);
     if (!registry || clean(registry.review_status) !== "verified" || !Number.isInteger(registry.seatgeek_performer_id)) {
@@ -409,6 +412,13 @@ function sleep(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
+// SeatGeek also answers a busy spell with 403s that clear by themselves (30 Dec 2026: 19 in
+// two minutes, on a key that worked before and after), so a 403 is waited out like a 429.
+// One that outlasts the retries still reaches the caller and aborts the run, as does any 401.
+function waitsOut(status) {
+  return status === 429 || status === 403;
+}
+
 async function pacedRequest(url, options, runState) {
   if (options.maxApiCalls !== null && runState.apiCalls >= options.maxApiCalls) {
     return { stopped: true, stopReason: "api_call_limit_reached" };
@@ -417,7 +427,7 @@ async function pacedRequest(url, options, runState) {
   runState.apiCalls += 1;
   let response = await httpsJson(url);
   let retries = 0;
-  while (response.status === 429 && retries < RATE_LIMIT_MAX_RETRIES) {
+  while (waitsOut(response.status) && retries < RATE_LIMIT_MAX_RETRIES) {
     retries += 1;
     runState.rateLimitResponses += 1;
     await sleep(RATE_LIMIT_RETRY_MS * retries);
@@ -626,6 +636,12 @@ function selfTest() {
   assert("fresh provenance not re-checked", !selectedIds.includes("s3"));
   assert("stale provenance re-checked", selectedIds.includes("s4"));
   assert("publishable event without URL not selected", !selectedIds.includes("s5"));
+  const missing = selectEvents([
+    { ...base, id: "m1", verification_status: "machine_high_confidence" },
+    { ...base, id: "m2", verification_status: "machine_high_confidence", seatgeek_url: "https://seatgeek.com/x/concert/1" },
+    { ...base, id: "m3", verification_status: "machine_high_confidence", artist_slug: "unknown-artist" }
+  ], registryBySlug, { ...selOptions, missing: true }, now).selected.map((event) => event.id);
+  assert("--missing selects only registered artists' events without a link", missing.join() === "m1");
   assert("ambiguous datetime skipped with reason", selection.skipped.some((row) => row.event.id === "s6" && row.reason.includes("ambiguous")));
   assert("unregistered artist skipped with reason", selection.skipped.some((row) => row.event.id === "s7"));
   assert("unproven links are checked before stale and fresh proofs",
@@ -646,6 +662,7 @@ function selfTest() {
   assert("uncapped run keeps the whole priority order", rotateSelection(queue, null, 3).join() === queue.join());
   assert("capped run starts at the day's window", rotateSelection(queue, 8, 1).join() === "4,5,6,7,8,9,0,1,2,3");
   assert("windows wrap so every event is reached", rotateSelection(queue, 8, 3).join() === "0,1,2,3,4,5,6,7,8,9");
+  assert("a 403 or 429 is waited out; a 401 is not", waitsOut(403) && waitsOut(429) && !waitsOut(401) && !waitsOut(200) && !waitsOut(500));
   assert("past event skipped, never touched", !selectedIds.includes("s0") && selection.skipped.some((row) => row.event.id === "s0" && row.reason.includes("past")));
 
   // --artist semantics, shared with the enrichment lane: exact slug or exact
@@ -677,6 +694,7 @@ export function parseArgs(argv) {
     artist: "",
     eventIds: null,
     addOnly: false,
+    missing: false,
     limit: null,
     delayMs: DEFAULT_REQUEST_DELAY_MS,
     maxApiCalls: null,
@@ -697,6 +715,7 @@ export function parseArgs(argv) {
     if (arg === "--apply") options.apply = true;
     else if (arg === "--event-id") (options.eventIds ??= []).push(next());
     else if (arg === "--add-only") options.addOnly = true;
+    else if (arg === "--missing") options.missing = true;
     else if (arg === "--artist") options.artist = clean(next(), 120);
     else if (arg === "--limit") options.limit = Math.max(1, Number.parseInt(next(), 10) || 1);
     else if (arg === "--delay-ms") options.delayMs = Math.max(0, Number.parseInt(next(), 10) || 0);

@@ -493,7 +493,7 @@ export const OLD_GUIDE_REDIRECTS = {
 // the city report, which artist and price-guide pages already link
 // (findArtistCityReport). Neither post had a seller click in 60 days.
 export const OLD_BLOG_REDIRECTS = Object.fromEntries(
-  ["gracie-abrams", "hans-zimmer", "niall-horan", "riley-green", "lizzy-mcalpine", "olivia-rodrigo"].map((artist) => [
+  ["gracie-abrams", "hans-zimmer", "niall-horan"].map((artist) => [
     `/blog/${artist}-tour-guide`,
     `/blog/${artist}-tour-ticket-prices-by-city`
   ]).concat(
@@ -503,6 +503,23 @@ export const OLD_BLOG_REDIRECTS = Object.fromEntries(
     // guide, which carries the same city-by-city listed prices, kept current.
     ["sting", "air-supply", "role-model", "kings-of-leon", "noah-kahan", "u2", "bon-jovi", "def-leppard",
       "shania-twain", "nickelback", "oasis", "queens-of-the-stone-age", "harry-styles", "metallica"].map((artist) => [
+      `/blog/${artist}-tour-guide`,
+      `/artists/${artist}/ticket-prices`
+    ])
+  ).concat(
+    // Owner decision 2026-12-21, confirmed by the 2 Jan 2027 re-test (no Google
+    // impression, click, seller click or sale on any of these; the Don Omar and
+    // Hilary Duff posts each had a real Google visit, so they stay): the "ticket
+    // prices by city" posts are drafts and redirect to the artist's price guide,
+    // which carries the same city-by-city listed prices, kept current. The older
+    // "tour guide" posts for riley-green, lizzy-mcalpine and olivia-rodrigo
+    // point straight there too, so no URL takes two hops.
+    ["carly-rae-jepsen", "greta-van-fleet", "lizzy-mcalpine", "olivia-rodrigo", "riley-green"].map((artist) => [
+      `/blog/${artist}-tour-ticket-prices-by-city`,
+      `/artists/${artist}/ticket-prices`
+    ])
+  ).concat(
+    ["riley-green", "lizzy-mcalpine", "olivia-rodrigo"].map((artist) => [
       `/blog/${artist}-tour-guide`,
       `/artists/${artist}/ticket-prices`
     ])

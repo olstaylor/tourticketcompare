@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-2-19-2027--concerts-rock/production/7626621",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-atlantic-city-new-jersey-02-19-2027/event/02006538B40EEFCE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -27,17 +27,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18633885,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/atlantic-city-new-jersey-hard-rock-live-at-etess-arena-2027-02-19-8-pm/concert/18633885",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7626621,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-2-19-2027--concerts-rock/production/7626621",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -46,6 +46,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8295415",
+        "url": "https://www.ticketnetwork.com/en/p/8295415",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8295415",
+        "url": "https://www.ticketliquidator.com/tickets/8295415/Lynyrd-Skynyrd-tickets-Fri-Feb-19-2027-Hard-Rock-Live-At-Etess-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkfzGkeVdmTC",
@@ -57,7 +71,14 @@
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-02-13T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295415",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8295415/Lynyrd-Skynyrd-tickets-Fri-Feb-19-2027-Hard-Rock-Live-At-Etess-Arena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-bethlehem-vv16ezkfzj3zag1vea",
@@ -75,7 +96,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-bethlehem-wind-creek-event-center-2-20-2027/production/7624224",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-bethlehem-pennsylvania-02-20-2027/event/02006538992B9014",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -87,17 +108,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18634154,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/bethlehem-pennsylvania-wind-creek-event-center-2027-02-20-8-pm/concert/18634154",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7624224,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-bethlehem-wind-creek-event-center-2-20-2027/production/7624224",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -106,6 +127,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8295418",
+        "url": "https://www.ticketnetwork.com/en/p/8295418",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8295418",
+        "url": "https://www.ticketliquidator.com/tickets/8295418/Lynyrd-Skynyrd-tickets-Sat-Feb-20-2027-Wind-Creek-Event-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv16eZkfzJ3ZAG1veA",
@@ -117,7 +152,13 @@
         "start": "2026-10-02T14:00:00Z",
         "end": "2027-02-14T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8295418",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8295418/Lynyrd-Skynyrd-tickets-Sat-Feb-20-2027-Wind-Creek-Event-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-beaver-dam-z7r9jz1aaa0vj",
@@ -135,7 +176,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-beaver-dam-beaver-dam-amphitheater-4-16-2027/production/7921689",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA0vJ",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -147,17 +188,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18868889,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/beaver-dam-kentucky-beaver-dam-amphitheater-2027-04-16-7-pm/concert/18868889",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7921689,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-beaver-dam-beaver-dam-amphitheater-4-16-2027/production/7921689",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -166,11 +207,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8386184",
+        "url": "https://www.ticketnetwork.com/en/p/8386184",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8386184",
+        "url": "https://www.ticketliquidator.com/tickets/8386184/Lynyrd-Skynyrd-tickets-Fri-Apr-16-2027-Beaver-Dam-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAA0vJ",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8386184",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8386184/Lynyrd-Skynyrd-tickets-Fri-Apr-16-2027-Beaver-Dam-Amphitheater",
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-columbus-vv1kv8vpj0gacznwg",
@@ -188,7 +246,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-columbus-ohio-expo-center-and-state-fair-7-28-2027/production/7951659",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-columbus-ohio-07-28-2027/event/050065724E02ACB5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -200,17 +258,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19000593,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/columbus-ohio-ohio-expo-center-state-fair-celeste-center-2027-07-28-7-pm/concert/19000593",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7951659,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-columbus-ohio-expo-center-and-state-fair-7-28-2027/production/7951659",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -219,6 +277,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398002",
+        "url": "https://www.ticketnetwork.com/en/p/8398002",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398002",
+        "url": "https://www.ticketliquidator.com/tickets/8398002/Lynyrd-Skynyrd-tickets-Wed-Jul-28-2027-Celeste-Center-at-Ohio-Expo-Center-State-Fair",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1kv8vPj0GACZnwg",
@@ -230,7 +302,11 @@
         "start": "2026-12-04T15:00:00Z",
         "end": "2027-07-21T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398002",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398002/Lynyrd-Skynyrd-tickets-Wed-Jul-28-2027-Celeste-Center-at-Ohio-Expo-Center-State-Fair",
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-syracuse-k7vgf_bkvuutv",
@@ -248,7 +324,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-syracuse-empower-federal-credit-union-amphitheater-at-lakeview-8-20-2027/production/7999322",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-syracuse-new-york-08-20-2027/event/00006584C134DFC1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -260,17 +336,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036350,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/syracuse-new-york-empower-fcu-amphitheater-at-lakeview-2027-08-20-6-30-pm/concert/19036350",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999322,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-syracuse-empower-federal-credit-union-amphitheater-at-lakeview-8-20-2027/production/7999322",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -279,6 +355,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409802",
+        "url": "https://www.ticketnetwork.com/en/p/8409802",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409802",
+        "url": "https://www.ticketliquidator.com/tickets/8409802/Lynyrd-Skynyrd-tickets-Fri-Aug-20-2027-Empower-Federal-Credit-Union-Amphitheater-at-Lakeview",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_bKvuuTv",
@@ -295,7 +385,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-14T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409802",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409802/Lynyrd-Skynyrd-tickets-Fri-Aug-20-2027-Empower-Federal-Credit-Union-Amphitheater-at-Lakeview",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-darien-center-k7vgf_bgcz-70",
@@ -313,7 +410,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-darien-center-darien-lake-amphitheater-8-21-2027/production/7999456",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-darien-center-new-york-08-21-2027/event/000065832DE21124",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -325,17 +422,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036351,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/darien-center-new-york-darien-lake-amphitheater-2027-08-21-6-30-pm/concert/19036351",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999456,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-darien-center-darien-lake-amphitheater-8-21-2027/production/7999456",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -344,6 +441,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409803",
+        "url": "https://www.ticketnetwork.com/en/p/8409803",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409803",
+        "url": "https://www.ticketliquidator.com/tickets/8409803/Lynyrd-Skynyrd-tickets-Sat-Aug-21-2027-Darien-Lake-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_bGcz-70",
@@ -365,7 +476,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-21T22:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409803",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409803/Lynyrd-Skynyrd-tickets-Sat-Aug-21-2027-Darien-Lake-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-cuyahoga-falls-vv1aazkpdgkdvsxgc",
@@ -383,7 +501,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-cuyahoga-falls-blossom-music-center-8-22-2027/production/7999492",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-cuyahoga-falls-ohio-08-22-2027/event/05006583F4C7E30E",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -395,17 +513,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036355,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-08-22-6-30-pm/concert/19036355",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999492,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-cuyahoga-falls-blossom-music-center-8-22-2027/production/7999492",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -414,6 +532,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409804",
+        "url": "https://www.ticketnetwork.com/en/p/8409804",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409804",
+        "url": "https://www.ticketliquidator.com/tickets/8409804/Lynyrd-Skynyrd-tickets-Sun-Aug-22-2027-Blossom-Music-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkdVsXGC",
@@ -435,7 +567,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-23T00:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409804",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409804/Lynyrd-Skynyrd-tickets-Sun-Aug-22-2027-Blossom-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-burgettstown-1apzkp7gkdg1xkn",
@@ -453,7 +592,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-burgettstown-the-pavilion-at-star-lake-8-27-2027/production/7999560",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-burgettstown-pennsylvania-08-27-2027/event/16006584CC2BE4EA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -465,17 +604,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036354,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/burgettstown-pennsylvania-the-pavilion-at-star-lake-2027-08-27-6-30-pm/concert/19036354",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999560,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-burgettstown-the-pavilion-at-star-lake-8-27-2027/production/7999560",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -484,6 +623,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409805",
+        "url": "https://www.ticketnetwork.com/en/p/8409805",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409805",
+        "url": "https://www.ticketliquidator.com/tickets/8409805/Lynyrd-Skynyrd-tickets-Fri-Aug-27-2027-The-Pavilion-At-Star-Lake",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkp7GkdG1XKn",
@@ -500,7 +653,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409805",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409805/Lynyrd-Skynyrd-tickets-Fri-Aug-27-2027-The-Pavilion-At-Star-Lake",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-virginia-beach-vv1avzkp7gkeg_h9b",
@@ -518,7 +678,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-8-28-2027/production/7999626",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-virginia-beach-virginia-08-28-2027/event/01006584B567C5FA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -530,17 +690,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036352,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/virginia-beach-virginia-veterans-united-home-loans-amphitheater-at-virginia-beach-2027-08-28-6-30-pm/concert/19036352",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999626,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-virginia-beach-veterans-united-home-loans-amphitheater-at-virginia-beach-8-28-2027/production/7999626",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -549,6 +709,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409807",
+        "url": "https://www.ticketnetwork.com/en/p/8409807",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409807",
+        "url": "https://www.ticketliquidator.com/tickets/8409807/Lynyrd-Skynyrd-tickets-Sat-Aug-28-2027-Veterans-United-Home-Loans-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AvZkp7Gkeg_H9B",
@@ -570,7 +744,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-29T00:30:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409807",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409807/Lynyrd-Skynyrd-tickets-Sat-Aug-28-2027-Veterans-United-Home-Loans-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-raleigh-g5evz_bkmmu9-",
@@ -588,7 +769,7 @@
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-8-29-2027/production/7999758",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-raleigh-north-carolina-08-29-2027/event/2D006584EEB8D5E1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -600,17 +781,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036353,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/raleigh-north-carolina-coastal-credit-union-music-park-at-walnut-creek-2027-08-29-6-30-pm/concert/19036353",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999758,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-raleigh-coastal-credit-union-music-park-at-walnut-creek-8-29-2027/production/7999758",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -619,6 +800,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409808",
+        "url": "https://www.ticketnetwork.com/en/p/8409808",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409808",
+        "url": "https://www.ticketliquidator.com/tickets/8409808/Lynyrd-Skynyrd-tickets-Sun-Aug-29-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_bKmmu9-",
@@ -635,7 +830,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-08-23T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409808",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409808/Lynyrd-Skynyrd-tickets-Sun-Aug-29-2027-Coastal-Credit-Union-Music-Park-at-Walnut-Creek",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-franklin-g5viz_b2mp9gt",
@@ -649,11 +851,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006583F7957D69",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-franklin-tennessee-09-03-2027/event/1B006583F7957D69",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/franklin-tennessee-firstbank-amphitheater-2027-09-03-6-30-pm/concert/19036360",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-franklin-firstbank-amphitheater-9-3-2027/production/7999844",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-franklin-tennessee-09-03-2027/event/1B006583F7957D69",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -665,17 +867,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036360,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/franklin-tennessee-firstbank-amphitheater-2027-09-03-6-30-pm/concert/19036360",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999844,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-franklin-firstbank-amphitheater-9-3-2027/production/7999844",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -684,6 +886,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409809",
+        "url": "https://www.ticketnetwork.com/en/p/8409809",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409809",
+        "url": "https://www.ticketliquidator.com/tickets/8409809/Lynyrd-Skynyrd-tickets-Fri-Sep-3-2027-FirstBank-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b2MP9gt",
@@ -700,7 +916,14 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-28T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409809",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409809/Lynyrd-Skynyrd-tickets-Fri-Sep-3-2027-FirstBank-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-orange-beach-g5viz_b3kbuwp",
@@ -714,11 +937,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B00658486EB6C96",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-orange-beach-alabama-09-04-2027/event/1B00658486EB6C96",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/orange-beach-alabama-the-wharf-amphitheater-2027-09-04-6-30-pm/concert/19036364",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-orange-beach-amphitheater-at-the-wharf-9-4-2027--concerts-rock/production/7999842",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-orange-beach-alabama-09-04-2027/event/1B00658486EB6C96",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -730,17 +953,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036364,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/orange-beach-alabama-the-wharf-amphitheater-2027-09-04-6-30-pm/concert/19036364",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999842,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-orange-beach-amphitheater-at-the-wharf-9-4-2027--concerts-rock/production/7999842",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -749,6 +972,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409810",
+        "url": "https://www.ticketnetwork.com/en/p/8409810",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409810",
+        "url": "https://www.ticketliquidator.com/tickets/8409810/Lynyrd-Skynyrd-tickets-Sat-Sep-4-2027-The-Wharf-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b3kBUwp",
@@ -765,7 +1002,14 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-29T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409810",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409810/Lynyrd-Skynyrd-tickets-Sat-Sep-4-2027-The-Wharf-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-birmingham-1aozkpdgkdj4pss",
@@ -779,11 +1023,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "20006583DC565CF1",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-birmingham-alabama-09-05-2027/event/20006583DC565CF1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/birmingham-alabama-coca-cola-amphitheater-2027-09-05-6-30-pm/concert/19036366",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-birmingham-coca-cola-amphitheater-9-5-2027--concerts-rock/production/7999814",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-birmingham-alabama-09-05-2027/event/20006583DC565CF1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -795,17 +1039,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036366,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/birmingham-alabama-coca-cola-amphitheater-2027-09-05-6-30-pm/concert/19036366",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999814,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-birmingham-coca-cola-amphitheater-9-5-2027--concerts-rock/production/7999814",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -814,6 +1058,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409811",
+        "url": "https://www.ticketnetwork.com/en/p/8409811",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409811",
+        "url": "https://www.ticketliquidator.com/tickets/8409811/Lynyrd-Skynyrd-tickets-Sun-Sep-5-2027-Coca-Cola-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGkdj4PSs",
@@ -830,7 +1088,14 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-08-30T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409811",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409811/Lynyrd-Skynyrd-tickets-Sun-Sep-5-2027-Coca-Cola-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-fort-worth-vvg1yz_bcsqpxh",
@@ -844,11 +1109,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "0C006583B1696F9B",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-fort-worth-texas-09-09-2027/event/0C006583B1696F9B",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/fort-worth-texas-ariat-arena-2027-09-09-6-30-pm/concert/19036367",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-fort-worth-ariat-arena-9-9-2027--concerts-rock/production/7999810",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-fort-worth-texas-09-09-2027/event/0C006583B1696F9B",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -860,17 +1125,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036367,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/fort-worth-texas-ariat-arena-2027-09-09-6-30-pm/concert/19036367",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999810,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-fort-worth-ariat-arena-9-9-2027--concerts-rock/production/7999810",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -879,6 +1144,27 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409813",
+        "url": "https://www.ticketnetwork.com/en/p/8409813",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409813",
+        "url": "https://www.ticketliquidator.com/tickets/8409813/Lynyrd-Skynyrd-tickets-Thu-Sep-9-2027-Ariat-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107690243",
+        "url": "https://www.stubhub.ie/lynyrd-skynyrd-fort-worth-tickets-9-9-2027/event/107690243",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_bCsQpXh",
@@ -895,7 +1181,15 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-03T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409813",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409813/Lynyrd-Skynyrd-tickets-Thu-Sep-9-2027-Ariat-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/lynyrd-skynyrd-fort-worth-tickets-9-9-2027/event/107690243",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-brandon-g5viz_b3r0qpt",
@@ -909,11 +1203,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B0065849E91D5A9",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-brandon-mississippi-09-10-2027/event/1B0065849E91D5A9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/brandon-mississippi-brandon-amphitheater-2027-09-10-6-30-pm/concert/19036368",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-brandon-brandon-amphitheater-9-10-2027/production/7999984",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-brandon-mississippi-09-10-2027/event/1B0065849E91D5A9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -925,17 +1219,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036368,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/brandon-mississippi-brandon-amphitheater-2027-09-10-6-30-pm/concert/19036368",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999984,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-brandon-brandon-amphitheater-9-10-2027/production/7999984",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -944,6 +1238,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409814",
+        "url": "https://www.ticketnetwork.com/en/p/8409814",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409814",
+        "url": "https://www.ticketliquidator.com/tickets/8409814/Lynyrd-Skynyrd-tickets-Fri-Sep-10-2027-Brandon-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_b3r0qpt",
@@ -960,7 +1268,13 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-09-04T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409814",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409814/Lynyrd-Skynyrd-tickets-Fri-Sep-10-2027-Brandon-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-long-beach-vvg1iz_bk4d0zg",
@@ -974,11 +1288,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "0B006584D5EE4E35",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-long-beach-california-09-16-2027/event/0B006584D5EE4E35",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/long-beach-california-long-beach-amphitheater-2027-09-16-6-30-pm/concert/19036370",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-long-beach-fm-bank-amphitheater-of-long-beach-9-16-2027--concerts-rock/production/7999808",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-long-beach-california-09-16-2027/event/0B006584D5EE4E35",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -990,17 +1304,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036370,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/long-beach-california-long-beach-amphitheater-2027-09-16-6-30-pm/concert/19036370",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999808,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-long-beach-fm-bank-amphitheater-of-long-beach-9-16-2027--concerts-rock/production/7999808",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1009,6 +1323,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409816",
+        "url": "https://www.ticketnetwork.com/en/p/8409816",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409816",
+        "url": "https://www.ticketliquidator.com/tickets/8409816/Lynyrd-Skynyrd-tickets-Thu-Sep-16-2027-FM-Bank-Amphitheater-of-Long-Beach",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1iZ_bK4D0zg",
@@ -1025,7 +1353,14 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-10T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409816",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409816/Lynyrd-Skynyrd-tickets-Thu-Sep-16-2027-FM-Bank-Amphitheater-of-Long-Beach",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-wheatland-g5vyz_b3b0nom",
@@ -1039,11 +1374,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1C0065849892A837",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-wheatland-california-09-17-2027/event/1C0065849892A837",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/wheatland-california-toyota-amphitheatre-2027-09-17-6-30-pm/concert/19036372",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-wheatland-toyota-amphitheatre-9-17-2027/production/7999558",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-wheatland-california-09-17-2027/event/1C0065849892A837",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1055,17 +1390,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036372,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/wheatland-california-toyota-amphitheatre-2027-09-17-6-30-pm/concert/19036372",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999558,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-wheatland-toyota-amphitheatre-9-17-2027/production/7999558",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1074,6 +1409,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409817",
+        "url": "https://www.ticketnetwork.com/en/p/8409817",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409817",
+        "url": "https://www.ticketliquidator.com/tickets/8409817/Lynyrd-Skynyrd-tickets-Fri-Sep-17-2027-Toyota-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3b0nOM",
@@ -1090,7 +1439,14 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-09T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409817",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409817/Lynyrd-Skynyrd-tickets-Fri-Sep-17-2027-Toyota-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-mountain-view-g5vyz_b3jgjik",
@@ -1104,11 +1460,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1C006584A631CA13",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-mountain-view-california-09-19-2027/event/1C006584A631CA13",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/mountain-view-california-shoreline-amphitheatre-2027-09-19-6-30-pm/concert/19036374",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-mountain-view-shoreline-amphitheatre---ca-9-19-2027/production/7999614",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-mountain-view-california-09-19-2027/event/1C006584A631CA13",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1120,17 +1476,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036374,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/mountain-view-california-shoreline-amphitheatre-2027-09-19-6-30-pm/concert/19036374",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999614,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-mountain-view-shoreline-amphitheatre---ca-9-19-2027/production/7999614",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1139,6 +1495,27 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409818",
+        "url": "https://www.ticketnetwork.com/en/p/8409818",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409818",
+        "url": "https://www.ticketliquidator.com/tickets/8409818/Lynyrd-Skynyrd-tickets-Sun-Sep-19-2027-Shoreline-Amphitheatre-CA",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107693620",
+        "url": "https://www.stubhub.ie/lynyrd-skynyrd-mountain-view-tickets-9-19-2027/event/107693620",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_b3JGjIK",
@@ -1160,7 +1537,15 @@
         "start": "2026-12-16T18:00:00Z",
         "end": "2027-09-19T21:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409818",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409818/Lynyrd-Skynyrd-tickets-Sun-Sep-19-2027-Shoreline-Amphitheatre-CA",
+    "stubhub_international_url": "https://www.stubhub.ie/lynyrd-skynyrd-mountain-view-tickets-9-19-2027/event/107693620",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-bend-vvg1hz_b2igar1",
@@ -1174,11 +1559,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "0F006583EC309BCA",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-bend-oregon-09-24-2027/event/0F006583EC309BCA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/bend-oregon-hayden-homes-amphitheater-2027-09-24-6-30-pm/concert/19036378",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-bend-hayden-homes-amphitheater-9-24-2027--concerts-rock/production/7999804",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-bend-oregon-09-24-2027/event/0F006583EC309BCA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1190,17 +1575,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036378,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/bend-oregon-hayden-homes-amphitheater-2027-09-24-6-30-pm/concert/19036378",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999804,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-bend-hayden-homes-amphitheater-9-24-2027--concerts-rock/production/7999804",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1209,6 +1594,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409819",
+        "url": "https://www.ticketnetwork.com/en/p/8409819",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409819",
+        "url": "https://www.ticketliquidator.com/tickets/8409819/Lynyrd-Skynyrd-tickets-Fri-Sep-24-2027-Hayden-Homes-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b2iGaR1",
@@ -1225,7 +1624,14 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-18T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409819",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409819/Lynyrd-Skynyrd-tickets-Fri-Sep-24-2027-Hayden-Homes-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   },
   {
     "id": "tm-lynyrd-skynyrd-2027-ridgefield-vvg1hz_b2pqy9o",
@@ -1239,11 +1645,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "0F006583E56B95D1",
     "ticketmaster_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-ridgefield-washington-09-25-2027/event/0F006583E56B95D1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lynyrd-skynyrd-tickets/ridgefield-washington-cascades-amphitheater-2027-09-25-6-30-pm/concert/19036379",
     "vividseats_url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-ridgefield-cascades-amphitheater-9-25-2027--concerts-rock/production/7999802",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lynyrd-skynyrd-x-foreigner-double-trouble-ridgefield-washington-09-25-2027/event/0F006583E56B95D1",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-30",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1255,17 +1661,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036379,
+        "url": "https://seatgeek.com/lynyrd-skynyrd-tickets/ridgefield-washington-cascades-amphitheater-2027-09-25-6-30-pm/concert/19036379",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7999802,
         "url": "https://www.vividseats.com/lynyrd-skynyrd-tickets-ridgefield-cascades-amphitheater-9-25-2027--concerts-rock/production/7999802",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1274,6 +1680,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8409820",
+        "url": "https://www.ticketnetwork.com/en/p/8409820",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8409820",
+        "url": "https://www.ticketliquidator.com/tickets/8409820/Lynyrd-Skynyrd-tickets-Sat-Sep-25-2027-Cascades-Amphitheater-WA",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1HZ_b2PQy9o",
@@ -1290,6 +1710,13 @@
         "start": "2026-12-11T18:00:00Z",
         "end": "2027-09-19T05:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8409820",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8409820/Lynyrd-Skynyrd-tickets-Sat-Sep-25-2027-Cascades-Amphitheater-WA",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Rock"
   }
 ]

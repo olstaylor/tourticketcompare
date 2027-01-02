@@ -40,7 +40,7 @@ import { ARTIST_CHEAPEST_SNIPPET_PATHS, ARTIST_FOCUS_PATHS, PRESALE_FOCUS_PATHS,
 import { buildArtistContentModel, artistTicketHelp } from "./_artist-content.js";
 import { artistPageIndexable, artistHasUpcomingShow, splitArtistsByUpcoming } from "./_artist-indexability.js";
 import { relatedArtistsBySharedCity } from "./_related-artists.js";
-import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComparable, COMPARISON_MIN_PRICE_PROVIDERS, EVENT_LIFECYCLE, PRESALE_PAGE_FRESH_DAYS, TICKETMASTER_STATUS_FIELD } from "./_route-indexability.js";
+import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComparable, COMPARISON_MIN_PRICE_PROVIDERS, EVENT_LIFECYCLE, PRESALE_PAGE_FRESH_DAYS, TICKETMASTER_STATUS_FIELD, canonicalTwinTarget } from "./_route-indexability.js";
 import { deriveOnsaleCalendar, ONSALE_LOOKAHEAD_DAYS, ONSALE_MAX_HORIZON_DAYS, ONSALE_RECENT_DAYS } from "./_onsale-calendar.js";
 import { deriveThisWeek, renderThisWeekHtml, THIS_WEEK_GUIDE_PATHS } from "./_this-week.js";
 import { derivePlayingSoon, renderPlayingSoonHtml } from "./_playing-soon.js";
@@ -873,6 +873,10 @@ async function resolveRoute(pathname, env) {
       ? { path: priceReport.path, summary: priceReport.summary, dateModified: priceReport.dateModified }
       : null;
     hub.nextOnSaleHtml = renderToursHubNextOnSale(hubEvents, env, hub.artists.map((artist) => artist.artistSlug));
+    hub.priceGuides = [...(await loadPriceGuideDirectory(env))]
+      .filter((entry) => hub.artists.some((artist) => artist.artistSlug === entry.slug))
+      .sort((x, y) => y.showCount - x.showCount || x.name.localeCompare(y.name))
+      .slice(0, TOURS_HUB_PRICE_GUIDE_LINKS);
     return {
       type: "tours-hub",
       path,
@@ -6995,6 +6999,7 @@ function toursHubArtistMeta(artist) {
 }
 
 const TOURS_HUB_LEAD_NAMES = 8;
+const TOURS_HUB_PRICE_GUIDE_LINKS = 6;
 
 export function renderToursHubBody(route) {
   const hub = route.hub || { artists: [], artistCount: 0, showCount: 0, countryCount: 0, year: TOURS_HUB_YEAR };
@@ -7015,6 +7020,14 @@ export function renderToursHubBody(route) {
     ? `<p class="tours-hub-top">${escapeHtml(`Most ${hub.year} dates: `)}${topArtists
         .map((artist) => `${anchor(artist.artistName, artist.path, "text-link")} (${escapeHtml(plural(artist.showCount, "date", "dates"))})`)
         .join(", ")}. ${anchor(`See all ${plural(hub.artistCount, "artist", "artists")}`, "#toursHubArtistsTitle", "text-link")}</p>`
+    : "";
+  // Searchers who land here are early in the journey: give them one step toward
+  // a price. Links the biggest tours' price pages (same pages the homepage
+  // lists); no price is typed here.
+  const priceGuidesHtml = (hub.priceGuides || []).length >= 3
+    ? `<p class="tours-hub-top">Compare checked ticket prices: ${hub.priceGuides
+        .map((entry) => anchor(entry.name, entry.path, "text-link"))
+        .join(", ")}.</p>`
     : "";
   const listHtml = hub.artists.length
     ? `${renderTileFilterHtml("Filter artists by name", "Find an artist")}${renderTileListHtml(
@@ -7057,7 +7070,7 @@ export function renderToursHubBody(route) {
     route
   )}<h1 id="toursHubTitle">${escapeHtml(`${hub.year} concert tours`)}</h1><p class="lead">${escapeHtml(
     lead
-  )}</p>${topHtml}<section class="section-grid"><div class="section-intro"><h2 id="toursHubArtistsTitle">${escapeHtml(
+  )}</p>${topHtml}${priceGuidesHtml}<section class="section-grid"><div class="section-intro"><h2 id="toursHubArtistsTitle">${escapeHtml(
     `Artists with ${hub.year} dates`
   )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${renderToursHubPriceReport(hub.priceReport, runs.length > 0)}${listHtml}</section>${hub.nextOnSaleHtml || ""}${runsHtml}${collapsedGroupHtml(
     "About this list",
@@ -10662,7 +10675,9 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // always emit noindex so they cannot compete with the apex.
   const hostIndexable = isIndexableOrigin(origin);
   origin = canonicalOrigin(origin);
-  const canonicalUrl = `${origin}${route.path}`;
+  // A canonical twin (CANONICAL_TWIN_PATHS, owner decision 2026-12-21) names the
+  // page it duplicates as canonical; every other page is self-canonical.
+  const canonicalUrl = `${origin}${(route.indexable && canonicalTwinTarget(route.path)) || route.path}`;
   const metaDescription = startingPriceMetaDescription(route, events, env) || route.description;
   const metaTitle = priceGuideCheapestTitle(route, events, env) || route.title;
   const robots =

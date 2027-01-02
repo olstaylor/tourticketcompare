@@ -1,0 +1,90 @@
+[
+  {
+    "id": "tm-bigbang-2027-inglewood-vvg1iz_4d3i_ng",
+    "artist_slug": "bigbang",
+    "artist_name": "BIGBANG",
+    "event_name": "BIGBANG 2027 World Tour",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "SoFi Stadium",
+    "datetime_iso": "2027-03-14T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0A00655ED2B19A8C",
+    "ticketmaster_url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
+    "seatgeek_url": "https://seatgeek.com/bigbang-tickets/inglewood-california-sofi-stadium-2027-03-13-7-pm/concert/18742067",
+    "vividseats_url": "https://www.vividseats.com/bigbang-tickets-inglewood-sofi-stadium-3-13-2027/production/7802209",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A00655ED2B19A8C",
+        "discovery_event_id": "vvG1IZ_4D3i_nG",
+        "url": "https://www.ticketmaster.com/bigbang-2027-world-tour-inglewood-california-03-13-2027/event/0A00655ED2B19A8C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18742067,
+        "url": "https://seatgeek.com/bigbang-tickets/inglewood-california-sofi-stadium-2027-03-13-7-pm/concert/18742067",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7802209,
+        "url": "https://www.vividseats.com/bigbang-tickets-inglewood-sofi-stadium-3-13-2027/production/7802209",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8354555",
+        "url": "https://www.ticketnetwork.com/en/p/8354555",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8354555",
+        "url": "https://www.ticketliquidator.com/tickets/8354555/BigBang-tickets-Sat-Mar-13-2027-SoFi-Stadium",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107679908",
+        "url": "https://www.stubhub.ie/bigbang-inglewood-tickets-3-13-2027/event/107679908",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_4D3i_nG",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-11-12T18:00:00Z",
+        "end": "2027-03-04T06:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8354555",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8354555/BigBang-tickets-Sat-Mar-13-2027-SoFi-Stadium",
+    "stubhub_international_url": "https://www.stubhub.ie/bigbang-inglewood-tickets-3-13-2027/event/107679908",
+    "organizer_names": [
+      "AEG - TICKETING"
+    ],
+    "genre": "Pop"
+  }
+]

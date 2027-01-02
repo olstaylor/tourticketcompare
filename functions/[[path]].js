@@ -4253,6 +4253,8 @@ function renderCityReportLinkHtml(artist, report, upcomingCount = null) {
 // currency, and says so; it is a listing, not an average paid, a forecast or
 // advice on where to go. Text only: no new outbound link. Needs three cities
 // priced in a currency to render that currency's table.
+const PRICE_GUIDE_CITY_RANK_FIRST_SLUGS = new Set(["def-leppard", "morgan-wallen", "harry-styles", "noah-kahan", "matchbox-twenty", "creed", "deftones"]);
+
 function renderPriceGuideCityRanking(artist, guide, rowById) {
   const byCurrency = new Map();
   for (const city of guide.cities) {
@@ -4274,7 +4276,7 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
           const amount = formatServerPrice(best.lowest.price, best.lowest.currency);
           const date = formatShowDateServer(best.datetimeISO, best.timezone);
           if (!amount || !date) return "";
-          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount)}<span class="price-answer-asof muted">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</span></td><td data-label="Date">${escapeHtml(date)} · ${escapeHtml(best.lowest.name)}</td><td>${best.showId ? anchor("Compare sellers", `/artists/${artist.slug}#${showAnchorId({ id: best.showId })}`, "text-link", `aria-label="${escapeAttr(`Compare sellers for ${artist.name} in ${city.label}, ${date}`)}"`) : ""}</td></tr>`;
+          return `<tr><th scope="row">${escapeHtml(city.label)}</th><td>${escapeHtml(amount + beforeFeesSuffix(best.lowest.provider))}<span class="price-answer-asof muted">${checkedTimeHtml(best.lowest.fetchedAt, formatServerSnapshotTime(best.lowest.fetchedAt), true)}</span></td><td data-label="Date">${escapeHtml(date)} · ${escapeHtml(best.lowest.name)}</td><td>${best.showId ? anchor("Compare sellers", `/artists/${artist.slug}#${showAnchorId({ id: best.showId })}`, "text-link", `aria-label="${escapeAttr(`Compare sellers for ${artist.name} in ${city.label}, ${date}`)}"`) : ""}</td></tr>`;
         })
         .join("");
       if (!rows) return "";
@@ -4283,9 +4285,15 @@ function renderPriceGuideCityRanking(artist, guide, rowById) {
     .filter(Boolean)
     .join("");
   if (!tables) return "";
+  // StubHub's recorded price is before fees and is ranked about 27% higher, so
+  // a StubHub row can sit below a lower-looking figure; say so beside the table.
+  const stubhubMark = beforeFeesSuffix(STUBHUB_SLUG).trim();
+  const stubhubRowNote = stubhubMark && tables.includes(stubhubMark)
+    ? `<p class="muted">${escapeHtml("Rows marked before fees are ranked as if about 27% higher, as StubHub's price is before fees (21 Dec check).")}</p>`
+    : "";
   return `<section class="nested-panel" aria-labelledby="priceGuideCityRankTitle"><h2 id="priceGuideCityRankTitle">${escapeHtml(`${artist.name} lowest listed ticket by city`)}</h2><p>${escapeHtml(
     "One row per city: the lowest listed resale ticket on any of its dates, lowest first, compared only within one currency. A listing, not an average price paid; seats differ by date."
-  )}</p>${tables}</section>`;
+  )}</p>${stubhubRowNote}${tables}</section>`;
 }
 
 function renderPriceGuideCityTables(artist, guide, rowById, lowByShowId, indexableCitySlugs) {
@@ -4574,6 +4582,11 @@ function renderPriceGuideBody(route, events, env) {
   // names the cheapest US or Canada date too. Added beside the overall line,
   // never replacing it, and omitted when the overall pick is already regional.
   const northAmericanRows = priceAnswer.rows.filter((row) => isUsOrCanada(guideShowsById.get(row.showId)?.country));
+  // Def Leppard's guide shows its by-city ranking straight under the cheapest
+  // panel: a buyer who can travel anywhere asks "which city is cheapest", and
+  // the ranking answers it. A move, nothing added; other guides keep their order.
+  const cityRankFirst = PRICE_GUIDE_CITY_RANK_FIRST_SLUGS.has(artist.slug);
+  const cityRankHtml = renderPriceGuideCityRanking(artist, guide, rowById);
   const cheapestHtml = renderCheapestAcrossDatesHtml(artist, priceAnswer.rows, {
     heading: `Cheapest ${artist.name} tickets`,
     titleId: "priceGuideCheapestTitle",
@@ -4650,7 +4663,7 @@ function renderPriceGuideBody(route, events, env) {
 
   return `<main id="mainContent"><section class="content-page price-guide-page" aria-labelledby="priceGuideTitle">${renderBreadcrumbHtml(
     route
-  )}${leadHtml}${cheapestHtml}${cityPickerHtml}${tablesHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" })}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${renderPriceGuideCityRanking(artist, guide, rowById)}${movesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${collapsedGroupHtml("Missing prices, quoting these figures and more", `${missingPricesHtml}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
+  )}${leadHtml}${cheapestHtml}${cityRankFirst ? cityRankHtml : ""}${cityPickerHtml}${tablesHtml}${renderNextShowAlertHtml(artist, priceAnswer.rows, guideShowsById, { idPrefix: "guideListing" })}${renderTourPriceHistoryHtml(artist, route.tourPriceHistory, { titleId: "priceGuideHistoryTitle", upcomingCount: guide.showCount })}${cityRankFirst ? "" : cityRankHtml}${movesHtml}${faceValueHtml}${whereHtml}${renderPriceGuideFaqHtml(priceGuideFaqEntries(route, view))}${collapsedGroupHtml("Missing prices, quoting these figures and more", `${missingPricesHtml}${citeHtml}${relatedHtml}${renderPriceGuideLinksHtml(route.relatedGuides, {
     id: "priceGuideOthers",
     heading: "Ticket prices for other artists",
     intro: `More tours with a date-by-date price page, starting with those playing the same cities as ${artist.name}.`

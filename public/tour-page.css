@@ -548,7 +548,8 @@ body .article-page .reading-body .guide-provider-pair-card h3 { margin: 0; }
 .onsale-page .home-next-dates .price-disclosure { margin: 8px 0 0; }
 .onsale-page .home-next-dates .money-disclosure { margin: 0; }
 .onsale-page .home-next-dates :is(th, td) { font-size: .95rem; }
-.onsale-page .home-next-dates td a { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 12px; min-height: 40px; font-size: .95rem; }
+.onsale-page .home-next-dates td a { display: inline-flex; align-items: center; min-height: 40px; font-size: .95rem; }
+.onsale-page .home-next-dates .price-answer-table td.price-answer-price .provider-cta { gap: 3px 12px; }
 @media (max-width: 640px) { .onsale-page .home-next-dates :is(tr, th, td) { width: auto; max-width: none; } }
 /* City ranking links: a full-height tap target on a phone. */
 .price-guide-page .price-answer-table td .text-link, [aria-labelledby="priceGuideCityRankTitle"] td .text-link { display: inline-flex; align-items: center; min-height: 44px; }

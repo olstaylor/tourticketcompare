@@ -126,6 +126,7 @@ export const OG_CARDS = {
   "/artists/cody-johnson": {"url":"/og/artists-cody-johnson.png","alt":"Tickets & tour dates: Cody Johnson"},
   "/artists/cody-johnson/ticket-prices": {"url":"/og/artists-cody-johnson-ticket-prices.png","alt":"Ticket prices: Cody Johnson"},
   "/artists/conjunto-primavera": {"url":"/og/artists-conjunto-primavera.png","alt":"Tickets & tour dates: Conjunto Primavera"},
+  "/artists/conjunto-primavera/ticket-prices": {"url":"/og/artists-conjunto-primavera-ticket-prices.png","alt":"Ticket prices: Conjunto Primavera"},
   "/artists/creed": {"url":"/og/artists-creed.png","alt":"Tickets & tour dates: Creed"},
   "/artists/creed/ticket-prices": {"url":"/og/artists-creed-ticket-prices.png","alt":"Ticket prices: Creed"},
   "/artists/cristian-castro": {"url":"/og/artists-cristian-castro.png","alt":"Tickets & tour dates: Cristian Castro"},

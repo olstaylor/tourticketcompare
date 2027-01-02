@@ -58,7 +58,7 @@
         "event_id": "107668612",
         "url": "https://www.stubhub.ie/karan-aujla-sacramento-tickets-2-21-2027/event/107668612",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -143,7 +143,7 @@
         "event_id": "107668616",
         "url": "https://www.stubhub.ie/karan-aujla-los-angeles-tickets-2-19-2027/event/107668616",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -228,7 +228,7 @@
         "event_id": "107669422",
         "url": "https://www.stubhub.ie/karan-aujla-dallas-tickets-2-3-2027/event/107669422",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -317,11 +317,11 @@
         "availability_status": "listed"
       },
       "stubhub-international": {
-        "event_id": "107668599",
-        "url": "https://www.stubhub.ie/karan-aujla-atlanta-tickets-2-11-2027/event/107668599",
-        "verified": true,
-        "last_verified_at": "2027-01-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticketnetwork": {
         "event_id": "8267877",
@@ -335,7 +335,7 @@
     "timezone": "America/New_York",
     "status": "on-sale",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8267877/Karan-Aujla-tickets-Thu-Feb-11-2027-State-Farm-Arena-GA",
-    "stubhub_international_url": "https://www.stubhub.ie/karan-aujla-atlanta-tickets-2-11-2027/event/107668599",
+    "stubhub_international_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -412,7 +412,7 @@
         "event_id": "107669421",
         "url": "https://www.stubhub.ie/karan-aujla-new-york-tickets-2-8-2027/event/107669421",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -508,7 +508,7 @@
         "event_id": "107668604",
         "url": "https://www.stubhub.ie/karan-aujla-washington-tickets-2-6-2027/event/107668604",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticketnetwork": {
@@ -600,7 +600,7 @@
         "event_id": "107680711",
         "url": "https://www.stubhub.ie/karan-aujla-chicago-tickets-2-13-2027/event/107680711",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },

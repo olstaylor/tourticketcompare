@@ -109,6 +109,8 @@
       var url = new URL(window.location.href);
       if (place) url.searchParams.set("country", place); else url.searchParams.delete("country");
       if (search && search.value.trim()) url.searchParams.set("showQuery", search.value.trim()); else url.searchParams.delete("showQuery");
+      // An older shared link's ?city= would bring a cleared search back.
+      if (search) url.searchParams.delete("city");
       window.history.replaceState(window.history.state, "", url.pathname + url.search + url.hash);
     } catch (error) { /* the filter still works */ }
   }

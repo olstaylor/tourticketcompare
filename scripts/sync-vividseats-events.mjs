@@ -57,7 +57,7 @@
 //          --json, --log-path <path>
 
 import { writeEventShards } from "./lib/event-shards.mjs";
-import { cityMatches as sharedCityMatches, venueTokensMatch } from "./sync-impact-marketplace-events.mjs";
+import { cityMatches as sharedCityMatches } from "./sync-impact-marketplace-events.mjs";
 import fs from "node:fs/promises";
 import { execFile } from "node:child_process";
 import path from "node:path";
@@ -230,6 +230,8 @@ function stripCityFromBlob(locationBlob, eventCity) {
   return blobNorm;
 }
 
+const oneSpelling = (text) => text.replace(/theater\b/g, "theatre").replace(/\bcenter\b/g, "centre").replace(/\bsaint\b/g, "st");
+
 // Same containment/dice-similarity ≥ 0.5 threshold as
 // verify-seatgeek-events.mjs's venueMatches, applied to the location blob
 // with the city prefix removed (the remainder still carries date/category
@@ -241,8 +243,8 @@ function venueMatchesSlug(eventVenue, locationBlob, eventCity) {
   if (!remainder) return false;
   if (containsNormalized(remainder, local)) return true;
   if (diceSimilarity(remainder, local) >= 0.5) return true;
-  // "Amphitheater" against "Amphitheatre - MO": every distinctive word of the venue must be in the slug.
-  return venueTokensMatch(remainder, local, eventCity);
+  // The same name spelled the other way: "Amphitheater" / "Amphitheatre", "Saint" / "St.".
+  return containsNormalized(oneSpelling(normalizeText(locationBlob)), oneSpelling(normalizeText(local)));
 }
 
 // Evaluate one Marketplace Products catalog item (already parsed into a
@@ -751,6 +753,9 @@ function selfTest() {
   assert("a venue filed under its own town matches", cityMatchesSlug("Queens", "flushing-citi-field-7-16-2027--concerts"));
   assert("Saint and St. are one city", cityMatchesSlug("Saint Louis", "st-louis-chaifetz-arena-7-29-2027"));
   assert("amphitheater spelling variance matches", venueMatchesSlug("Hollywood Casino Amphitheater", "maryland-heights-hollywood-casino-amphitheatre-mo-6-8-2027--concerts-rock", "Maryland Heights"));
+  assert("saint / st. in the venue name matches", venueMatchesSlug("St Augustine Amphitheatre", "saint-augustine-saint-augustine-amphitheatre-6-26-2027--concerts-rock", "Saint Augustine"));
+  assert("stadium and arena of one name stay two venues", !venueMatchesSlug("Wembley Stadium", "london-wembley-arena-7-16-2027--concerts", "London"));
+  assert("the reverse Elmont pair is kept", cityMatchesSlug("Elmont", "belmont-park-ubs-arena-7-16-2027--concerts"));
   assert("a different venue in the same town is still rejected", !venueMatchesSlug("Hollywood Casino Amphitheater", "maryland-heights-saint-louis-music-park-6-8-2027--concerts-rock", "Maryland Heights"));
   assert("wrong city rejected", !cityMatchesSlug("Reno", "nashville-bridgestone-arena-7-9-2026--floor"));
   assert(

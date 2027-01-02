@@ -138,7 +138,7 @@ const METROS = new Map([
   // Melbourne's Marvel Stadium, Greenwich the O2's borough, Elmont UBS Arena).
   ["docklands", ["melbourne"]], ["west melbourne", ["melbourne"]], ["greenwich", ["london"]],
   ["munich", ["munchen"]], ["warsaw", ["warszawa"]], ["merksem antwerpen", ["antwerp", "antwerpen"]],
-  ["belmont park", ["elmont"]], ["wisconsin dells", ["lake delton"]], ["west valley city", ["salt lake city"]],
+  ["belmont park", ["elmont"]], ["elmont", ["belmont park"]], ["wisconsin dells", ["lake delton"]], ["west valley city", ["salt lake city"]],
   ["the woodlands", ["spring"]], ["stevenage", ["knebworth"]], ["south bend", ["notre dame"]],
   ["forest brussels", ["brussels", "bruxelles"]], ["praha 9", ["prague"]], ["praha", ["prague"]],
   ["milton", ["brisbane"]], ["millvale", ["pittsburgh"]], ["co meath", ["meath"]],

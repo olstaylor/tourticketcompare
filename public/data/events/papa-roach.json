@@ -1,0 +1,2560 @@
+[
+  {
+    "id": "tm-papa-roach-2027-biloxi-g5viz_fxqhd9z",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Biloxi",
+    "country": "United States Of America",
+    "venue": "Mississippi Coast Coliseum",
+    "datetime_iso": "2027-05-12T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B00654F9D6FB5C0",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-biloxi-mississippi-05-11-2027/event/1B00654F9D6FB5C0",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/biloxi-mississippi-mississippi-coast-coliseum-2027-05-11-7-pm/concert/18696595",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-biloxi-mississippi-coast-coliseum-5-11-2027/production/7720830",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-biloxi-mississippi-05-11-2027/event/1B00654F9D6FB5C0",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B00654F9D6FB5C0",
+        "discovery_event_id": "G5viZ_fXqhD9Z",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-biloxi-mississippi-05-11-2027/event/1B00654F9D6FB5C0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696595,
+        "url": "https://seatgeek.com/papa-roach-tickets/biloxi-mississippi-mississippi-coast-coliseum-2027-05-11-7-pm/concert/18696595",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720830,
+        "url": "https://www.vividseats.com/papa-roach-tickets-biloxi-mississippi-coast-coliseum-5-11-2027/production/7720830",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329285",
+        "url": "https://www.ticketnetwork.com/en/p/8329285",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329285",
+        "url": "https://www.ticketliquidator.com/tickets/8329285/Papa-Roach-tickets-Tue-May-11-2027-Mississippi-Coast-Coliseum",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_fXqhD9Z",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-07T17:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-12T02:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329285",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329285/Papa-Roach-tickets-Tue-May-11-2027-Mississippi-Coast-Coliseum",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-alpharetta-vvg1zz_fv79-eq",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Alpharetta",
+    "country": "United States Of America",
+    "venue": "Ameris Bank Amphitheatre",
+    "datetime_iso": "2027-05-13T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E00654D045E19DD",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-alpharetta-georgia-05-13-2027/event/0E00654D045E19DD",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/alpharetta-georgia-ameris-bank-amphitheatre-2027-05-13-7-pm/concert/18696597",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-alpharetta-ameris-bank-amphitheatre-5-13-2027/production/7720852",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-alpharetta-georgia-05-13-2027/event/0E00654D045E19DD",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E00654D045E19DD",
+        "discovery_event_id": "vvG1zZ_fV79-Eq",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-alpharetta-georgia-05-13-2027/event/0E00654D045E19DD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696597,
+        "url": "https://seatgeek.com/papa-roach-tickets/alpharetta-georgia-ameris-bank-amphitheatre-2027-05-13-7-pm/concert/18696597",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720852,
+        "url": "https://www.vividseats.com/papa-roach-tickets-alpharetta-ameris-bank-amphitheatre-5-13-2027/production/7720852",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329286",
+        "url": "https://www.ticketnetwork.com/en/p/8329286",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329286",
+        "url": "https://www.ticketliquidator.com/tickets/8329286/Papa-Roach-tickets-Thu-May-13-2027-Ameris-Bank-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_fV79-Eq",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-15T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-09T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329286",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329286/Papa-Roach-tickets-Thu-May-13-2027-Ameris-Bank-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-tampa-vvg1vz_fbrhpox",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Tampa",
+    "country": "United States Of America",
+    "venue": "MIDFLORIDA Credit Union Amphitheatre at the FL State Fairgrounds",
+    "datetime_iso": "2027-05-15T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D00654E9E6E583E",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-tampa-florida-05-15-2027/event/0D00654E9E6E583E",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/tampa-florida-midflorida-credit-union-amphitheatre-2027-05-15-7-pm/concert/18696598",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-5-15-2027--concerts-hard-rock/production/7720846",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-tampa-florida-05-15-2027/event/0D00654E9E6E583E",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D00654E9E6E583E",
+        "discovery_event_id": "vvG1VZ_fBrhPOX",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-tampa-florida-05-15-2027/event/0D00654E9E6E583E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696598,
+        "url": "https://seatgeek.com/papa-roach-tickets/tampa-florida-midflorida-credit-union-amphitheatre-2027-05-15-7-pm/concert/18696598",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720846,
+        "url": "https://www.vividseats.com/papa-roach-tickets-tampa-midflorida-credit-union-amphitheatre-at-the-florida-state-fair-grounds-5-15-2027--concerts-hard-rock/production/7720846",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329288",
+        "url": "https://www.ticketnetwork.com/en/p/8329288",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_fBrhPOX",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-16T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-11T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329288",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-charlotte-g5evz_fsyvfcn",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Charlotte",
+    "country": "United States Of America",
+    "venue": "Truliant Amphitheater",
+    "datetime_iso": "2027-05-18T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D00654CF0054B6A",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-charlotte-north-carolina-05-18-2027/event/2D00654CF0054B6A",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/charlotte-north-carolina-truliant-amphitheater-2027-05-18-6-pm/concert/18696596",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-charlotte-truliant-amphitheater-5-18-2027--concerts-hard-rock/production/7720848",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-charlotte-north-carolina-05-18-2027/event/2D00654CF0054B6A",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D00654CF0054B6A",
+        "discovery_event_id": "G5eVZ_fSYvfcn",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-charlotte-north-carolina-05-18-2027/event/2D00654CF0054B6A",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696596,
+        "url": "https://seatgeek.com/papa-roach-tickets/charlotte-north-carolina-truliant-amphitheater-2027-05-18-6-pm/concert/18696596",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720848,
+        "url": "https://www.vividseats.com/papa-roach-tickets-charlotte-truliant-amphitheater-5-18-2027--concerts-hard-rock/production/7720848",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329292",
+        "url": "https://www.ticketnetwork.com/en/p/8329292",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329292",
+        "url": "https://www.ticketliquidator.com/tickets/8329292/Papa-Roach-tickets-Tue-May-18-2027-Truliant-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_fSYvfcn",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-21T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-14T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329292",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329292/Papa-Roach-tickets-Tue-May-18-2027-Truliant-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-baltimore-1avfz_fgkbyqeqg",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Baltimore",
+    "country": "United States Of America",
+    "venue": "The Paramount Baltimore",
+    "datetime_iso": "2027-05-19T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1500654EB076768C",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-baltimore-maryland-05-19-2027/event/1500654EB076768C",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/baltimore-maryland-the-paramount-baltimore-2027-05-19-7-pm/concert/18696599",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-baltimore-the-paramount-baltimore-5-19-2027/production/7720956",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-baltimore-maryland-05-19-2027/event/1500654EB076768C",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500654EB076768C",
+        "discovery_event_id": "1AvfZ_fGkBYqEQG",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-baltimore-maryland-05-19-2027/event/1500654EB076768C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696599,
+        "url": "https://seatgeek.com/papa-roach-tickets/baltimore-maryland-the-paramount-baltimore-2027-05-19-7-pm/concert/18696599",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720956,
+        "url": "https://www.vividseats.com/papa-roach-tickets-baltimore-the-paramount-baltimore-5-19-2027/production/7720956",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329294",
+        "url": "https://www.ticketnetwork.com/en/p/8329294",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329294",
+        "url": "https://www.ticketliquidator.com/tickets/8329294/Papa-Roach-tickets-Wed-May-19-2027-The-Paramount-Baltimore",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvfZ_fGkBYqEQG",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-22T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-15T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329294",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329294/Papa-Roach-tickets-Wed-May-19-2027-The-Paramount-Baltimore",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-brooklyn-1adzz_fgki_smi_",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Brooklyn",
+    "country": "United States Of America",
+    "venue": "Barclays Center",
+    "datetime_iso": "2027-05-21T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3000654A19CEEA19",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-brooklyn-new-york-05-21-2027/event/3000654A19CEEA19",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/brooklyn-new-york-barclays-center-2027-05-21-7-pm/concert/18696607",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-brooklyn-barclays-center-5-21-2027/production/7720966",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-brooklyn-new-york-05-21-2027/event/3000654A19CEEA19",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3000654A19CEEA19",
+        "discovery_event_id": "1AdZZ_fGkI_SmI_",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-brooklyn-new-york-05-21-2027/event/3000654A19CEEA19",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696607,
+        "url": "https://seatgeek.com/papa-roach-tickets/brooklyn-new-york-barclays-center-2027-05-21-7-pm/concert/18696607",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720966,
+        "url": "https://www.vividseats.com/papa-roach-tickets-brooklyn-barclays-center-5-21-2027/production/7720966",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329295",
+        "url": "https://www.ticketnetwork.com/en/p/8329295",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329295",
+        "url": "https://www.ticketliquidator.com/tickets/8329295/Papa-Roach-tickets-Fri-May-21-2027-Barclays-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677657",
+        "url": "https://www.stubhub.ie/papa-roach-brooklyn-tickets-5-21-2027/event/107677657",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AdZZ_fGkI_SmI_",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-17T16:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-21T23:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329295",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329295/Papa-Roach-tickets-Fri-May-21-2027-Barclays-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-brooklyn-tickets-5-21-2027/event/107677657",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-uncasville-g5vvz_fdusp0g",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Uncasville",
+    "country": "United States Of America",
+    "venue": "Mohegan Sun Arena",
+    "datetime_iso": "2027-05-22T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1D00654EF6C6590C",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-uncasville-connecticut-05-22-2027/event/1D00654EF6C6590C",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/uncasville-connecticut-mohegan-sun-arena-2027-05-22-7-pm/concert/18696608",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-uncasville-mohegan-sun-arena-ct-5-22-2027/production/7720960",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-uncasville-connecticut-05-22-2027/event/1D00654EF6C6590C",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1D00654EF6C6590C",
+        "discovery_event_id": "G5vVZ_fDUsP0G",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-uncasville-connecticut-05-22-2027/event/1D00654EF6C6590C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696608,
+        "url": "https://seatgeek.com/papa-roach-tickets/uncasville-connecticut-mohegan-sun-arena-2027-05-22-7-pm/concert/18696608",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720960,
+        "url": "https://www.vividseats.com/papa-roach-tickets-uncasville-mohegan-sun-arena-ct-5-22-2027/production/7720960",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329298",
+        "url": "https://www.ticketnetwork.com/en/p/8329298",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329298",
+        "url": "https://www.ticketliquidator.com/tickets/8329298/Papa-Roach-tickets-Sat-May-22-2027-Mohegan-Sun-Arena-CT",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vVZ_fDUsP0G",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-18T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329298",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329298/Papa-Roach-tickets-Sat-May-22-2027-Mohegan-Sun-Arena-CT",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-pittsburgh-1avbz_fgkuyniay",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Pittsburgh",
+    "country": "United States Of America",
+    "venue": "Citizens Live at The Wylie",
+    "datetime_iso": "2027-05-24T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1600654DB9AAC279",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-pittsburgh-pennsylvania-05-24-2027/event/1600654DB9AAC279",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/pittsburgh-pennsylvania-citizens-live-at-the-wylie-2027-05-24-7-pm/concert/18696611",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-pittsburgh-citizens-live-at-the-wylie-5-24-2027/production/7720972",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-pittsburgh-pennsylvania-05-24-2027/event/1600654DB9AAC279",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600654DB9AAC279",
+        "discovery_event_id": "1AvbZ_fGkUyniay",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-pittsburgh-pennsylvania-05-24-2027/event/1600654DB9AAC279",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696611,
+        "url": "https://seatgeek.com/papa-roach-tickets/pittsburgh-pennsylvania-citizens-live-at-the-wylie-2027-05-24-7-pm/concert/18696611",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720972,
+        "url": "https://www.vividseats.com/papa-roach-tickets-pittsburgh-citizens-live-at-the-wylie-5-24-2027/production/7720972",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329300",
+        "url": "https://www.ticketnetwork.com/en/p/8329300",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329300",
+        "url": "https://www.ticketliquidator.com/tickets/8329300/Papa-Roach-tickets-Mon-May-24-2027-Citizens-Live-at-The-Wylie",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_fGkUyniay",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-25T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-20T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329300",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329300/Papa-Roach-tickets-Mon-May-24-2027-Citizens-Live-at-The-Wylie",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-indianapolis-vv17fz_fgkshyvbz",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Indianapolis",
+    "country": "United States Of America",
+    "venue": "Everwise Amphitheater at White River State Park",
+    "datetime_iso": "2027-05-26T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0500654CDBC01EB8",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-indianapolis-indiana-05-26-2027/event/0500654CDBC01EB8",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-05-26-7-pm/concert/18696612",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-5-26-2027--concerts-hard-rock/production/7720854",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-indianapolis-indiana-05-26-2027/event/0500654CDBC01EB8",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0500654CDBC01EB8",
+        "discovery_event_id": "vv17fZ_fGkShYvBz",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-indianapolis-indiana-05-26-2027/event/0500654CDBC01EB8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696612,
+        "url": "https://seatgeek.com/papa-roach-tickets/indianapolis-indiana-everwise-amphitheater-at-white-river-state-park-2027-05-26-7-pm/concert/18696612",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720854,
+        "url": "https://www.vividseats.com/papa-roach-tickets-indianapolis-everwise-amphitheater-at-white-river-state-park-5-26-2027--concerts-hard-rock/production/7720854",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329301",
+        "url": "https://www.ticketnetwork.com/en/p/8329301",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329301",
+        "url": "https://www.ticketliquidator.com/tickets/8329301/Papa-Roach-tickets-Wed-May-26-2027-Everwise-Amphitheater-at-White-River-State-Park",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17fZ_fGkShYvBz",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-04-29T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-22T16:00:00Z"
+      },
+      {
+        "name": "T-Mobile® Concert Perks + Fast Lane",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-24T02:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329301",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329301/Papa-Roach-tickets-Wed-May-26-2027-Everwise-Amphitheater-at-White-River-State-Park",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-milwaukee-vv17jz_fgkui2pgv",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Milwaukee",
+    "country": "United States Of America",
+    "venue": "BMO Pavilion",
+    "datetime_iso": "2027-05-27T23:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0700654DA83D6334",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-milwaukee-wisconsin-05-27-2027/event/0700654DA83D6334",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/milwaukee-wisconsin-bmo-pavilion-2027-05-27-7-pm/concert/18696615",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-milwaukee-wisconsin-05-27-2027/event/0700654DA83D6334",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0700654DA83D6334",
+        "discovery_event_id": "vv17jZ_fGkUI2pGV",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-milwaukee-wisconsin-05-27-2027/event/0700654DA83D6334",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696615,
+        "url": "https://seatgeek.com/papa-roach-tickets/milwaukee-wisconsin-bmo-pavilion-2027-05-27-7-pm/concert/18696615",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329303",
+        "url": "https://www.ticketnetwork.com/en/p/8329303",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329303",
+        "url": "https://www.ticketliquidator.com/tickets/8329303/Papa-Roach-tickets-Thu-May-27-2027-BMO-Pavilion",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17jZ_fGkUI2pGV",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-14T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-23T17:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329303",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329303/Papa-Roach-tickets-Thu-May-27-2027-BMO-Pavilion",
+    "organizer_names": [
+      "FRANK PRODUCTIONS",
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-cincinnati-1avbz_fgknwrmji",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Cincinnati",
+    "country": "United States Of America",
+    "venue": "Riverbend Music Center",
+    "datetime_iso": "2027-05-29T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1600654ABD7B79A8",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cincinnati-ohio-05-29-2027/event/1600654ABD7B79A8",
+    "seatgeek_url": "",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-cincinnati-riverbend-music-center-5-29-2027/production/7720983",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cincinnati-ohio-05-29-2027/event/1600654ABD7B79A8",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1600654ABD7B79A8",
+        "discovery_event_id": "1AvbZ_fGknWrMJI",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cincinnati-ohio-05-29-2027/event/1600654ABD7B79A8",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": 7720983,
+        "url": "https://www.vividseats.com/papa-roach-tickets-cincinnati-riverbend-music-center-5-29-2027/production/7720983",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329305",
+        "url": "https://www.ticketnetwork.com/en/p/8329305",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329305",
+        "url": "https://www.ticketliquidator.com/tickets/8329305/Papa-Roach-tickets-Sat-May-29-2027-Riverbend-Music-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1AvbZ_fGknWrMJI",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-25T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329305",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329305/Papa-Roach-tickets-Sat-May-29-2027-Riverbend-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-clarkston-vv17oz_fgkt-mud4",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Clarkston",
+    "country": "United States Of America",
+    "venue": "Pine Knob Music Theatre",
+    "datetime_iso": "2027-05-30T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0800654FE1DF6ED5",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-clarkston-michigan-05-30-2027/event/0800654FE1DF6ED5",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/clarkston-michigan-pine-knob-music-theatre-2027-05-30-7-pm/concert/18696619",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-clarkston-pine-knob-music-theatre-5-30-2027--concerts-hard-rock/production/7720856",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-clarkston-michigan-05-30-2027/event/0800654FE1DF6ED5",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0800654FE1DF6ED5",
+        "discovery_event_id": "vv17OZ_fGkT-MUD4",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-clarkston-michigan-05-30-2027/event/0800654FE1DF6ED5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696619,
+        "url": "https://seatgeek.com/papa-roach-tickets/clarkston-michigan-pine-knob-music-theatre-2027-05-30-7-pm/concert/18696619",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720856,
+        "url": "https://www.vividseats.com/papa-roach-tickets-clarkston-pine-knob-music-theatre-5-30-2027--concerts-hard-rock/production/7720856",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329306",
+        "url": "https://www.ticketnetwork.com/en/p/8329306",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329306",
+        "url": "https://www.ticketliquidator.com/tickets/8329306/Papa-Roach-tickets-Sun-May-30-2027-Pine-Knob-Music-Theatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17OZ_fGkT-MUD4",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-01T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-26T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329306",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329306/Papa-Roach-tickets-Sun-May-30-2027-Pine-Knob-Music-Theatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-boston-vv177z_fgksvnem2",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "Leader Bank Pavilion",
+    "datetime_iso": "2027-06-02T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0100654CF4A82DCF",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-boston-massachusetts-06-02-2027/event/0100654CF4A82DCF",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/boston-massachusetts-leader-bank-pavilion-2027-06-02-7-pm/concert/18696620",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-boston-leader-bank-pavilion-6-2-2027/production/7720980",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-boston-massachusetts-06-02-2027/event/0100654CF4A82DCF",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100654CF4A82DCF",
+        "discovery_event_id": "vv177Z_fGkSVneM2",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-boston-massachusetts-06-02-2027/event/0100654CF4A82DCF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696620,
+        "url": "https://seatgeek.com/papa-roach-tickets/boston-massachusetts-leader-bank-pavilion-2027-06-02-7-pm/concert/18696620",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720980,
+        "url": "https://www.vividseats.com/papa-roach-tickets-boston-leader-bank-pavilion-6-2-2027/production/7720980",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329309",
+        "url": "https://www.ticketnetwork.com/en/p/8329309",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329309",
+        "url": "https://www.ticketliquidator.com/tickets/8329309/Papa-Roach-tickets-Wed-Jun-2-2027-Leader-Bank-Pavilion",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677626",
+        "url": "https://www.stubhub.ie/papa-roach-boston-tickets-6-2-2027/event/107677626",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_fGkSVneM2",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-05T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-29T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329309",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329309/Papa-Roach-tickets-Wed-Jun-2-2027-Leader-Bank-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-boston-tickets-6-2-2027/event/107677626",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-camden-vv17fz_fgkt9-2k3",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Camden",
+    "country": "United States Of America",
+    "venue": "Freedom Mortgage Pavilion",
+    "datetime_iso": "2027-06-03T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0200654FD784F192",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-camden-new-jersey-06-03-2027/event/0200654FD784F192",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-06-03-7-pm/concert/18696623",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-camden-freedom-mortgage-pavilion-6-3-2027/production/7721008",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-camden-new-jersey-06-03-2027/event/0200654FD784F192",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200654FD784F192",
+        "discovery_event_id": "vv17FZ_fGkT9-2k3",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-camden-new-jersey-06-03-2027/event/0200654FD784F192",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696623,
+        "url": "https://seatgeek.com/papa-roach-tickets/camden-new-jersey-freedom-mortgage-pavilion-2027-06-03-7-pm/concert/18696623",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721008,
+        "url": "https://www.vividseats.com/papa-roach-tickets-camden-freedom-mortgage-pavilion-6-3-2027/production/7721008",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329310",
+        "url": "https://www.ticketnetwork.com/en/p/8329310",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329310",
+        "url": "https://www.ticketliquidator.com/tickets/8329310/Papa-Roach-tickets-Thu-Jun-3-2027-Freedom-Mortgage-Pavilion",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_fGkT9-2k3",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-07T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-30T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329310",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329310/Papa-Roach-tickets-Thu-Jun-3-2027-Freedom-Mortgage-Pavilion",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-scranton-vv17fz_fgktbkra9",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Scranton",
+    "country": "United States Of America",
+    "venue": "The Pavilion at Montage Mountain",
+    "datetime_iso": "2027-06-05T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0200654FD81AF257",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-scranton-pennsylvania-06-05-2027/event/0200654FD81AF257",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/scranton-pennsylvania-the-pavilion-at-montage-mountain-2027-06-05-7-pm/concert/18696625",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-scranton-the-pavilion-at-montage-mountain-6-5-2027/production/7721004",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-scranton-pennsylvania-06-05-2027/event/0200654FD81AF257",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0200654FD81AF257",
+        "discovery_event_id": "vv17FZ_fGkTbkRa9",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-scranton-pennsylvania-06-05-2027/event/0200654FD81AF257",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696625,
+        "url": "https://seatgeek.com/papa-roach-tickets/scranton-pennsylvania-the-pavilion-at-montage-mountain-2027-06-05-7-pm/concert/18696625",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721004,
+        "url": "https://www.vividseats.com/papa-roach-tickets-scranton-the-pavilion-at-montage-mountain-6-5-2027/production/7721004",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329312",
+        "url": "https://www.ticketnetwork.com/en/p/8329312",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329312",
+        "url": "https://www.ticketliquidator.com/tickets/8329312/Papa-Roach-tickets-Sat-Jun-5-2027-The-Pavilion-At-Montage-Mountain",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17FZ_fGkTbkRa9",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-09T02:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-06-01T16:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329312",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329312/Papa-Roach-tickets-Sat-Jun-5-2027-The-Pavilion-At-Montage-Mountain",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-cuyahoga-falls-vv17fz_fgkt0ydgz",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Cuyahoga Falls",
+    "country": "United States Of America",
+    "venue": "Blossom Music Center",
+    "datetime_iso": "2027-06-06T23:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0500654FE4E43338",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cuyahoga-falls-ohio-06-06-2027/event/0500654FE4E43338",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-06-06-7-pm/concert/18696626",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-cuyahoga-falls-blossom-music-center-6-6-2027--concerts-hard-rock/production/7720858",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cuyahoga-falls-ohio-06-06-2027/event/0500654FE4E43338",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0500654FE4E43338",
+        "discovery_event_id": "vv17fZ_fGkT0ydGz",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-cuyahoga-falls-ohio-06-06-2027/event/0500654FE4E43338",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696626,
+        "url": "https://seatgeek.com/papa-roach-tickets/cuyahoga-falls-ohio-blossom-music-center-2027-06-06-7-pm/concert/18696626",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720858,
+        "url": "https://www.vividseats.com/papa-roach-tickets-cuyahoga-falls-blossom-music-center-6-6-2027--concerts-hard-rock/production/7720858",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329313",
+        "url": "https://www.ticketnetwork.com/en/p/8329313",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329313",
+        "url": "https://www.ticketliquidator.com/tickets/8329313/Papa-Roach-tickets-Sun-Jun-6-2027-Blossom-Music-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17fZ_fGkT0ydGz",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-05-09T02:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-06-02T16:00:00Z"
+      },
+      {
+        "name": "T-Mobile® Concert Perks + Fast Lane",
+        "start": "2026-10-23T14:00:00Z",
+        "end": "2027-06-04T03:59:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329313",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329313/Papa-Roach-tickets-Sun-Jun-6-2027-Blossom-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-chicago-vv178z_fgklipa1b",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Chicago",
+    "country": "United States Of America",
+    "venue": "The Pavilion at Northerly Island",
+    "datetime_iso": "2027-06-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0400654AE89492BA",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-chicago-illinois-06-08-2027/event/0400654AE89492BA",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/chicago-illinois-huntington-bank-pavilion-at-northerly-island-2027-06-08-6-45-pm/concert/18696629",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-chicago-huntington-bank-pavilion-at-northerly-island-6-8-2027/production/7721389",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-chicago-illinois-06-08-2027/event/0400654AE89492BA",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0400654AE89492BA",
+        "discovery_event_id": "vv178Z_fGklIPa1B",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-chicago-illinois-06-08-2027/event/0400654AE89492BA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696629,
+        "url": "https://seatgeek.com/papa-roach-tickets/chicago-illinois-huntington-bank-pavilion-at-northerly-island-2027-06-08-6-45-pm/concert/18696629",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721389,
+        "url": "https://www.vividseats.com/papa-roach-tickets-chicago-huntington-bank-pavilion-at-northerly-island-6-8-2027/production/7721389",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329316",
+        "url": "https://www.ticketnetwork.com/en/p/8329316",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329316",
+        "url": "https://www.ticketliquidator.com/tickets/8329316/Papa-Roach-tickets-Tue-Jun-8-2027-The-Pavilion-at-Northerly-Island",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677625",
+        "url": "https://www.stubhub.ie/papa-roach-chicago-tickets-6-8-2027/event/107677625",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv178Z_fGklIPa1B",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-12T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-06-04T17:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329316",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329316/Papa-Roach-tickets-Tue-Jun-8-2027-The-Pavilion-at-Northerly-Island",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-chicago-tickets-6-8-2027/event/107677625",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-maryland-heights-vv17bz_fgkmjnnxo",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise of the Roach w/ Ice Nine Kills & Ninth Key",
+    "city": "Maryland Heights",
+    "country": "United States Of America",
+    "venue": "Saint Louis Music Park",
+    "datetime_iso": "2027-06-09T23:45:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0600654DE6AA3F91",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-maryland-heights-missouri-06-09-2027/event/0600654DE6AA3F91",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/maryland-heights-missouri-saint-louis-music-park-2027-06-09-6-pm/concert/18696630",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-maryland-heights-saint-louis-music-park-6-9-2027/production/7721385",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-maryland-heights-missouri-06-09-2027/event/0600654DE6AA3F91",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0600654DE6AA3F91",
+        "discovery_event_id": "vv17bZ_fGkMJnNXo",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-maryland-heights-missouri-06-09-2027/event/0600654DE6AA3F91",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696630,
+        "url": "https://seatgeek.com/papa-roach-tickets/maryland-heights-missouri-saint-louis-music-park-2027-06-09-6-pm/concert/18696630",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721385,
+        "url": "https://www.vividseats.com/papa-roach-tickets-maryland-heights-saint-louis-music-park-6-9-2027/production/7721385",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329318",
+        "url": "https://www.ticketnetwork.com/en/p/8329318",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329318",
+        "url": "https://www.ticketliquidator.com/tickets/8329318/Papa-Roach-tickets-Wed-Jun-9-2027-Saint-Louis-Music-Park",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677622",
+        "url": "https://www.stubhub.ie/papa-roach-maryland-heights-tickets-6-9-2027/event/107677622",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv17bZ_fGkMJnNXo",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-11T03:00:00Z"
+      },
+      {
+        "name": "VIP Packages Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-06-05T17:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329318",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329318/Papa-Roach-tickets-Wed-Jun-9-2027-Saint-Louis-Music-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-maryland-heights-tickets-6-9-2027/event/107677622",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-austin-g5diz_fd7quuu",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "Moody Center ATX",
+    "datetime_iso": "2027-06-13T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A00654EC474DD8D",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-austin-texas-06-12-2027/event/3A00654EC474DD8D",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/austin-texas-moody-center-atx-2027-06-12-7-pm/concert/18696631",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-austin-moody-center-atx-6-12-2027--concerts-hard-rock/production/7720860",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-austin-texas-06-12-2027/event/3A00654EC474DD8D",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A00654EC474DD8D",
+        "discovery_event_id": "G5dIZ_fD7quUu",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-austin-texas-06-12-2027/event/3A00654EC474DD8D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696631,
+        "url": "https://seatgeek.com/papa-roach-tickets/austin-texas-moody-center-atx-2027-06-12-7-pm/concert/18696631",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720860,
+        "url": "https://www.vividseats.com/papa-roach-tickets-austin-moody-center-atx-6-12-2027--concerts-hard-rock/production/7720860",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329320",
+        "url": "https://www.ticketnetwork.com/en/p/8329320",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329320",
+        "url": "https://www.ticketliquidator.com/tickets/8329320/Papa-Roach-tickets-Sat-Jun-12-2027-Moody-Center-ATX",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677650",
+        "url": "https://www.stubhub.ie/papa-roach-austin-tickets-6-12-2027/event/107677650",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_fD7quUu",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Mastercard Preferred Tickets",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-16T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-06-08T17:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329320",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329320/Papa-Roach-tickets-Sat-Jun-12-2027-Moody-Center-ATX",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-austin-tickets-6-12-2027/event/107677650",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-the-woodlands-g5diz_fhh_mmy",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "The Woodlands",
+    "country": "United States Of America",
+    "venue": "The Cynthia Woods Mitchell Pavilion sponsored by Huntsman",
+    "datetime_iso": "2027-06-14T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A00654F1B677BB0",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-the-woodlands-texas-06-13-2027/event/3A00654F1B677BB0",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-06-13-7-pm/concert/18696635",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-the-woodlands-texas-06-13-2027/event/3A00654F1B677BB0",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A00654F1B677BB0",
+        "discovery_event_id": "G5dIZ_fHh_MmY",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-the-woodlands-texas-06-13-2027/event/3A00654F1B677BB0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696635,
+        "url": "https://seatgeek.com/papa-roach-tickets/the-woodlands-texas-the-cynthia-woods-mitchell-pavilion-presented-by-huntsman-2027-06-13-7-pm/concert/18696635",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329322",
+        "url": "https://www.ticketnetwork.com/en/p/8329322",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329322",
+        "url": "https://www.ticketliquidator.com/tickets/8329322/Papa-Roach-tickets-Sun-Jun-13-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677673",
+        "url": "https://www.stubhub.ie/papa-roach-the-woodlands-tickets-6-13-2027/event/107677673",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_fHh_MmY",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-05-18T03:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T15:00:00Z",
+        "end": "2027-06-09T17:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329322",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329322/Papa-Roach-tickets-Sun-Jun-13-2027-The-Cynthia-Woods-Mitchell-Pavilion",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-the-woodlands-tickets-6-13-2027/event/107677673",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-albuquerque-g5vzz_fd_3l24",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Albuquerque",
+    "country": "United States Of America",
+    "venue": "First Financial Credit Union Amphitheater",
+    "datetime_iso": "2027-06-16T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E00654ED94AB3D5",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-albuquerque-new-mexico-06-15-2027/event/1E00654ED94AB3D5",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-06-15-7-pm/concert/18696651",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-albuquerque-first-financial-credit-union-amphitheater-6-15-2027/production/7721433",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-albuquerque-new-mexico-06-15-2027/event/1E00654ED94AB3D5",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E00654ED94AB3D5",
+        "discovery_event_id": "G5vzZ_fD_3l24",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-albuquerque-new-mexico-06-15-2027/event/1E00654ED94AB3D5",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696651,
+        "url": "https://seatgeek.com/papa-roach-tickets/albuquerque-new-mexico-first-financial-credit-union-amphitheater-2027-06-15-7-pm/concert/18696651",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721433,
+        "url": "https://www.vividseats.com/papa-roach-tickets-albuquerque-first-financial-credit-union-amphitheater-6-15-2027/production/7721433",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329459",
+        "url": "https://www.ticketnetwork.com/en/p/8329459",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329459",
+        "url": "https://www.ticketliquidator.com/tickets/8329459/Papa-Roach-tickets-Tue-Jun-15-2027-First-Financial-Credit-Union-Amphitheater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_fD_3l24",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T16:00:00Z",
+        "end": "2027-05-16T04:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T16:00:00Z",
+        "end": "2027-06-11T18:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329459",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329459/Papa-Roach-tickets-Tue-Jun-15-2027-First-Financial-Credit-Union-Amphitheater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-phoenix-1av0z_fgkbmvkfr",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Phoenix",
+    "country": "United States Of America",
+    "venue": "Talking Stick Resort Amphitheatre",
+    "datetime_iso": "2027-06-17T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1900654EB704651E",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-phoenix-arizona-06-16-2027/event/1900654EB704651E",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-16-7-pm/concert/18696636",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-phoenix-talking-stick-resort-amphitheatre-6-16-2027--concerts-hard-rock/production/7720864",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-phoenix-arizona-06-16-2027/event/1900654EB704651E",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900654EB704651E",
+        "discovery_event_id": "1Av0Z_fGkBMvkfr",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-phoenix-arizona-06-16-2027/event/1900654EB704651E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696636,
+        "url": "https://seatgeek.com/papa-roach-tickets/phoenix-arizona-talking-stick-resort-amphitheatre-2027-06-16-7-pm/concert/18696636",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720864,
+        "url": "https://www.vividseats.com/papa-roach-tickets-phoenix-talking-stick-resort-amphitheatre-6-16-2027--concerts-hard-rock/production/7720864",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329323",
+        "url": "https://www.ticketnetwork.com/en/p/8329323",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329323",
+        "url": "https://www.ticketliquidator.com/tickets/8329323/Papa-Roach-tickets-Wed-Jun-16-2027-Talking-Stick-Resort-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av0Z_fGkBMvkfr",
+    "timezone": "America/Phoenix",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-05-17T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-12T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329323",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329323/Papa-Roach-tickets-Wed-Jun-16-2027-Talking-Stick-Resort-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-ontario-vv1aazk48gkegsi7e",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-06-19T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "09006550B5CEC127",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ontario-california-06-18-2027/event/09006550B5CEC127",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/ontario-california-toyota-arena-ontario-2027-06-18-7-pm/concert/18696638",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-ontario-toyota-arena---ca-6-18-2027/production/7721460",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ontario-california-06-18-2027/event/09006550B5CEC127",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006550B5CEC127",
+        "discovery_event_id": "vv1AaZk48GkegSi7E",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ontario-california-06-18-2027/event/09006550B5CEC127",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696638,
+        "url": "https://seatgeek.com/papa-roach-tickets/ontario-california-toyota-arena-ontario-2027-06-18-7-pm/concert/18696638",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721460,
+        "url": "https://www.vividseats.com/papa-roach-tickets-ontario-toyota-arena---ca-6-18-2027/production/7721460",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329325",
+        "url": "https://www.ticketnetwork.com/en/p/8329325",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329325",
+        "url": "https://www.ticketliquidator.com/tickets/8329325/Papa-Roach-tickets-Fri-Jun-18-2027-Toyota-Arena-Ontario",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677616",
+        "url": "https://www.stubhub.ie/papa-roach-ontario-tickets-6-18-2027/event/107677616",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZk48GkegSi7E",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-05-19T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-14T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329325",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329325/Papa-Roach-tickets-Fri-Jun-18-2027-Toyota-Arena-Ontario",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-ontario-tickets-6-18-2027/event/107677616",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-las-vegas-1ad0z_fgktuvqpi",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "PH Live at Planet Hollywood",
+    "datetime_iso": "2027-06-20T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3900654FF6D1A96C",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-las-vegas-nevada-06-19-2027/event/3900654FF6D1A96C",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/las-vegas-nevada-ph-live-at-planet-hollywood-2027-06-19-7-pm/concert/18696641",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-las-vegas-ph-live-at-planet-hollywood-6-19-2027/production/7721618",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-las-vegas-nevada-06-19-2027/event/3900654FF6D1A96C",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3900654FF6D1A96C",
+        "discovery_event_id": "1Ad0Z_fGkTUVQPi",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-las-vegas-nevada-06-19-2027/event/3900654FF6D1A96C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696641,
+        "url": "https://seatgeek.com/papa-roach-tickets/las-vegas-nevada-ph-live-at-planet-hollywood-2027-06-19-7-pm/concert/18696641",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721618,
+        "url": "https://www.vividseats.com/papa-roach-tickets-las-vegas-ph-live-at-planet-hollywood-6-19-2027/production/7721618",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329327",
+        "url": "https://www.ticketnetwork.com/en/p/8329327",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329327",
+        "url": "https://www.ticketliquidator.com/tickets/8329327/Papa-Roach-tickets-Sat-Jun-19-2027-PH-Live-At-Planet-Hollywood",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677641",
+        "url": "https://www.stubhub.ie/papa-roach-las-vegas-tickets-6-19-2027/event/107677641",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Ad0Z_fGkTUVQPi",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-15T19:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-20T04:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329327",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329327/Papa-Roach-tickets-Sat-Jun-19-2027-PH-Live-At-Planet-Hollywood",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-las-vegas-tickets-6-19-2027/event/107677641",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-morrison-z7r9jz1aa79a_",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Morrison",
+    "country": "United States Of America",
+    "venue": "Red Rocks Amphitheatre",
+    "datetime_iso": "2027-06-22T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AA79a_",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA79a_",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/morrison-colorado-red-rocks-amphitheatre-2027-06-21-7-pm/concert/18696653",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-morrison-red-rocks-amphitheatre-6-21-2027--concerts-hard-rock/production/7721038",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA79a_",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AA79a_",
+        "discovery_event_id": "Z7r9jZ1AA79a_",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AA79a_",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696653,
+        "url": "https://seatgeek.com/papa-roach-tickets/morrison-colorado-red-rocks-amphitheatre-2027-06-21-7-pm/concert/18696653",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721038,
+        "url": "https://www.vividseats.com/papa-roach-tickets-morrison-red-rocks-amphitheatre-6-21-2027--concerts-hard-rock/production/7721038",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329455",
+        "url": "https://www.ticketnetwork.com/en/p/8329455",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329455",
+        "url": "https://www.ticketliquidator.com/tickets/8329455/Papa-Roach-tickets-Mon-Jun-21-2027-Red-Rocks-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107685248",
+        "url": "https://www.stubhub.ie/papa-roach-morrison-tickets-6-21-2027/event/107685248",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AA79a_",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329455",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329455/Papa-Roach-tickets-Mon-Jun-21-2027-Red-Rocks-Amphitheatre",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-morrison-tickets-6-21-2027/event/107685248",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-west-valley-city-g5vzz_fbr66qh",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "West Valley City",
+    "country": "United States Of America",
+    "venue": "Utah First Credit Union Amphitheatre",
+    "datetime_iso": "2027-06-23T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E00654EAF1C775B",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-west-valley-city-utah-06-22-2027/event/1E00654EAF1C775B",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-west-valley-city-utah-06-22-2027/event/1E00654EAF1C775B",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E00654EAF1C775B",
+        "discovery_event_id": "G5vzZ_fBR66qh",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-west-valley-city-utah-06-22-2027/event/1E00654EAF1C775B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329328",
+        "url": "https://www.ticketnetwork.com/en/p/8329328",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329328",
+        "url": "https://www.ticketliquidator.com/tickets/8329328/Papa-Roach-tickets-Tue-Jun-22-2027-Utah-First-Credit-Union-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_fBR66qh",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T16:00:00Z",
+        "end": "2027-06-18T18:00:00Z"
+      },
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T16:00:00Z",
+        "end": "2027-06-20T04:00:00Z"
+      },
+      {
+        "name": "T-Mobile® Concert Perks + Fast Lane",
+        "start": "2026-10-23T16:00:00Z",
+        "end": "2027-06-20T04:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329328",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329328/Papa-Roach-tickets-Tue-Jun-22-2027-Utah-First-Credit-Union-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-sacramento-g5vyz_fmwflzm",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Sacramento",
+    "country": "United States Of America",
+    "venue": "Golden 1 Center",
+    "datetime_iso": "2027-06-25T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C00654DFD52BE37",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-sacramento-california-06-24-2027/event/1C00654DFD52BE37",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/sacramento-california-golden-1-center-2027-06-24-7-pm/concert/18696644",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-sacramento-golden-1-center-6-24-2027/production/7720970",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-sacramento-california-06-24-2027/event/1C00654DFD52BE37",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C00654DFD52BE37",
+        "discovery_event_id": "G5vYZ_fMWflzM",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-sacramento-california-06-24-2027/event/1C00654DFD52BE37",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696644,
+        "url": "https://seatgeek.com/papa-roach-tickets/sacramento-california-golden-1-center-2027-06-24-7-pm/concert/18696644",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720970,
+        "url": "https://www.vividseats.com/papa-roach-tickets-sacramento-golden-1-center-6-24-2027/production/7720970",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329329",
+        "url": "https://www.ticketnetwork.com/en/p/8329329",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329329",
+        "url": "https://www.ticketliquidator.com/tickets/8329329/Papa-Roach-tickets-Thu-Jun-24-2027-Golden-1-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107677687",
+        "url": "https://www.stubhub.ie/papa-roach-sacramento-tickets-6-24-2027/event/107677687",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_fMWflzM",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-05-25T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-20T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329329",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329329/Papa-Roach-tickets-Thu-Jun-24-2027-Golden-1-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/papa-roach-sacramento-tickets-6-24-2027/event/107677687",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-ridgefield-vvg1hz_fumy6yd",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Ridgefield",
+    "country": "United States Of America",
+    "venue": "Cascades Amphitheater",
+    "datetime_iso": "2027-06-27T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0F00654DAEE47E43",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ridgefield-washington-06-26-2027/event/0F00654DAEE47E43",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/ridgefield-washington-cascades-amphitheater-2027-06-26-7-pm/concert/18696646",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-ridgefield-cascades-amphitheater-6-26-2027/production/7721494",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ridgefield-washington-06-26-2027/event/0F00654DAEE47E43",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F00654DAEE47E43",
+        "discovery_event_id": "vvG1HZ_fUmy6yd",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-ridgefield-washington-06-26-2027/event/0F00654DAEE47E43",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696646,
+        "url": "https://seatgeek.com/papa-roach-tickets/ridgefield-washington-cascades-amphitheater-2027-06-26-7-pm/concert/18696646",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7721494,
+        "url": "https://www.vividseats.com/papa-roach-tickets-ridgefield-cascades-amphitheater-6-26-2027/production/7721494",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329331",
+        "url": "https://www.ticketnetwork.com/en/p/8329331",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329331",
+        "url": "https://www.ticketliquidator.com/tickets/8329331/Papa-Roach-tickets-Sat-Jun-26-2027-Cascades-Amphitheater-WA",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_fUmy6yd",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-05-30T05:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-22T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329331",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329331/Papa-Roach-tickets-Sat-Jun-26-2027-Cascades-Amphitheater-WA",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  },
+  {
+    "id": "tm-papa-roach-2027-auburn-vvg1hz_fhjlpbh",
+    "artist_slug": "papa-roach",
+    "artist_name": "Papa Roach",
+    "event_name": "Papa Roach: Rise Of The Roach Tour W/ Ice Nine Kills & Ninth Key",
+    "city": "Auburn",
+    "country": "United States Of America",
+    "venue": "White River Amphitheatre",
+    "datetime_iso": "2027-06-28T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0F00654F267D663C",
+    "ticketmaster_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-auburn-washington-06-27-2027/event/0F00654F267D663C",
+    "seatgeek_url": "https://seatgeek.com/papa-roach-tickets/auburn-washington-white-river-amphitheatre-2027-06-27-7-pm/concert/18696649",
+    "vividseats_url": "https://www.vividseats.com/papa-roach-tickets-auburn-white-river-amphitheatre-6-27-2027/production/7720992",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-auburn-washington-06-27-2027/event/0F00654F267D663C",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0F00654F267D663C",
+        "discovery_event_id": "vvG1HZ_fHJLpbH",
+        "url": "https://www.ticketmaster.com/papa-roach-rise-of-the-roach-auburn-washington-06-27-2027/event/0F00654F267D663C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696649,
+        "url": "https://seatgeek.com/papa-roach-tickets/auburn-washington-white-river-amphitheatre-2027-06-27-7-pm/concert/18696649",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720992,
+        "url": "https://www.vividseats.com/papa-roach-tickets-auburn-white-river-amphitheatre-6-27-2027/production/7720992",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329332",
+        "url": "https://www.ticketnetwork.com/en/p/8329332",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329332",
+        "url": "https://www.ticketliquidator.com/tickets/8329332/Papa-Roach-tickets-Sun-Jun-27-2027-White-River-Amphitheatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1HZ_fHJLpbH",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Citi® Cardmember Preferred Tickets",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-23T19:00:00Z"
+      },
+      {
+        "name": "VIP Package Onsale",
+        "start": "2026-10-23T17:00:00Z",
+        "end": "2027-06-23T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329332",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329332/Papa-Roach-tickets-Sun-Jun-27-2027-White-River-Amphitheatre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
+  }
+]

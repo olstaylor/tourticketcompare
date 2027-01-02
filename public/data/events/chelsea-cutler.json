@@ -111,7 +111,7 @@
         "event_id": 18639172,
         "url": "https://seatgeek.com/chelsea-cutler-tickets/charlotte-north-carolina-the-fillmore-charlotte-2027-02-05-8-pm/concert/18639172",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1186,7 +1186,7 @@
         "event_id": 18639212,
         "url": "https://seatgeek.com/chelsea-cutler-tickets/boise-idaho-knitting-factory-concert-house-boise-2027-03-10-7-pm/concert/18639212",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1643,7 +1643,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAe_Gp",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_Gp",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/chelsea-cutler-tickets/san-francisco-california-the-midway-sf-2027-03-06-8-pm/concert/19145390",
     "vividseats_url": "https://www.vividseats.com/chelsea-cutler-tickets-san-francisco-the-midway---san-francisco-3-6-2027/production/7657740",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAe_Gp",
@@ -1659,11 +1659,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 19145390,
+        "url": "https://seatgeek.com/chelsea-cutler-tickets/san-francisco-california-the-midway-sf-2027-03-06-8-pm/concert/19145390",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7657740,
@@ -1731,7 +1731,7 @@
         "event_id": 18639209,
         "url": "https://seatgeek.com/chelsea-cutler-tickets/salt-lake-city-utah-rockwell-at-the-complex-2027-03-09-7-pm/concert/18639209",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1800,7 +1800,7 @@
         "event_id": 18639214,
         "url": "https://seatgeek.com/chelsea-cutler-tickets/seattle-washington-showbox-sodo-2027-03-12-7-pm/concert/18639214",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1869,7 +1869,7 @@
         "event_id": 18639215,
         "url": "https://seatgeek.com/chelsea-cutler-tickets/portland-oregon-roseland-theater-2027-03-13-7-pm/concert/18639215",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {

@@ -1011,7 +1011,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1A7-Y8-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Y8-",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/oxford-mississippi-sjb-pavilion-at-ole-miss-2027-04-10-7-pm/concert/18122597",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Y8-",
@@ -1027,11 +1027,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18122597,
+        "url": "https://seatgeek.com/gavin-adcock-tickets/oxford-mississippi-sjb-pavilion-at-ole-miss-2027-04-10-7-pm/concert/18122597",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1181,7 +1181,7 @@
         "event_id": 18676336,
         "url": "https://seatgeek.com/gavin-adcock-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-05-01-7-pm/concert/18676336",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {

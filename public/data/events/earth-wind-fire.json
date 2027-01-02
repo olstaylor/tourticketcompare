@@ -813,7 +813,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAea-g",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea-g",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/west-palm-beach-florida-kravis-center-dreyfoos-hall-2027-03-06-7-pm/concert/18689366",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-west-palm-beach-kravis-center---dreyfoos-hall-3-6-2027--concerts-rb/production/7547310",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea-g",
     "last_verified_at": "2026-11-07",
@@ -835,11 +835,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7547310,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-west-palm-beach-kravis-center---dreyfoos-hall-3-6-2027--concerts-rb/production/7547310",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

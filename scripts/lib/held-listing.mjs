@@ -17,12 +17,14 @@ export function listingHolders(events, lane, urlField) {
 
 // `storedFailed`: this row's own stored link was checked and is not this show. It must not stay published
 // just because its replacement is taken, so the row is cleared rather than left alone.
-export function refuseHeldListing(outcome, eventId, holders, { storedFailed = false } = {}) {
-  if (outcome.action !== "add" && outcome.action !== "correct") return outcome;
-  const id = String(outcome.sku ?? outcome.seatgeekId ?? "") || urlId(outcome.url);
+// `addOnly`: the caller never withdraws a stored link, so a row it would clear still holds its listing.
+export function refuseHeldListing(outcome, eventId, holders, { storedFailed = false, addOnly = false } = {}) {
+  let result = outcome;
+  const writes = outcome.action === "add" || outcome.action === "correct";
+  const id = writes ? String(outcome.sku ?? outcome.seatgeekId ?? "") || urlId(outcome.url) : "";
   const holder = holders.get(id);
-  if (holder && holder !== eventId) {
-    return {
+  if (writes && holder && holder !== eventId) {
+    result = {
       ...outcome,
       action: outcome.action === "correct" && storedFailed ? "clear" : "conflict",
       url: "",
@@ -30,8 +32,11 @@ export function refuseHeldListing(outcome, eventId, holders, { storedFailed = fa
       notes: [...outcome.notes, `listing ${id} already linked to ${holder}: likely one show listed twice`]
     };
   }
-  // A corrected row lets go of the listing it held, so the right show can take it in the same run.
-  for (const [held, by] of holders) if (by === eventId) holders.delete(held);
-  holders.set(id, eventId);
-  return outcome;
+  // A row that is corrected or cleared lets go of its old listing, so the right show can take it in the same run.
+  const withdrawn = (result.action === "clear" || result.action === "unverify") && !addOnly;
+  if (withdrawn || result.action === "add" || result.action === "correct") {
+    for (const [held, by] of holders) if (by === eventId) holders.delete(held);
+  }
+  if (result.action === "add" || result.action === "correct") holders.set(id, eventId);
+  return result;
 }

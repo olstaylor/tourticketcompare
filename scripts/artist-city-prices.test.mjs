@@ -912,6 +912,10 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     // sellers' nights once it is outside the US and Canada, and the page says so.
     const vividAlone = text(panelOf((await render(artistPath, { events: abroad })).main));
     assert(/USD 182/.test(vividAlone) && !/USD 145/.test(vividAlone) && /Vivid Seats prices outside the US and Canada are left out/.test(vividAlone), `a Vivid Seats-only night abroad is not the cheapest (got ${vividAlone.slice(0, 400)})`);
+    // With one comparable night left, no night or chart key may say "cheapest".
+    const pairRows = PRICE_ROWS.filter((row) => row.event_id === SOLO.id || (row.event_id === RUN_A.id && row.provider === "ticketnetwork"));
+    const pair = (await render(artistPath, { events: EVENTS.map((event) => ({ ...event, country: "United Kingdom" })), priceRows: pairRows })).main;
+    assert(/Price we found/.test(text(panelOf(pair))) && !/<small>Cheapest<\/small>|Cheapest night|class="best/.test(pair), "one comparable night is not labelled cheapest anywhere on the page");
     const abroadRow = { ...PRICE_ROWS.find((row) => row.provider === "ticketnetwork"), event_id: cheapestId, low_price: 150 };
     const regionalPanel = panelOf((await render(artistPath, { events: abroad, priceRows: [...PRICE_ROWS, abroadRow] })).main);
     const ids = showIdsOf(regionalPanel);
@@ -1249,6 +1253,9 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(page.status === 200 && /USD 210/.test(card) && !/USD 182/.test(card), `the card names the cheapest comparable seller (got ${page.status} ${card.slice(0, 300)})`);
   assert(/Vivid Seats prices outside the US and Canada are left out/.test(card), "and says a lower Vivid Seats price is left out");
   assert(!/182/.test(page.description), `the search description agrees with the card (got ${page.description})`);
+  const first = await render(cityPath, { events: abroad, priceRows: PRICE_ROWS.filter((row) => !(row.event_id === RUN_A.id && row.provider === "ticketnetwork")) });
+  const firstCard = text((first.main.match(/<section class="cheap[\s\S]*?<\/section>/) || [])[0] || "");
+  assert(/Price we found USD 240/.test(firstCard) && !/182/.test(first.description) && !/<small>Cheapest<\/small>/.test(first.main), `a first date priced by Vivid Seats alone is not quoted against the card (got ${first.description} | ${firstCard.slice(0, 120)})`);
 }
 
 // A price guide applies the same rule to its cheapest date.

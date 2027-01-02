@@ -67,6 +67,7 @@ import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { eventInstantMs } from "./lib/event-local-date.mjs";
 import { eventMatchesArtistFilter } from "./lib/artist-filter.mjs";
+import { cityMatches as sharedCityMatches } from "./sync-impact-marketplace-events.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
@@ -144,26 +145,11 @@ function candidateInstantMs(candidate) {
   return Number.isNaN(parsed.getTime()) ? null : parsed.getTime();
 }
 
-const METRO_PAIRS = new Set([
-  "new york|east rutherford", "east rutherford|new york",
-  "los angeles|inglewood", "inglewood|los angeles",
-  "san francisco|santa clara", "santa clara|san francisco",
-  "dallas|arlington", "arlington|dallas",
-  "miami|miami gardens", "miami gardens|miami",
-  "boston|foxborough", "foxborough|boston",
-  "phoenix|glendale", "glendale|phoenix",
-  "washington|landover", "landover|washington",
-  "belmont park|elmont", "elmont|belmont park"
-]);
-
+// The town-name table is shared with the resale-catalog sync: this lane's own short copy knew 9 pairs, so
+// Citi Field ("Queens" / "Flushing") and every "Saint" / "St." show went without a SeatGeek link (2027-01-02).
 function cityMatches(eventCity, candidate) {
-  const eventNorm = normalizeText(eventCity);
-  if (!eventNorm) return false;
-  const candidateNorm = normalizeText(candidate?.venue?.city || "");
-  const displayNorm = normalizeText(candidate?.venue?.display_location || "");
-  if (candidateNorm && eventNorm === candidateNorm) return true;
-  if (displayNorm && displayNorm.includes(eventNorm)) return true;
-  return Boolean(candidateNorm && METRO_PAIRS.has(`${eventNorm}|${candidateNorm}`));
+  if (!normalizeText(eventCity)) return false;
+  return [candidate?.venue?.city, candidate?.venue?.display_location].some((place) => Boolean(normalizeText(place)) && sharedCityMatches(place, eventCity));
 }
 
 function textTokens(value) {
@@ -585,6 +571,11 @@ function selfTest() {
     "metro city accepted",
     evaluateCandidate({ city: "Inglewood", venue: "Kia Forum" }, { ...dec20LocalListing, venue: { name: "Kia Forum", city: "Los Angeles", display_location: "Los Angeles, CA" } }, pid, Date.parse("2026-12-21T03:00:00Z")).ok
   );
+  const at = (city, venue, sgCity, sgVenue) => evaluateCandidate({ city, venue }, { ...dec20LocalListing, venue: { name: sgVenue, city: sgCity, display_location: `${sgCity}, XX` } }, pid, Date.parse("2026-12-21T03:00:00Z")).ok;
+  assert("a venue filed under its own town matches (Citi Field)", at("Queens", "Citi Field", "Flushing", "Citi Field"));
+  assert("Saint and St. are one city", at("Saint Louis", "Chaifetz Arena", "St. Louis", "Chaifetz Arena"));
+  assert("a neighbouring town with a different venue is still rejected", !at("Queens", "Citi Field", "Flushing", "Forest Hills Stadium"));
+  assert("an unlisted town is still rejected, even at a same-named venue", !at("Catoosa", "Hard Rock Live Tulsa", "Hollywood", "Hard Rock Live - Hollywood"));
   assert("cancelled status rejected", !evaluateCandidate(dec19Row, { ...dec20LocalListing, status: "cancelled" }, pid, Date.parse("2026-12-21T03:00:00Z")).ok);
   // Same city + same night at a DIFFERENT venue must not verify.
   const otherVenue = { ...dec20LocalListing, venue: { ...dec20LocalListing.venue, name: "Allegiant Stadium" } };

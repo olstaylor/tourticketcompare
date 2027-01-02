@@ -138,12 +138,20 @@ const METROS = new Map([
   // Melbourne's Marvel Stadium, Greenwich the O2's borough, Elmont UBS Arena).
   ["docklands", ["melbourne"]], ["west melbourne", ["melbourne"]], ["greenwich", ["london"]],
   ["munich", ["munchen"]], ["warsaw", ["warszawa"]], ["merksem antwerpen", ["antwerp", "antwerpen"]],
-  ["belmont park", ["elmont"]], ["wisconsin dells", ["lake delton"]], ["west valley city", ["salt lake city"]],
+  ["belmont park", ["elmont"]], ["elmont", ["belmont park"]], ["wisconsin dells", ["lake delton"]], ["west valley city", ["salt lake city"]],
   ["the woodlands", ["spring"]], ["stevenage", ["knebworth"]], ["south bend", ["notre dame"]],
   ["forest brussels", ["brussels", "bruxelles"]], ["praha 9", ["prague"]], ["praha", ["prague"]],
   ["milton", ["brisbane"]], ["millvale", ["pittsburgh"]], ["co meath", ["meath"]],
   // Added 2026-12-19: Ticketmaster uses the Italian "Milano"; TicketNetwork prints "Milan" (aespa and Cage The Elephant, Unipol Dome / Fabrique).
-  ["milano", ["milan"]]
+  ["milano", ["milan"]],
+  // Added 2027-01-02: SeatGeek files these venues under the town they stand in (or the next one over) where
+  // Ticketmaster names the city. Each was read on both sides for the same act, venue and minute: Citi Field,
+  // Hollywood Bowl and Palladium, Morton Amphitheater, The Factory, Acrisure Arena, Fiddler's Green,
+  // the Ole Miss pavilion, Hampton Beach Casino Ballroom, New Barn Theatre, the Lake Tahoe Amphitheatre.
+  ["queens", ["flushing"]], ["hollywood", ["los angeles"]], ["kansas city", ["riverside"]],
+  ["saint louis", ["chesterfield"]], ["st louis", ["chesterfield"]], ["palm desert", ["thousand palms"]],
+  ["englewood", ["greenwood village"]], ["university", ["oxford"]], ["hampton beach", ["hampton"]],
+  ["mount vernon", ["renfro valley"]], ["lake tahoe", ["stateline"]]
 ]);
 
 // "Saint Louis" and "St. Louis" are one city; sellers use either.

@@ -50,7 +50,8 @@ export function normalizeCountry(value) {
 // folded into their metro for city grouping, slugs and labels only; event
 // records keep the city Ticketmaster gave, so venue pages and event cards are
 // unchanged. Keyed by lower-cased "city|normalised country". Add a suburb here
-// only when it sits inside that metro's own urban area.
+// only when it sits inside that metro's own urban area, or a spelling only when
+// it is certainly the same city.
 const METRO_CITY_ALIASES = new Map([
   ["docklands|australia", "Melbourne"],
   ["west melbourne|australia", "Melbourne"],
@@ -59,7 +60,34 @@ const METRO_CITY_ALIASES = new Map([
   ["burswood|australia", "Perth"],
   ["mt claremont|australia", "Perth"],
   ["milton|australia", "Brisbane"],
-  ["torrensville|australia", "Adelaide"]
+  ["torrensville|australia", "Adelaide"],
+  ["bowen hills|australia", "Brisbane"],
+  ["caversham|australia", "Perth"],
+  ["east perth|australia", "Perth"],
+  ["flemington|australia", "Melbourne"],
+  ["linlithgow ave|australia", "Melbourne"],
+  ["south yarra|australia", "Melbourne"],
+  ["southbank|australia", "Melbourne"],
+  ["west footscray|australia", "Melbourne"],
+  ["new town|australia", "Hobart"],
+  ["westcourt|australia", "Cairns"],
+  // The same city written another way (district numbers, local labels, a
+  // typo, "St." for "Saint").
+  ["co. dublin|ireland", "Dublin"],
+  ["tramore rd cork|ireland", "Cork"],
+  ["limerick city|ireland", "Limerick"],
+  ["wellington central|new zealand", "Wellington"],
+  ["praha 1|czech republic", "Prague"],
+  ["praha 5|czech republic", "Prague"],
+  ["praha 7|czech republic", "Prague"],
+  ["praha 8|czech republic", "Prague"],
+  ["praha 9|czech republic", "Prague"],
+  ["københavn sv|denmark", "Copenhagen"],
+  ["københavn v|denmark", "Copenhagen"],
+  ["méxico|mexico", "Ciudad de México"],
+  ["ft lauderdale|united states", "Fort Lauderdale"],
+  ["st. paul|united states", "Saint Paul"],
+  ["rapid ciy|united states", "Rapid City"]
 ]);
 
 export function metroCity(city, country) {

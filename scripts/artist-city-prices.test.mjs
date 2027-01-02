@@ -908,7 +908,12 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     assert(!/US and Canada/.test(basePanel), "an all-US board needs no regional line");
     const [cheapestId] = showIdsOf(basePanel);
     const abroad = EVENTS.map((event) => (String(event.id) === cheapestId ? { ...event, country: "United Kingdom" } : event));
-    const regionalPanel = panelOf((await render(artistPath, { events: abroad })).main);
+    // Priced by Vivid Seats alone, that night is not ranked against other
+    // sellers' nights once it is outside the US and Canada, and the page says so.
+    const vividAlone = text(panelOf((await render(artistPath, { events: abroad })).main));
+    assert(/USD 182/.test(vividAlone) && !/USD 145/.test(vividAlone) && /Vivid Seats prices outside the US and Canada are left out/.test(vividAlone), `a Vivid Seats-only night abroad is not the cheapest (got ${vividAlone.slice(0, 400)})`);
+    const abroadRow = { ...PRICE_ROWS.find((row) => row.provider === "ticketnetwork"), event_id: cheapestId, low_price: 150 };
+    const regionalPanel = panelOf((await render(artistPath, { events: abroad, priceRows: [...PRICE_ROWS, abroadRow] })).main);
     const ids = showIdsOf(regionalPanel);
     assert(/Lowest of \d+ priced nights on the sites we check\./.test(text(regionalPanel)) && /US and Canada: USD/.test(text(regionalPanel)), `a non-US cheapest date gains a US and Canada line (got ${text(regionalPanel).slice(0, 400)})`);
     assert(ids.length === 1 && ids[0] === cheapestId, `the one tracked button is the cheapest night's own (got ${ids})`);

@@ -1484,7 +1484,7 @@
     "vividseats_url": "https://www.vividseats.com/lord-huron-tickets-seattle-paramount-theatre-seattle-1-8-2027--concerts-country-and-folk/production/7382486",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/an-evening-with-lord-huron-seattle-washington-01-08-2027/event/0F0064FFE1DB3B5C",
-    "last_verified_at": "2026-12-05",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1536,18 +1536,6 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180389",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180389/Lord-Huron-tickets-Fri-Jan-8-2027-Paramount-Theatre-Seattle",
-    "presales": [
-      {
-        "name": "VIP Package Onsale",
-        "start": "2026-08-07T17:00:00Z",
-        "end": "2027-01-02T06:00:00Z"
-      },
-      {
-        "name": "Single Seat Offer",
-        "start": "2026-12-04T20:00:00Z",
-        "end": "2027-01-02T03:00:00Z"
-      }
-    ],
     "ticket_limit": 4,
     "genre": "Rock"
   },

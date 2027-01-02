@@ -56,8 +56,9 @@ export const CITY_MIN_COMPARABLE_SHOWS = 5;
 // city or releasing one) needs the owner's OK in a reviewed PR.
 // 2 Jan 2027 addition (owner decision 2026-12-21, conditional on the 2 Jan read): pages
 // from the 21 Dec weak-page review that still met the pre-set test on 2 Jan 2027
-// (under 5 Search Console impressions in 3 months and under 2 in 28 days, no Google
-// click, no human seller click since 1 Sep, no matched sale, no new dates). Evidence:
+// (under 5 Search Console impressions in 3 months and under 2 in 28 days, under 2
+// Bing impressions in 28 days, no real search visit from any engine since 2 Oct, no
+// human seller click since 1 Sep, no matched sale, no new dates). Evidence:
 // project files seo/weak-pages-2027-01-02/.
 export const CITY_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
   "albuquerque-united-states",
@@ -112,8 +113,9 @@ export const VENUE_MIN_COMPARABLE_SHOWS = 4;
 // pages stay reachable. Frozen: changes need the owner's OK in a reviewed PR.
 // 2 Jan 2027 addition (owner decision 2026-12-21, conditional on the 2 Jan read): pages
 // from the 21 Dec weak-page review that still met the pre-set test on 2 Jan 2027
-// (under 5 Search Console impressions in 3 months and under 2 in 28 days, no Google
-// click, no human seller click since 1 Sep, no matched sale, no new dates). Evidence:
+// (under 5 Search Console impressions in 3 months and under 2 in 28 days, under 2
+// Bing impressions in 28 days, no real search visit from any engine since 2 Oct, no
+// human seller click since 1 Sep, no matched sale, no new dates). Evidence:
 // project files seo/weak-pages-2027-01-02/.
 export const VENUE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
   "allianz-arena-munich",
@@ -135,7 +137,6 @@ export const VENUE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
   "desert-diamond-arena-glendale",
   "eaglebank-arena-fairfax",
   "encore-theater-at-wynn-las-vegas-las-vegas",
-  "ernst-happel-stadion-vienna",
   "estadi-ol-mpic-lluis-companys-barcelona",
   "estadio-gnp-seguros-ciudad-de-m-xico",
   "eventim-apollo-london",
@@ -203,7 +204,6 @@ export const VENUE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
   "smoothie-king-center-new-orleans",
   "sofi-stadium-inglewood",
   "sphere-las-vegas",
-  "stage-ae-pittsburgh",
   "t-mobile-arena-las-vegas",
   "target-center-minneapolis",
   "tennessee-theatre-knoxville",
@@ -217,7 +217,6 @@ export const VENUE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
   "the-fillmore-miami-beach-at-jackie-gleason-theater-miami-beach",
   "the-fillmore-san-francisco",
   "the-paramount-in-concert-with-northwell-huntington",
-  "the-piece-hall-halifax",
   "the-plaza-theatre-performing-arts-center-el-paso",
   "the-sound-del-mar",
   "the-theater-at-mgm-national-harbor-national-harbor",
@@ -254,8 +253,9 @@ export const PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS = Object.freeze(new Set([
 // in a reviewed PR. List and evidence: project files seo/quality-check-2026-12-19/.
 // 2 Jan 2027 addition (owner decision 2026-12-21, conditional on the 2 Jan read): pages
 // from the 21 Dec weak-page review that still met the pre-set test on 2 Jan 2027
-// (under 5 Search Console impressions in 3 months and under 2 in 28 days, no Google
-// click, no human seller click since 1 Sep, no matched sale, no new dates). Evidence:
+// (under 5 Search Console impressions in 3 months and under 2 in 28 days, under 2
+// Bing impressions in 28 days, no real search visit from any engine since 2 Oct, no
+// human seller click since 1 Sep, no matched sale, no new dates). Evidence:
 // project files seo/weak-pages-2027-01-02/.
 export const ARTIST_CITY_SEARCH_HOLDOUT_KEYS = Object.freeze(new Set([
   "a-boogie-wit-da-hoodie/london-united-kingdom",
@@ -421,7 +421,6 @@ export const ARTIST_CITY_SEARCH_HOLDOUT_KEYS = Object.freeze(new Set([
   "stella-lefty/nashville-united-states",
   "sting/las-vegas-united-states",
   "stray-kids/arnhem-netherlands",
-  "sylvan-esso/denver-united-states",
   "sylvan-esso/portland-united-states",
   "tame-impala/ciudad-de-m-xico-mexico",
   "tame-impala/london-united-kingdom",
@@ -489,8 +488,6 @@ export const ARTIST_CITY_MIN_SHOWS = 2;
 // seo/weak-pages-2027-01-02/.
 export const CANONICAL_TWIN_PATHS = Object.freeze(new Map([
   ["/cities/asheville-united-states", "/venues/harrah-s-cherokee-center-asheville-asheville"],
-  ["/cities/merksem-antwerpen-belgium", "/venues/afas-dome-merksem-antwerpen"],
-  ["/cities/stockholm-sweden", "/venues/strawberry-arena-stockholm"],
   ["/venues/westgate-las-vegas-international-theater-las-vegas", "/artists/barry-manilow/tickets/las-vegas-united-states"]
 ]));
 
@@ -498,7 +495,7 @@ export function canonicalTwinTarget(path) {
   return CANONICAL_TWIN_PATHS.get(String(path || "")) || "";
 }
 
-// 2 Jan 2027: the 48 keys moved to ARTIST_CITY_SEARCH_HOLDOUT_KEYS were taken out of
+// 2 Jan 2027: the 47 keys moved to ARTIST_CITY_SEARCH_HOLDOUT_KEYS were taken out of
 // this set, so the two lists never overlap.
 export const ARTIST_CITY_ESTABLISHED_KEYS = Object.freeze(new Set([
   "a-perfect-circle/las-vegas-united-states",
@@ -618,6 +615,7 @@ export const ARTIST_CITY_ESTABLISHED_KEYS = Object.freeze(new Set([
   "stella-lefty/toronto-canada",
   "stray-kids/chicago-united-states",
   "stray-kids/munich-germany",
+  "sylvan-esso/denver-united-states",
   "tame-impala/manchester-united-kingdom",
   "teddy-swims/amsterdam-netherlands",
   "teddy-swims/london-united-kingdom",

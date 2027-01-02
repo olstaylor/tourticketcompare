@@ -247,9 +247,10 @@ added only in a reviewed PR.
 **2 Jan 2027 confirmation.** The 21 Dec weak-page list was re-tested on 2 Jan
 2027 against a test fixed in advance (under 5 Search Console impressions in 3
 months and under 2 in 28 days, no Google click, no human seller click since
-1 Sep, no matched sale, no new dates). The 48 quiet artist-city pages still met
-it and moved from `ARTIST_CITY_ESTABLISHED_KEYS` (now 135) into
-`ARTIST_CITY_SEARCH_HOLDOUT_KEYS`; 16 venues and 1 city joined their holdouts.
+1 Sep, no matched sale, no new dates), plus Bing (under 2 impressions in 28
+days) and no real visit from any search engine since 2 Oct. 47 quiet artist-city
+pages still met it and moved from `ARTIST_CITY_ESTABLISHED_KEYS` (now 136) into
+`ARTIST_CITY_SEARCH_HOLDOUT_KEYS`; 13 venues and 1 city joined their holdouts.
 
 **Canonical twins (owner decision 2026-12-21).** A page that lists 80% or more
 of the same dated shows as another page names that page in `rel=canonical`

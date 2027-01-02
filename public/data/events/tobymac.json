@@ -2155,7 +2155,7 @@
     "tour_name": "Hits Deep Tour",
     "ticketmaster_event_id": "06006519CD409316",
     "ticketmaster_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-saint-louis-missouri-03-20-2027/event/06006519CD409316",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/tobymac-tickets/st-louis-missouri-chaifetz-arena-2027-03-20-7-pm/concert/18542857",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-saint-louis-missouri-03-20-2027/event/06006519CD409316",
@@ -2171,11 +2171,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18542857,
+        "url": "https://seatgeek.com/tobymac-tickets/st-louis-missouri-chaifetz-arena-2027-03-20-7-pm/concert/18542857",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

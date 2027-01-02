@@ -1094,7 +1094,7 @@
     "tour_name": "Tourist History 15th Anniversary Tour",
     "ticketmaster_event_id": "09006553853A4496",
     "ticketmaster_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-22-2027/event/09006553853A4496",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-22-8-pm/concert/18711340",
     "vividseats_url": "https://www.vividseats.com/two-door-cinema-club-tickets-los-angeles-hollywood-palladium-5-22-2027--concerts-alternative/production/7748117",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-22-2027/event/09006553853A4496",
@@ -1110,11 +1110,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18711340,
+        "url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-22-8-pm/concert/18711340",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7748117,
@@ -1188,7 +1188,7 @@
     "tour_name": "Tourist History 15th Anniversary Tour",
     "ticketmaster_event_id": "0900655ABA9598E2",
     "ticketmaster_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-23-7-pm/concert/18728159",
     "vividseats_url": "https://www.vividseats.com/two-door-cinema-club-tickets-los-angeles-hollywood-palladium-5-23-2027/production/7768316",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2",
@@ -1204,11 +1204,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18728159,
+        "url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-23-7-pm/concert/18728159",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7768316,

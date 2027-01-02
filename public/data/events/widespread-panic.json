@@ -159,7 +159,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006567DF98231A",
     "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-11-8-pm/concert/18754928",
     "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-11-2027--concerts-rock/production/7835659",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
@@ -175,11 +175,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18754928,
+        "url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-11-8-pm/concert/18754928",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7835659,

@@ -344,7 +344,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "21006547FF39805C",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-kansas-city-missouri-05-20-2027/event/21006547FF39805C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/riverside-missouri-morton-amphitheater-2027-05-20-7-30-pm/concert/18675100",
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-kansas-city-morton-amphitheater-5-20-2027/production/7698161",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-kansas-city-missouri-05-20-2027/event/21006547FF39805C",
@@ -360,11 +360,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675100,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/riverside-missouri-morton-amphitheater-2027-05-20-7-30-pm/concert/18675100",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698161,
@@ -573,7 +573,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1E006545C57AB629",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-26-7-30-pm/concert/18675103",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
@@ -589,11 +589,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675103,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-26-7-30-pm/concert/18675103",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

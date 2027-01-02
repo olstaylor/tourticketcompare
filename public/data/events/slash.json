@@ -1315,7 +1315,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "210065410A8065A0",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/chesterfield-missouri-the-factory-stl-2027-05-19-7-30-pm/concert/18642538",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
@@ -1331,11 +1331,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642538,
+        "url": "https://seatgeek.com/slash-tickets/chesterfield-missouri-the-factory-stl-2027-05-19-7-30-pm/concert/18642538",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

@@ -2598,7 +2598,7 @@
     "vividseats_url": "https://www.vividseats.com/kpop-demon-hunters-tickets-chicago-united-center-6-20-2027--theater-family/production/7906857",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kpop-demon-hunters-golden-world-tour-chicago-illinois-06-20-2027/event/0400656BC955CD1C",
-    "last_verified_at": "2026-11-21",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2680,7 +2680,7 @@
       {
         "name": "VIP Package Onsale",
         "start": "2026-11-20T16:00:00Z",
-        "end": "2027-06-15T22:00:00Z"
+        "end": "2027-06-10T22:00:00Z"
       }
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8381708",

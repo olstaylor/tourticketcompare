@@ -480,6 +480,7 @@ export const OG_CARDS = {
   "/artists/omer-adam": {"url":"/og/artists-omer-adam.png","alt":"Tickets & tour dates: Omer Adam"},
   "/artists/pablo-alboran": {"url":"/og/artists-pablo-alboran.png","alt":"Tickets & tour dates: Pablo Alboran"},
   "/artists/pablo-alboran/presale": {"url":"/og/artists-pablo-alboran-presale.png","alt":"Presale: Pablo Alboran"},
+  "/artists/pablo-alboran/ticket-prices": {"url":"/og/artists-pablo-alboran-ticket-prices.png","alt":"Ticket prices: Pablo Alboran"},
   "/artists/pancho-barraza": {"url":"/og/artists-pancho-barraza.png","alt":"Tickets & tour dates: Pancho Barraza"},
   "/artists/pancho-barraza/ticket-prices": {"url":"/og/artists-pancho-barraza-ticket-prices.png","alt":"Ticket prices: Pancho Barraza"},
   "/artists/papa-roach": {"url":"/og/artists-papa-roach.png","alt":"Tickets & tour dates: Papa Roach"},

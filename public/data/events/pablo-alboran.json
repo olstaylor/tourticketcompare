@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "0D00650D11FB2B92",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-miami-florida-02-06-2027/event/0D00650D11FB2B92",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/miami-florida-kaseya-center-2027-02-06-8-pm/concert/18528091",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-miami-kaseya-center-2-6-2027/production/7473873",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-miami-florida-02-06-2027/event/0D00650D11FB2B92",
     "last_verified_at": null,
@@ -34,11 +34,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473873,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-miami-kaseya-center-2-6-2027/production/7473873",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -81,7 +81,7 @@
     "ticketmaster_event_id": "2200651297B61FD8",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-orlando-florida-02-07-2027/event/2200651297B61FD8",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/orlando-florida-kia-center-2027-02-07-7-pm/concert/18528090",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-orlando-kia-center-2-7-2027/production/7473935",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-orlando-florida-02-07-2027/event/2200651297B61FD8",
     "last_verified_at": null,
@@ -103,11 +103,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473935,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-orlando-kia-center-2-7-2027/production/7473935",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -150,7 +150,7 @@
     "ticketmaster_event_id": "0E006515FB8D601B",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-atlanta-georgia-02-09-2027/event/0E006515FB8D601B",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/atlanta-georgia-coca-cola-roxy-theatre-2027-02-09-8-pm/concert/18528089",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-atlanta-coca-cola-roxy-theatre-2-9-2027--concerts-latin-music/production/7474158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-atlanta-georgia-02-09-2027/event/0E006515FB8D601B",
     "last_verified_at": null,
@@ -172,11 +172,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7474158,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-atlanta-coca-cola-roxy-theatre-2-9-2027--concerts-latin-music/production/7474158",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -226,7 +226,7 @@
     "ticketmaster_event_id": "3C00650DED172A51",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-new-york-new-york-02-11-2027/event/3C00650DED172A51",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/new-york-new-york-radio-city-music-hall-2027-02-11-8-pm/concert/18528092",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-new-york-radio-city-music-hall-2-11-2027/production/7473859",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-new-york-new-york-02-11-2027/event/3C00650DED172A51",
     "last_verified_at": null,
@@ -248,11 +248,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473859,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-new-york-radio-city-music-hall-2-11-2027/production/7473859",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -302,7 +302,7 @@
     "ticketmaster_event_id": "1500650EE7E4A1A6",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-washington-district-of-columbia-02-14-2027/event/1500650EE7E4A1A6",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/washington-district-of-columbia-dar-constitution-hall-2027-02-14-8-pm/concert/18528088",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-washington-dar-constitution-hall-2-14-2027/production/7473964",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-washington-district-of-columbia-02-14-2027/event/1500650EE7E4A1A6",
     "last_verified_at": null,
@@ -324,11 +324,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473964,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-washington-dar-constitution-hall-2-14-2027/production/7473964",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -378,7 +378,7 @@
     "ticketmaster_event_id": "0A0064CAC3AADDB8",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/inglewood-california-youtube-theater-2027-02-18-8-pm/concert/18528087",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-inglewood-youtube-theater-2-18-2027/production/7473996",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8",
     "last_verified_at": null,
@@ -400,11 +400,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473996,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-inglewood-youtube-theater-2-18-2027/production/7473996",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -447,7 +447,7 @@
     "ticketmaster_event_id": "3A006503DF2EE518",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-houston-texas-02-20-2027/event/3A006503DF2EE518",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/houston-texas-713-music-hall-2027-02-20-8-pm/concert/18528099",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-houston-713-music-hall-2-20-2027--concerts-latin-music/production/7474175",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-houston-texas-02-20-2027/event/3A006503DF2EE518",
     "last_verified_at": null,
@@ -469,11 +469,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7474175,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-houston-713-music-hall-2-20-2027--concerts-latin-music/production/7474175",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -516,7 +516,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv4FJ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4FJ",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-02-21-7-pm/concert/18528100",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-2-21-2027--concerts-latin-music/production/7478949",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4FJ",
     "last_verified_at": null,
@@ -538,11 +538,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7478949,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-2-21-2027--concerts-latin-music/production/7478949",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

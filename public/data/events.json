@@ -90632,7 +90632,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A7Pf46",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pf46",
     "seatgeek_url": "https://seatgeek.com/sylvan-esso-tickets/denver-colorado-ogden-theatre-2027-03-05-9-pm/concert/18299177",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/sylvan-esso-tickets-denver-ogden-theatre-3-5-2027--concerts-dance-electronica/production/7144191",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7Pf46",
     "last_verified_at": "2026-11-07",
@@ -90654,11 +90654,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7144191,
+        "url": "https://www.vividseats.com/sylvan-esso-tickets-denver-ogden-theatre-3-5-2027--concerts-dance-electronica/production/7144191",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -110979,7 +110979,7 @@
         "event_id": 7557168,
         "url": "https://www.vividseats.com/the-warning-tickets-manchester-o2-victoria-warehouse-4-1-2027/production/7557168",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -119938,7 +119938,7 @@
         "event_id": 7588937,
         "url": "https://www.vividseats.com/atmosphere-tickets-eugene-mcdonald-theatre-1-28-2027--concerts-rap-hip-hop/production/7588937",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -134098,7 +134098,7 @@
     "ticketmaster_event_id": "3600652AA8E1605E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/malcolm-todd-do-that-again-tour-glasgow-25-02-2027/event/3600652AA8E1605E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/malcolm-todd-tickets-glasgow-barrowland-ballroom-2-25-2027/production/7558498",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/malcolm-todd-do-that-again-tour-glasgow-25-02-2027/event/3600652AA8E1605E",
     "last_verified_at": "2026-11-07",
@@ -134120,11 +134120,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7558498,
+        "url": "https://www.vividseats.com/malcolm-todd-tickets-glasgow-barrowland-ballroom-2-25-2027/production/7558498",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -259568,7 +259568,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAea-g",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea-g",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/west-palm-beach-florida-kravis-center-dreyfoos-hall-2027-03-06-7-pm/concert/18689366",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-west-palm-beach-kravis-center---dreyfoos-hall-3-6-2027--concerts-rb/production/7547310",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAea-g",
     "last_verified_at": "2026-11-07",
@@ -259590,11 +259590,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7547310,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-west-palm-beach-kravis-center---dreyfoos-hall-3-6-2027--concerts-rb/production/7547310",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -288527,7 +288527,7 @@
         "event_id": 7658881,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-atlanta-the-eastern-2-27-2027/production/7658881",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -350402,7 +350402,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7kAf",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7kAf",
     "seatgeek_url": "https://seatgeek.com/remi-wolf-tickets/vancouver-canada-pne-forum-vancouver-2027-05-21-8-pm/concert/18664793",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/remi-wolf-tickets-vancouver-pne-forum-5-21-2027--concerts-pop/production/7679383",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7kAf",
     "last_verified_at": null,
@@ -350424,11 +350424,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7679383,
+        "url": "https://www.vividseats.com/remi-wolf-tickets-vancouver-pne-forum-5-21-2027--concerts-pop/production/7679383",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -352376,7 +352376,7 @@
         "event_id": 7594407,
         "url": "https://www.vividseats.com/air-supply-tickets-rama-casino-rama-3-5-2027/production/7594407",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -381033,7 +381033,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7o-a",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7o-a",
     "seatgeek_url": "https://seatgeek.com/air-supply-tickets/penticton-canada-south-okanagan-events-centre-2027-02-19-6-30-pm/concert/18646927",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/air-supply-tickets-penticton-south-okanagan-events-centre-2-19-2027/production/7559511",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7o-a",
     "last_verified_at": "2026-11-07",
@@ -381055,11 +381055,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 7559511,
+        "url": "https://www.vividseats.com/air-supply-tickets-penticton-south-okanagan-events-centre-2-19-2027/production/7559511",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -381103,7 +381103,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAeK-Z",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAeK-Z",
     "seatgeek_url": "https://seatgeek.com/air-supply-tickets/prince-george-canada-cn-centre-2027-02-21-6-30-pm/concert/18736469",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/air-supply-tickets-prince-george-the-cn-centre-2-21-2027--concerts-pop/production/7631905",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AAeK-Z",
     "last_verified_at": "2026-11-07",
@@ -381125,11 +381125,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7631905,
+        "url": "https://www.vividseats.com/air-supply-tickets-prince-george-the-cn-centre-2-21-2027--concerts-pop/production/7631905",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -387249,7 +387249,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAvbz",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvbz",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7804078",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvbz",
     "last_verified_at": null,
@@ -387271,11 +387271,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7804078,
-        "url": "https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7804078",
-        "verified": true,
-        "last_verified_at": "2026-12-30",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -398370,7 +398370,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7MOA",
     "ticketmaster_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7MOA",
     "seatgeek_url": "https://seatgeek.com/the-dead-south-tickets/kelowna-canada-prospera-place-2027-09-24-8-pm/concert/18754318",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-dead-south-tickets-kelowna-prospera-place-9-24-2027/production/7833947",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/event/Z7r9jZ1AA7MOA",
     "last_verified_at": "2026-11-14",
@@ -398392,11 +398392,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7833947,
+        "url": "https://www.vividseats.com/the-dead-south-tickets-kelowna-prospera-place-9-24-2027/production/7833947",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -412646,7 +412646,7 @@
         "event_id": 7859943,
         "url": "https://www.vividseats.com/the-rankin-family-tickets-ottawa-southam-hall-at-national-arts-centre-3-24-2027/production/7859943",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -434755,7 +434755,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A7JAO6",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JAO6",
     "seatgeek_url": "https://seatgeek.com/travis-tritt-tickets/oxford-alabama-oxford-performing-arts-center-2027-04-16-7-30-pm/concert/18758661",
-    "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-oxford-oxford-performing-arts-center-4-16-2027--concerts-country-and-folk/production/7270361",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JAO6",
     "last_verified_at": "2026-11-19",
@@ -434777,11 +434777,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": 7270361,
-        "url": "https://www.vividseats.com/travis-tritt-tickets-oxford-oxford-performing-arts-center-4-16-2027--concerts-country-and-folk/production/7270361",
-        "verified": true,
-        "last_verified_at": "2026-12-30",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -444299,7 +444299,7 @@
         "event_id": 7886905,
         "url": "https://www.vividseats.com/intocable-tickets-indio-fantasy-springs-resort-casino-3-20-2027/production/7886905",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -450047,7 +450047,7 @@
         "event_id": 7926110,
         "url": "https://www.vividseats.com/hardy-tickets-belfast-the-limelight-4-13-2027/production/7926110",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -461146,7 +461146,7 @@
         "event_id": 8077620,
         "url": "https://www.vividseats.com/10cc-tickets-watford-watford-colosseum-3-11-2027/production/8077620",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -488767,7 +488767,7 @@
         "event_id": 8000978,
         "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-uncasville-sun-patio-at-mohegan-sun-5-30-2027--concerts-rock/production/8000978",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -497724,7 +497724,7 @@
         "event_id": 8045557,
         "url": "https://www.vividseats.com/morat-tickets-london-british-airways-arc-7-4-2027/production/8045557",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -509900,7 +509900,7 @@
         "event_id": 7730452,
         "url": "https://www.vividseats.com/alanis-morissette-tickets-las-vegas-fontainebleau-las-vegas-1-1-2027--concerts-pop/production/7730452",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -509974,7 +509974,7 @@
         "event_id": 7761493,
         "url": "https://www.vividseats.com/alanis-morissette-tickets-atlantic-city-etess-arena-at-hard-rock-hotel-and-casino-1-2-2027/production/7761493",
         "verified": true,
-        "last_verified_at": "2026-12-30",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -549340,7 +549340,7 @@
     "ticketmaster_event_id": "0D00650D11FB2B92",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-miami-florida-02-06-2027/event/0D00650D11FB2B92",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/miami-florida-kaseya-center-2027-02-06-8-pm/concert/18528091",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-miami-kaseya-center-2-6-2027/production/7473873",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-miami-florida-02-06-2027/event/0D00650D11FB2B92",
     "last_verified_at": null,
@@ -549362,11 +549362,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473873,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-miami-kaseya-center-2-6-2027/production/7473873",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -549409,7 +549409,7 @@
     "ticketmaster_event_id": "2200651297B61FD8",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-orlando-florida-02-07-2027/event/2200651297B61FD8",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/orlando-florida-kia-center-2027-02-07-7-pm/concert/18528090",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-orlando-kia-center-2-7-2027/production/7473935",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-orlando-florida-02-07-2027/event/2200651297B61FD8",
     "last_verified_at": null,
@@ -549431,11 +549431,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473935,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-orlando-kia-center-2-7-2027/production/7473935",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -549478,7 +549478,7 @@
     "ticketmaster_event_id": "0E006515FB8D601B",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-atlanta-georgia-02-09-2027/event/0E006515FB8D601B",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/atlanta-georgia-coca-cola-roxy-theatre-2027-02-09-8-pm/concert/18528089",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-atlanta-coca-cola-roxy-theatre-2-9-2027--concerts-latin-music/production/7474158",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-atlanta-georgia-02-09-2027/event/0E006515FB8D601B",
     "last_verified_at": null,
@@ -549500,11 +549500,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7474158,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-atlanta-coca-cola-roxy-theatre-2-9-2027--concerts-latin-music/production/7474158",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -549554,7 +549554,7 @@
     "ticketmaster_event_id": "3C00650DED172A51",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-new-york-new-york-02-11-2027/event/3C00650DED172A51",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/new-york-new-york-radio-city-music-hall-2027-02-11-8-pm/concert/18528092",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-new-york-radio-city-music-hall-2-11-2027/production/7473859",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-new-york-new-york-02-11-2027/event/3C00650DED172A51",
     "last_verified_at": null,
@@ -549576,11 +549576,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473859,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-new-york-radio-city-music-hall-2-11-2027/production/7473859",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -549630,7 +549630,7 @@
     "ticketmaster_event_id": "1500650EE7E4A1A6",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-washington-district-of-columbia-02-14-2027/event/1500650EE7E4A1A6",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/washington-district-of-columbia-dar-constitution-hall-2027-02-14-8-pm/concert/18528088",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-washington-dar-constitution-hall-2-14-2027/production/7473964",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-washington-district-of-columbia-02-14-2027/event/1500650EE7E4A1A6",
     "last_verified_at": null,
@@ -549652,11 +549652,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473964,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-washington-dar-constitution-hall-2-14-2027/production/7473964",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -549706,7 +549706,7 @@
     "ticketmaster_event_id": "0A0064CAC3AADDB8",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/inglewood-california-youtube-theater-2027-02-18-8-pm/concert/18528087",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-inglewood-youtube-theater-2-18-2027/production/7473996",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-inglewood-california-02-18-2027/event/0A0064CAC3AADDB8",
     "last_verified_at": null,
@@ -549728,11 +549728,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7473996,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-inglewood-youtube-theater-2-18-2027/production/7473996",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -549775,7 +549775,7 @@
     "ticketmaster_event_id": "3A006503DF2EE518",
     "ticketmaster_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-houston-texas-02-20-2027/event/3A006503DF2EE518",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/houston-texas-713-music-hall-2027-02-20-8-pm/concert/18528099",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-houston-713-music-hall-2-20-2027--concerts-latin-music/production/7474175",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pablo-alboran-global-tour-km0-houston-texas-02-20-2027/event/3A006503DF2EE518",
     "last_verified_at": null,
@@ -549797,11 +549797,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7474175,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-houston-713-music-hall-2-20-2027--concerts-latin-music/production/7474175",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -549844,7 +549844,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAv4FJ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4FJ",
     "seatgeek_url": "https://seatgeek.com/pablo-alboran-tickets/grand-prairie-texas-texas-trust-cu-theatre-2027-02-21-7-pm/concert/18528100",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/pablo-alboran-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-2-21-2027--concerts-latin-music/production/7478949",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv4FJ",
     "last_verified_at": null,
@@ -549866,11 +549866,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7478949,
+        "url": "https://www.vividseats.com/pablo-alboran-tickets-grand-prairie-texas-trust-cu-theatre-at-grand-prairie-2-21-2027--concerts-latin-music/production/7478949",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

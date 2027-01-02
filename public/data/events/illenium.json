@@ -142,7 +142,7 @@
     "ticketmaster_event_id": "1C006537247E9E87",
     "ticketmaster_url": "https://www.ticketmaster.com/illenium-18-san-francisco-california-12-30-2026/event/1C006537247E9E87",
     "seatgeek_url": "",
-    "vividseats_url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-30-2026/production/7609174",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/illenium-18-san-francisco-california-12-30-2026/event/1C006537247E9E87",
     "last_verified_at": "2026-12-04",
@@ -164,11 +164,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": 7609174,
-        "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-30-2026/production/7609174",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -178,33 +178,33 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8294523",
-        "url": "https://www.ticketnetwork.com/en/p/8294523",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8294523",
-        "url": "https://www.ticketliquidator.com/tickets/8294523/Illenium-tickets-Wed-Dec-30-2026-Bill-Graham-Civic-Auditorium",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107672778",
-        "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-30-2026/event/107672778",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_Kj0LtB6",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294523",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294523/Illenium-tickets-Wed-Dec-30-2026-Bill-Graham-Civic-Auditorium",
-    "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-30-2026/event/107672778",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": "",
     "organizer_names": [
       "ANOTHER PLANET"
     ],
@@ -249,7 +249,7 @@
         "event_id": 7609172,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-12-31-2026/production/7609172",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -260,33 +260,33 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8294522",
-        "url": "https://www.ticketnetwork.com/en/p/8294522",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8294522",
-        "url": "https://www.ticketliquidator.com/tickets/8294522/Illenium-tickets-Thu-Dec-31-2026-Bill-Graham-Civic-Auditorium",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107672779",
-        "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_KjPaQe2",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8294522",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8294522/Illenium-tickets-Thu-Dec-31-2026-Bill-Graham-Civic-Auditorium",
-    "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779",
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": "",
     "organizer_names": [
       "ANOTHER PLANET"
     ],
@@ -324,14 +324,14 @@
         "event_id": 18723868,
         "url": "https://seatgeek.com/illenium-tickets/san-francisco-california-bill-graham-civic-auditorium-2027-01-01-8-pm/concert/18723868",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7757695,
         "url": "https://www.vividseats.com/illenium-tickets-san-francisco-bill-graham-civic-auditorium-1-1-2027/production/7757695",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -345,21 +345,21 @@
         "event_id": "8342892",
         "url": "https://www.ticketnetwork.com/en/p/8342892",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8342892",
         "url": "https://www.ticketliquidator.com/tickets/8342892/Illenium-tickets-Fri-Jan-1-2027-Bill-Graham-Civic-Auditorium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107690949",
         "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -496,14 +496,14 @@
         "event_id": "8410803",
         "url": "https://www.ticketliquidator.com/tickets/8410803/Elevation-Festival-Tahoe-tickets-Fri-Mar-12-2027-Tahoe-Blue-Event-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8410803",
         "url": "https://www.ticketnetwork.com/en/p/8410803",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

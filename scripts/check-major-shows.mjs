@@ -59,6 +59,13 @@ const NOT_A_SHOW =
 const headliners = (event) => (event.performers || []).filter((p, i) => i === 0 || p.primary);
 const localDate = (event) => String(event.datetime_local || "").slice(0, 10);
 const capacity = (event) => Number(event.venue?.capacity) || 0;
+// SeatGeek leaves many arenas' capacity blank (MVP Arena, Paycom Center), which hid
+// for KING + COUNTRY and Judas Priest on 2026-12-30. For spotting tours only, a blank
+// is read from the venue's name; it never counts as a stadium.
+const NAMED_ARENA = /\b(?:arena|coliseum|amphitheat(?:re|er)|center|centre|pavilion|garden)\b/i;
+const NOT_AN_ARENA = /perform|\barts?\b|theat(?:re|er)\b|convention|community|civic|cultural|music center|college|school|gardens/i;
+export const arenaSized = (event) =>
+  capacity(event) ? capacity(event) >= ARENA_CAPACITY : NAMED_ARENA.test(event.venue?.name || "") && !NOT_AN_ARENA.test(event.venue?.name || "");
 /** Sold by SeatGeek for the venue, or tied by SeatGeek to a Ticketmaster listing. A bare resale listing can be a guess. */
 export const sellsHere = (event) => Boolean(event.is_open);
 export const isConfirmed = (event) => sellsHere(event) || (event.links || []).some((l) => l.provider === "ticketmaster" && l.id);
@@ -95,7 +102,7 @@ export function majorTours(sgEvents, { identities, artists, denylist }) {
   const acts = new Map();
   const seen = new Set();
   for (const event of sgEvents) {
-    if (!isShow(event) || !isConfirmed(event) || capacity(event) < ARENA_CAPACITY) continue;
+    if (!isShow(event) || !isConfirmed(event) || !arenaSized(event)) continue;
     const stadium = capacity(event) >= STADIUM_CAPACITY && /\b(stadium|field|park|dome|superdome|bowl|coliseum|speedway)\b/i.test(event.venue.name) && !/music park|amphitheat/i.test(event.venue.name) && Number(event.score) >= STADIUM_MIN_SCORE;
     // Each co-headliner on its own: a covered act on the bill must not hide an uncovered one.
     for (const act of headliners(event)) {
@@ -321,6 +328,8 @@ function selfTest() {
   const act = (id, name, i, over = {}) => show({ title: name, performers: [{ id, name, primary: true }], datetime_local: `2027-07-${String(i + 1).padStart(2, "0")}T19:00:00`, venue: { name: "Arena", city: "X", capacity: 15000 }, ...over });
   const tours = (list) => majorTours(list, ctx).map((t) => t.name).join();
   check(tours(Array.from({ length: 10 }, (_, i) => act(2, "Creed", i))) === "Creed" && tours(Array.from({ length: 9 }, (_, i) => act(2, "Creed", i))) === "", "ten arena dates make a major tour, nine do not");
+  const blank = (name) => tours(Array.from({ length: 10 }, (_, i) => act(5, "Judas Priest", i, { venue: { name, city: "X", capacity: 0 } })));
+  check(blank("MVP Arena") === "Judas Priest" && blank("Hall Performing Arts Center") === "" && blank("The Fillmore") === "", "an arena with no listed capacity still counts, a theatre or club does not");
   const bowl = { name: "Rose Bowl Stadium", city: "Pasadena", capacity: 92542 };
   check(tours([act(3, "SOAD", 1, { venue: bowl })]) === "SOAD", "one headline stadium date is enough");
   check(tours([act(1, "U2", 1, { venue: bowl, performers: [{ id: 1, name: "U2", primary: true }, { id: 4, name: "Co Act", primary: true }, { id: 5, name: "Opener" }] })]) === "Co Act", "an uncovered co-headliner counts beside a covered act, an opener does not");

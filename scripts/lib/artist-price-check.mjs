@@ -26,7 +26,8 @@ export const PRICE_CHECK_PROVIDERS = ["ticketnetwork", "stubhub-international"];
 const PAGE_SIZE = 100;
 const TIMEOUT_MS = 45000;
 
-const norm = (value) => String(value || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+// "&" and "+" read as "and": sellers print "For King and Country" for "For King & Country".
+const norm = (value) => String(value || "").normalize("NFKD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[&+]/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
 
 /**
  * Ticketmaster Discovery events as the site-shaped records evaluateCandidate reads.
@@ -142,6 +143,9 @@ async function selfTest() {
   };
   const r8 = await checkArtistPrices("Oasis", { env, fetchImpl: stallFirst, timeoutMs: 50 });
   check(r8 && r8.count === 0, "a stalled body times out and the next provider is still read");
+  const albany = [{ datetime_iso: "2027-04-29T23:00:00Z", timezone: "America/New_York", city: "Albany", venue: "MVP Arena" }];
+  const r9 = await checkArtistPrices("For King & Country", { events: albany, env, fetchImpl: fetchOf({ [tn]: [item("For King and Country - MVP Arena - Albany - April 29 2027", 60), item("King - MVP Arena - Albany - April 29 2027", 50)], [shi]: [] }) });
+  check(r9 && r9.count === 1, "an ampersand in the name matches a seller's 'and'");
   for (const f of failures) console.error(`  FAIL ${f}`);
   console.log(`[artist-price-check] self-test: ${failures.length ? `${failures.length} failure(s)` : "all assertions passed"}`);
   return failures.length ? 1 : 0;

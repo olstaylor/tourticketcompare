@@ -132,7 +132,9 @@ for (const page of indexablePages) {
 
 // Canonical drift.
 for (const page of rendered) {
-  const expected = `${ORIGIN}${page.path === "/" ? "/" : page.path}`;
+  // A canonical twin (CANONICAL_TWIN_PATHS) names its target as canonical.
+  const twinTarget = page.indexable ? policyModule.canonicalTwinTarget(page.path) : "";
+  const expected = `${ORIGIN}${page.path === "/" ? "/" : twinTarget || page.path}`;
   if (page.canonical !== expected) {
     problems.push(`canonical drift: ${page.path} declares canonical ${page.canonical || "(none)"} (expected ${expected})`);
   }
@@ -484,7 +486,7 @@ for (const sitemapPath of sitemapPaths) {
   else if (!page.indexable && sitemapPath !== "/concert-tickets-this-week") problems.push(`sitemap: ${sitemapPath} is in the sitemap but renders noindex`);
 }
 for (const page of indexablePages) {
-  if (!sitemapPaths.has(page.path)) {
+  if (!sitemapPaths.has(page.path) && !policyModule.canonicalTwinTarget(page.path)) {
     problems.push(`sitemap: indexable page ${page.path} is missing from the sitemap`);
   }
 }

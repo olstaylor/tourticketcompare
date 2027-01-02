@@ -5,7 +5,7 @@ description: "Greta Van Fleet tour: the next date in 36 cities, $47.15 in Gilfor
 summary: "TicketNetwork's lowest listed price for the next Greta Van Fleet date in each of 36 cities, each figure with the time it was captured. Snapshots 1 January 2027."
 date: 2026-10-26
 updated: 2027-01-01
-status: published
+status: draft
 tags:
   - tour-data
 related_artists:

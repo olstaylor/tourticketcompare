@@ -5,7 +5,7 @@ description: "Lizzy McAlpine tour: the next date in 25 cities, $52.90 in Nashvil
 summary: "TicketNetwork's lowest listed price for the next Lizzy McAlpine date in each of 25 cities, each figure with the time it was captured. Snapshots 1 January 2027."
 date: 2026-10-26
 updated: 2027-01-01
-status: published
+status: draft
 tags:
   - tour-data
 related_artists:

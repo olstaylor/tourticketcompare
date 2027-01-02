@@ -5,7 +5,7 @@ description: "Riley Green tour: the next date in 25 cities, $57.50 in Clarkston 
 summary: "TicketNetwork's lowest listed price for the next Riley Green date in each of 25 cities, each figure with the time it was captured. Snapshots 1 January 2027."
 date: 2026-10-26
 updated: 2027-01-01
-status: published
+status: draft
 tags:
   - tour-data
 related_artists:

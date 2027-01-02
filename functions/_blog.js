@@ -112,6 +112,12 @@ export function findPost(posts, slug) {
   return (posts || []).find((post) => post.slug === wanted) || null;
 }
 
+// Tag pages held out of search (owner decision 2026-12-21, confirmed by the
+// 2 Jan 2027 re-test): no Search Console impression, click, seller click or
+// sale in 3 months. They stay live and linked (noindex,follow, out of the
+// sitemap). Remove a slug to undo.
+export const BLOG_TAG_SEARCH_HOLDOUT = new Set(["how-we-work", "ticket-prices", "transparency"]);
+
 /**
  * Tag records derived from the published posts, most-used first. `indexable`
  * follows MIN_INDEXABLE_TAG_POSTS counted over *indexable* posts, so a tag
@@ -137,7 +143,7 @@ export function deriveTags(posts) {
         label: tagLabel(slug),
         posts: tagPosts,
         postCount: tagPosts.length,
-        indexable: indexablePosts.length >= MIN_INDEXABLE_TAG_POSTS,
+        indexable: indexablePosts.length >= MIN_INDEXABLE_TAG_POSTS && !BLOG_TAG_SEARCH_HOLDOUT.has(slug),
         lastmod: tagPosts.map((post) => post.dateModified).sort().at(-1) || ""
       };
     })

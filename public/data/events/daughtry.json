@@ -2178,7 +2178,7 @@
     "tour_name": "20 Years Unplugged Tour",
     "ticketmaster_event_id": "060065329993AFA3",
     "ticketmaster_url": "https://www.ticketmaster.com/daughtry-20-years-unplugged-tour-saint-louis-missouri-02-13-2027/event/060065329993AFA3",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/daughtry-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-13-7-pm/concert/18632917",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/daughtry-20-years-unplugged-tour-saint-louis-missouri-02-13-2027/event/060065329993AFA3",
@@ -2194,11 +2194,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18632917,
+        "url": "https://seatgeek.com/daughtry-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-13-7-pm/concert/18632917",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

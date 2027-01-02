@@ -1873,7 +1873,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0B0065410242AA13",
     "ticketmaster_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-hollywood-california-05-01-2027/event/0B0065410242AA13",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/def-leppard-tickets/los-angeles-california-hollywood-bowl-2027-05-01-7-pm/concert/18662416",
     "vividseats_url": "https://www.vividseats.com/def-leppard-tickets-los-angeles-hollywood-bowl-5-1-2027/production/7671952",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-hollywood-california-05-01-2027/event/0B0065410242AA13",
@@ -1889,11 +1889,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18662416,
+        "url": "https://seatgeek.com/def-leppard-tickets/los-angeles-california-hollywood-bowl-2027-05-01-7-pm/concert/18662416",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7671952,

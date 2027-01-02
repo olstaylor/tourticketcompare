@@ -546,7 +546,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0B006569EADF51F9",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-18-2027/event/0B006569EADF51F9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-18-7-pm/concert/18760671",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-18-2027/production/7861777",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-18-2027/event/0B006569EADF51F9",
@@ -562,11 +562,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760671,
+        "url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-18-7-pm/concert/18760671",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861777,
@@ -641,7 +641,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0B006570CF044A26",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-19-7-pm/concert/18784681",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-19-2027/production/7889074",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26",
@@ -657,11 +657,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18784681,
+        "url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-19-7-pm/concert/18784681",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7889074,

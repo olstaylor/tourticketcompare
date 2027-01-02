@@ -61,6 +61,7 @@
 //          --json, --log-path <path>
 
 import { writeEventShards } from "./lib/event-shards.mjs";
+import { listingHolders, refuseHeldListing } from "./lib/held-listing.mjs";
 import fs from "node:fs/promises";
 import { execFile } from "node:child_process";
 import path from "node:path";
@@ -592,6 +593,15 @@ function selfTest() {
   assert("failed stored URL + no candidates clears", decideOutcome({ storedUrl: good.url, storedVerified: false, idCheck: bad, discovery: { candidates: [] } }).action === "clear");
   assert("no stored URL + one candidate adds", decideOutcome({ storedUrl: "", storedVerified: false, idCheck: null, discovery: { candidates: [good] } }).action === "add");
   assert("no stored URL + no candidates is none", decideOutcome({ storedUrl: "", storedVerified: false, idCheck: null, discovery: { candidates: [] } }).action === "none");
+  const taken = () => listingHolders([{ id: "other-row", seatgeek_url: "https://www.seatgeek.com/other-slug/concert/18211723?x=1" }], "seatgeek", "seatgeek_url");
+  const adds = { action: "add", url: good.url, seatgeekId: good.seatgeekId, notes: [] };
+  const fixes = { ...adds, action: "correct" };
+  assert("a listing another row holds under a different URL is reported, not written", refuseHeldListing(adds, "this-row", taken()).action === "conflict" && refuseHeldListing(adds, "this-row", taken()).seatgeekId === null);
+  assert("a stored link that failed its check is withdrawn when its replacement is taken", refuseHeldListing(fixes, "this-row", taken(), { storedFailed: true }).action === "clear");
+  assert("a stored link nobody disproved stays when its replacement is taken", refuseHeldListing(fixes, "this-row", taken()).action === "conflict");
+  const afterClear = (options) => { const map = taken(); refuseHeldListing({ action: "clear", url: "", notes: [] }, "other-row", map, options); return refuseHeldListing(adds, "this-row", map).action; };
+  assert("a cleared row frees its listing for the right show, unless nothing is withdrawn", afterClear({}) === "add" && afterClear({ addOnly: true }) === "conflict");
+  assert("a free listing, or the row's own, is still written", refuseHeldListing(adds, "other-row", taken()).action === "add" && refuseHeldListing(adds, "this-row", new Map()).action === "add");
   assert("ambiguous candidates conflict", decideOutcome({ storedUrl: "", storedVerified: false, idCheck: null, discovery: { candidates: [good, { ...good, seatgeekId: 2 }] } }).action === "conflict");
   assert("previously verified + gone unverifies", decideOutcome({ storedUrl: good.url, storedVerified: true, idCheck: bad, discovery: { candidates: [] } }).action === "unverify");
 
@@ -755,6 +765,7 @@ async function main() {
   const runState = { apiCalls: 0, rateLimitResponses: 0, stopReason: "" };
   const results = [];
   const changedIds = new Set();
+  const holders = listingHolders(events, "seatgeek", "seatgeek_url");
 
   for (const event of selected) {
     if (runState.stopReason) break;
@@ -835,7 +846,7 @@ async function main() {
       }
     }
 
-    const outcome = decideOutcome({ storedUrl, storedVerified, idCheck, discovery });
+    const outcome = refuseHeldListing(decideOutcome({ storedUrl, storedVerified, idCheck, discovery }), event.id, holders, { storedFailed: idCheck?.ok === false, addOnly: options.addOnly });
     // Maintenance batches acquire verified links only. Withdrawing a lane
     // remains the dedicated sync's responsibility, never a queue repair.
     const applied = options.apply ? applyOutcomeToEvent(event, outcome, today, { addOnly: options.addOnly }) : false;

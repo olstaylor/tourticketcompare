@@ -280,7 +280,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D00652FA2A47657",
     "ticketmaster_url": "https://www.ticketmaster.com/the-interrupters-st-petersburg-florida-03-26-2027/event/0D00652FA2A47657",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-interrupters-tickets/saint-petersburg-florida-jannus-live-2027-03-26-6-pm/concert/18612690",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-interrupters-st-petersburg-florida-03-26-2027/event/0D00652FA2A47657",
@@ -296,11 +296,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18612690,
+        "url": "https://seatgeek.com/the-interrupters-tickets/saint-petersburg-florida-jannus-live-2027-03-26-6-pm/concert/18612690",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -362,7 +362,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D00652EA63A6BE4",
     "ticketmaster_url": "https://www.ticketmaster.com/the-interrupters-ft-lauderdale-florida-03-27-2027/event/0D00652EA63A6BE4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-interrupters-tickets/fort-lauderdale-florida-revolution-live-2027-03-27-6-pm/concert/18612718",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-interrupters-ft-lauderdale-florida-03-27-2027/event/0D00652EA63A6BE4",
@@ -378,11 +378,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18612718,
+        "url": "https://seatgeek.com/the-interrupters-tickets/fort-lauderdale-florida-revolution-live-2027-03-27-6-pm/concert/18612718",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1434,7 +1434,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0600652EC06CABCE",
     "ticketmaster_url": "https://www.ticketmaster.com/the-interrupters-saint-louis-missouri-04-18-2027/event/0600652EC06CABCE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-interrupters-tickets/st-louis-missouri-the-pageant-st-louis-2027-04-18-7-pm/concert/18612591",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-interrupters-saint-louis-missouri-04-18-2027/event/0600652EC06CABCE",
@@ -1450,11 +1450,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18612591,
+        "url": "https://seatgeek.com/the-interrupters-tickets/st-louis-missouri-the-pageant-st-louis-2027-04-18-7-pm/concert/18612591",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

@@ -12236,30 +12236,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-teddy-swims-2027-greenwich-z7r9jz1aav0v4",
-    "artist_slug": "teddy-swims",
-    "artist_name": "Teddy Swims",
-    "country": "United Kingdom",
-    "city": "Greenwich",
-    "venue": "O2 Arena - London",
-    "datetime_iso": "2027-04-21T16:30:00Z",
-    "timezone": "Etc/GMT",
-    "tour_name": "The Ugly Tour",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-teddy-swims-2027-greenwich-z7r9jz1aav0vp",
-    "artist_slug": "teddy-swims",
-    "artist_name": "Teddy Swims",
-    "country": "United Kingdom",
-    "city": "Greenwich",
-    "venue": "O2 Arena - London",
-    "datetime_iso": "2027-04-22T16:30:00Z",
-    "timezone": "Etc/GMT",
-    "tour_name": "",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-beartooth-2026-oberhausen-z698xzc2z16voyj3up",
     "artist_slug": "beartooth",
     "artist_name": "Beartooth",

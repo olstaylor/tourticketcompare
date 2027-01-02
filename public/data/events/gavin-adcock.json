@@ -851,7 +851,7 @@
     "tour_name": "The Day I Hang It Up Tour 2027",
     "ticketmaster_event_id": "21006547D4CB69E8",
     "ticketmaster_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-02-7-30-pm/concert/18674453",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
@@ -867,11 +867,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18674453,
+        "url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-02-7-30-pm/concert/18674453",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -931,7 +931,7 @@
     "tour_name": "The Day I Hang It Up Tour 2027",
     "ticketmaster_event_id": "21006547D4CE69EA",
     "ticketmaster_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-03-2027/event/21006547D4CE69EA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-03-7-30-pm/concert/18674452",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-03-2027/event/21006547D4CE69EA",
@@ -947,11 +947,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18674452,
+        "url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-03-7-30-pm/concert/18674452",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,

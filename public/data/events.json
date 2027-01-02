@@ -67664,7 +67664,7 @@
     "tour_name": "The Stray Dogs World Tour",
     "ticketmaster_event_id": "090064B61FAB46C9",
     "ticketmaster_url": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-hollywood-california-04-04-2027/event/090064B61FAB46C9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/nothing-but-thieves-tickets/los-angeles-california-hollywood-palladium-2027-04-04-8-pm/concert/18266342",
     "vividseats_url": "https://www.vividseats.com/nothing-but-thieves-tickets-los-angeles-hollywood-palladium-4-4-2027/production/7078830",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/nothing-but-thieves-the-stray-dogs-hollywood-california-04-04-2027/event/090064B61FAB46C9",
@@ -67680,11 +67680,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18266342,
+        "url": "https://seatgeek.com/nothing-but-thieves-tickets/los-angeles-california-hollywood-palladium-2027-04-04-8-pm/concert/18266342",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7078830,
@@ -74928,112 +74928,6 @@
     "status": "on-sale"
   },
   {
-    "id": "tm-teddy-swims-2027-greenwich-z7r9jz1aav0v4",
-    "artist_slug": "teddy-swims",
-    "artist_name": "Teddy Swims",
-    "event_name": "Teddy Swims",
-    "city": "Greenwich",
-    "country": "United Kingdom",
-    "venue": "O2 Arena - London",
-    "datetime_iso": "2027-04-21T16:30:00Z",
-    "tour_name": "The Ugly Tour",
-    "ticketmaster_event_id": "Z7r9jZ1AAv0v4",
-    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv0v4",
-    "seatgeek_url": "",
-    "vividseats_url": "",
-    "source_type": "ticketmaster",
-    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv0v4",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
-    "provider_links": {
-      "ticketmaster": {
-        "event_id": "Z7r9jZ1AAv0v4",
-        "discovery_event_id": "Z7r9jZ1AAv0v4",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv0v4",
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      },
-      "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      },
-      "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      },
-      "stubhub": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      }
-    },
-    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv0v4",
-    "timezone": "Etc/GMT",
-    "status": "on-sale"
-  },
-  {
-    "id": "tm-teddy-swims-2027-greenwich-z7r9jz1aav0vp",
-    "artist_slug": "teddy-swims",
-    "artist_name": "Teddy Swims",
-    "event_name": "Teddy Swims",
-    "city": "Greenwich",
-    "country": "United Kingdom",
-    "venue": "O2 Arena - London",
-    "datetime_iso": "2027-04-22T16:30:00Z",
-    "tour_name": "",
-    "ticketmaster_event_id": "Z7r9jZ1AAv0vp",
-    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv0vp",
-    "seatgeek_url": "",
-    "vividseats_url": "",
-    "source_type": "ticketmaster",
-    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv0vp",
-    "last_verified_at": null,
-    "verification_status": "needs_recheck",
-    "provider_links": {
-      "ticketmaster": {
-        "event_id": "Z7r9jZ1AAv0vp",
-        "discovery_event_id": "Z7r9jZ1AAv0vp",
-        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv0vp",
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      },
-      "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      },
-      "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      },
-      "stubhub": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
-      }
-    },
-    "ticketmaster_discovery_event_id": "Z7r9jZ1AAv0vp",
-    "timezone": "Etc/GMT",
-    "status": "on-sale"
-  },
-  {
     "id": "tm-beartooth-2026-oberhausen-z698xzc2z16voyj3up",
     "artist_slug": "beartooth",
     "artist_name": "Beartooth",
@@ -76522,7 +76416,7 @@
     "tour_name": "BE NOT AFRAID World Tour",
     "ticketmaster_event_id": "0D006519F3B3CA81",
     "ticketmaster_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-st-petersburg-florida-03-14-2027/event/0D006519F3B3CA81",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/polyphia-tickets/saint-petersburg-florida-jannus-live-2027-03-14-7-30-pm/concert/18536025",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-st-petersburg-florida-03-14-2027/event/0D006519F3B3CA81",
@@ -76538,11 +76432,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18536025,
+        "url": "https://seatgeek.com/polyphia-tickets/saint-petersburg-florida-jannus-live-2027-03-14-7-30-pm/concert/18536025",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -87151,7 +87045,7 @@
     "tour_name": "Everywhere and Back Again Tour",
     "ticketmaster_event_id": "0600650AB2659010",
     "ticketmaster_url": "https://www.ticketmaster.com/michelle-branch-everywhere-and-back-again-saint-louis-missouri-03-19-2027/event/0600650AB2659010",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/michelle-branch-tickets/st-louis-missouri-the-pageant-st-louis-2027-03-19-8-pm/concert/18508843",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/michelle-branch-everywhere-and-back-again-saint-louis-missouri-03-19-2027/event/0600650AB2659010",
@@ -87167,11 +87061,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18508843,
+        "url": "https://seatgeek.com/michelle-branch-tickets/st-louis-missouri-the-pageant-st-louis-2027-03-19-8-pm/concert/18508843",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -92051,7 +91945,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D00649CD8F15C3E",
     "ticketmaster_url": "https://www.ticketmaster.com/pink-martini-ft-lauderdale-florida-01-17-2027/event/0D00649CD8F15C3E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/pink-martini-tickets/fort-lauderdale-florida-au-rene-theater-at-the-broward-center-2027-01-17-7-pm/concert/18223166",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/pink-martini-ft-lauderdale-florida-01-17-2027/event/0D00649CD8F15C3E",
@@ -92067,11 +91961,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18223166,
+        "url": "https://seatgeek.com/pink-martini-tickets/fort-lauderdale-florida-au-rene-theater-at-the-broward-center-2027-01-17-7-pm/concert/18223166",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -98600,7 +98494,7 @@
     "tour_name": "Hits Deep Tour",
     "ticketmaster_event_id": "06006519CD409316",
     "ticketmaster_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-saint-louis-missouri-03-20-2027/event/06006519CD409316",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/tobymac-tickets/st-louis-missouri-chaifetz-arena-2027-03-20-7-pm/concert/18542857",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-saint-louis-missouri-03-20-2027/event/06006519CD409316",
@@ -98616,11 +98510,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18542857,
+        "url": "https://seatgeek.com/tobymac-tickets/st-louis-missouri-chaifetz-arena-2027-03-20-7-pm/concert/18542857",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -99306,7 +99200,7 @@
     "tour_name": "Cartas Sobre La Mesa Tour 2027",
     "ticketmaster_event_id": "0A006522DD1BE418",
     "ticketmaster_url": "https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-palm-desert-california-02-11-2027/event/0A006522DD1BE418",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yuridia-tickets/thousand-palms-california-acrisure-arena-2027-02-11-8-pm/concert/18570384",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/yuridia-cartas-sobre-la-mesa-tour-palm-desert-california-02-11-2027/event/0A006522DD1BE418",
@@ -99322,11 +99216,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 18570384,
+        "url": "https://seatgeek.com/yuridia-tickets/thousand-palms-california-acrisure-arena-2027-02-11-8-pm/concert/18570384",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -102157,7 +102051,7 @@
     "tour_name": "The Foiled 20th Anniversary World Tour",
     "ticketmaster_event_id": "2100652A02B0B47E",
     "ticketmaster_url": "https://www.ticketmaster.com/blue-october-saint-louis-missouri-03-13-2027/event/2100652A02B0B47E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/blue-october-tickets/chesterfield-missouri-the-factory-stl-2027-03-13-7-30-pm/concert/18594687",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/blue-october-saint-louis-missouri-03-13-2027/event/2100652A02B0B47E",
@@ -102173,11 +102067,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18594687,
+        "url": "https://seatgeek.com/blue-october-tickets/chesterfield-missouri-the-factory-stl-2027-03-13-7-30-pm/concert/18594687",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -107881,7 +107775,7 @@
     "tour_name": "Legend of Atlantis Tour",
     "ticketmaster_event_id": "21006524C55B511C",
     "ticketmaster_url": "https://www.ticketmaster.com/alan-walker-saint-louis-missouri-01-26-2027/event/21006524C55B511C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/alan-walker-tickets/chesterfield-missouri-the-factory-stl-2027-01-26-7-pm/concert/18591482",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alan-walker-saint-louis-missouri-01-26-2027/event/21006524C55B511C",
@@ -107897,11 +107791,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18591482,
+        "url": "https://seatgeek.com/alan-walker-tickets/chesterfield-missouri-the-factory-stl-2027-01-26-7-pm/concert/18591482",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -109579,7 +109473,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2100652BBD4D3A24",
     "ticketmaster_url": "https://www.ticketmaster.com/the-psychedelic-furs-saint-louis-missouri-03-30-2027/event/2100652BBD4D3A24",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-psychedelic-furs-tickets/chesterfield-missouri-the-factory-stl-2027-03-30-7-30-pm/concert/18592655",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-psychedelic-furs-saint-louis-missouri-03-30-2027/event/2100652BBD4D3A24",
@@ -109595,11 +109489,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18592655,
+        "url": "https://seatgeek.com/the-psychedelic-furs-tickets/chesterfield-missouri-the-factory-stl-2027-03-30-7-30-pm/concert/18592655",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -116599,7 +116493,7 @@
     "tour_name": "The Original Vibe Room Tour",
     "ticketmaster_event_id": "060065228D5B4D30",
     "ticketmaster_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-saint-louis-missouri-05-15-2027/event/060065228D5B4D30",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/kenny-chesney-tickets/st-louis-missouri-the-dome-at-america-s-center-2027-05-15-4-30-pm/concert/18591991",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kenny-chesney-the-original-vibe-room-saint-louis-missouri-05-15-2027/event/060065228D5B4D30",
@@ -116615,11 +116509,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18591991,
+        "url": "https://seatgeek.com/kenny-chesney-tickets/st-louis-missouri-the-dome-at-america-s-center-2027-05-15-4-30-pm/concert/18591991",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -123149,7 +123043,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "06006523A79091D6",
     "ticketmaster_url": "https://www.ticketmaster.com/damascus-road-tour-with-josiah-queen-saint-louis-missouri-04-09-2027/event/06006523A79091D6",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/josiah-queen-tickets/st-louis-missouri-chaifetz-arena-2027-04-09-7-pm/concert/18574498",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/damascus-road-tour-with-josiah-queen-saint-louis-missouri-04-09-2027/event/06006523A79091D6",
@@ -123165,11 +123059,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18574498,
+        "url": "https://seatgeek.com/josiah-queen-tickets/st-louis-missouri-chaifetz-arena-2027-04-09-7-pm/concert/18574498",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -135510,7 +135404,7 @@
     "tour_name": "The Over Country Tour",
     "ticketmaster_event_id": "060065359F787E88",
     "ticketmaster_url": "https://www.ticketmaster.com/lizzy-mcalpine-the-over-country-tour-saint-louis-missouri-05-15-2027/event/060065359F787E88",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/lizzy-mcalpine-tickets/st-louis-missouri-stifel-theatre-2027-05-15-7-pm/concert/18619431",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lizzy-mcalpine-the-over-country-tour-saint-louis-missouri-05-15-2027/event/060065359F787E88",
@@ -135526,11 +135420,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18619431,
+        "url": "https://seatgeek.com/lizzy-mcalpine-tickets/st-louis-missouri-stifel-theatre-2027-05-15-7-pm/concert/18619431",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -137099,7 +136993,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D00652FA2A47657",
     "ticketmaster_url": "https://www.ticketmaster.com/the-interrupters-st-petersburg-florida-03-26-2027/event/0D00652FA2A47657",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-interrupters-tickets/saint-petersburg-florida-jannus-live-2027-03-26-6-pm/concert/18612690",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-interrupters-st-petersburg-florida-03-26-2027/event/0D00652FA2A47657",
@@ -137115,11 +137009,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18612690,
+        "url": "https://seatgeek.com/the-interrupters-tickets/saint-petersburg-florida-jannus-live-2027-03-26-6-pm/concert/18612690",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -137181,7 +137075,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D00652EA63A6BE4",
     "ticketmaster_url": "https://www.ticketmaster.com/the-interrupters-ft-lauderdale-florida-03-27-2027/event/0D00652EA63A6BE4",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-interrupters-tickets/fort-lauderdale-florida-revolution-live-2027-03-27-6-pm/concert/18612718",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-interrupters-ft-lauderdale-florida-03-27-2027/event/0D00652EA63A6BE4",
@@ -137197,11 +137091,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18612718,
+        "url": "https://seatgeek.com/the-interrupters-tickets/fort-lauderdale-florida-revolution-live-2027-03-27-6-pm/concert/18612718",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -138253,7 +138147,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0600652EC06CABCE",
     "ticketmaster_url": "https://www.ticketmaster.com/the-interrupters-saint-louis-missouri-04-18-2027/event/0600652EC06CABCE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-interrupters-tickets/st-louis-missouri-the-pageant-st-louis-2027-04-18-7-pm/concert/18612591",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-interrupters-saint-louis-missouri-04-18-2027/event/0600652EC06CABCE",
@@ -138269,11 +138163,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18612591,
+        "url": "https://seatgeek.com/the-interrupters-tickets/st-louis-missouri-the-pageant-st-louis-2027-04-18-7-pm/concert/18612591",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -156243,7 +156137,7 @@
     "tour_name": "Do You Need To Be Entertained? The Tour",
     "ticketmaster_event_id": "06006528946B8E73",
     "ticketmaster_url": "https://www.ticketmaster.com/valley-do-you-need-to-be-saint-louis-missouri-03-09-2027/event/06006528946B8E73",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/valley-tickets/st-louis-missouri-delmar-hall-2027-03-09-8-pm/concert/18606492",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/valley-do-you-need-to-be-saint-louis-missouri-03-09-2027/event/06006528946B8E73",
@@ -156259,11 +156153,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18606492,
+        "url": "https://seatgeek.com/valley-tickets/st-louis-missouri-delmar-hall-2027-03-09-8-pm/concert/18606492",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -157848,7 +157742,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D00652FD79BE28E",
     "ticketmaster_url": "https://www.ticketmaster.com/cann-presents-yacht-rock-revue-primetime-ft-lauderdale-florida-01-21-2027/event/0D00652FD79BE28E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/fort-lauderdale-florida-lillian-s-wells-hall-at-the-parker-2027-01-21-7-30-pm/concert/18613163",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cann-presents-yacht-rock-revue-primetime-ft-lauderdale-florida-01-21-2027/event/0D00652FD79BE28E",
@@ -157864,11 +157758,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18613163,
+        "url": "https://seatgeek.com/yacht-rock-revue-tickets/fort-lauderdale-florida-lillian-s-wells-hall-at-the-parker-2027-01-21-7-30-pm/concert/18613163",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -164598,7 +164492,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "06006536C258EDE8",
     "ticketmaster_url": "https://www.ticketmaster.com/a-perfect-circle-saint-louis-missouri-05-17-2027/event/06006536C258EDE8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/a-perfect-circle-tickets/st-louis-missouri-chaifetz-arena-2027-05-17-7-pm/concert/18632532",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/a-perfect-circle-saint-louis-missouri-05-17-2027/event/06006536C258EDE8",
@@ -164614,11 +164508,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18632532,
+        "url": "https://seatgeek.com/a-perfect-circle-tickets/st-louis-missouri-chaifetz-arena-2027-05-17-7-pm/concert/18632532",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -172610,7 +172504,7 @@
     "tour_name": "20 Years Unplugged Tour",
     "ticketmaster_event_id": "060065329993AFA3",
     "ticketmaster_url": "https://www.ticketmaster.com/daughtry-20-years-unplugged-tour-saint-louis-missouri-02-13-2027/event/060065329993AFA3",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/daughtry-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-13-7-pm/concert/18632917",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/daughtry-20-years-unplugged-tour-saint-louis-missouri-02-13-2027/event/060065329993AFA3",
@@ -172626,11 +172520,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18632917,
+        "url": "https://seatgeek.com/daughtry-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-13-7-pm/concert/18632917",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -173995,7 +173889,7 @@
     "tour_name": "Scaring Strangers Tour",
     "ticketmaster_event_id": "0600653983B56D3E",
     "ticketmaster_url": "https://www.ticketmaster.com/blondshell-scaring-strangers-tour-saint-louis-missouri-05-22-2027/event/0600653983B56D3E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/blondshell-tickets/st-louis-missouri-delmar-hall-2027-05-22-8-pm/concert/18633511",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/blondshell-scaring-strangers-tour-saint-louis-missouri-05-22-2027/event/0600653983B56D3E",
@@ -174011,11 +173905,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18633511,
+        "url": "https://seatgeek.com/blondshell-tickets/st-louis-missouri-delmar-hall-2027-05-22-8-pm/concert/18633511",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -195093,7 +194987,7 @@
     "tour_name": "The Ramblin' Tour 2027",
     "ticketmaster_event_id": "2100653E42D4C750",
     "ticketmaster_url": "https://www.ticketmaster.com/dylan-gossett-the-ramblin-tour-2027-saint-louis-missouri-03-31-2027/event/2100653E42D4C750",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dylan-gossett-tickets/chesterfield-missouri-the-factory-stl-2027-03-31-7-pm/concert/18642080",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-gossett-the-ramblin-tour-2027-saint-louis-missouri-03-31-2027/event/2100653E42D4C750",
@@ -195109,11 +195003,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642080,
+        "url": "https://seatgeek.com/dylan-gossett-tickets/chesterfield-missouri-the-factory-stl-2027-03-31-7-pm/concert/18642080",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -205889,7 +205783,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0B0065410242AA13",
     "ticketmaster_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-hollywood-california-05-01-2027/event/0B0065410242AA13",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/def-leppard-tickets/los-angeles-california-hollywood-bowl-2027-05-01-7-pm/concert/18662416",
     "vividseats_url": "https://www.vividseats.com/def-leppard-tickets-los-angeles-hollywood-bowl-5-1-2027/production/7671952",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/def-leppard-and-goo-goo-dolls-hollywood-california-05-01-2027/event/0B0065410242AA13",
@@ -205905,11 +205799,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18662416,
+        "url": "https://seatgeek.com/def-leppard-tickets/los-angeles-california-hollywood-bowl-2027-05-01-7-pm/concert/18662416",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7671952,
@@ -215261,7 +215155,7 @@
     "tour_name": "IN:BETWEEN TOUR",
     "ticketmaster_event_id": "0D006546BED7B6DC",
     "ticketmaster_url": "https://www.ticketmaster.com/mico-inbetween-tour-ft-lauderdale-florida-02-25-2027/event/0D006546BED7B6DC",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/mico-tickets/fort-lauderdale-florida-revolution-live-2027-02-25-7-pm/concert/18666081",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mico-inbetween-tour-ft-lauderdale-florida-02-25-2027/event/0D006546BED7B6DC",
@@ -215277,11 +215171,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18666081,
+        "url": "https://seatgeek.com/mico-tickets/fort-lauderdale-florida-revolution-live-2027-02-25-7-pm/concert/18666081",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -215335,7 +215229,7 @@
     "tour_name": "IN:BETWEEN TOUR",
     "ticketmaster_event_id": "0D00654898D97CDA",
     "ticketmaster_url": "https://www.ticketmaster.com/mico-inbetween-tour-st-petersburg-florida-02-26-2027/event/0D00654898D97CDA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/mico-tickets/saint-petersburg-florida-jannus-live-2027-02-26-7-pm/concert/18665972",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mico-inbetween-tour-st-petersburg-florida-02-26-2027/event/0D00654898D97CDA",
@@ -215351,11 +215245,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18665972,
+        "url": "https://seatgeek.com/mico-tickets/saint-petersburg-florida-jannus-live-2027-02-26-7-pm/concert/18665972",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -222585,7 +222479,7 @@
     "tour_name": "BE NOT AFRAID World Tour",
     "ticketmaster_event_id": "090064CAF59921C5",
     "ticketmaster_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-hollywood-california-02-09-2027/event/090064CAF59921C5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/polyphia-tickets/los-angeles-california-hollywood-palladium-2027-02-09-7-30-pm/concert/18312308",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-hollywood-california-02-09-2027/event/090064CAF59921C5",
@@ -222601,11 +222495,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18312308,
+        "url": "https://seatgeek.com/polyphia-tickets/los-angeles-california-hollywood-palladium-2027-02-09-7-30-pm/concert/18312308",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -301347,7 +301241,7 @@
     "tour_name": "The Day I Hang It Up Tour 2027",
     "ticketmaster_event_id": "21006547D4CB69E8",
     "ticketmaster_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-02-7-30-pm/concert/18674453",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
@@ -301363,11 +301257,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18674453,
+        "url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-02-7-30-pm/concert/18674453",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -301427,7 +301321,7 @@
     "tour_name": "The Day I Hang It Up Tour 2027",
     "ticketmaster_event_id": "21006547D4CE69EA",
     "ticketmaster_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-03-2027/event/21006547D4CE69EA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-03-7-30-pm/concert/18674452",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-03-2027/event/21006547D4CE69EA",
@@ -301443,11 +301337,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18674452,
+        "url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-03-7-30-pm/concert/18674452",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -306714,7 +306608,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2D00651BB2ACC498",
     "ticketmaster_url": "https://www.ticketmaster.com/billy-strings-asheville-north-carolina-02-04-2027/event/2D00651BB2ACC498",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/asheville-north-carolina-harrah-s-cherokee-center-asheville-2027-02-04-7-30-pm/concert/18540080",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/billy-strings-asheville-north-carolina-02-04-2027/event/2D00651BB2ACC498",
@@ -306730,11 +306624,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18540080,
+        "url": "https://seatgeek.com/billy-strings-tickets/asheville-north-carolina-harrah-s-cherokee-center-asheville-2027-02-04-7-30-pm/concert/18540080",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -307069,7 +306963,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0E00651B23F97408",
     "ticketmaster_url": "https://www.ticketmaster.com/billy-strings-duluth-georgia-02-12-2027/event/0E00651B23F97408",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/duluth-georgia-gas-south-arena-2027-02-12-7-30-pm/concert/18540085",
     "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-duluth-gas-south-arena-2-12-2027/production/7490339",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/billy-strings-duluth-georgia-02-12-2027/event/0E00651B23F97408",
@@ -307085,11 +306979,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18540085,
+        "url": "https://seatgeek.com/billy-strings-tickets/duluth-georgia-gas-south-arena-2027-02-12-7-30-pm/concert/18540085",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7490339,
@@ -307211,7 +307105,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B00651A8B1175A0",
     "ticketmaster_url": "https://www.ticketmaster.com/billy-strings-nashville-tennessee-02-19-2027/event/1B00651A8B1175A0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/nashville-tennessee-bridgestone-arena-2027-02-19-7-30-pm/concert/18540093",
     "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-nashville-bridgestone-arena-2-19-2027--concerts-country-and-folk/production/7490213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/billy-strings-nashville-tennessee-02-19-2027/event/1B00651A8B1175A0",
@@ -307227,11 +307121,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18540093,
+        "url": "https://seatgeek.com/billy-strings-tickets/nashville-tennessee-bridgestone-arena-2027-02-19-7-30-pm/concert/18540093",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7490213,
@@ -308063,7 +307957,7 @@
     "tour_name": "Nada Solo Éxitos Tour 2027",
     "ticketmaster_event_id": "0A0064AF217B07C1",
     "ticketmaster_url": "https://www.ticketmaster.com/cristian-castro-nada-solo-exitos-tour-palm-desert-california-02-13-2027/event/0A0064AF217B07C1",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/cristian-castro-tickets/thousand-palms-california-acrisure-arena-2027-02-13-8-pm/concert/18295570",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cristian-castro-nada-solo-exitos-tour-palm-desert-california-02-13-2027/event/0A0064AF217B07C1",
@@ -308079,11 +307973,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "needs_recheck"
+        "event_id": 18295570,
+        "url": "https://seatgeek.com/cristian-castro-tickets/thousand-palms-california-acrisure-arena-2027-02-13-8-pm/concert/18295570",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -329323,7 +329217,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "060065588A494782",
     "ticketmaster_url": "https://www.ticketmaster.com/the-neighbourhood-wourld-tour-ii-saint-louis-missouri-03-04-2027/event/060065588A494782",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-neighbourhood-tickets/st-louis-missouri-chaifetz-arena-2027-03-04-7-pm/concert/18726901",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-neighbourhood-wourld-tour-ii-saint-louis-missouri-03-04-2027/event/060065588A494782",
@@ -329339,11 +329233,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18726901,
+        "url": "https://seatgeek.com/the-neighbourhood-tickets/st-louis-missouri-chaifetz-arena-2027-03-04-7-pm/concert/18726901",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -332965,7 +332859,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "01006533FFB73BBA",
     "ticketmaster_url": "https://www.ticketmaster.com/mini-concert-with-dropkick-murphys-boston-massachusetts-03-13-2027/event/01006533FFB73BBA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/dropkick-murphys-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-03-13-2-pm/concert/18685645",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mini-concert-with-dropkick-murphys-boston-massachusetts-03-13-2027/event/01006533FFB73BBA",
@@ -332981,11 +332875,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18685645,
+        "url": "https://seatgeek.com/dropkick-murphys-tickets/boston-massachusetts-mgm-music-hall-at-fenway-2027-03-13-2-pm/concert/18685645",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -342409,7 +342303,7 @@
     "tour_name": "Tourist History 15th Anniversary Tour",
     "ticketmaster_event_id": "09006553853A4496",
     "ticketmaster_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-22-2027/event/09006553853A4496",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-22-8-pm/concert/18711340",
     "vividseats_url": "https://www.vividseats.com/two-door-cinema-club-tickets-los-angeles-hollywood-palladium-5-22-2027--concerts-alternative/production/7748117",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-22-2027/event/09006553853A4496",
@@ -342425,11 +342319,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18711340,
+        "url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-22-8-pm/concert/18711340",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7748117,
@@ -342503,7 +342397,7 @@
     "tour_name": "Tourist History 15th Anniversary Tour",
     "ticketmaster_event_id": "0900655ABA9598E2",
     "ticketmaster_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-23-7-pm/concert/18728159",
     "vividseats_url": "https://www.vividseats.com/two-door-cinema-club-tickets-los-angeles-hollywood-palladium-5-23-2027/production/7768316",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/two-door-cinema-club-tourist-history-hollywood-california-05-23-2027/event/0900655ABA9598E2",
@@ -342519,11 +342413,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18728159,
+        "url": "https://seatgeek.com/two-door-cinema-club-tickets/los-angeles-california-hollywood-palladium-2027-05-23-7-pm/concert/18728159",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7768316,
@@ -349341,7 +349235,7 @@
     "tour_name": "The Mud Tour",
     "ticketmaster_event_id": "21006547370B9836",
     "ticketmaster_url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-saint-louis-missouri-03-16-2027/event/21006547370B9836",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/remi-wolf-tickets/chesterfield-missouri-the-factory-stl-2027-03-16-7-30-pm/concert/18664772",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-saint-louis-missouri-03-16-2027/event/21006547370B9836",
@@ -349357,11 +349251,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18664772,
+        "url": "https://seatgeek.com/remi-wolf-tickets/chesterfield-missouri-the-factory-stl-2027-03-16-7-30-pm/concert/18664772",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -378375,7 +378269,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "21006555FFC6447E",
     "ticketmaster_url": "https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-w-testament-saint-louis-missouri-02-23-2027/event/21006555FFC6447E",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/meshuggah-tickets/chesterfield-missouri-the-factory-stl-2027-02-23-7-pm/concert/18724648",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-w-testament-saint-louis-missouri-02-23-2027/event/21006555FFC6447E",
@@ -378391,11 +378285,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18724648,
+        "url": "https://seatgeek.com/meshuggah-tickets/chesterfield-missouri-the-factory-stl-2027-02-23-7-pm/concert/18724648",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -397920,7 +397814,7 @@
     "tour_name": "SIlence, Please Tour 2027",
     "ticketmaster_event_id": "2100656515A82762",
     "ticketmaster_url": "https://www.ticketmaster.com/the-dead-south-silence-please-tour-saint-louis-missouri-04-27-2027/event/2100656515A82762",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/the-dead-south-tickets/chesterfield-missouri-the-factory-stl-2027-04-27-7-30-pm/concert/18754885",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-dead-south-silence-please-tour-saint-louis-missouri-04-27-2027/event/2100656515A82762",
@@ -397936,11 +397830,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18754885,
+        "url": "https://seatgeek.com/the-dead-south-tickets/chesterfield-missouri-the-factory-stl-2027-04-27-7-30-pm/concert/18754885",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -399011,7 +398905,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D006566D4A6C9B9",
     "ticketmaster_url": "https://www.ticketmaster.com/alan-walker-st-petersburg-florida-02-03-2027/event/0D006566D4A6C9B9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/alan-walker-tickets/saint-petersburg-florida-jannus-live-2027-02-03-7-pm/concert/18753728",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alan-walker-st-petersburg-florida-02-03-2027/event/0D006566D4A6C9B9",
@@ -399027,11 +398921,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18753728,
+        "url": "https://seatgeek.com/alan-walker-tickets/saint-petersburg-florida-jannus-live-2027-02-03-7-pm/concert/18753728",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -403398,7 +403292,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2D006569AB327B2A",
     "ticketmaster_url": "https://www.ticketmaster.com/billy-strings-north-charleston-south-carolina-04-16-2027/event/2D006569AB327B2A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/north-charleston-south-carolina-north-charleston-coliseum-2027-04-16-7-30-pm/concert/18755186",
     "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-north-charleston-north-charleston-coliseum-4-16-2027--concerts-country-and-folk/production/7841907",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/billy-strings-north-charleston-south-carolina-04-16-2027/event/2D006569AB327B2A",
@@ -403414,11 +403308,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18755186,
+        "url": "https://seatgeek.com/billy-strings-tickets/north-charleston-south-carolina-north-charleston-coliseum-2027-04-16-7-30-pm/concert/18755186",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7841907,
@@ -403611,7 +403505,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2D006564D7EBCE50",
     "ticketmaster_url": "https://www.ticketmaster.com/billy-strings-greensboro-north-carolina-04-23-2027/event/2D006564D7EBCE50",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-23-7-30-pm/concert/18755185",
     "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-greensboro-first-horizon-coliseum-at-greensboro-complex-4-23-2027--concerts-country-and-folk/production/7841925",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/billy-strings-greensboro-north-carolina-04-23-2027/event/2D006564D7EBCE50",
@@ -403627,11 +403521,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18755185,
+        "url": "https://seatgeek.com/billy-strings-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-23-7-30-pm/concert/18755185",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7841925,
@@ -419288,7 +419182,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "21006565F3071BB9",
     "ticketmaster_url": "https://www.ticketmaster.com/two-friends-big-bootie-world-saint-louis-missouri-05-05-2027/event/21006565F3071BB9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/two-friends-tickets/chesterfield-missouri-the-factory-stl-2027-05-05-7-30-pm/concert/18757696",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/two-friends-big-bootie-world-saint-louis-missouri-05-05-2027/event/21006565F3071BB9",
@@ -419304,11 +419198,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18757696,
+        "url": "https://seatgeek.com/two-friends-tickets/chesterfield-missouri-the-factory-stl-2027-05-05-7-30-pm/concert/18757696",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -430571,7 +430465,7 @@
     "tour_name": "Vaccination Of The Nations Tour",
     "ticketmaster_event_id": "1E006569B5954513",
     "ticketmaster_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-west-valley-city-utah-05-24-2027/event/1E006569B5954513",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/megadeth-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-24-7-pm/concert/18778370",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-west-valley-city-utah-05-24-2027/event/1E006569B5954513",
@@ -430587,11 +430481,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18778370,
+        "url": "https://seatgeek.com/megadeth-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-24-7-pm/concert/18778370",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -437106,7 +437000,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0600656697EEA023",
     "ticketmaster_url": "https://www.ticketmaster.com/grace-potter-the-trespassers-saint-louis-missouri-02-04-2027/event/0600656697EEA023",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-04-8-pm/concert/18755522",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/grace-potter-the-trespassers-saint-louis-missouri-02-04-2027/event/0600656697EEA023",
@@ -437122,11 +437016,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18755522,
+        "url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-04-8-pm/concert/18755522",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -445495,7 +445389,7 @@
     "tour_name": "GOD MUST REALLY LOVE ME WORLD TOUR",
     "ticketmaster_event_id": "0D00656CAC759B97",
     "ticketmaster_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-st-petersburg-florida-03-31-2027/event/0D00656CAC759B97",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/tori-kelly-tickets/saint-petersburg-florida-jannus-live-2027-03-31-7-pm/concert/18778539",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-st-petersburg-florida-03-31-2027/event/0D00656CAC759B97",
@@ -445511,11 +445405,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18778539,
+        "url": "https://seatgeek.com/tori-kelly-tickets/saint-petersburg-florida-jannus-live-2027-03-31-7-pm/concert/18778539",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -445671,7 +445565,7 @@
     "tour_name": "GOD MUST REALLY LOVE ME WORLD TOUR",
     "ticketmaster_event_id": "0D00656D21DEAEE5",
     "ticketmaster_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-ft-lauderdale-florida-04-03-2027/event/0D00656D21DEAEE5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/tori-kelly-tickets/fort-lauderdale-florida-revolution-live-2027-04-03-7-pm/concert/18778545",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-ft-lauderdale-florida-04-03-2027/event/0D00656D21DEAEE5",
@@ -445687,11 +445581,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18778545,
+        "url": "https://seatgeek.com/tori-kelly-tickets/fort-lauderdale-florida-revolution-live-2027-04-03-7-pm/concert/18778545",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -447031,7 +446925,7 @@
     "tour_name": "GOD MUST REALLY LOVE ME WORLD TOUR",
     "ticketmaster_event_id": "0600656B98336929",
     "ticketmaster_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-saint-louis-missouri-05-04-2027/event/0600656B98336929",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/tori-kelly-tickets/st-louis-missouri-the-pageant-st-louis-2027-05-04-8-pm/concert/18778571",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-saint-louis-missouri-05-04-2027/event/0600656B98336929",
@@ -447047,11 +446941,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18778571,
+        "url": "https://seatgeek.com/tori-kelly-tickets/st-louis-missouri-the-pageant-st-louis-2027-05-04-8-pm/concert/18778571",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -447699,7 +447593,7 @@
     "tour_name": "GOD MUST REALLY LOVE ME WORLD TOUR",
     "ticketmaster_event_id": "0900656C967D87DF",
     "ticketmaster_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-hollywood-california-05-20-2027/event/0900656C967D87DF",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/tori-kelly-tickets/los-angeles-california-hollywood-palladium-2027-05-20-7-pm/concert/18778582",
     "vividseats_url": "https://www.vividseats.com/tori-kelly-tickets-los-angeles-hollywood-palladium-5-20-2027/production/7880663",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-hollywood-california-05-20-2027/event/0900656C967D87DF",
@@ -447715,11 +447609,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18778582,
+        "url": "https://seatgeek.com/tori-kelly-tickets/los-angeles-california-hollywood-palladium-2027-05-20-7-pm/concert/18778582",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7880663,
@@ -469772,7 +469666,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "2100654E321F950D",
     "ticketmaster_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/fonseca-tickets/chesterfield-missouri-the-factory-stl-2027-04-05-7-30-pm/concert/18688867",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
@@ -469788,11 +469682,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18688867,
+        "url": "https://seatgeek.com/fonseca-tickets/chesterfield-missouri-the-factory-stl-2027-04-05-7-30-pm/concert/18688867",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -486935,7 +486829,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "21006578DD38178F",
     "ticketmaster_url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-saint-louis-missouri-04-25-2027/event/21006578DD38178F",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/leon-bridges-tickets/chesterfield-missouri-the-factory-stl-2027-04-25-8-pm/concert/19035864",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-saint-louis-missouri-04-25-2027/event/21006578DD38178F",
@@ -486951,11 +486845,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19035864,
+        "url": "https://seatgeek.com/leon-bridges-tickets/chesterfield-missouri-the-factory-stl-2027-04-25-8-pm/concert/19035864",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -491190,7 +491084,7 @@
     "tour_name": "RIDE LONESOME TOUR",
     "ticketmaster_event_id": "0600658197AF63F7",
     "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/beck-tickets/st-louis-missouri-stifel-theatre-2027-04-27-7-30-pm/concert/19036443",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
@@ -491206,11 +491100,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19036443,
+        "url": "https://seatgeek.com/beck-tickets/st-louis-missouri-stifel-theatre-2027-04-27-7-30-pm/concert/19036443",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -509368,7 +509262,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006567DF98231A",
     "ticketmaster_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-11-8-pm/concert/18754928",
     "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-nashville-the-truth-2-11-2027--concerts-rock/production/7835659",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/widespread-panic-nashville-tennessee-02-11-2027/event/1B006567DF98231A",
@@ -509384,11 +509278,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18754928,
+        "url": "https://seatgeek.com/widespread-panic-tickets/nashville-tennessee-the-truth-nashville-2027-02-11-8-pm/concert/18754928",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7835659,
@@ -511667,7 +511561,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "210065410A8065A0",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/slash-tickets/chesterfield-missouri-the-factory-stl-2027-05-19-7-30-pm/concert/18642538",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
@@ -511683,11 +511577,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18642538,
+        "url": "https://seatgeek.com/slash-tickets/chesterfield-missouri-the-factory-stl-2027-05-19-7-30-pm/concert/18642538",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -513441,7 +513335,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "06006587D5FF9A01",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-saint-louis-missouri-03-27-2027/event/06006587D5FF9A01",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/st-louis-missouri-chaifetz-arena-2027-03-27-7-30-pm/concert/19044587",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-saint-louis-missouri-03-27-2027/event/06006587D5FF9A01",
@@ -513457,11 +513351,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044587,
+        "url": "https://seatgeek.com/boosie-badazz-tickets/st-louis-missouri-chaifetz-arena-2027-03-27-7-30-pm/concert/19044587",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -529595,7 +529489,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "21006547FF39805C",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-kansas-city-missouri-05-20-2027/event/21006547FF39805C",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/riverside-missouri-morton-amphitheater-2027-05-20-7-30-pm/concert/18675100",
     "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-kansas-city-morton-amphitheater-5-20-2027/production/7698161",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-kansas-city-missouri-05-20-2027/event/21006547FF39805C",
@@ -529611,11 +529505,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675100,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/riverside-missouri-morton-amphitheater-2027-05-20-7-30-pm/concert/18675100",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7698161,
@@ -529824,7 +529718,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "1E006545C57AB629",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-26-7-30-pm/concert/18675103",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
@@ -529840,11 +529734,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18675103,
+        "url": "https://seatgeek.com/matchbox-twenty-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-26-7-30-pm/concert/18675103",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -535525,7 +535419,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0B006569EADF51F9",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-18-2027/event/0B006569EADF51F9",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-18-7-pm/concert/18760671",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-18-2027/production/7861777",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-18-2027/event/0B006569EADF51F9",
@@ -535541,11 +535435,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18760671,
+        "url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-18-7-pm/concert/18760671",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7861777,
@@ -535620,7 +535514,7 @@
     "tour_name": "North American Tour 2027",
     "ticketmaster_event_id": "0B006570CF044A26",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-19-7-pm/concert/18784681",
     "vividseats_url": "https://www.vividseats.com/deftones-tickets-los-angeles-hollywood-bowl-5-19-2027/production/7889074",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-hollywood-california-05-19-2027/event/0B006570CF044A26",
@@ -535636,11 +535530,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18784681,
+        "url": "https://seatgeek.com/deftones-tickets/los-angeles-california-hollywood-bowl-2027-05-19-7-pm/concert/18784681",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7889074,

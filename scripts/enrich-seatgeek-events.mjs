@@ -39,6 +39,7 @@ import { fileURLToPath } from "node:url";
 import { eventInstantMs, eventLocalDateIso, localDateSkipReason, resolveEventLocalDate, shiftLocalDateIso } from "./lib/event-local-date.mjs";
 import { eventMatchesArtistFilter } from "./lib/artist-filter.mjs";
 import { writeEventShards } from "./lib/event-shards.mjs";
+import { cityMatches } from "./sync-impact-marketplace-events.mjs";
 import { providerConfiguredTest, publishableCtaCount } from "./lib/event-link-coverage.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -648,6 +649,9 @@ function metroLikeMatch(eventCity, sgVenue) {
   const displayNorm = normalizeText(sgVenue?.display_location || "");
   if (eventCityNorm && candidateCityNorm && eventCityNorm === candidateCityNorm) return true;
   if (eventCityNorm && displayNorm.includes(eventCityNorm)) return true;
+  // The same neighbouring-town list the verifier and the other seller syncs use, so this lane finds
+  // every show they would confirm ("Saint Louis" filed under Chesterfield, "St. Petersburg" as "Saint").
+  if (cityMatches(sgVenue?.city || "", eventCity)) return true;
   const metroPairs = new Set([
     "new york|east rutherford",
     "east rutherford|new york",
@@ -1387,6 +1391,8 @@ function selfTest() {
   const resumeCursorIn = (log) => clean(log.match(/^- Next resume showId: `?([^`\n]+)`?/m)?.[1] || "", 120);
   assert("the bare label yields no resume cursor", resumeCursorIn(exhaustedLog) === "");
   assert("a written cursor is read back unchanged", resumeCursorIn(resumedLog) === "tm-ok-artist-1");
+  assert("a venue filed under its own town counts as the event's city", metroLikeMatch("Saint Louis", { city: "Chesterfield" }) && metroLikeMatch("Saint Louis", { city: "St. Louis" }));
+  assert("another city does not", !metroLikeMatch("Saint Louis", { city: "Kansas City" }) && !metroLikeMatch("Saint Louis", {}));
 
   let failed = 0;
   for (const check of checks) {

@@ -36,6 +36,8 @@ import {
   artistCityGate,
   ARTIST_CITY_SEARCH_HOLDOUT_KEYS,
   ARTIST_CITY_ESTABLISHED_KEYS,
+  CANONICAL_TWIN_PATHS,
+  canonicalTwinTarget,
   ARTIST_CITY_NEW_PAGE_MIN_SHOWS,
   artistCityMinShows,
   PRICE_GUIDE_SEARCH_HOLDOUT_SLUGS,
@@ -204,7 +206,7 @@ const priced = {
 {
   const city = { showCount: CITY_MIN_SHOWS, artistCount: CITY_MIN_ARTISTS, venueCount: CITY_MIN_VENUES, publishableCount: CITY_MIN_COMPARABLE_SHOWS, comparableCount: CITY_MIN_COMPARABLE_SHOWS };
   assert(cityGate(city).indexable, "a city exactly on every threshold is indexable");
-  assert(CITY_SEARCH_HOLDOUT_SLUGS.size === 33, "the owner-reviewed city search holdout is the 33 cities approved on 2026-12-06");
+  assert(CITY_SEARCH_HOLDOUT_SLUGS.size === 34, "the owner-reviewed city search holdout is the 33 cities approved on 2026-12-06 plus 1 confirmed on 2027-01-02");
   const held = cityGate({ ...city, slug: "minneapolis-united-states", showCount: 40, comparableCount: 40, publishableCount: 40 });
   assert(
     !held.indexable && held.reasons.includes(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT),
@@ -220,12 +222,12 @@ const priced = {
     assert(priceGuideRouteDecision({ ...strong, indexable: false, reasons: held.reasons }, { registered: false, artistEditoriallyIndexable: true }) === "render", "a guide held only by the owner holdout still renders for visitors (noindex,follow)");
     assert(priceGuideRouteDecision({ ...strong, indexable: false, reasons: ["owner_search_holdout", "below_show_threshold"] }, { registered: false, artistEditoriallyIndexable: true }) === "redirect", "a held guide that also fails a data gate still redirects");
   }
-  assert(ARTIST_CITY_SEARCH_HOLDOUT_KEYS.size === 155, "the owner-approved artist-city search holdout is the 155 pages approved on 2026-12-19");
+  assert(ARTIST_CITY_SEARCH_HOLDOUT_KEYS.size === 203, "the owner-approved artist-city search holdout is the 155 pages approved on 2026-12-19 plus 48 confirmed on 2027-01-02");
   const [heldArtist, heldCity] = [...ARTIST_CITY_SEARCH_HOLDOUT_KEYS][0].split("/");
   const acOk = { showCount: 4, publishableCount: 4, comparableCount: 4, pricedCount: 4, artistCityCount: 4 };
   assert(artistCityGate({ ...acOk, artistSlug: heldArtist, slug: heldCity }).reasons.includes(EXCLUSION_REASONS.OWNER_SEARCH_HOLDOUT), "a holdout artist-city page stays noindex even when it clears every data gate");
   assert(artistCityGate({ ...acOk, artistSlug: "olivia-rodrigo", slug: "boston-united-states" }).indexable, "an artist-city page outside the holdout keeps the data gates only");
-  assert(VENUE_SEARCH_HOLDOUT_SLUGS.size === 98, "the owner-reviewed venue search holdout is the 98 venues approved on 2026-12-09");
+  assert(VENUE_SEARCH_HOLDOUT_SLUGS.size === 114, "the owner-reviewed venue search holdout is the 98 venues approved on 2026-12-09 plus 16 confirmed on 2027-01-02");
   const heldVenue = [...VENUE_SEARCH_HOLDOUT_SLUGS][0];
   const venueOk = { showCount: 40, artistCount: 10, publishableCount: 40, comparableCount: 40 };
   assert(venueGate({ ...venueOk, slug: "the-o2-london" }).indexable, "a venue outside the holdout keeps the data gates only");
@@ -305,7 +307,15 @@ const priced = {
     "a venue with no publishable destination is excluded"
   );
 
-  assert(ARTIST_CITY_ESTABLISHED_KEYS.size === 183, "the established artist-city set is the 183 pages in the sitemap on 2026-12-21");
+  assert(ARTIST_CITY_ESTABLISHED_KEYS.size === 135, "the established artist-city set is the 183 pages in the sitemap on 2026-12-21, less the 48 held out on 2027-01-02");
+  assert(CANONICAL_TWIN_PATHS.size === 4, "the canonical twins are the 4 pages confirmed on 2027-01-02");
+  for (const [twin, target] of CANONICAL_TWIN_PATHS) {
+    assert(twin !== target && !CANONICAL_TWIN_PATHS.has(target), `canonical twin ${twin} points at a page that is not itself a twin`);
+    const [, kind, slug] = twin.split("/");
+    assert(!(kind === "cities" ? CITY_SEARCH_HOLDOUT_SLUGS : VENUE_SEARCH_HOLDOUT_SLUGS).has(slug), `canonical twin ${twin} is not also held out (a canonicalised page stays index,follow)`);
+  }
+  assert(canonicalTwinTarget("/cities/stockholm-sweden") === "/venues/strawberry-arena-stockholm", "a twin resolves to its canonical page");
+  assert(canonicalTwinTarget("/cities/london-united-kingdom") === "", "any other page is self-canonical");
   assert(ARTIST_CITY_NEW_PAGE_MIN_SHOWS === 3, "a new artist-city page needs three publishable shows (owner decision 2026-12-21)");
   for (const key of ARTIST_CITY_ESTABLISHED_KEYS) {
     assert(!ARTIST_CITY_SEARCH_HOLDOUT_KEYS.has(key), `established artist-city key ${key} is not also in the owner holdout`);

@@ -211,7 +211,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "0D006546DEFCF300",
     "ticketmaster_url": "https://www.ticketmaster.com/2027-nye-celebration-featuring-two-friends-tampa-florida-12-31-2026/event/0D006546DEFCF300",
-    "seatgeek_url": "https://seatgeek.com/two-friends-tickets/tampa-florida-seminole-hard-rock-tampa-2026-12-31-9-pm/concert/18739111",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/two-friends---djs-tickets-tampa-seminole-hard-rock-hotel-and-casino---tampa-12-31-2026/production/7799912",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/2027-nye-celebration-featuring-two-friends-tampa-florida-12-31-2026/event/0D006546DEFCF300",
@@ -227,11 +227,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18739111,
-        "url": "https://seatgeek.com/two-friends-tickets/tampa-florida-seminole-hard-rock-tampa-2026-12-31-9-pm/concert/18739111",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7799912,
@@ -2292,7 +2292,7 @@
         "event_id": 18758782,
         "url": "https://seatgeek.com/two-friends-tickets/miami-beach-florida-liv-nightclub-miami-beach-2027-01-16-11-30-pm/concert/18758782",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {

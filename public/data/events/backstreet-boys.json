@@ -191,7 +191,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "170064FFDB3C8CA2",
     "ticketmaster_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-31-2026/event/170064FFDB3C8CA2",
-    "seatgeek_url": "https://seatgeek.com/backstreet-boys-tickets/las-vegas-nevada-sphere-2026-12-31-10-pm/concert/18470170",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/backstreet-boys-tickets-las-vegas-sphere-at-the-venetian-resort-12-31-2026/production/7411798",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/backstreet-boys-into-the-millennium-las-vegas-nevada-12-31-2026/event/170064FFDB3C8CA2",
@@ -207,11 +207,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18470170,
-        "url": "https://seatgeek.com/backstreet-boys-tickets/las-vegas-nevada-sphere-2026-12-31-10-pm/concert/18470170",
-        "verified": true,
-        "last_verified_at": "2026-12-29",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7411798,
@@ -300,7 +300,7 @@
         "event_id": 18470178,
         "url": "https://seatgeek.com/backstreet-boys-tickets/las-vegas-nevada-sphere-2027-01-01-8-pm/concert/18470178",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -390,7 +390,7 @@
         "event_id": 18470180,
         "url": "https://seatgeek.com/backstreet-boys-tickets/las-vegas-nevada-sphere-2027-01-02-8-pm/concert/18470180",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1012,7 +1012,7 @@
         "event_id": 18657827,
         "url": "https://seatgeek.com/backstreet-boys-tickets/toronto-canada-rogers-centre-2027-02-27-8-pm/concert/18657827",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1088,7 +1088,7 @@
         "event_id": 18657844,
         "url": "https://seatgeek.com/backstreet-boys-tickets/toronto-canada-rogers-centre-2027-02-28-8-pm/concert/18657844",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1164,7 +1164,7 @@
         "event_id": 18665148,
         "url": "https://seatgeek.com/backstreet-boys-tickets/toronto-canada-rogers-centre-2027-03-05-8-pm/concert/18665148",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1240,7 +1240,7 @@
         "event_id": 18665150,
         "url": "https://seatgeek.com/backstreet-boys-tickets/toronto-canada-rogers-centre-2027-03-06-8-pm/concert/18665150",
         "verified": true,
-        "last_verified_at": "2026-12-27",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "vivid-seats": {

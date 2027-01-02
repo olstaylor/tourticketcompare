@@ -21,6 +21,7 @@
 //     withheld contributes nothing, whatever history holds for it.
 //   * Implausible rows are floored out on read, as everywhere else.
 
+import { reuseRead } from "./_read-reuse.js";
 import { MIN_PLAUSIBLE_LISTED_PRICE } from "./api/shows.js";
 import { dropIsolatedSpikes } from "./_price-outliers.js";
 
@@ -134,32 +135,36 @@ export async function fetchEventPriceMoveSeries(db, eventIds, lanes, options = {
   const pairSql = laneList.map(() => "(provider = ? AND source = ?)").join(" OR ");
   const pairBindings = laneList.flatMap((lane) => [lane.dbKey, lane.approvedSource]);
 
-  for (let offset = 0; offset < ids.length; offset += 50) {
-    const chunk = ids.slice(offset, offset + 50);
-    const idSql = chunk.map(() => "?").join(", ");
-    const sql =
-      `SELECT event_id, provider, currency, low_price, observed_at FROM (
-         SELECT event_id, provider, currency, low_price, observed_at,
-                ROW_NUMBER() OVER (PARTITION BY event_id, provider ORDER BY observed_at DESC) AS series_rank
-         FROM provider_pricing_history
-         WHERE event_id IN (${idSql}) AND (${pairSql}) AND observed_at >= ?
-       ) WHERE series_rank <= ${ROWS_PER_SERIES}`;
-    const result = await db.prepare(sql).bind(...chunk, ...pairBindings, windowStart).all();
-    for (const row of Array.isArray(result?.results) ? result.results : []) {
-      const eventId = String(row?.event_id || "").trim();
-      const provider = String(row?.provider || "").trim();
-      if (!eventId || !provider) continue;
-      const key = `${eventId}|${provider}`;
-      if (!index.has(key)) index.set(key, []);
-      index.get(key).push({
-        price: Number(row?.low_price),
-        currency: String(row?.currency || "").trim().toUpperCase(),
-        observedAt: String(row?.observed_at || "").trim()
-      });
+  // The window start moves every millisecond, so it is not part of the key.
+  const key = `moves:${windowDays}:${pairBindings.join(",")}:${ids.join(",")}`;
+  return reuseRead(db, key, async () => {
+    for (let offset = 0; offset < ids.length; offset += 50) {
+      const chunk = ids.slice(offset, offset + 50);
+      const idSql = chunk.map(() => "?").join(", ");
+      const sql =
+        `SELECT event_id, provider, currency, low_price, observed_at FROM (
+           SELECT event_id, provider, currency, low_price, observed_at,
+                  ROW_NUMBER() OVER (PARTITION BY event_id, provider ORDER BY observed_at DESC) AS series_rank
+           FROM provider_pricing_history
+           WHERE event_id IN (${idSql}) AND (${pairSql}) AND observed_at >= ?
+         ) WHERE series_rank <= ${ROWS_PER_SERIES}`;
+      const result = await db.prepare(sql).bind(...chunk, ...pairBindings, windowStart).all();
+      for (const row of Array.isArray(result?.results) ? result.results : []) {
+        const eventId = String(row?.event_id || "").trim();
+        const provider = String(row?.provider || "").trim();
+        if (!eventId || !provider) continue;
+        const key = `${eventId}|${provider}`;
+        if (!index.has(key)) index.set(key, []);
+        index.get(key).push({
+          price: Number(row?.low_price),
+          currency: String(row?.currency || "").trim().toUpperCase(),
+          observedAt: String(row?.observed_at || "").trim()
+        });
+      }
     }
-  }
-  for (const rows of index.values()) rows.sort((a, b) => Date.parse(b.observedAt) - Date.parse(a.observedAt));
-  return index;
+    for (const rows of index.values()) rows.sort((a, b) => Date.parse(b.observedAt) - Date.parse(a.observedAt));
+    return index;
+  });
 }
 
 // ---------------------------------------------------------------------------

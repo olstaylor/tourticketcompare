@@ -1,3 +1,4 @@
+import { reuseRead } from "../_read-reuse.js";
 import { fetchAllEvents } from "../_events-assets.js";
 import { ticomboEnabled } from "../_ticombo-config.js";
 import { organizerNames, eventEndDate } from "../_event-metadata.js";
@@ -1179,27 +1180,31 @@ async function fetchApprovedMarketplaceCachedRowsWithRetry(db, showIds) {
 // table, or on any read error, this returns an empty map and cards fall back to
 // the undated note.
 async function fetchProviderPriceChecks(db, showIds) {
-  const checks = new Map();
-  if (!db || !showIds.length) return checks;
+  if (!db || !showIds.length) return new Map();
   try {
-    const results = await Promise.all(pricingCacheChunks(showIds).map((chunk) => {
-      const placeholders = chunk.map((_, index) => `?${index + 1}`).join(", ");
-      return db
-        .prepare(`SELECT event_id, provider, checked_at FROM provider_price_checks WHERE outcome = 'no_price' AND event_id IN (${placeholders})`)
-        .bind(...chunk)
-        .all();
-    }));
-    for (const result of results) {
-      for (const row of Array.isArray(result?.results) ? result.results : []) {
-        const eventId = String(row?.event_id || "");
-        const checkedAt = String(row?.checked_at || "");
-        if (!eventId || !Number.isFinite(Date.parse(checkedAt))) continue;
-        if (!checks.has(eventId)) checks.set(eventId, {});
-        checks.get(eventId)[String(row.provider)] = checkedAt;
-      }
-    }
+    return await reuseRead(db, `checks:${showIds.join(",")}`, () => readProviderPriceChecks(db, showIds));
   } catch (err) {
     return new Map();
+  }
+}
+
+async function readProviderPriceChecks(db, showIds) {
+  const checks = new Map();
+  const results = await Promise.all(pricingCacheChunks(showIds).map((chunk) => {
+    const placeholders = chunk.map((_, index) => `?${index + 1}`).join(", ");
+    return db
+      .prepare(`SELECT event_id, provider, checked_at FROM provider_price_checks WHERE outcome = 'no_price' AND event_id IN (${placeholders})`)
+      .bind(...chunk)
+      .all();
+  }));
+  for (const result of results) {
+    for (const row of Array.isArray(result?.results) ? result.results : []) {
+      const eventId = String(row?.event_id || "");
+      const checkedAt = String(row?.checked_at || "");
+      if (!eventId || !Number.isFinite(Date.parse(checkedAt))) continue;
+      if (!checks.has(eventId)) checks.set(eventId, {});
+      checks.get(eventId)[String(row.provider)] = checkedAt;
+    }
   }
   return checks;
 }
@@ -1236,7 +1241,7 @@ export async function attachApprovedMarketplacePrices(shows, env) {
       // degrades to an empty map), so only the cache read can fail the board.
       const checksPromise = fetchProviderPriceChecks(db, showIds);
       try {
-        rowsByKey = await fetchApprovedMarketplaceCachedRowsWithRetry(db, showIds);
+        rowsByKey = await reuseRead(db, `prices:${showIds.join(",")}`, () => fetchApprovedMarketplaceCachedRowsWithRetry(db, showIds));
       } catch (err) {
         // A failed read establishes nothing about any card. Returning the
         // shows with no lanes keeps them in the "never queried" state, so no

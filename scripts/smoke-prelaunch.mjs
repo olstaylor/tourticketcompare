@@ -94,7 +94,7 @@ const routeMarkers = new Map([
   ["/on-sale", "Presales from Ticketmaster"],
   ["/guides", "Compare the final checkout total, including fees and taxes"],
   ["/guides/vivid-seats-vs-ticketmaster", "A like-for-like purchase checklist"],
-  ["/blog", "what a price snapshot does and does not claim"],
+  ["/blog", "how sales, presales and resale work"],
   ["/compare-concert-ticket-prices", "open the ones that look good, then check the seats and the final total before you pay"],
   ["/how-it-works", "A link must pass the same checks whether it earns a commission or not"],
   ["/currency-converter", "European Central Bank daily reference rates"],
@@ -1987,7 +1987,7 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102h") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102h") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
+assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102i") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102i") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
 // Every date is in the HTML, in a city row that opens without JavaScript.
 {
   const nights = (serverMorganWithSeatGeek.text.match(/<article class="night[ "]/g) || []).length;

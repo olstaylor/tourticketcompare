@@ -592,6 +592,22 @@
       "ticketmaster_event_id": "3A006577EAA0DE72",
       "reason": "VIP DECK add-on, not concert admission. Removed 2026-12-14 under owner's standing permission to remove wrong/non-concert listing rows. Matched by Ticketmaster id only so a genuine concert at the same venue and date is not suppressed.",
       "deleted_at": "2026-12-14"
+    },
+    {
+      "artist_slug": "teddy-swims",
+      "id": "tm-teddy-swims-2027-greenwich-z7r9jz1aav0v4",
+      "ticketmaster_discovery_event_id": "Z7r9jZ1AAv0v4",
+      "ticketmaster_event_id": "Z7r9jZ1AAv0v4",
+      "reason": "Second Ticketmaster record of the same night at The O2, filed under Greenwich an hour early; the concert is tm-teddy-swims-2027-london-17u8v0g6253xeaz. Removed 2027-01-02 under owner's standing permission to remove wrong listing rows. Matched by Ticketmaster id only.",
+      "deleted_at": "2027-01-02"
+    },
+    {
+      "artist_slug": "teddy-swims",
+      "id": "tm-teddy-swims-2027-greenwich-z7r9jz1aav0vp",
+      "ticketmaster_discovery_event_id": "Z7r9jZ1AAv0vp",
+      "ticketmaster_event_id": "Z7r9jZ1AAv0vp",
+      "reason": "Second Ticketmaster record of the same night at The O2, filed under Greenwich an hour early; the concert is tm-teddy-swims-2027-london-17u8v0g623cnnvk. Removed 2027-01-02 under owner's standing permission to remove wrong listing rows. Matched by Ticketmaster id only.",
+      "deleted_at": "2027-01-02"
     }
   ]
 }

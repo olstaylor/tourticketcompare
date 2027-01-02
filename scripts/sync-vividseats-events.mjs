@@ -57,6 +57,7 @@
 //          --json, --log-path <path>
 
 import { writeEventShards } from "./lib/event-shards.mjs";
+import { listingHolders, refuseHeldListing } from "./lib/held-listing.mjs";
 import { cityMatches as sharedCityMatches } from "./sync-impact-marketplace-events.mjs";
 import fs from "node:fs/promises";
 import { execFile } from "node:child_process";
@@ -799,6 +800,10 @@ function selfTest() {
   assert("an event that is itself a pass keeps both", withoutMultiDayPasses({ event_name: "2-DAY PASS: Blue October" }, [pass, nightOnly]).length === 2);
   assert("two non-pass listings stay ambiguous", withoutMultiDayPasses({}, [nightOnly, { ...nightOnly, sku: 2 }]).length === 2);
   assert("two passes and no night stay ambiguous", withoutMultiDayPasses({}, [pass, { ...pass, sku: 3 }]).length === 2);
+  const taken = () => new Map([[good.url, "other-row"]]);
+  const adds = { action: "add", url: good.url, notes: [] };
+  assert("a listing another row holds is reported, not written", refuseHeldListing(adds, "this-row", taken()).action === "conflict" && refuseHeldListing(adds, "this-row", taken()).url === "");
+  assert("a free listing, or the row's own, is still written", refuseHeldListing(adds, "other-row", taken()).action === "add" && refuseHeldListing(adds, "this-row", new Map()).action === "add");
   assert("ambiguous candidates conflict", decideOutcome({ storedUrl: "", storedVerified: false, idCheck: null, discovery: { candidates: [good, { ...good, sku: 2 }] } }).action === "conflict");
   assert("previously verified + gone unverifies", decideOutcome({ storedUrl: good.url, storedVerified: true, idCheck: bad, discovery: { candidates: [] } }).action === "unverify");
   assert("incomplete catalog (discovery null) never clears", decideOutcome({ storedUrl: good.url, storedVerified: false, idCheck: bad, discovery: null }).action === "none");
@@ -940,6 +945,7 @@ async function main() {
   const runState = { apiCalls: 0, rateLimitResponses: 0, networkRetries: 0, startedAt: Date.now(), stopReason: "" };
   const results = [];
   const changedIds = new Set();
+  const holders = listingHolders(events, "vividseats_url");
 
   const eventsByArtist = new Map();
   for (const event of selected) {
@@ -1013,7 +1019,7 @@ async function main() {
         // decideOutcome never clears/un-verifies on inconclusive absence.
       }
 
-      const outcome = decideOutcome({ storedUrl, storedVerified, idCheck, discovery });
+      const outcome = refuseHeldListing(decideOutcome({ storedUrl, storedVerified, idCheck, discovery }), event.id, holders);
       const applied = options.apply ? applyOutcomeToEvent(event, outcome, today) : false;
       if (applied) changedIds.add(event.id);
       if (outcome.action === "correct" && storedUrl) outcome.notes.push(`replaced ${storedUrl}`);

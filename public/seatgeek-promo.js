@@ -17,10 +17,13 @@
 
   var SEATGEEK_PROMO = {
     enabled: true,
+    // The pop-up turns itself off at this instant (end of 2026, UTC); no deploy
+    // is needed at midnight. Remove the code and this file once it has passed.
+    endsAt: "2027-01-01T00:00:00Z",
     code: "BEYONCECAPITAL",
     headline: "Your SeatGeek promo code",
     offer: "$20 off your tickets!",
-    terms: "SeatGeek sets the code's terms, such as first-order or minimum-spend limits. Check the discount shows in your total before you pay."
+    terms: "SeatGeek sets the code's terms, such as first-order or minimum-spend limits. Check the discount shows in your total before you pay. This offer ends on 31 December 2026."
   };
 
   var SEEN_KEY = "ttcSgPromoSeen";
@@ -132,6 +135,7 @@
   // Modified clicks (new tab, new window, download) keep the native link.
   function shouldIntercept(cta, event) {
     if (!SEATGEEK_PROMO.enabled || !SEATGEEK_PROMO.code) return false;
+    if (Date.now() >= Date.parse(SEATGEEK_PROMO.endsAt)) return false;
     if (alreadySeen()) return false;
     if (!cta || String(cta.dataset.ctaProvider || "").trim() !== "seatgeek") return false;
     if (!event || !event.isTrusted || event.defaultPrevented || event.button !== 0) return false;

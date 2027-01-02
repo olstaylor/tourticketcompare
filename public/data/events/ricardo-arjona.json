@@ -1,0 +1,1336 @@
+[
+  {
+    "id": "tm-ricardo-arjona-2027-ontario-vv170z_9gkbvfjdw",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-02-26T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900657EB4526EFD",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/ontario-california-toyota-arena-ontario-2027-02-25-8-pm/concert/19000185",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-ontario-toyota-arena---ca-2-25-2027/production/7956113",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900657EB4526EFD",
+        "discovery_event_id": "vv170Z_9GkBVfJDW",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-ontario-california-02-25-2027/event/0900657EB4526EFD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19000185,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/ontario-california-toyota-arena-ontario-2027-02-25-8-pm/concert/19000185",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956113,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-ontario-toyota-arena---ca-2-25-2027/production/7956113",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398408",
+        "url": "https://www.ticketnetwork.com/en/p/8398408",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398408",
+        "url": "https://www.ticketliquidator.com/tickets/8398408/Ricardo-Arjona-tickets-Thu-Feb-25-2027-Toyota-Arena-Ontario",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691058",
+        "url": "https://www.stubhub.ie/ricardo-arjona-ontario-tickets-2-25-2027/event/107691058",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv170Z_9GkBVfJDW",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398408",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398408/Ricardo-Arjona-tickets-Thu-Feb-25-2027-Toyota-Arena-Ontario",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-ontario-tickets-2-25-2027/event/107691058"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-inglewood-vv1k0z_90kg7ywkl",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "Kia Forum",
+    "datetime_iso": "2027-02-27T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0900657906E7D4EB",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/inglewood-california-kia-forum-2027-02-26-8-pm/concert/18999550",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-inglewood-kia-forum-2-26-2027/production/7956099",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0900657906E7D4EB",
+        "discovery_event_id": "vv1k0Z_90kG7yWKl",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-inglewood-california-02-26-2027/event/0900657906E7D4EB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999550,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/inglewood-california-kia-forum-2027-02-26-8-pm/concert/18999550",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956099,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-inglewood-kia-forum-2-26-2027/production/7956099",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398409",
+        "url": "https://www.ticketnetwork.com/en/p/8398409",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398409",
+        "url": "https://www.ticketliquidator.com/tickets/8398409/Ricardo-Arjona-tickets-Fri-Feb-26-2027-The-Kia-Forum",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691062",
+        "url": "https://www.stubhub.ie/ricardo-arjona-inglewood-tickets-2-26-2027/event/107691062",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1k0Z_90kG7yWKl",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398409",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398409/Ricardo-Arjona-tickets-Fri-Feb-26-2027-The-Kia-Forum",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-inglewood-tickets-2-26-2027/event/107691062"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-san-jose-g5vyz_9n-d8bc",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "San Jose",
+    "country": "United States Of America",
+    "venue": "SAP Center at San Jose",
+    "datetime_iso": "2027-03-05T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C006578E1ED0EAD",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/san-jose-california-sap-center-at-san-jose-2027-03-04-8-pm/concert/18999494",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-san-jose-sap-center-3-4-2027/production/7956085",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C006578E1ED0EAD",
+        "discovery_event_id": "G5vYZ_9N-D8Bc",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-san-jose-california-03-04-2027/event/1C006578E1ED0EAD",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999494,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/san-jose-california-sap-center-at-san-jose-2027-03-04-8-pm/concert/18999494",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956085,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-san-jose-sap-center-3-4-2027/production/7956085",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398410",
+        "url": "https://www.ticketnetwork.com/en/p/8398410",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398410",
+        "url": "https://www.ticketliquidator.com/tickets/8398410/Ricardo-Arjona-tickets-Thu-Mar-4-2027-SAP-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691074",
+        "url": "https://www.stubhub.ie/ricardo-arjona-san-jose-tickets-3-4-2027/event/107691074",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_9N-D8Bc",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398410",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398410/Ricardo-Arjona-tickets-Thu-Mar-4-2027-SAP-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-san-jose-tickets-3-4-2027/event/107691074"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-las-vegas-z7r9jz1aaaipv",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona",
+    "city": "Las Vegas",
+    "country": "United States Of America",
+    "venue": "Michelob Ultra Arena",
+    "datetime_iso": "2027-03-07T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAAIpv",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/las-vegas-nevada-michelob-ultra-arena-at-mandalay-bay-resort-casino-2027-03-06-8-pm/concert/19008690",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-las-vegas-michelob-ultra-arena-at-mandalay-bay-resort-and-casino-3-6-2027/production/7958811",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAAIpv",
+        "discovery_event_id": "Z7r9jZ1AAAIpv",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIpv",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19008690,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/las-vegas-nevada-michelob-ultra-arena-at-mandalay-bay-resort-casino-2027-03-06-8-pm/concert/19008690",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7958811,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-las-vegas-michelob-ultra-arena-at-mandalay-bay-resort-and-casino-3-6-2027/production/7958811",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8403178",
+        "url": "https://www.ticketnetwork.com/en/p/8403178",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8403178",
+        "url": "https://www.ticketliquidator.com/tickets/8403178/Ricardo-Arjona-tickets-Sat-Mar-6-2027-Michelob-ULTRA-Arena-At-Mandalay-Bay",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAAIpv",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "genre": "World",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8403178",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8403178/Ricardo-Arjona-tickets-Sat-Mar-6-2027-Michelob-ULTRA-Arena-At-Mandalay-Bay"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-west-valley-city-g5vzz_9nj1pxn",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "West Valley City",
+    "country": "United States Of America",
+    "venue": "Canyon View Credit Union Stage at Maverik Center",
+    "datetime_iso": "2027-03-08T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1E006578DC2968AA",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-west-valley-city-utah-03-07-2027/event/1E006578DC2968AA",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/west-valley-city-utah-maverik-center-2027-03-07-8-pm/concert/18999528",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-west-valley-city-utah-03-07-2027/event/1E006578DC2968AA",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1E006578DC2968AA",
+        "discovery_event_id": "G5vzZ_9Nj1pxn",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-west-valley-city-utah-03-07-2027/event/1E006578DC2968AA",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999528,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/west-valley-city-utah-maverik-center-2027-03-07-8-pm/concert/18999528",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398411",
+        "url": "https://www.ticketnetwork.com/en/p/8398411",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398411",
+        "url": "https://www.ticketliquidator.com/tickets/8398411/Ricardo-Arjona-tickets-Sun-Mar-7-2027-Maverik-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vzZ_9Nj1pxn",
+    "timezone": "America/Denver",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398411",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398411/Ricardo-Arjona-tickets-Sun-Mar-7-2027-Maverik-Center"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-tucson-1a_zk4ygkd17vwo",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Tucson",
+    "country": "United States Of America",
+    "venue": "Tucson Arena",
+    "datetime_iso": "2027-03-10T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "19006579CA134CA0",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/tucson-arizona-tucson-arena-2027-03-09-8-pm/concert/18999489",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-tucson-tucson-convention-center---tucson-arena-3-9-2027/production/7956117",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "19006579CA134CA0",
+        "discovery_event_id": "1A_Zk4yGkd17VwO",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-tucson-arizona-03-09-2027/event/19006579CA134CA0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999489,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/tucson-arizona-tucson-arena-2027-03-09-8-pm/concert/18999489",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956117,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-tucson-tucson-convention-center---tucson-arena-3-9-2027/production/7956117",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398412",
+        "url": "https://www.ticketnetwork.com/en/p/8398412",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398412",
+        "url": "https://www.ticketliquidator.com/tickets/8398412/Ricardo-Arjona-tickets-Tue-Mar-9-2027-Tucson-Arena-At-Tucson-Convention-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A_Zk4yGkd17VwO",
+    "timezone": "America/Phoenix",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398412",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398412/Ricardo-Arjona-tickets-Tue-Mar-9-2027-Tucson-Arena-At-Tucson-Convention-Center"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-fort-worth-vvg1yz_9l24pio",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Fort Worth",
+    "country": "United States Of America",
+    "venue": "Ariat Arena",
+    "datetime_iso": "2027-03-13T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C006577CF565A20",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/fort-worth-texas-ariat-arena-2027-03-12-8-pm/concert/19005398",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-fort-worth-ariat-arena-3-12-2027/production/7956119",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C006577CF565A20",
+        "discovery_event_id": "vvG1YZ_9L24PIO",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-fort-worth-texas-03-12-2027/event/0C006577CF565A20",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19005398,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/fort-worth-texas-ariat-arena-2027-03-12-8-pm/concert/19005398",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956119,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-fort-worth-ariat-arena-3-12-2027/production/7956119",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398413",
+        "url": "https://www.ticketnetwork.com/en/p/8398413",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398413",
+        "url": "https://www.ticketliquidator.com/tickets/8398413/Ricardo-Arjona-tickets-Fri-Mar-12-2027-Ariat-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691089",
+        "url": "https://www.stubhub.ie/ricardo-arjona-fort-worth-tickets-3-12-2027/event/107691089",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_9L24PIO",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398413",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398413/Ricardo-Arjona-tickets-Fri-Mar-12-2027-Ariat-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-fort-worth-tickets-3-12-2027/event/107691089"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-austin-g5diz_9e20qet",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Austin",
+    "country": "United States Of America",
+    "venue": "Moody Center ATX",
+    "datetime_iso": "2027-03-14T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006579CF91A9FF",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/austin-texas-moody-center-atx-2027-03-13-8-pm/concert/19005910",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-austin-moody-center-atx-3-13-2027/production/7956103",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006579CF91A9FF",
+        "discovery_event_id": "G5dIZ_9E20QET",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-austin-texas-03-13-2027/event/3A006579CF91A9FF",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 19005910,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/austin-texas-moody-center-atx-2027-03-13-8-pm/concert/19005910",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956103,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-austin-moody-center-atx-3-13-2027/production/7956103",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398414",
+        "url": "https://www.ticketnetwork.com/en/p/8398414",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398414",
+        "url": "https://www.ticketliquidator.com/tickets/8398414/Ricardo-Arjona-tickets-Sat-Mar-13-2027-Moody-Center-ATX",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691095",
+        "url": "https://www.stubhub.ie/ricardo-arjona-austin-tickets-3-13-2027/event/107691095",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_9E20QET",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Aisle Offer",
+        "start": "2026-12-04T16:00:00Z",
+        "end": "2027-03-14T02:00:00Z"
+      }
+    ],
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398414",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398414/Ricardo-Arjona-tickets-Sat-Mar-13-2027-Moody-Center-ATX",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-austin-tickets-3-13-2027/event/107691095"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-miami-vvg1vz_pr4ppr-",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Miami",
+    "country": "United States Of America",
+    "venue": "Nu Stadium",
+    "datetime_iso": "2027-03-21T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0D006567955A5BE1",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/miami-florida-miami-freedom-park-2027-03-20-8-pm/concert/18786248",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-miami-nu-stadium-3-20-2027/production/7888391",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0D006567955A5BE1",
+        "discovery_event_id": "vvG1VZ_pr4pPR-",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-miami-florida-03-20-2027/event/0D006567955A5BE1",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18786248,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/miami-florida-miami-freedom-park-2027-03-20-8-pm/concert/18786248",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7888391,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-miami-nu-stadium-3-20-2027/production/7888391",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8376622",
+        "url": "https://www.ticketnetwork.com/en/p/8376622",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8376622",
+        "url": "https://www.ticketliquidator.com/tickets/8376622/Ricardo-Arjona-tickets-Sat-Mar-20-2027-Nu-Stadium-at-Miami-Freedom-Park",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691365",
+        "url": "https://www.stubhub.ie/ricardo-arjona-miami-tickets-3-20-2027/event/107691365",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1VZ_pr4pPR-",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8376622",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8376622/Ricardo-Arjona-tickets-Sat-Mar-20-2027-Nu-Stadium-at-Miami-Freedom-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-miami-tickets-3-20-2027/event/107691365"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-newark-vv1aezk4zgkdgr_fo",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Newark",
+    "country": "United States Of America",
+    "venue": "Prudential Center",
+    "datetime_iso": "2027-03-26T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "02006578CC799511",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/newark-new-jersey-prudential-center-2027-03-25-8-pm/concert/18999530",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-newark-prudential-center-3-25-2027/production/7956141",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "02006578CC799511",
+        "discovery_event_id": "vv1AeZk4zGkdGr_fo",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-newark-new-jersey-03-25-2027/event/02006578CC799511",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999530,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/newark-new-jersey-prudential-center-2027-03-25-8-pm/concert/18999530",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956141,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-newark-prudential-center-3-25-2027/production/7956141",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398415",
+        "url": "https://www.ticketnetwork.com/en/p/8398415",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398415",
+        "url": "https://www.ticketliquidator.com/tickets/8398415/Ricardo-Arjona-tickets-Thu-Mar-25-2027-Prudential-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691112",
+        "url": "https://www.stubhub.ie/ricardo-arjona-newark-tickets-3-25-2027/event/107691112",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AeZk4zGkdGr_fo",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398415",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398415/Ricardo-Arjona-tickets-Thu-Mar-25-2027-Prudential-Center",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-newark-tickets-3-25-2027/event/107691112"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-rosemont-vv1a7zk4ygkdakusx",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Allstate Arena",
+    "datetime_iso": "2027-04-03T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "04006579C94F6C7E",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/rosemont-illinois-allstate-arena-2027-04-02-8-pm/concert/18999651",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-rosemont-allstate-arena-4-2-2027/production/7956083",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006579C94F6C7E",
+        "discovery_event_id": "vv1A7Zk4yGkdaKUsX",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-rosemont-illinois-04-02-2027/event/04006579C94F6C7E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999651,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/rosemont-illinois-allstate-arena-2027-04-02-8-pm/concert/18999651",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956083,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-rosemont-allstate-arena-4-2-2027/production/7956083",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398416",
+        "url": "https://www.ticketnetwork.com/en/p/8398416",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398416",
+        "url": "https://www.ticketliquidator.com/tickets/8398416/Ricardo-Arjona-tickets-Fri-Apr-2-2027-Allstate-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691128",
+        "url": "https://www.stubhub.ie/ricardo-arjona-rosemont-tickets-4-2-2027/event/107691128",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7Zk4yGkdaKUsX",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "Preferred Seating",
+        "start": "2026-12-04T16:00:00Z",
+        "end": "2027-04-03T02:00:00Z"
+      }
+    ],
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398416",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398416/Ricardo-Arjona-tickets-Fri-Apr-2-2027-Allstate-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-rosemont-tickets-4-2-2027/event/107691128"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-hartford-z7r9jz1a7jn1o",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona",
+    "city": "Hartford",
+    "country": "United States Of America",
+    "venue": "PeoplesBank Arena",
+    "datetime_iso": "2027-04-09T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1A7jN1o",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7jN1o",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/hartford-connecticut-peoplesbank-arena-2027-04-08-8-pm/concert/17741534",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7jN1o",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1A7jN1o",
+        "discovery_event_id": "Z7r9jZ1A7jN1o",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1A7jN1o",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 17741534,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/hartford-connecticut-peoplesbank-arena-2027-04-08-8-pm/concert/17741534",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "7419728",
+        "url": "https://www.ticketnetwork.com/en/p/7419728",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "7419728",
+        "url": "https://www.ticketliquidator.com/tickets/7419728/Ricardo-Arjona-tickets-Thu-Apr-8-2027-PeoplesBank-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1A7jN1o",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticketmaster_status_code": "rescheduled",
+    "genre": "World",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/7419728",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/7419728/Ricardo-Arjona-tickets-Thu-Apr-8-2027-PeoplesBank-Arena"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-boston-vv177z_pgkmognjo",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Boston",
+    "country": "United States Of America",
+    "venue": "TD Garden",
+    "datetime_iso": "2027-04-10T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0100656DE0D639A0",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/boston-massachusetts-td-garden-2027-04-09-8-pm/concert/18999508",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-boston-td-garden-4-9-2027/production/7956077",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0100656DE0D639A0",
+        "discovery_event_id": "vv177Z_pGkMOgNJO",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-boston-massachusetts-04-09-2027/event/0100656DE0D639A0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999508,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/boston-massachusetts-td-garden-2027-04-09-8-pm/concert/18999508",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956077,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-boston-td-garden-4-9-2027/production/7956077",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398417",
+        "url": "https://www.ticketnetwork.com/en/p/8398417",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398417",
+        "url": "https://www.ticketliquidator.com/tickets/8398417/Ricardo-Arjona-tickets-Fri-Apr-9-2027-TD-Garden",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107691137",
+        "url": "https://www.stubhub.ie/ricardo-arjona-boston-tickets-4-9-2027/event/107691137",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv177Z_pGkMOgNJO",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398417",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398417/Ricardo-Arjona-tickets-Fri-Apr-9-2027-TD-Garden",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-boston-tickets-4-9-2027/event/107691137"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-baltimore-16vfz_9jpg7nsk_",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Baltimore",
+    "country": "United States Of America",
+    "venue": "CFG Bank Arena",
+    "datetime_iso": "2027-04-12T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1500657996AB34D9",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/baltimore-maryland-cfg-bank-arena-2027-04-11-8-pm/concert/18999485",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-baltimore-cfg-bank-arena-4-11-2027/production/7956089",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1500657996AB34D9",
+        "discovery_event_id": "16vfZ_9JpG7nSK_",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-baltimore-maryland-04-11-2027/event/1500657996AB34D9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999485,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/baltimore-maryland-cfg-bank-arena-2027-04-11-8-pm/concert/18999485",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956089,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-baltimore-cfg-bank-arena-4-11-2027/production/7956089",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398418",
+        "url": "https://www.ticketnetwork.com/en/p/8398418",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398418",
+        "url": "https://www.ticketliquidator.com/tickets/8398418/Ricardo-Arjona-tickets-Sun-Apr-11-2027-CFG-Bank-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "16vfZ_9JpG7nSK_",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398418",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398418/Ricardo-Arjona-tickets-Sun-Apr-11-2027-CFG-Bank-Arena"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-duluth-vvg1zz_9xzd9ql",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Duluth",
+    "country": "United States Of America",
+    "venue": "Gas South Arena",
+    "datetime_iso": "2027-04-16T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0E006578B8ED76AB",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/duluth-georgia-gas-south-arena-2027-04-15-8-pm/concert/18999614",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-duluth-gas-south-arena-4-15-2027/production/7956087",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0E006578B8ED76AB",
+        "discovery_event_id": "vvG1zZ_9xzD9Ql",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-duluth-georgia-04-15-2027/event/0E006578B8ED76AB",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999614,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/duluth-georgia-gas-south-arena-2027-04-15-8-pm/concert/18999614",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956087,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-duluth-gas-south-arena-4-15-2027/production/7956087",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398419",
+        "url": "https://www.ticketnetwork.com/en/p/8398419",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398419",
+        "url": "https://www.ticketliquidator.com/tickets/8398419/Ricardo-Arjona-tickets-Thu-Apr-15-2027-Gas-South-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1zZ_9xzD9Ql",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398419",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398419/Ricardo-Arjona-tickets-Thu-Apr-15-2027-Gas-South-Arena"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-nashville-g5viz_9xzkhv5",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Nashville",
+    "country": "United States Of America",
+    "venue": "Bridgestone Arena",
+    "datetime_iso": "2027-04-17T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1B006578B84DBD0B",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/nashville-tennessee-bridgestone-arena-2027-04-16-8-pm/concert/18999535",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-nashville-bridgestone-arena-4-16-2027/production/7956131",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1B006578B84DBD0B",
+        "discovery_event_id": "G5viZ_9xzKhV5",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-nashville-tennessee-04-16-2027/event/1B006578B84DBD0B",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999535,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/nashville-tennessee-bridgestone-arena-2027-04-16-8-pm/concert/18999535",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956131,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-nashville-bridgestone-arena-4-16-2027/production/7956131",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398420",
+        "url": "https://www.ticketnetwork.com/en/p/8398420",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398420",
+        "url": "https://www.ticketliquidator.com/tickets/8398420/Ricardo-Arjona-tickets-Fri-Apr-16-2027-Bridgestone-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107689835",
+        "url": "https://www.stubhub.ie/ricardo-arjona-nashville-tickets-4-16-2027/event/107689835",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5viZ_9xzKhV5",
+    "timezone": "America/Chicago",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398420",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398420/Ricardo-Arjona-tickets-Fri-Apr-16-2027-Bridgestone-Arena",
+    "stubhub_international_url": "https://www.stubhub.ie/ricardo-arjona-nashville-tickets-4-16-2027/event/107689835"
+  },
+  {
+    "id": "tm-ricardo-arjona-2027-greensboro-g5evz_9xi7ihz",
+    "artist_slug": "ricardo-arjona",
+    "artist_name": "Ricardo Arjona",
+    "event_name": "Ricardo Arjona - Lo Que El Seco No Dijo Parte II",
+    "city": "Greensboro",
+    "country": "United States Of America",
+    "venue": "First Horizon Coliseum",
+    "datetime_iso": "2027-04-19T00:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "2D006578AC1286C0",
+    "ticketmaster_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
+    "seatgeek_url": "https://seatgeek.com/ricardo-arjona-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-18-8-pm/concert/18999521",
+    "vividseats_url": "https://www.vividseats.com/ricardo-arjona-tickets-greensboro-first-horizon-coliseum-at-greensboro-complex-4-18-2027/production/7956097",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
+    "last_verified_at": "2026-12-31",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "2D006578AC1286C0",
+        "discovery_event_id": "G5eVZ_9xi7IhZ",
+        "url": "https://www.ticketmaster.com/ricardo-arjona-lo-que-el-seco-greensboro-north-carolina-04-18-2027/event/2D006578AC1286C0",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18999521,
+        "url": "https://seatgeek.com/ricardo-arjona-tickets/greensboro-north-carolina-first-horizon-coliseum-2027-04-18-8-pm/concert/18999521",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7956097,
+        "url": "https://www.vividseats.com/ricardo-arjona-tickets-greensboro-first-horizon-coliseum-at-greensboro-complex-4-18-2027/production/7956097",
+        "verified": true,
+        "last_verified_at": "2026-12-31",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8398421",
+        "url": "https://www.ticketnetwork.com/en/p/8398421",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8398421",
+        "url": "https://www.ticketliquidator.com/tickets/8398421/Ricardo-Arjona-tickets-Sun-Apr-18-2027-First-Horizon-Coliseum-At-Greensboro-Complex",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5eVZ_9xi7IhZ",
+    "timezone": "America/New_York",
+    "status": "on-sale",
+    "organizer_names": [
+      "LOUD AND LIVE"
+    ],
+    "ticket_limit": 12,
+    "genre": "Latin",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8398421",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8398421/Ricardo-Arjona-tickets-Sun-Apr-18-2027-First-Horizon-Coliseum-At-Greensboro-Complex"
+  }
+]

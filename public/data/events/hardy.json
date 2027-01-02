@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "3E00657201FFA73E",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/hardy-promise-not-to-cancel-solo-london-08-04-2027/event/3E00657201FFA73E",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-london-o2-shepherds-bush-empire-4-8-2027/production/7924681",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/hardy-promise-not-to-cancel-solo-london-08-04-2027/event/3E00657201FFA73E",
     "last_verified_at": "2026-11-27",
@@ -34,11 +34,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7924681,
+        "url": "https://www.vividseats.com/hardy-tickets-london-o2-shepherds-bush-empire-4-8-2027/production/7924681",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -51,7 +51,7 @@
         "event_id": "107685966",
         "url": "https://www.stubhub.ie/hardy-tickets-london-o2-shepherd-s-bush-empire-8-4-2027/event/107685966",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -79,7 +79,7 @@
     "ticketmaster_event_id": "3E006571DA286E79",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/hardy-promise-not-to-cancel-solo-manchester-09-04-2027/event/3E006571DA286E79",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-manchester-o2-ritz-manchester-4-9-2027/production/7924679",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/hardy-promise-not-to-cancel-solo-manchester-09-04-2027/event/3E006571DA286E79",
     "last_verified_at": "2026-11-27",
@@ -101,11 +101,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7924679,
+        "url": "https://www.vividseats.com/hardy-tickets-manchester-o2-ritz-manchester-4-9-2027/production/7924679",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -118,7 +118,7 @@
         "event_id": "107685967",
         "url": "https://www.stubhub.ie/hardy-tickets-manchester-o2-ritz-manchester-9-4-2027/event/107685967",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -146,7 +146,7 @@
     "ticketmaster_event_id": "36006573A9DB5ECD",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/hardy-promise-not-to-cancel-solo-glasgow-11-04-2027/event/36006573A9DB5ECD",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-glasgow-swg3-galvanizers-yard-4-11-2027/production/7924671",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/hardy-promise-not-to-cancel-solo-glasgow-11-04-2027/event/36006573A9DB5ECD",
     "last_verified_at": "2026-11-27",
@@ -168,11 +168,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7924671,
+        "url": "https://www.vividseats.com/hardy-tickets-glasgow-swg3-galvanizers-yard-4-11-2027/production/7924671",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -205,7 +205,7 @@
     "ticketmaster_event_id": "3800656DA55B1B97",
     "ticketmaster_url": "https://www.ticketmaster.ie/hardy-promise-not-to-cancel-solo-belfast-13-04-2027/event/3800656DA55B1B97",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/hardy-tickets-belfast-the-limelight-4-13-2027/production/7926110",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ie/hardy-promise-not-to-cancel-solo-belfast-13-04-2027/event/3800656DA55B1B97",
     "last_verified_at": "2026-11-27",
@@ -227,11 +227,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7926110,
+        "url": "https://www.vividseats.com/hardy-tickets-belfast-the-limelight-4-13-2027/production/7926110",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -244,7 +244,7 @@
         "event_id": "107685969",
         "url": "https://www.stubhub.ie/hardy-tickets-belfast-limelight-belfast-13-4-2027/event/107685969",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -288,14 +288,14 @@
         "event_id": 19004446,
         "url": "https://seatgeek.com/hardy-tickets/laughlin-nevada-laughlin-event-center-2027-05-08-7-pm/concert/19004446",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7956552,
         "url": "https://www.vividseats.com/hardy-tickets-laughlin-laughlin-event-center-at-edgewater-hotel-casino-5-8-2027/production/7956552",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -309,14 +309,14 @@
         "event_id": "8407535",
         "url": "https://www.ticketnetwork.com/en/p/8407535",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8407535",
         "url": "https://www.ticketliquidator.com/tickets/8407535/Hardy-tickets-Sat-May-8-2027-Laughlin-Event-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

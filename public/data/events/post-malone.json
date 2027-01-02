@@ -324,7 +324,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AA7Skb",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Skb",
-    "seatgeek_url": "https://seatgeek.com/post-malone-tickets/salt-lake-city-utah-delta-center-1-2026-12-31-10-pm/concert/18414663",
+    "seatgeek_url": "",
     "vividseats_url": "https://www.vividseats.com/post-malone-tickets-salt-lake-city-delta-center-12-31-2026/production/7770372",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7Skb",
@@ -340,17 +340,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18414663,
-        "url": "https://seatgeek.com/post-malone-tickets/salt-lake-city-utah-delta-center-1-2026-12-31-10-pm/concert/18414663",
-        "verified": true,
-        "last_verified_at": "2026-12-25",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
         "event_id": 7770372,
         "url": "https://www.vividseats.com/post-malone-tickets-salt-lake-city-delta-center-12-31-2026/production/7770372",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -361,32 +361,32 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8347901",
-        "url": "https://www.ticketnetwork.com/en/p/8347901",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8347901",
-        "url": "https://www.ticketliquidator.com/tickets/8347901/New-Years-Eve-Festival-tickets-Thu-Dec-31-2026-Delta-Center",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107686304",
-        "url": "https://www.stubhub.ie/post-malone-salt-lake-city-tickets-12-31-2026/event/107686304",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7Skb",
     "timezone": "America/Denver",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8347901",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8347901/New-Years-Eve-Festival-tickets-Thu-Dec-31-2026-Delta-Center",
-    "stubhub_international_url": "https://www.stubhub.ie/post-malone-salt-lake-city-tickets-12-31-2026/event/107686304"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": "",
+    "stubhub_international_url": ""
   }
 ]

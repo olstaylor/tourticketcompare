@@ -29,7 +29,7 @@ import {
 import { checkAutopublish, heldComment, HELD_LABEL, LEDGER_LABEL } from "./lib/autopublish-guard.mjs";
 import { checkAuditMergeRevision, mergeAuditedPr, rebuildAuditHead } from "./check-audit-revision.mjs";
 import { withholdRun } from "./lib/withhold-run.mjs";
-import { mergeWithRetry, createPrWithRetry } from "./lib/merge-retry.mjs";
+import { mergeWithRetry, createPrWithRetry, prAtBranchTip } from "./lib/merge-retry.mjs";
 
 const token = process.env.GITHUB_TOKEN;
 const repo = process.env.GITHUB_REPOSITORY;
@@ -90,7 +90,11 @@ if (pr) {
   // merge below, against whatever head the branch now carries.
   console.log(`PR already open: #${pr.number} ${pr.html_url}`);
   if (!autoMerge) process.exit(0);
-  pr = await gh("GET", `/repos/${repo}/pulls/${pr.number}`);
+  const { number } = pr;
+  pr = await prAtBranchTip(
+    () => gh("GET", `/repos/${repo}/pulls/${number}`),
+    async () => (await gh("GET", `/repos/${repo}/git/ref/heads/${branch}`)).object.sha
+  );
 } else {
   try {
     pr = await createPrWithRetry(

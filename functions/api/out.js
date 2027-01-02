@@ -4381,6 +4381,272 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-alanis-morissette",
     redirectUrl: "https://seatgeek.com/alanis-morissette-tickets",
     verified: true
+  },
+  "boosie-badazz:ticketmaster": {
+    artistSlug: "boosie-badazz",
+    provider: "ticketmaster",
+    linkId: "tm-artist-boosie-badazz",
+    redirectUrl: "https://www.ticketmaster.com/boosie-badazz-tickets/artist/2120080",
+    verified: true
+  },
+  "boosie-badazz:seatgeek": {
+    artistSlug: "boosie-badazz",
+    provider: "seatgeek",
+    linkId: "sg-artist-boosie-badazz",
+    redirectUrl: "https://seatgeek.com/boosie-badazz-tickets",
+    verified: true
+  },
+  "skillet:ticketmaster": {
+    artistSlug: "skillet",
+    provider: "ticketmaster",
+    linkId: "tm-artist-skillet",
+    redirectUrl: "https://www.ticketmaster.com/skillet-tickets/artist/1110729",
+    verified: true
+  },
+  "skillet:seatgeek": {
+    artistSlug: "skillet",
+    provider: "seatgeek",
+    linkId: "sg-artist-skillet",
+    redirectUrl: "https://seatgeek.com/skillet-tickets",
+    verified: true
+  },
+  "creed:ticketmaster": {
+    artistSlug: "creed",
+    provider: "ticketmaster",
+    linkId: "tm-artist-creed",
+    redirectUrl: "https://www.ticketmaster.com/creed-tickets/artist/731454",
+    verified: true
+  },
+  "creed:seatgeek": {
+    artistSlug: "creed",
+    provider: "seatgeek",
+    linkId: "sg-artist-creed",
+    redirectUrl: "https://seatgeek.com/creed-tickets",
+    verified: true
+  },
+  "all-time-low:ticketmaster": {
+    artistSlug: "all-time-low",
+    provider: "ticketmaster",
+    linkId: "tm-artist-all-time-low",
+    redirectUrl: "https://www.ticketmaster.com/all-time-low-tickets/artist/1089760",
+    verified: true
+  },
+  "all-time-low:seatgeek": {
+    artistSlug: "all-time-low",
+    provider: "seatgeek",
+    linkId: "sg-artist-all-time-low",
+    redirectUrl: "https://seatgeek.com/all-time-low-tickets",
+    verified: true
+  },
+  "third-eye-blind:ticketmaster": {
+    artistSlug: "third-eye-blind",
+    provider: "ticketmaster",
+    linkId: "tm-artist-third-eye-blind",
+    redirectUrl: "https://www.ticketmaster.com/third-eye-blind-tickets/artist/783654",
+    verified: true
+  },
+  "third-eye-blind:seatgeek": {
+    artistSlug: "third-eye-blind",
+    provider: "seatgeek",
+    linkId: "sg-artist-third-eye-blind",
+    redirectUrl: "https://seatgeek.com/third-eye-blind-tickets",
+    verified: true
+  },
+  "lynyrd-skynyrd:ticketmaster": {
+    artistSlug: "lynyrd-skynyrd",
+    provider: "ticketmaster",
+    linkId: "tm-artist-lynyrd-skynyrd",
+    redirectUrl: "https://www.ticketmaster.com/lynyrd-skynyrd-tickets/artist/735560",
+    verified: true
+  },
+  "lynyrd-skynyrd:seatgeek": {
+    artistSlug: "lynyrd-skynyrd",
+    provider: "seatgeek",
+    linkId: "sg-artist-lynyrd-skynyrd",
+    redirectUrl: "https://seatgeek.com/lynyrd-skynyrd-tickets",
+    verified: true
+  },
+  "slayyyter:ticketmaster": {
+    artistSlug: "slayyyter",
+    provider: "ticketmaster",
+    linkId: "tm-artist-slayyyter",
+    redirectUrl: "https://www.ticketmaster.com/slayyyter-tickets/artist/2640431",
+    verified: true
+  },
+  "slayyyter:seatgeek": {
+    artistSlug: "slayyyter",
+    provider: "seatgeek",
+    linkId: "sg-artist-slayyyter",
+    redirectUrl: "https://seatgeek.com/slayyyter-tickets",
+    verified: true
+  },
+  "bigbang:ticketmaster": {
+    artistSlug: "bigbang",
+    provider: "ticketmaster",
+    linkId: "tm-artist-bigbang",
+    redirectUrl: "https://www.ticketmaster.com/bigbang-tickets/artist/4624626",
+    verified: true
+  },
+  "bigbang:seatgeek": {
+    artistSlug: "bigbang",
+    provider: "seatgeek",
+    linkId: "sg-artist-bigbang",
+    redirectUrl: "https://seatgeek.com/bigbang-tickets",
+    verified: true
+  },
+  "matchbox-twenty:ticketmaster": {
+    artistSlug: "matchbox-twenty",
+    provider: "ticketmaster",
+    linkId: "tm-artist-matchbox-twenty",
+    redirectUrl: "https://www.ticketmaster.com/matchbox-twenty-tickets/artist/780731",
+    verified: true
+  },
+  "matchbox-twenty:seatgeek": {
+    artistSlug: "matchbox-twenty",
+    provider: "seatgeek",
+    linkId: "sg-artist-matchbox-twenty",
+    redirectUrl: "https://seatgeek.com/matchbox-twenty-tickets",
+    verified: true
+  },
+  "system-of-a-down:ticketmaster": {
+    artistSlug: "system-of-a-down",
+    provider: "ticketmaster",
+    linkId: "tm-artist-system-of-a-down",
+    redirectUrl: "https://www.ticketmaster.com/system-of-a-down-tickets/artist/726146",
+    verified: true
+  },
+  "system-of-a-down:seatgeek": {
+    artistSlug: "system-of-a-down",
+    provider: "seatgeek",
+    linkId: "sg-artist-system-of-a-down",
+    redirectUrl: "https://seatgeek.com/system-of-a-down-tickets",
+    verified: true
+  },
+  "deftones:ticketmaster": {
+    artistSlug: "deftones",
+    provider: "ticketmaster",
+    linkId: "tm-artist-deftones",
+    redirectUrl: "https://www.ticketmaster.com/deftones-tickets/artist/777416",
+    verified: true
+  },
+  "deftones:seatgeek": {
+    artistSlug: "deftones",
+    provider: "seatgeek",
+    linkId: "sg-artist-deftones",
+    redirectUrl: "https://seatgeek.com/deftones-tickets",
+    verified: true
+  },
+  "papa-roach:ticketmaster": {
+    artistSlug: "papa-roach",
+    provider: "ticketmaster",
+    linkId: "tm-artist-papa-roach",
+    redirectUrl: "https://www.ticketmaster.com/papa-roach-tickets/artist/708795",
+    verified: true
+  },
+  "papa-roach:seatgeek": {
+    artistSlug: "papa-roach",
+    provider: "seatgeek",
+    linkId: "sg-artist-papa-roach",
+    redirectUrl: "https://seatgeek.com/papa-roach-tickets",
+    verified: true
+  },
+  "iron-maiden:ticketmaster": {
+    artistSlug: "iron-maiden",
+    provider: "ticketmaster",
+    linkId: "tm-artist-iron-maiden",
+    redirectUrl: "https://www.ticketmaster.com/iron-maiden-tickets/artist/735341",
+    verified: true
+  },
+  "iron-maiden:seatgeek": {
+    artistSlug: "iron-maiden",
+    provider: "seatgeek",
+    linkId: "sg-artist-iron-maiden",
+    redirectUrl: "https://seatgeek.com/iron-maiden-tickets",
+    verified: true
+  },
+  "stick-figure:ticketmaster": {
+    artistSlug: "stick-figure",
+    provider: "ticketmaster",
+    linkId: "tm-artist-stick-figure",
+    redirectUrl: "https://www.ticketmaster.com/stick-figure-tickets/artist/1764984",
+    verified: true
+  },
+  "stick-figure:seatgeek": {
+    artistSlug: "stick-figure",
+    provider: "seatgeek",
+    linkId: "sg-artist-stick-figure",
+    redirectUrl: "https://seatgeek.com/stick-figure-tickets",
+    verified: true
+  },
+  "ricardo-arjona:ticketmaster": {
+    artistSlug: "ricardo-arjona",
+    provider: "ticketmaster",
+    linkId: "tm-artist-ricardo-arjona",
+    redirectUrl: "https://www.ticketmaster.com/ricardo-arjona-tickets/artist/759981",
+    verified: true
+  },
+  "ricardo-arjona:seatgeek": {
+    artistSlug: "ricardo-arjona",
+    provider: "seatgeek",
+    linkId: "sg-artist-ricardo-arjona",
+    redirectUrl: "https://seatgeek.com/ricardo-arjona-tickets",
+    verified: true
+  },
+  "judas-priest:ticketmaster": {
+    artistSlug: "judas-priest",
+    provider: "ticketmaster",
+    linkId: "tm-artist-judas-priest",
+    redirectUrl: "https://www.ticketmaster.com/judas-priest-tickets/artist/807246",
+    verified: true
+  },
+  "judas-priest:seatgeek": {
+    artistSlug: "judas-priest",
+    provider: "seatgeek",
+    linkId: "sg-artist-judas-priest",
+    redirectUrl: "https://seatgeek.com/judas-priest-tickets",
+    verified: true
+  },
+  "third-day:ticketmaster": {
+    artistSlug: "third-day",
+    provider: "ticketmaster",
+    linkId: "tm-artist-third-day",
+    redirectUrl: "https://www.ticketmaster.com/third-day-tickets/artist/779803",
+    verified: true
+  },
+  "third-day:seatgeek": {
+    artistSlug: "third-day",
+    provider: "seatgeek",
+    linkId: "sg-artist-third-day",
+    redirectUrl: "https://seatgeek.com/third-day-tickets",
+    verified: true
+  },
+  "for-king-country:ticketmaster": {
+    artistSlug: "for-king-country",
+    provider: "ticketmaster",
+    linkId: "tm-artist-for-king-country",
+    redirectUrl: "https://www.ticketmaster.com/for-king-country-tickets/artist/1696962",
+    verified: true
+  },
+  "for-king-country:seatgeek": {
+    artistSlug: "for-king-country",
+    provider: "seatgeek",
+    linkId: "sg-artist-for-king-country",
+    redirectUrl: "https://seatgeek.com/for-king-country-tickets",
+    verified: true
+  },
+  "pablo-alboran:ticketmaster": {
+    artistSlug: "pablo-alboran",
+    provider: "ticketmaster",
+    linkId: "tm-artist-pablo-alboran",
+    redirectUrl: "https://www.ticketmaster.com/pablo-alboran-tickets/artist/1948520",
+    verified: true
+  },
+  "pablo-alboran:seatgeek": {
+    artistSlug: "pablo-alboran",
+    provider: "seatgeek",
+    linkId: "sg-artist-pablo-alboran",
+    redirectUrl: "https://seatgeek.com/pablo-alboran-tickets",
+    verified: true
   }
 };
 

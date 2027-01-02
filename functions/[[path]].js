@@ -39,7 +39,7 @@ import { ARTIST_CHEAPEST_SNIPPET_PATHS, ARTIST_FOCUS_PATHS, PRESALE_FOCUS_PATHS,
 import { buildArtistContentModel, artistTicketHelp } from "./_artist-content.js";
 import { artistPageIndexable, artistHasUpcomingShow, splitArtistsByUpcoming } from "./_artist-indexability.js";
 import { relatedArtistsBySharedCity } from "./_related-artists.js";
-import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComparable, COMPARISON_MIN_PRICE_PROVIDERS, EVENT_LIFECYCLE, PRESALE_PAGE_FRESH_DAYS, TICKETMASTER_STATUS_FIELD } from "./_route-indexability.js";
+import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComparable, COMPARISON_MIN_PRICE_PROVIDERS, EVENT_LIFECYCLE, PRESALE_PAGE_FRESH_DAYS, TICKETMASTER_STATUS_FIELD, canonicalTwinTarget } from "./_route-indexability.js";
 import { deriveOnsaleCalendar, ONSALE_LOOKAHEAD_DAYS, ONSALE_MAX_HORIZON_DAYS, ONSALE_RECENT_DAYS } from "./_onsale-calendar.js";
 import { deriveThisWeek, renderThisWeekHtml, THIS_WEEK_GUIDE_PATHS } from "./_this-week.js";
 import { derivePlayingSoon, renderPlayingSoonHtml } from "./_playing-soon.js";
@@ -871,6 +871,10 @@ async function resolveRoute(pathname, env) {
       ? { path: priceReport.path, summary: priceReport.summary, dateModified: priceReport.dateModified }
       : null;
     hub.nextOnSaleHtml = renderToursHubNextOnSale(hubEvents, env, hub.artists.map((artist) => artist.artistSlug));
+    hub.priceGuides = [...(await loadPriceGuideDirectory(env))]
+      .filter((entry) => hub.artists.some((artist) => artist.artistSlug === entry.slug))
+      .sort((x, y) => y.showCount - x.showCount || x.name.localeCompare(y.name))
+      .slice(0, TOURS_HUB_PRICE_GUIDE_LINKS);
     return {
       type: "tours-hub",
       path,
@@ -3489,12 +3493,13 @@ function renderArtistTicketCitiesHtml(events, artist, lowestByShowId = new Map()
   // without being given the prominence of a page that can rank. That
   // distinction is preserved verbatim here — only the surrounding section
   // wrapper moved, into the consolidated location panel below.
+  // Neither list is capped: every page here is served, and this section is its
+  // link from the artist, so a cap orphans the tail of a long tour.
   const runs = cities.filter((city) => city.indexable);
   const singles = cities.filter((city) => !city.indexable);
 
   const runsHtml = runs.length
     ? `<p>Cities with more than one date:</p><ul class="guide-link-list">${runs
-        .slice(0, 40)
         .map(
           (city) =>
             `<li>${anchor(
@@ -3508,7 +3513,6 @@ function renderArtistTicketCitiesHtml(events, artist, lowestByShowId = new Map()
     : "";
   const singlesHtml = singles.length
     ? `<p class="muted">Single dates${runs.length ? " elsewhere" : ""}: ${singles
-        .slice(0, 60)
         .map((city) => anchor(city.label, `/artists/${artist.slug}/tickets/${city.slug}`))
         .join(", ")}.</p>`
     : "";
@@ -6393,8 +6397,14 @@ function presalePlural(count, one, many) {
 }
 
 function presalePageYear(presales, nowMs = Date.now()) {
-  // Use the next window that has not ended; an open window counts as "now".
-  const first = presales.windows.find((window) => !(window.endMs < nowMs)) || presales.windows[0];
+  // The next presale names the year; one that opened recently counts as "now".
+  // Packages and card allocations open since the tour went on sale only decide
+  // it when nothing else is listed (Bon Jovi read "Presale 2026" for Jan 2027).
+  const live = presales.windows.filter((window) => !(window.endMs < nowMs));
+  const first =
+    live.find((window) => !presaleWindowIsPackage(window.name) && nowMs - window.startMs <= PRESALE_PAGE_FRESH_DAYS * 86400000) ||
+    live[0] ||
+    presales.windows[0];
   if (!first) return "";
   const ms = Math.max(first.startMs, nowMs);
   try {
@@ -6404,7 +6414,7 @@ function presalePageYear(presales, nowMs = Date.now()) {
   }
 }
 
-function presalePageTitle(artist, presales) {
+export function presalePageTitle(artist, presales) {
   const year = presalePageYear(presales);
   const lead = presales.windowCount ? `${artist.name} Presale ${year}` : `${artist.name} Presale`;
   return fitTitleToBudget([
@@ -6437,6 +6447,7 @@ export function presalePageDescription(artist, presales) {
       ? [`${artist.name} presale times. ${nextLine.trim()} ${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for every upcoming date, plus the public on-sale.`]
       : []),
     `${presalePlural(real.length, "presale", "presales")} listed by Ticketmaster for ${artist.name}'s upcoming dates.${nextLine} Times for every date, plus the public on-sale.`,
+    ...(next ? [`${artist.name} presale: ${next.name} opens ${presaleTimeLabel(next.startMs, presaleWindowZone(next))}. Every presale and public on-sale time by date, from Ticketmaster.`] : []),
     `${artist.name} presale times from Ticketmaster for every upcoming date, plus the public on-sale.`
   );
 }
@@ -6986,6 +6997,7 @@ function toursHubArtistMeta(artist) {
 }
 
 const TOURS_HUB_LEAD_NAMES = 8;
+const TOURS_HUB_PRICE_GUIDE_LINKS = 6;
 
 export function renderToursHubBody(route) {
   const hub = route.hub || { artists: [], artistCount: 0, showCount: 0, countryCount: 0, year: TOURS_HUB_YEAR };
@@ -7006,6 +7018,14 @@ export function renderToursHubBody(route) {
     ? `<p class="tours-hub-top">${escapeHtml(`Most ${hub.year} dates: `)}${topArtists
         .map((artist) => `${anchor(artist.artistName, artist.path, "text-link")} (${escapeHtml(plural(artist.showCount, "date", "dates"))})`)
         .join(", ")}. ${anchor(`See all ${plural(hub.artistCount, "artist", "artists")}`, "#toursHubArtistsTitle", "text-link")}</p>`
+    : "";
+  // Searchers who land here are early in the journey: give them one step toward
+  // a price. Links the biggest tours' price pages (same pages the homepage
+  // lists); no price is typed here.
+  const priceGuidesHtml = (hub.priceGuides || []).length >= 3
+    ? `<p class="tours-hub-top">Compare checked ticket prices: ${hub.priceGuides
+        .map((entry) => anchor(entry.name, entry.path, "text-link"))
+        .join(", ")}.</p>`
     : "";
   const listHtml = hub.artists.length
     ? `${renderTileFilterHtml("Filter artists by name", "Find an artist")}${renderTileListHtml(
@@ -7048,7 +7068,7 @@ export function renderToursHubBody(route) {
     route
   )}<h1 id="toursHubTitle">${escapeHtml(`${hub.year} concert tours`)}</h1><p class="lead">${escapeHtml(
     lead
-  )}</p>${topHtml}<section class="section-grid"><div class="section-intro"><h2 id="toursHubArtistsTitle">${escapeHtml(
+  )}</p>${topHtml}${priceGuidesHtml}<section class="section-grid"><div class="section-intro"><h2 id="toursHubArtistsTitle">${escapeHtml(
     `Artists with ${hub.year} dates`
   )}</h2><p>Most dates first. Months are in each venue's local calendar.</p></div>${chips}${renderToursHubPriceReport(hub.priceReport, runs.length > 0)}${listHtml}</section>${hub.nextOnSaleHtml || ""}${runsHtml}${collapsedGroupHtml(
     "About this list",
@@ -10281,7 +10301,9 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // always emit noindex so they cannot compete with the apex.
   const hostIndexable = isIndexableOrigin(origin);
   origin = canonicalOrigin(origin);
-  const canonicalUrl = `${origin}${route.path}`;
+  // A canonical twin (CANONICAL_TWIN_PATHS, owner decision 2026-12-21) names the
+  // page it duplicates as canonical; every other page is self-canonical.
+  const canonicalUrl = `${origin}${(route.indexable && canonicalTwinTarget(route.path)) || route.path}`;
   const metaDescription = startingPriceMetaDescription(route, events, env) || route.description;
   const metaTitle = priceGuideCheapestTitle(route, events, env) || route.title;
   const robots =

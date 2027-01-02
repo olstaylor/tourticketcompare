@@ -1,0 +1,41 @@
+name: Major tour watch
+
+# Gets a big US tour live within hours of its announcement. The daily lanes look
+# once, around 18:00-19:00 UTC, so a tour announced just after waited a day.
+# workers/price-snapshot-cron starts this every 30 minutes from 12:00 to 02:00 UTC;
+# the schedule below is only the fallback, because GitHub delivers it hours apart.
+# It reads SeatGeek's newest listings, asks Ticketmaster about a burst that looks
+# like a major tour, and starts auto-promote.yml or tm-new-shows-pr.yml for that act
+# alone. Those lanes keep every gate; this one writes no data. Rules and limits:
+# scripts/major-tour-watch.mjs.
+
+on:
+  schedule:
+    - cron: '23 12-23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: major-tour-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    if: github.repository == 'olstaylor/tourticketcompare'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Look for a newly announced major tour
+        env:
+          SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
+          SEATGEEK_CLIENT_SECRET: ${{ secrets.SEATGEEK_CLIENT_SECRET }}
+          TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/major-tour-watch.mjs --dispatch

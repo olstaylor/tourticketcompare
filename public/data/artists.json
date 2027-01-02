@@ -9,7 +9,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "harry-styles",
@@ -45,7 +45,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "bad-bunny",
@@ -57,7 +57,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "morgan-wallen",
@@ -81,7 +81,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "olivia-rodrigo",
@@ -117,7 +117,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "shakira",
@@ -129,7 +129,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "raye",
@@ -165,7 +165,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "summer-walker",
@@ -177,7 +177,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "rosalia",
@@ -189,7 +189,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "sabrina-carpenter",
@@ -219,7 +219,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-20"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "zach-bryan",
@@ -243,7 +243,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "coldplay",
@@ -312,7 +312,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "sombr",
@@ -336,7 +336,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "john-summit",
@@ -419,7 +419,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "teddy-swims",
@@ -449,10 +449,16 @@
     "slug": "system-of-a-down",
     "name": "System Of A Down",
     "short_description": "American heavy metal band from California.",
-    "indexing_status": "review_required",
-    "verified_provider_count": 0,
-    "verified_providers": [],
-    "last_verified_at": null
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
   },
   {
     "slug": "laura-pausini",
@@ -509,7 +515,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "tyla",
@@ -569,7 +575,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "beartooth",
@@ -581,7 +587,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "polyphia",
@@ -797,7 +803,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-20"
+    "last_verified_at": "2027-01-02"
   },
   {
     "slug": "kenny-chesney",
@@ -1159,7 +1165,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-09-27"
   },
@@ -1454,7 +1460,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-11"
   },
@@ -1468,7 +1474,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-11"
   },
@@ -1496,7 +1502,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-11"
   },
@@ -1622,7 +1628,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-13"
   },
@@ -1650,7 +1656,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-13"
   },
@@ -1664,7 +1670,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-13"
   },
@@ -1776,7 +1782,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-14"
   },
@@ -1790,7 +1796,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-15"
   },
@@ -1832,7 +1838,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-15"
   },
@@ -1846,7 +1852,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-15"
   },
@@ -1860,7 +1866,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-15"
   },
@@ -1902,7 +1908,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-16"
   },
@@ -1930,7 +1936,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-16"
   },
@@ -1944,7 +1950,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-16"
   },
@@ -1958,7 +1964,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-18"
   },
@@ -1972,7 +1978,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-18"
   },
@@ -2000,7 +2006,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-18"
   },
@@ -2028,7 +2034,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-18"
   },
@@ -2042,7 +2048,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-19"
   },
@@ -2056,7 +2062,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-19"
   },
@@ -2098,7 +2104,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-19"
   },
@@ -2140,7 +2146,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-20"
   },
@@ -2168,7 +2174,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-20"
   },
@@ -2196,7 +2202,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-20"
   },
@@ -2224,7 +2230,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-21"
   },
@@ -2252,7 +2258,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-21"
   },
@@ -2266,7 +2272,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-21"
   },
@@ -2280,7 +2286,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-21"
   },
@@ -2308,7 +2314,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-22"
   },
@@ -2322,7 +2328,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-22"
   },
@@ -2364,7 +2370,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-22"
   },
@@ -2434,7 +2440,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-23"
   },
@@ -2546,7 +2552,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-25"
   },
@@ -2560,7 +2566,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-25"
   },
@@ -2672,7 +2678,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-26"
   },
@@ -2714,7 +2720,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-27"
   },
@@ -2742,7 +2748,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-27"
   },
@@ -2798,7 +2804,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-27"
   },
@@ -2826,7 +2832,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-28"
   },
@@ -3064,7 +3070,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-30"
   },
@@ -3078,7 +3084,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-30"
   },
@@ -3092,7 +3098,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-30"
   },
@@ -3246,7 +3252,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-31"
   },
@@ -3260,7 +3266,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-10-31"
   },
@@ -3330,7 +3336,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-01"
   },
@@ -3344,7 +3350,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-01"
   },
@@ -3386,7 +3392,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-02"
   },
@@ -3400,7 +3406,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-20",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-02"
   },
@@ -3414,7 +3420,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-02"
   },
@@ -3442,7 +3448,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-02"
   },
@@ -3484,7 +3490,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-02"
   },
@@ -3498,7 +3504,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-03"
   },
@@ -3526,7 +3532,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-03"
   },
@@ -3554,7 +3560,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-05"
   },
@@ -3848,7 +3854,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-24"
   },
@@ -3876,7 +3882,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-11-24"
   },
@@ -4044,7 +4050,7 @@
       "ticketmaster",
       "seatgeek"
     ],
-    "last_verified_at": "2026-12-29",
+    "last_verified_at": "2027-01-02",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-12-02"
   },
@@ -4145,5 +4151,274 @@
     "last_verified_at": "2026-12-27",
     "promotion_source": "auto",
     "auto_promoted_at": "2026-12-27"
+  },
+  {
+    "slug": "boosie-badazz",
+    "name": "Boosie BadAzz",
+    "short_description": "Hip-Hop/Rap act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "skillet",
+    "name": "Skillet",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "creed",
+    "name": "Creed",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "all-time-low",
+    "name": "All Time Low",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "third-eye-blind",
+    "name": "Third Eye Blind",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "lynyrd-skynyrd",
+    "name": "Lynyrd Skynyrd",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "slayyyter",
+    "name": "Slayyyter",
+    "short_description": "Pop act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "bigbang",
+    "name": "BIGBANG",
+    "short_description": "Pop act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "matchbox-twenty",
+    "name": "Matchbox Twenty",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "deftones",
+    "name": "Deftones",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "papa-roach",
+    "name": "Papa Roach",
+    "short_description": "Rock act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "iron-maiden",
+    "name": "Iron Maiden",
+    "short_description": "Metal act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "stick-figure",
+    "name": "Stick Figure",
+    "short_description": "Reggae act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-29",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-29",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "ricardo-arjona",
+    "name": "Ricardo Arjona",
+    "short_description": "World act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-30",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-30",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "judas-priest",
+    "name": "Judas Priest",
+    "short_description": "Metal act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-31",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-30",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "third-day",
+    "name": "Third Day",
+    "short_description": "Religious act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-31",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-30",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "for-king-country",
+    "name": "For King & Country",
+    "short_description": "Pop act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2026-12-31",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2026-12-30",
+    "auto_promoted_major": true
+  },
+  {
+    "slug": "pablo-alboran",
+    "name": "Pablo Alboran",
+    "short_description": "World act listed on Ticketmaster.",
+    "indexing_status": "indexable_with_substantial_content",
+    "verified_provider_count": 2,
+    "verified_providers": [
+      "ticketmaster",
+      "seatgeek"
+    ],
+    "last_verified_at": "2027-01-01",
+    "promotion_source": "auto",
+    "auto_promoted_at": "2027-01-01"
   }
 ]

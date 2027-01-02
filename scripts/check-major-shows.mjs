@@ -17,6 +17,9 @@
 //   node scripts/check-major-shows.mjs --tours <out.json> [--merge <names.txt>]
 //       Major tours by artists we do not cover, put at the front of the day's
 //       candidate list. auto-promote.mjs lifts the weekly limit for these.
+//   node scripts/check-major-shows.mjs --performers 123,456 --tours <out.json> [--merge <names.txt>]
+//       The same for named SeatGeek performers only, hours after an announcement
+//       (major-tour-watch.mjs). Reads their own US schedule, not the whole country's.
 //   node scripts/check-major-shows.mjs --self-test
 //
 // No SeatGeek price is read. Capacities and scores are compared, then dropped.
@@ -56,8 +59,8 @@ const NOT_A_SHOW =
   /\b(parking|deposit|upgrade|vip|meet (?:&|and) greet|merch(?:andise)?|no ticket|not include|down payment|suite|shuttle|(?:\d|two|three|four)[- ]day|pass(?:es)?|festival|fest)\b/i;
 
 /** The top-billed act plus any co-headliner SeatGeek marks as primary. */
-const headliners = (event) => (event.performers || []).filter((p, i) => i === 0 || p.primary);
-const localDate = (event) => String(event.datetime_local || "").slice(0, 10);
+export const headliners = (event) => (event.performers || []).filter((p, i) => i === 0 || p.primary);
+export const localDate = (event) => String(event.datetime_local || "").slice(0, 10);
 const capacity = (event) => Number(event.venue?.capacity) || 0;
 // SeatGeek leaves many arenas' capacity blank (MVP Arena, Paycom Center), which hid
 // for KING + COUNTRY and Judas Priest on 2026-12-30. For spotting tours only, a blank
@@ -69,7 +72,7 @@ export const arenaSized = (event) =>
 /** Sold by SeatGeek for the venue, or tied by SeatGeek to a Ticketmaster listing. A bare resale listing can be a guess. */
 export const sellsHere = (event) => Boolean(event.is_open);
 export const isConfirmed = (event) => sellsHere(event) || (event.links || []).some((l) => l.provider === "ticketmaster" && l.id);
-const isShow = (event) => ["", "normal"].includes(String(event.status || "").toLowerCase()) && !event.date_tbd && !NOT_A_SHOW.test(event.title || "") && !COLLISION_PATTERN.test(event.title || "");
+export const isShow = (event) => ["", "normal"].includes(String(event.status || "").toLowerCase()) && !event.date_tbd && !NOT_A_SHOW.test(event.title || "") && !COLLISION_PATTERN.test(event.title || "");
 
 /** Confirmed arena/stadium shows headlined by a covered artist on a date the site has no row for. */
 export function missingShows(sgEvents, { identities, artists, events, now }) {
@@ -93,8 +96,14 @@ export function missingShows(sgEvents, { identities, artists, events, now }) {
   return [...found.values()].sort((a, b) => a.date.localeCompare(b.date));
 }
 
-/** Acts we do not cover with a headline US stadium date, or arena/stadium dates worth MAJOR_TOUR_SCORE. */
-export function majorTours(sgEvents, { identities, artists, denylist }) {
+export const isStadiumShow = (event) =>
+  capacity(event) >= STADIUM_CAPACITY && /\b(stadium|field|park|dome|superdome|bowl|coliseum|speedway)\b/i.test(event.venue?.name || "") && !/music park|amphitheat/i.test(event.venue?.name || "") && Number(event.score) >= STADIUM_MIN_SCORE;
+
+/** Acts we do not cover with a headline US stadium date, or arena/stadium dates worth MAJOR_TOUR_SCORE.
+ * `confirmed: false` is for a tour listed hours ago: SeatGeek ties a new listing to Ticketmaster days
+ * later (54 of 981 on 2027-01-02), so the caller asks Ticketmaster itself.
+ */
+export function majorTours(sgEvents, { identities, artists, denylist, confirmed = true }) {
   const coveredIds = new Set(identities.map((a) => Number(a.seatgeek_performer_id)).filter(Boolean));
   // A review_required shell has no public page, so its act still counts as uncovered.
   const coveredNames = new Set(artists.filter((a) => a.indexing_status !== "review_required").map((a) => normalizeName(a.name)));
@@ -102,8 +111,8 @@ export function majorTours(sgEvents, { identities, artists, denylist }) {
   const acts = new Map();
   const seen = new Set();
   for (const event of sgEvents) {
-    if (!isShow(event) || !isConfirmed(event) || !arenaSized(event)) continue;
-    const stadium = capacity(event) >= STADIUM_CAPACITY && /\b(stadium|field|park|dome|superdome|bowl|coliseum|speedway)\b/i.test(event.venue.name) && !/music park|amphitheat/i.test(event.venue.name) && Number(event.score) >= STADIUM_MIN_SCORE;
+    if (!isShow(event) || (confirmed && !isConfirmed(event)) || !arenaSized(event)) continue;
+    const stadium = isStadiumShow(event);
     // Each co-headliner on its own: a covered act on the bill must not hide an uncovered one.
     for (const act of headliners(event)) {
       if (!act.id || coveredIds.has(act.id) || coveredNames.has(normalizeName(act.name)) || denied.has(normalizeName(act.name)) || COLLISION_PATTERN.test(act.name)) continue;
@@ -147,7 +156,7 @@ export function retryDelayMs(status, retryAfter, attempt) {
   return Math.min(120, Math.max(steps[attempt], asked)) * 1000;
 }
 
-async function sgGet(params) {
+export async function sgGet(params) {
   const query = new URLSearchParams({ ...params, client_id: process.env.SEATGEEK_CLIENT_ID });
   if (process.env.SEATGEEK_CLIENT_SECRET) query.set("client_secret", process.env.SEATGEEK_CLIENT_SECRET);
   for (let attempt = 0; ; attempt += 1) {
@@ -179,6 +188,26 @@ async function fetchUsConcerts(now) {
   }));
   return [...all.values()];
 }
+
+/** The US concerts of the named SeatGeek performers. */
+async function fetchPerformerConcerts(ids) {
+  const all = new Map();
+  for (const id of ids) {
+    for (let page = 1, got = 0; ; page += 1) {
+      const body = await sgGet({ type: "concert", "venue.country": "US", "performers.id": id, per_page: "100", page });
+      for (const event of body.events) all.set(event.id, event);
+      got += body.events.length;
+      if (got >= body.meta.total || !body.events.length) break;
+    }
+  }
+  return [...all.values()];
+}
+
+export const performerIds = (text) => {
+  const ids = String(text || "").split(",").map((id) => id.trim()).filter(Boolean);
+  if (!ids.length || ids.some((id) => !/^\d{1,9}$/.test(id))) throw new Error("--performers takes SeatGeek performer ids, comma separated");
+  return ids;
+};
 
 export const NOT_ON_TICKETMASTER = "Ticketmaster does not list this date";
 
@@ -272,10 +301,11 @@ async function main(argv) {
     readJson("public/data/events.json"),
     fs.readFile(path.join(root, "data/artist-denylist.json"), "utf8").then(parseDenylist),
   ]);
-  const sgEvents = await fetchUsConcerts(now);
+  const named = argv.includes("--performers") ? performerIds(arg("--performers")) : null;
+  const sgEvents = named ? await fetchPerformerConcerts(named) : await fetchUsConcerts(now);
   console.log(`SeatGeek US concerts read: ${sgEvents.length}`);
   if (argv.includes("--tours")) {
-    const tours = majorTours(sgEvents, { identities, artists, denylist });
+    const tours = majorTours(sgEvents, { identities, artists, denylist, confirmed: !named }).filter((t) => !named || named.includes(String(t.seatgeek_performer_id)));
     for (const t of tours) if (t.stadiums > 0) t.ticketmaster_attraction_id = await attractionOnDate(t);
     for (const t of tours) console.log(`  major tour without a page: ${t.name} (${t.stadiums} stadium, ${t.arenas} arena dates)`);
     await fs.writeFile(arg("--tours"), `${JSON.stringify({ tours }, null, 2)}\n`);
@@ -335,6 +365,11 @@ function selfTest() {
   check(tours([act(1, "U2", 1, { venue: bowl, performers: [{ id: 1, name: "U2", primary: true }, { id: 4, name: "Co Act", primary: true }, { id: 5, name: "Opener" }] })]) === "Co Act", "an uncovered co-headliner counts beside a covered act, an opener does not");
   check(tours([act(3, "Side Stage", 1, { venue: { name: "Petco Park", city: "San Diego", capacity: 40222 }, score: 0.43 })]) === "", "a ballpark side stage is not a stadium date");
   check(tours([act(1, "U2", 1, { venue: bowl }), act(9, "Denied Act", 2, { venue: bowl }), act(8, "Any Festival", 3, { title: "Any Festival", venue: bowl })]) === "", "covered, denied and festival names are left out");
+  const unlinked = Array.from({ length: 10 }, (_, i) => act(2, "Creed", i, { links: [] }));
+  check(tours(unlinked) === "" && majorTours(unlinked, { ...ctx, confirmed: false }).length === 1, "a tour listed hours ago counts before SeatGeek links it to Ticketmaster, only when asked");
+  let refused = 0;
+  for (const bad of ["", "12;ls", "abc", "1,,x"]) try { performerIds(bad); } catch { refused += 1; }
+  check(performerIds("12, 34").join() === "12,34" && refused === 4, "only performer ids are accepted");
   check(mergeNames([{ name: "Creed" }, { name: "Asked" }], "Other\tK1\nAsked\tK2\trequested\n") === "Creed\nAsked\tK2\trequested\nOther\tK1\n", "major tours lead the list and keep an existing line");
   check(mergeNames([{ name: "Creed", stadiums: 1 }], "Creed\tK1\n") === "Creed\tK1\trequested\n", "a stadium act is not held for a short run of dates");
   check(/u2 \| 2027-08-20 \| M&T Bank Stadium, Baltimore \| Ticketmaster \| host_not_allowlisted/.test(issueBody([{ ...missingShows([show()], ctx)[0], reason: "host_not_allowlisted" }])), "the alert names artist, date, venue and reason");

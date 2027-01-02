@@ -79,6 +79,21 @@ export async function watchBeyonce({ token, tmKey, fetchImpl = fetch, now = Date
   return results;
 }
 
+// Major-tour watch. GitHub delivers a half-hourly schedule hours apart, so the start comes
+// from here. US tours are announced from about 14:00 UTC; nothing big lands overnight.
+// The workflow itself decides whether there is anything to do.
+export const MAJOR_TOUR_WORKFLOW = "major-tour-watch.yml";
+export const MAJOR_TOUR_EVERY_MINUTES = 25;
+export const inMajorTourHours = (now) => {
+  const hour = new Date(now).getUTCHours();
+  return hour >= 12 || hour < 2;
+};
+
+export async function startMajorTourWatch({ token, fetchImpl = fetch, now = Date.now() }) {
+  if (!inMajorTourHours(now)) return { workflow: MAJOR_TOUR_WORKFLOW, action: "skip", detail: "outside hours" };
+  return dispatchOnce(MAJOR_TOUR_WORKFLOW, {}, MAJOR_TOUR_EVERY_MINUTES, { token, fetchImpl, now });
+}
+
 export function isStale(lastRunIso, nowMs, staleAfterMinutes = STALE_AFTER_MINUTES) {
   if (!lastRunIso) return true;
   const t = Date.parse(lastRunIso);
@@ -119,6 +134,11 @@ export async function run(env, opts = {}) {
   if (!env.GITHUB_TOKEN) throw new Error("GITHUB_TOKEN secret is not set");
   const out = [];
   for (const lane of LANES) out.push(await checkLane(lane, { token: env.GITHUB_TOKEN, ...opts }));
+  try {
+    out.push(await startMajorTourWatch({ token: env.GITHUB_TOKEN, ...opts }));
+  } catch (error) {
+    out.push({ watch: "major-tours", action: "error", detail: error?.name || "Error" });
+  }
   try {
     out.push(...(await watchBeyonce({ token: env.GITHUB_TOKEN, tmKey: env.TICKETMASTER_API_KEY, ...opts })));
   } catch (error) {

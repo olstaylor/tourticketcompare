@@ -582,7 +582,7 @@
     "ticketmaster_event_id": "1E006545C57AB629",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-26-7-30-pm/concert/18675103",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-5-26-2027--concerts-pop/production/7698314",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-west-valley-city-utah-05-26-2027/event/1E006545C57AB629",
     "last_verified_at": "2026-12-30",
@@ -604,11 +604,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698314,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-5-26-2027--concerts-pop/production/7698314",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1962,7 +1962,7 @@
     "ticketmaster_event_id": "06006547DEB3F296",
     "ticketmaster_url": "https://www.ticketmaster.com/matchbox-twenty-30-maryland-heights-missouri-06-23-2027/event/06006547DEB3F296",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-06-23-7-30-pm/concert/18675135",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-23-2027--concerts-pop/production/7698538",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/matchbox-twenty-30-maryland-heights-missouri-06-23-2027/event/06006547DEB3F296",
     "last_verified_at": "2026-12-30",
@@ -1984,11 +1984,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7698538,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-23-2027--concerts-pop/production/7698538",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2139,7 +2139,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7ab-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab-",
     "seatgeek_url": "https://seatgeek.com/matchbox-twenty-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-06-26-7-30-pm/concert/18675140",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/matchbox-twenty-tickets-st-augustine-st-augustine-amphitheatre-6-26-2027/production/7699400",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7ab-",
     "last_verified_at": "2026-12-30",
@@ -2161,11 +2161,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7699400,
+        "url": "https://www.vividseats.com/matchbox-twenty-tickets-st-augustine-st-augustine-amphitheatre-6-26-2027/production/7699400",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

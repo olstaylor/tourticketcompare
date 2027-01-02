@@ -712,7 +712,7 @@
     "ticketmaster_event_id": "0600657EB7F59823",
     "ticketmaster_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-maryland-heights-missouri-05-06-2027/event/0600657EB7F59823",
     "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-05-06-7-pm/concert/19007649",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-5-6-2027/production/7962417",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/treaty-oak-revival-best-behavior-world-maryland-heights-missouri-05-06-2027/event/0600657EB7F59823",
     "last_verified_at": "2026-12-11",
@@ -734,11 +734,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962417,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-5-6-2027/production/7962417",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2677,7 +2677,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAwf-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwf-",
     "seatgeek_url": "https://seatgeek.com/treaty-oak-revival-tickets/oxford-mississippi-sjb-pavilion-at-ole-miss-2027-03-04-7-pm/concert/19007634",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/treaty-oak-revival-tickets-oxford-the-sandy-and-john-black-pavilion-at-ole-miss-3-4-2027--concerts-country-and-folk/production/7964552",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAwf-",
     "last_verified_at": "2026-12-13",
@@ -2699,11 +2699,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7964552,
+        "url": "https://www.vividseats.com/treaty-oak-revival-tickets-oxford-the-sandy-and-john-black-pavilion-at-ole-miss-3-4-2027--concerts-country-and-folk/production/7964552",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

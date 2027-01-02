@@ -1436,7 +1436,7 @@
     "ticketmaster_event_id": "0D006519F3B3CA81",
     "ticketmaster_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-st-petersburg-florida-03-14-2027/event/0D006519F3B3CA81",
     "seatgeek_url": "https://seatgeek.com/polyphia-tickets/saint-petersburg-florida-jannus-live-2027-03-14-7-30-pm/concert/18536025",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/polyphia-tickets-saint-petersburg-jannus-live-3-14-2027--concerts-hard-rock/production/7485049",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/polyphia-be-not-afraid-world-tour-st-petersburg-florida-03-14-2027/event/0D006519F3B3CA81",
     "last_verified_at": "2026-11-07",
@@ -1458,11 +1458,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7485049,
+        "url": "https://www.vividseats.com/polyphia-tickets-saint-petersburg-jannus-live-3-14-2027--concerts-hard-rock/production/7485049",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

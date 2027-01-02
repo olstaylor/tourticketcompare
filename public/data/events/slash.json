@@ -1316,7 +1316,7 @@
     "ticketmaster_event_id": "210065410A8065A0",
     "ticketmaster_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
     "seatgeek_url": "https://seatgeek.com/slash-tickets/chesterfield-missouri-the-factory-stl-2027-05-19-7-30-pm/concert/18642538",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-chesterfield-the-factory---chesterfield-5-19-2027/production/7644669",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slash-feat-myles-kennedy-and-the-saint-louis-missouri-05-19-2027/event/210065410A8065A0",
     "last_verified_at": "2026-12-31",
@@ -1338,11 +1338,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7644669,
+        "url": "https://www.vividseats.com/slash-featuring-myles-kennedy-and-the-conspirators-tickets-chesterfield-the-factory---chesterfield-5-19-2027/production/7644669",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

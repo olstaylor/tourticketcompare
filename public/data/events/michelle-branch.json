@@ -1768,7 +1768,7 @@
     "ticketmaster_event_id": "0600650AB2659010",
     "ticketmaster_url": "https://www.ticketmaster.com/michelle-branch-everywhere-and-back-again-saint-louis-missouri-03-19-2027/event/0600650AB2659010",
     "seatgeek_url": "https://seatgeek.com/michelle-branch-tickets/st-louis-missouri-the-pageant-st-louis-2027-03-19-8-pm/concert/18508843",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/michelle-branch-tickets-st-louis-the-pageant-3-19-2027/production/7453594",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/michelle-branch-everywhere-and-back-again-saint-louis-missouri-03-19-2027/event/0600650AB2659010",
     "last_verified_at": "2026-11-07",
@@ -1790,11 +1790,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7453594,
+        "url": "https://www.vividseats.com/michelle-branch-tickets-st-louis-the-pageant-3-19-2027/production/7453594",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

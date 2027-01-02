@@ -1810,7 +1810,7 @@
     "ticketmaster_event_id": "06006531C6EB578B",
     "ticketmaster_url": "https://www.ticketmaster.com/dancing-with-the-stars-live-2027-saint-louis-missouri-02-26-2027/event/06006531C6EB578B",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dancing-with-the-stars-tickets-st-louis-enterprise-center-2-26-2027--theater-ballet-and-dance/production/7662846",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dancing-with-the-stars-live-2027-saint-louis-missouri-02-26-2027/event/06006531C6EB578B",
     "last_verified_at": null,
@@ -1832,11 +1832,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7662846,
+        "url": "https://www.vividseats.com/dancing-with-the-stars-tickets-st-louis-enterprise-center-2-26-2027--theater-ballet-and-dance/production/7662846",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

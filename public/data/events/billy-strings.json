@@ -1742,7 +1742,7 @@
     "ticketmaster_event_id": "060065699F5F6D66",
     "ticketmaster_url": "https://www.ticketmaster.com/billy-strings-saint-louis-missouri-06-10-2027/event/060065699F5F6D66",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-st-louis-chaifetz-arena-6-10-2027--concerts-country-and-folk/production/7842029",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/billy-strings-saint-louis-missouri-06-10-2027/event/060065699F5F6D66",
     "last_verified_at": "2026-11-21",
@@ -1764,11 +1764,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7842029,
+        "url": "https://www.vividseats.com/billy-strings-tickets-st-louis-chaifetz-arena-6-10-2027--concerts-country-and-folk/production/7842029",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1813,7 +1813,7 @@
     "ticketmaster_event_id": "06006569DD49F3F2",
     "ticketmaster_url": "https://www.ticketmaster.com/billy-strings-2day-ticket-610611-valid-saint-louis-missouri-06-11-2027/event/06006569DD49F3F2",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-st-louis-chaifetz-arena-6-11-2027--concerts-country-and-folk/production/7842031",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/billy-strings-2day-ticket-610611-valid-saint-louis-missouri-06-11-2027/event/06006569DD49F3F2",
     "last_verified_at": "2026-11-21",
@@ -1835,11 +1835,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7842031,
+        "url": "https://www.vividseats.com/billy-strings-tickets-st-louis-chaifetz-arena-6-11-2027--concerts-country-and-folk/production/7842031",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1884,7 +1884,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA6Ce",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA6Ce",
     "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-04-08-7-30-pm/concert/18755211",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-8-2027--concerts-country-and-folk/production/7842112",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA6Ce",
     "last_verified_at": null,
@@ -1906,11 +1906,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7842112,
+        "url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-8-2027--concerts-country-and-folk/production/7842112",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1953,7 +1953,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA6Cv",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA6Cv",
     "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-04-09-7-30-pm/concert/18755214",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-9-2027--concerts-country-and-folk/production/7842124",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA6Cv",
     "last_verified_at": null,
@@ -1975,11 +1975,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7842124,
+        "url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-9-2027--concerts-country-and-folk/production/7842124",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2022,7 +2022,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA40k",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA40k",
     "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-04-10-7-30-pm/concert/18755215",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-10-2027--concerts-country-and-folk/production/7842130",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA40k",
     "last_verified_at": null,
@@ -2044,11 +2044,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7842130,
+        "url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-10-2027--concerts-country-and-folk/production/7842130",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2091,7 +2091,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA6Cd",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA6Cd",
     "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-04-12-7-30-pm/concert/18755216",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-12-2027--concerts-country-and-folk/production/7842132",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA6Cd",
     "last_verified_at": null,
@@ -2113,11 +2113,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7842132,
+        "url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-12-2027--concerts-country-and-folk/production/7842132",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2160,7 +2160,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAb04",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAb04",
     "seatgeek_url": "https://seatgeek.com/billy-strings-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-04-13-7-30-pm/concert/18755220",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-13-2027--concerts-country-and-folk/production/7842142",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAb04",
     "last_verified_at": null,
@@ -2182,11 +2182,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7842142,
+        "url": "https://www.vividseats.com/billy-strings-tickets-st-augustine-st-augustine-amphitheatre-4-13-2027--concerts-country-and-folk/production/7842142",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

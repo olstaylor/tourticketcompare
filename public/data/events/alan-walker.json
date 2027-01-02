@@ -253,7 +253,7 @@
     "ticketmaster_event_id": "21006524C55B511C",
     "ticketmaster_url": "https://www.ticketmaster.com/alan-walker-saint-louis-missouri-01-26-2027/event/21006524C55B511C",
     "seatgeek_url": "https://seatgeek.com/alan-walker-tickets/chesterfield-missouri-the-factory-stl-2027-01-26-7-pm/concert/18591482",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/alan-walker-tickets-chesterfield-the-factory---chesterfield-1-26-2027--concerts-dance-electronica/production/7554682",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alan-walker-saint-louis-missouri-01-26-2027/event/21006524C55B511C",
     "last_verified_at": "2026-11-28",
@@ -275,11 +275,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7554682,
+        "url": "https://www.vividseats.com/alan-walker-tickets-chesterfield-the-factory---chesterfield-1-26-2027--concerts-dance-electronica/production/7554682",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2000,7 +2000,7 @@
     "ticketmaster_event_id": "0D006566D4A6C9B9",
     "ticketmaster_url": "https://www.ticketmaster.com/alan-walker-st-petersburg-florida-02-03-2027/event/0D006566D4A6C9B9",
     "seatgeek_url": "https://seatgeek.com/alan-walker-tickets/saint-petersburg-florida-jannus-live-2027-02-03-7-pm/concert/18753728",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/alan-walker-tickets-saint-petersburg-jannus-live-2-3-2027/production/7835472",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alan-walker-st-petersburg-florida-02-03-2027/event/0D006566D4A6C9B9",
     "last_verified_at": "2026-11-14",
@@ -2022,11 +2022,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835472,
+        "url": "https://www.vividseats.com/alan-walker-tickets-saint-petersburg-jannus-live-2-3-2027/production/7835472",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

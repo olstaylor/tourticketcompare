@@ -1651,7 +1651,7 @@
     "ticketmaster_event_id": "3700652AD4AB9482",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-11-09-2027/event/3700652AD4AB9482",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-11-2027--concerts-alternative/production/7553401",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-11-09-2027/event/3700652AD4AB9482",
     "last_verified_at": "2026-11-07",
@@ -1673,11 +1673,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7553401,
+        "url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-11-2027--concerts-alternative/production/7553401",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1725,7 +1725,7 @@
     "ticketmaster_event_id": "3700652BDEBB9123",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-12-09-2027/event/3700652BDEBB9123",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-12-2027--concerts-alternative/production/7553399",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-12-09-2027/event/3700652BDEBB9123",
     "last_verified_at": "2026-11-07",
@@ -1747,11 +1747,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7553399,
+        "url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-12-2027--concerts-alternative/production/7553399",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1799,7 +1799,7 @@
     "ticketmaster_event_id": "3700652BE39A9559",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-18-09-2027/event/3700652BE39A9559",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-18-2027--concerts-alternative/production/7553397",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-18-09-2027/event/3700652BE39A9559",
     "last_verified_at": "2026-11-07",
@@ -1821,11 +1821,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7553397,
+        "url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-18-2027--concerts-alternative/production/7553397",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1873,7 +1873,7 @@
     "ticketmaster_event_id": "3700652BE7A399A4",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-19-09-2027/event/3700652BE7A399A4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-19-2027--concerts-alternative/production/7553395",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-19-09-2027/event/3700652BE7A399A4",
     "last_verified_at": "2026-11-07",
@@ -1895,11 +1895,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7553395,
+        "url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-19-2027--concerts-alternative/production/7553395",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1947,7 +1947,7 @@
     "ticketmaster_event_id": "3700652BF34AA653",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-25-09-2027/event/3700652BF34AA653",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-25-2027--concerts-rock/production/7599453",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-25-09-2027/event/3700652BF34AA653",
     "last_verified_at": "2026-11-07",
@@ -1969,11 +1969,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7599453,
+        "url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-25-2027--concerts-rock/production/7599453",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2021,7 +2021,7 @@
     "ticketmaster_event_id": "3700652BF829AD09",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-26-09-2027/event/3700652BF829AD09",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-26-2027--concerts-rock/production/7599455",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/oasis-live-27-stevenage-26-09-2027/event/3700652BF829AD09",
     "last_verified_at": "2026-11-07",
@@ -2043,11 +2043,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7599455,
+        "url": "https://www.vividseats.com/oasis-tickets-hertfordshire-knebworth-house-9-26-2027--concerts-rock/production/7599455",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

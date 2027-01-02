@@ -874,7 +874,7 @@
     "ticketmaster_event_id": "21006568F0451685",
     "ticketmaster_url": "https://www.ticketmaster.com/travis-tritt-2027-saint-louis-missouri-09-10-2027/event/21006568F0451685",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-chesterfield-the-factory---chesterfield-9-10-2027/production/7848070",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/travis-tritt-2027-saint-louis-missouri-09-10-2027/event/21006568F0451685",
     "last_verified_at": "2026-11-19",
@@ -896,11 +896,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7848070,
+        "url": "https://www.vividseats.com/travis-tritt-tickets-chesterfield-the-factory---chesterfield-9-10-2027/production/7848070",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

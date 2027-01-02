@@ -551,7 +551,7 @@
     "ticketmaster_event_id": "0D00652FD79BE28E",
     "ticketmaster_url": "https://www.ticketmaster.com/cann-presents-yacht-rock-revue-primetime-ft-lauderdale-florida-01-21-2027/event/0D00652FD79BE28E",
     "seatgeek_url": "https://seatgeek.com/yacht-rock-revue-tickets/fort-lauderdale-florida-lillian-s-wells-hall-at-the-parker-2027-01-21-7-30-pm/concert/18613163",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-fort-lauderdale-lillian-s-wells-hall-at-the-parker-1-21-2027/production/7593213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/cann-presents-yacht-rock-revue-primetime-ft-lauderdale-florida-01-21-2027/event/0D00652FD79BE28E",
     "last_verified_at": "2026-11-07",
@@ -573,11 +573,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7593213,
+        "url": "https://www.vividseats.com/the-yacht-rock-revue-tickets-fort-lauderdale-lillian-s-wells-hall-at-the-parker-1-21-2027/production/7593213",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

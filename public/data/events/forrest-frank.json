@@ -1480,7 +1480,7 @@
     "ticketmaster_event_id": "06006586DB68CCDD",
     "ticketmaster_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/forrest-frank-tickets-st-louis-busch-stadium-8-2-2027--concerts-pop/production/7979549",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/forrest-frank-the-jesus-generation-world-saint-louis-missouri-08-02-2027/event/06006586DB68CCDD",
     "last_verified_at": "2026-12-26",
@@ -1502,11 +1502,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7979549,
+        "url": "https://www.vividseats.com/forrest-frank-tickets-st-louis-busch-stadium-8-2-2027--concerts-pop/production/7979549",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

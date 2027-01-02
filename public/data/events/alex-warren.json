@@ -1442,7 +1442,7 @@
     "ticketmaster_event_id": "0600656B925D5AE6",
     "ticketmaster_url": "https://www.ticketmaster.com/alex-warren-finding-more-family-on-saint-louis-missouri-04-18-2027/event/0600656B925D5AE6",
     "seatgeek_url": "https://seatgeek.com/alex-warren-tickets/saint-louis-missouri-enterprise-center-2027-04-18-7-30-pm/concert/18773530",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/alex-warren-tickets-st-louis-enterprise-center-4-18-2027--concerts-pop/production/7870977",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/alex-warren-finding-more-family-on-saint-louis-missouri-04-18-2027/event/0600656B925D5AE6",
     "last_verified_at": "2026-11-21",
@@ -1464,11 +1464,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7870977,
+        "url": "https://www.vividseats.com/alex-warren-tickets-st-louis-enterprise-center-4-18-2027--concerts-pop/production/7870977",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

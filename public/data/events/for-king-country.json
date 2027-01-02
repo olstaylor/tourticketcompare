@@ -1828,7 +1828,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAkZ8a",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8a",
     "seatgeek_url": "https://seatgeek.com/for-king-country-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-05-21-7-pm/concert/19053030",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/for-king-and-country-tickets-st-augustine-st-augustine-amphitheatre-5-21-2027--concerts-adult-contemporary/production/8025312",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkZ8a",
     "last_verified_at": null,
@@ -1850,11 +1850,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8025312,
+        "url": "https://www.vividseats.com/for-king-and-country-tickets-st-augustine-st-augustine-amphitheatre-5-21-2027--concerts-adult-contemporary/production/8025312",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -274,7 +274,7 @@
     "ticketmaster_event_id": "0600658496BB75A9",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-maryland-heights-missouri-06-08-2027/event/0600658496BB75A9",
     "seatgeek_url": "https://seatgeek.com/creed-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-06-08-7-pm/concert/19030798",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/creed-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-8-2027--concerts-alternative/production/7990515",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-maryland-heights-missouri-06-08-2027/event/0600658496BB75A9",
     "last_verified_at": "2026-12-31",
@@ -296,11 +296,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990515,
+        "url": "https://www.vividseats.com/creed-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-8-2027--concerts-alternative/production/7990515",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -437,7 +437,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAU3b",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAU3b",
     "seatgeek_url": "https://seatgeek.com/creed-tickets/englewood-colorado-fiddler-s-green-amphitheatre-2027-06-11-7-pm/concert/19031916",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/creed-tickets-greenwood-village-fiddlers-green-amphitheatre-6-11-2027--concerts-alternative/production/7990609",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAU3b",
     "last_verified_at": "2026-12-31",
@@ -459,11 +459,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990609,
+        "url": "https://www.vividseats.com/creed-tickets-greenwood-village-fiddlers-green-amphitheatre-6-11-2027--concerts-alternative/production/7990609",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -507,7 +507,7 @@
     "ticketmaster_event_id": "1E0065830BB2F895",
     "ticketmaster_url": "https://www.ticketmaster.com/creed-the-one-tour-west-valley-city-utah-06-13-2027/event/1E0065830BB2F895",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/creed-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-6-13-2027--concerts-alternative/production/7990519",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/creed-the-one-tour-west-valley-city-utah-06-13-2027/event/1E0065830BB2F895",
     "last_verified_at": "2026-12-31",
@@ -529,11 +529,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990519,
+        "url": "https://www.vividseats.com/creed-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-6-13-2027--concerts-alternative/production/7990519",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -1990,7 +1990,7 @@
     "ticketmaster_event_id": "06006529C1F5E4F4",
     "ticketmaster_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-saint-louis-missouri-05-23-2027/event/06006529C1F5E4F4",
     "seatgeek_url": "https://seatgeek.com/air-supply-tickets/saint-louis-missouri-river-city-casino-2027-05-23-7-pm/concert/18653998",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/air-supply-tickets-st-louis-river-city-casino-5-23-2027/production/7654278",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/air-supply-a-matter-of-time-saint-louis-missouri-05-23-2027/event/06006529C1F5E4F4",
     "last_verified_at": "2026-11-07",
@@ -2012,11 +2012,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7654278,
+        "url": "https://www.vividseats.com/air-supply-tickets-st-louis-river-city-casino-5-23-2027/production/7654278",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

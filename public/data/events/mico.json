@@ -1892,7 +1892,7 @@
     "ticketmaster_event_id": "0D006546BED7B6DC",
     "ticketmaster_url": "https://www.ticketmaster.com/mico-inbetween-tour-ft-lauderdale-florida-02-25-2027/event/0D006546BED7B6DC",
     "seatgeek_url": "https://seatgeek.com/mico-tickets/fort-lauderdale-florida-revolution-live-2027-02-25-7-pm/concert/18666081",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/mico-tickets-fort-lauderdale-revolution-live-2-25-2027/production/7679268",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mico-inbetween-tour-ft-lauderdale-florida-02-25-2027/event/0D006546BED7B6DC",
     "last_verified_at": "2026-11-07",
@@ -1914,11 +1914,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7679268,
+        "url": "https://www.vividseats.com/mico-tickets-fort-lauderdale-revolution-live-2-25-2027/production/7679268",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1966,7 +1966,7 @@
     "ticketmaster_event_id": "0D00654898D97CDA",
     "ticketmaster_url": "https://www.ticketmaster.com/mico-inbetween-tour-st-petersburg-florida-02-26-2027/event/0D00654898D97CDA",
     "seatgeek_url": "https://seatgeek.com/mico-tickets/saint-petersburg-florida-jannus-live-2027-02-26-7-pm/concert/18665972",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/mico-tickets-saint-petersburg-jannus-live-2-26-2027/production/7679272",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/mico-inbetween-tour-st-petersburg-florida-02-26-2027/event/0D00654898D97CDA",
     "last_verified_at": "2026-11-07",
@@ -1988,11 +1988,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7679272,
+        "url": "https://www.vividseats.com/mico-tickets-saint-petersburg-jannus-live-2-26-2027/production/7679272",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

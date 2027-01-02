@@ -12,7 +12,7 @@
     "ticketmaster_event_id": "0600656BBBB5AAC8",
     "ticketmaster_url": "https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-saint-louis-missouri-03-10-2027/event/0600656BBBB5AAC8",
     "seatgeek_url": "https://seatgeek.com/jhene-aiko-tickets/saint-louis-missouri-enterprise-center-2027-03-10-7-30-pm/concert/18783861",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/jhene-aiko-tickets-st-louis-enterprise-center-3-10-2027--concerts-rb/production/7886341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/jhene-aiko-presents-ark-to-agartha-saint-louis-missouri-03-10-2027/event/0600656BBBB5AAC8",
     "last_verified_at": "2026-11-21",
@@ -34,11 +34,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7886341,
+        "url": "https://www.vividseats.com/jhene-aiko-tickets-st-louis-enterprise-center-3-10-2027--concerts-rb/production/7886341",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

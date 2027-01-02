@@ -5274,7 +5274,7 @@
     "ticketmaster_event_id": "530317160",
     "ticketmaster_url": "https://www.ticketmaster.de/event/olivia-rodrigo-the-unraveled-tour-tickets/530317160?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/olivia-rodrigo-tickets-munchen-olympiahalle---munchen-4-1-2027--concerts-pop/production/6969347",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/olivia-rodrigo-the-unraveled-tour-tickets/530317160?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -5295,11 +5295,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 6969347,
+        "url": "https://www.vividseats.com/olivia-rodrigo-tickets-munchen-olympiahalle---munchen-4-1-2027--concerts-pop/production/6969347",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -5355,7 +5355,7 @@
     "ticketmaster_event_id": "1372657990",
     "ticketmaster_url": "https://www.ticketmaster.de/event/olivia-rodrigo-the-unraveled-tour-tickets/1372657990?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/olivia-rodrigo-tickets-munchen-olympiahalle---munchen-4-2-2027--concerts-pop/production/6969349",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/olivia-rodrigo-the-unraveled-tour-tickets/1372657990?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -5376,11 +5376,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 6969349,
+        "url": "https://www.vividseats.com/olivia-rodrigo-tickets-munchen-olympiahalle---munchen-4-2-2027--concerts-pop/production/6969349",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

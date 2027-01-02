@@ -180,7 +180,7 @@
     "ticketmaster_event_id": "1D006533A84229EC",
     "ticketmaster_url": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/slipknot-tickets-flushing-citi-field-7-18-2027/production/7618114",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/slipknot-sicest-stadium-tour-queens-new-york-07-18-2027/event/1D006533A84229EC",
     "last_verified_at": "2026-11-07",
@@ -202,11 +202,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7618114,
+        "url": "https://www.vividseats.com/slipknot-tickets-flushing-citi-field-7-18-2027/production/7618114",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

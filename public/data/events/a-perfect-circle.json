@@ -1440,7 +1440,7 @@
     "ticketmaster_event_id": "06006536C258EDE8",
     "ticketmaster_url": "https://www.ticketmaster.com/a-perfect-circle-saint-louis-missouri-05-17-2027/event/06006536C258EDE8",
     "seatgeek_url": "https://seatgeek.com/a-perfect-circle-tickets/st-louis-missouri-chaifetz-arena-2027-05-17-7-pm/concert/18632532",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/a-perfect-circle-tickets-st-louis-chaifetz-arena-5-17-2027--concerts-alternative/production/7623585",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/a-perfect-circle-saint-louis-missouri-05-17-2027/event/06006536C258EDE8",
     "last_verified_at": "2026-11-07",
@@ -1462,11 +1462,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7623585,
+        "url": "https://www.vividseats.com/a-perfect-circle-tickets-st-louis-chaifetz-arena-5-17-2027--concerts-alternative/production/7623585",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -857,7 +857,7 @@
     "ticketmaster_event_id": "06006587D5FF9A01",
     "ticketmaster_url": "https://www.ticketmaster.com/lituation-tour-saint-louis-missouri-03-27-2027/event/06006587D5FF9A01",
     "seatgeek_url": "https://seatgeek.com/boosie-badazz-tickets/st-louis-missouri-chaifetz-arena-2027-03-27-7-30-pm/concert/19044587",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/boosie-badazz-tickets-st-louis-chaifetz-arena-3-27-2027--concerts-rap-hip-hop/production/8008438",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/lituation-tour-saint-louis-missouri-03-27-2027/event/06006587D5FF9A01",
     "last_verified_at": "2026-12-31",
@@ -879,11 +879,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8008438,
+        "url": "https://www.vividseats.com/boosie-badazz-tickets-st-louis-chaifetz-arena-3-27-2027--concerts-rap-hip-hop/production/8008438",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -1668,7 +1668,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvgPy",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvgPy",
     "seatgeek_url": "https://seatgeek.com/death-cab-for-cutie-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-03-17-7-pm/concert/18604673",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/death-cab-for-cutie-tickets-st-augustine-st-augustine-amphitheatre-3-17-2027--concerts-alternative/production/7571390",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvgPy",
     "last_verified_at": "2026-11-07",
@@ -1690,11 +1690,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7571390,
+        "url": "https://www.vividseats.com/death-cab-for-cutie-tickets-st-augustine-st-augustine-amphitheatre-3-17-2027--concerts-alternative/production/7571390",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -1215,7 +1215,7 @@
     "ticketmaster_event_id": "2100653E42D4C750",
     "ticketmaster_url": "https://www.ticketmaster.com/dylan-gossett-the-ramblin-tour-2027-saint-louis-missouri-03-31-2027/event/2100653E42D4C750",
     "seatgeek_url": "https://seatgeek.com/dylan-gossett-tickets/chesterfield-missouri-the-factory-stl-2027-03-31-7-pm/concert/18642080",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/dylan-gossett-tickets-chesterfield-the-factory---chesterfield-3-31-2027--concerts-country-and-folk/production/7644409",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/dylan-gossett-the-ramblin-tour-2027-saint-louis-missouri-03-31-2027/event/2100653E42D4C750",
     "last_verified_at": "2026-11-07",
@@ -1237,11 +1237,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7644409,
+        "url": "https://www.vividseats.com/dylan-gossett-tickets-chesterfield-the-factory---chesterfield-3-31-2027--concerts-country-and-folk/production/7644409",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

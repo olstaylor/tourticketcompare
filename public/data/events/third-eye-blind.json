@@ -521,7 +521,7 @@
     "ticketmaster_event_id": "1E006583CE569A04",
     "ticketmaster_url": "https://www.ticketmaster.com/third-eye-blind-311-west-valley-city-utah-06-20-2027/event/1E006583CE569A04",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/third-eye-blind-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-6-20-2027--concerts-rock/production/7990646",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/third-eye-blind-311-west-valley-city-utah-06-20-2027/event/1E006583CE569A04",
     "last_verified_at": "2026-12-30",
@@ -543,11 +543,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7990646,
+        "url": "https://www.vividseats.com/third-eye-blind-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-6-20-2027--concerts-rock/production/7990646",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

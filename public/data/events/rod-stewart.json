@@ -378,7 +378,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvYbs",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvYbs",
     "seatgeek_url": "https://seatgeek.com/rod-stewart-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-03-16-7-30-pm/concert/18603490",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/rod-stewart-tickets-st-augustine-st-augustine-amphitheatre-3-16-2027/production/7553303",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvYbs",
     "last_verified_at": "2026-11-07",
@@ -400,11 +400,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7553303,
+        "url": "https://www.vividseats.com/rod-stewart-tickets-st-augustine-st-augustine-amphitheatre-3-16-2027/production/7553303",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1449,7 +1449,7 @@
     "ticketmaster_event_id": "741819633",
     "ticketmaster_url": "https://www.ticketmaster.de/event/rod-stewart-the-final-encore-tickets/741819633?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/rod-stewart-tickets-munchen-olympiahalle---munchen-6-20-2027/production/7623234",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/rod-stewart-the-final-encore-tickets/741819633?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -1471,11 +1471,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7623234,
+        "url": "https://www.vividseats.com/rod-stewart-tickets-munchen-olympiahalle---munchen-6-20-2027/production/7623234",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

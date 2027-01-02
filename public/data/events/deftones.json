@@ -1082,7 +1082,7 @@
     "ticketmaster_event_id": "060065658EEE83D4",
     "ticketmaster_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-maryland-heights-missouri-06-03-2027/event/060065658EEE83D4",
     "seatgeek_url": "https://seatgeek.com/deftones-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-06-03-7-pm/concert/18760675",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/deftones-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-3-2027--concerts-rock/production/7861825",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/deftones-north-american-tour-2027-maryland-heights-missouri-06-03-2027/event/060065658EEE83D4",
     "last_verified_at": "2026-12-30",
@@ -1104,11 +1104,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7861825,
+        "url": "https://www.vividseats.com/deftones-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-3-2027--concerts-rock/production/7861825",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

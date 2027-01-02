@@ -1106,7 +1106,7 @@
     "ticketmaster_event_id": "0600658197AF63F7",
     "ticketmaster_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
     "seatgeek_url": "https://seatgeek.com/beck-tickets/st-louis-missouri-stifel-theatre-2027-04-27-7-30-pm/concert/19036443",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/beck-tickets-st-louis-stifel-theatre---st-louis-4-27-2027--concerts-alternative/production/7999214",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/beck-ride-lonesome-tour-saint-louis-missouri-04-27-2027/event/0600658197AF63F7",
     "last_verified_at": "2026-12-11",
@@ -1128,11 +1128,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7999214,
+        "url": "https://www.vividseats.com/beck-tickets-st-louis-stifel-theatre---st-louis-4-27-2027--concerts-alternative/production/7999214",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

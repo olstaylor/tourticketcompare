@@ -441,6 +441,22 @@ WHERE email_alert_sends.status = 'failed'`
 // ── Delivery ───────────────────────────────────────────────────────────────
 
 const CHUNK_SIZE = 25;
+const RATE_LIMIT_TRIES = 4;
+const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+// A 429 that is not about the quota is the per-second limit, shared with every
+// other sender on the account. The idempotency key makes a second try safe.
+async function sendWhenAllowed(send, alert, token, wait) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      return await send(alert, token);
+    } catch (error) {
+      const throttled = /returned 429/.test(error.message) && !/quota/i.test(error.message);
+      if (!throttled || attempt >= RATE_LIMIT_TRIES) throw error;
+      await wait(1000 * attempt);
+    }
+  }
+}
 
 export function alertKey(alert) {
   return `${alert.email}|${alert.artist.slug}`;
@@ -449,7 +465,7 @@ export function alertKey(alert) {
 // Claim, send and record a few at a time. One database command for hundreds of
 // rows is too long for the system to start, and a run cut off part-way leaves at
 // most one chunk claimed (claimed rows are never resent).
-export async function deliverAlerts(batch, { claim, send, record, chunkSize = CHUNK_SIZE }) {
+export async function deliverAlerts(batch, { claim, send, record, wait = pause, chunkSize = CHUNK_SIZE }) {
   let sent = 0;
   let failed = 0;
   let quotaReached = false;
@@ -467,7 +483,7 @@ export async function deliverAlerts(batch, { claim, send, record, chunkSize = CH
         continue;
       }
       try {
-        results.push({ alert, messageId: await send(alert, token) });
+        results.push({ alert, messageId: await sendWhenAllowed(send, alert, token, wait) });
         sent += 1;
       } catch (error) {
         failed += 1;
@@ -586,6 +602,14 @@ async function selfTest() {
   assert.deepEqual(capped.log.claims, [25, 25], "nothing more is claimed once the quota is reached");
   assert.equal(capped.log.attempts, 31, "no further sends are tried");
   assert.ok([...capped.log.status.values()].filter((v) => v === "failed").length === 20, "claimed but unsent alerts stay due");
+  // The provider also limits requests per second: that refusal is waited out.
+  const busy = fakes(1000);
+  const waits = [];
+  let calls = 0;
+  busy.send = async () => { calls += 1; if (calls % 3 === 0) throw new Error("Resend returned 429: Too many requests."); return "id"; };
+  busy.wait = async (ms) => { waits.push(ms); };
+  assert.deepEqual(await deliverAlerts(crowd.slice(0, 10), busy), { sent: 10, failed: 0, quotaReached: false });
+  assert.ok(waits.length > 0 && waits.every((ms) => ms >= 1000), "waits a full second before trying again");
   console.log("send-date-alerts self-test passed");
 }
 

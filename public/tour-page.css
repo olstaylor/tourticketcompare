@@ -427,5 +427,6 @@ body .onsale-page .home-next-dates .nested-panel h2 { margin: 0 0 10px; }
 .onsale-page .home-next-dates .price-disclosure { margin: 8px 0 0; }
 .onsale-page .home-next-dates .money-disclosure { margin: 0; }
 .onsale-page .home-next-dates :is(th, td) { font-size: .95rem; }
-.onsale-page .home-next-dates td a { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 0 12px; min-height: 40px; font-size: .95rem; }
+.onsale-page .home-next-dates td a { display: inline-flex; align-items: center; min-height: 40px; font-size: .95rem; }
+.onsale-page .home-next-dates .price-answer-table td.price-answer-price .provider-cta { gap: 3px 12px; }
 @media (max-width: 640px) { .onsale-page .home-next-dates :is(tr, th, td) { width: auto; max-width: none; } }

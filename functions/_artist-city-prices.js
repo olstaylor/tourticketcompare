@@ -67,6 +67,8 @@ import { pickLowestListed, vividNonUsBasis } from "./_price-wording.js";
  *   can be named safely. Equals `lowest` when StubHub is not priced on the row.
  * @property {CityPriceLane[]} comparable The lanes `lowest` and `claim` were picked from:
  *   `lanes`, less Vivid Seats where `leaveOutVividNonUs` applied.
+ * @property {boolean} [vividOnly]        `claim` is a Vivid Seats price outside the US and
+ *   Canada, named only because it is the night's one seller (`leaveOutVividNonUs`).
  * @property {number} comparedCount       lanes.length.
  * @property {boolean} checked            Did the server query this show's lanes?
  */
@@ -136,6 +138,7 @@ export function deriveCityDatePrices(shows, { ctaSpecsFor, wasChecked, leaveOutV
       lowest: claim || comparable[0] || null,
       claim,
       comparable,
+      vividOnly: Boolean(leaveOutVividNonUs && claim?.provider === "vivid-seats" && vividNonUsBasis(show.country)),
       comparedCount: usable.length,
       checked: Boolean(checkedFor(show))
     });
@@ -190,6 +193,20 @@ function eligibleLanes(specs) {
 }
 
 /**
+ * The rows whose prices may be ranked against each other. A Vivid Seats price
+ * outside the US and Canada is not compared with other sellers' (VIVID_NON_US_NOTE),
+ * on its own night or across nights, so it drops out wherever another seller
+ * prices a night in the same currency. Vivid Seats alone is ranked with itself.
+ * @param {CityPriceRow[]} rows
+ * @returns {CityPriceRow[]}
+ */
+export function rankableRows(rows) {
+  const list = Array.isArray(rows) ? rows : [];
+  const others = new Set(list.filter((row) => row.checked && !row.vividOnly && ("claim" in row ? row.claim : row.lowest)).map((row) => row.currency));
+  return list.filter((row) => !row.vividOnly || !others.has(row.currency));
+}
+
+/**
  * The cheapest listed price across a set of dates (owner decision 2026-10-30:
  * "cheapest <artist> tickets" is what buyers search for). It picks one of the
  * rows' own same-event lowest lanes, so the figure is always a price that row's
@@ -210,7 +227,7 @@ export function cheapestAcrossDates(rows) {
   // with unknown fees, has no claim and cannot be called the cheapest).
   /** @type {Map<string, { row: CityPriceRow, provider: string, price: number, lane: CityPriceLane }[]>} */
   const byCurrency = new Map();
-  for (const row of Array.isArray(rows) ? rows : []) {
+  for (const row of rankableRows(rows)) {
     const lane = "claim" in row ? row.claim : row.lowest;
     if (!lane || !row.checked) continue;
     if (!byCurrency.has(row.currency)) byCurrency.set(row.currency, []);

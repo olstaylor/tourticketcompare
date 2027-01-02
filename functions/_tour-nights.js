@@ -50,6 +50,9 @@ export function lowestNight(rows) {
   const priced = rows.filter((row) => row && row.lanes.length);
   if (!priced.length || priced.some((row) => !row?.claim)) return null;
   if (new Set(priced.map((row) => row?.currency)).size !== 1) return null;
+  // Vivid Seats outside the US and Canada is not ranked against other sellers.
+  const vividOnly = priced.filter((row) => row?.vividOnly).length;
+  if (vividOnly && vividOnly < priced.length) return null;
   return pickLowestListed(priced.map((row) => {
     const lane = /** @type {any} */ (row).claim;
     return { provider: lane.provider, price: lane.price, lane, row };

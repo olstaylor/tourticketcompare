@@ -1594,7 +1594,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-denver-ball-arena-2-3-2027/production/7198540",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-denver-colorado-02-03-2027/event/1E0064D3DB77EEBF",
-    "last_verified_at": "2026-12-16",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1651,11 +1651,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T16:00:00Z",
         "end": "2027-01-28T00:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-12-24T17:00:00Z",
-        "end": "2027-01-02T05:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2114,7 +2109,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-toronto-scotiabank-arena-2-17-2027/production/7201125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/don-omar-the-last-king-world-toronto-ontario-02-17-2027/event/100064D3C8F45ABA",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2155,11 +2150,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-10T22:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-12-24T15:00:00Z",
-        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2184,7 +2174,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-montreal-bell-centre-2-21-2027/production/7198935",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.ca/don-omar-the-last-king-world-montreal-quebec-02-21-2027/event/310064D3BEFE88B9",
-    "last_verified_at": "2026-12-11",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2241,11 +2231,6 @@
         "name": "Forfaits VIP Packages",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-14T22:00:00Z"
-      },
-      {
-        "name": "Offre des Fêtes - Holiday Offer",
-        "start": "2026-12-24T15:00:00Z",
-        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2537,7 +2522,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-baltimore-cfg-bank-arena-3-4-2027/production/7198516",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-baltimore-maryland-03-04-2027/event/150064D4C9797D4A",
-    "last_verified_at": "2026-12-31",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2594,11 +2579,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-02-25T22:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-12-24T15:00:00Z",
-        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2712,7 +2692,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-austin-moody-center-atx-3-7-2027/production/7198526",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-austin-texas-03-07-2027/event/3A0064D4B74DB03F",
-    "last_verified_at": "2026-12-12",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -2777,11 +2757,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T15:00:00Z",
         "end": "2027-02-28T23:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-12-24T16:00:00Z",
-        "end": "2027-01-02T04:00:00Z"
       }
     ],
     "organizer_names": [
@@ -2982,7 +2957,7 @@
     "vividseats_url": "https://www.vividseats.com/don-omar-tickets-orlando-kia-center-3-14-2027/production/7198514",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/don-omar-the-last-king-world-orlando-florida-03-14-2027/event/220064D1F7106C87",
-    "last_verified_at": "2026-12-14",
+    "last_verified_at": "2027-01-02",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -3047,11 +3022,6 @@
         "name": "VIP Packages Onsale",
         "start": "2026-06-26T14:00:00Z",
         "end": "2027-03-07T22:00:00Z"
-      },
-      {
-        "name": "Holiday Offer",
-        "start": "2026-12-24T15:00:00Z",
-        "end": "2027-01-02T03:00:00Z"
       }
     ],
     "organizer_names": [

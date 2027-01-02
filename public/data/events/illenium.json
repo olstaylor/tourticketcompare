@@ -356,11 +356,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107690949",
-        "url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949",
-        "verified": true,
-        "last_verified_at": "2027-01-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_KUqZNDV",
@@ -373,7 +373,7 @@
     ],
     "ticket_limit": 8,
     "genre": "Dance/Electronic",
-    "stubhub_international_url": "https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949"
+    "stubhub_international_url": ""
   },
   {
     "id": "tm-illenium-2026-vail-z7r9jz1aaapj3",

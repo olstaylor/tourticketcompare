@@ -106,12 +106,20 @@
         "verified": true,
         "last_verified_at": "2027-01-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107683916",
+        "url": "https://www.stubhub.ie/conjunto-primavera-ontario-tickets-2-5-2027/event/107683916",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkfUGkdNKX7X",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8308496/Conjunto-Primavera-tickets-Fri-Feb-5-2027-Toyota-Arena-Ontario"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8308496/Conjunto-Primavera-tickets-Fri-Feb-5-2027-Toyota-Arena-Ontario",
+    "stubhub_international_url": "https://www.stubhub.ie/conjunto-primavera-ontario-tickets-2-5-2027/event/107683916"
   },
   {
     "id": "tm-conjunto-primavera-2027-glendale-1av0z_3gkrqrnna",
@@ -456,12 +464,20 @@
         "verified": true,
         "last_verified_at": "2027-01-02",
         "availability_status": "listed"
+      },
+      "stubhub-international": {
+        "event_id": "107679109",
+        "url": "https://www.stubhub.ie/conjunto-primavera-inglewood-tickets-2-19-2027/event/107679109",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_4VceGCi",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8353435/Conjunto-Primavera-tickets-Fri-Feb-19-2027-YouTube-Theater-at-Hollywood-Park"
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8353435/Conjunto-Primavera-tickets-Fri-Feb-19-2027-YouTube-Theater-at-Hollywood-Park",
+    "stubhub_international_url": "https://www.stubhub.ie/conjunto-primavera-inglewood-tickets-2-19-2027/event/107679109"
   },
   {
     "id": "tm-conjunto-primavera-2027-salt-lake-city-z7r9jz1aak4_y",

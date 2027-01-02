@@ -1,6 +1,6 @@
 # StubHub International event sync log
 
-Generated: 2027-01-01T21:21:10.923Z
+Generated: 2027-01-02T20:14:03.906Z
 
 Written by `scripts/sync-impact-marketplace-events.mjs`. One Impact catalog
 fetch per registry-verified artist; a link is written only for one
@@ -10,16 +10,16 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 ## Run summary
 
 - Mode: apply
-- Events selected: 5021
-- API calls made: 275
+- Events selected: 5020
+- API calls made: 272
 - Verified provenance written: 0
-- Verified dates refreshed (link re-confirmed against the live listing): 2158
-- URLs added: 0
+- Verified dates refreshed (link re-confirmed against the live listing): 2155
+- URLs added: 7
 - URLs corrected: 6
 - URLs cleared: 0
-- Provenance un-verified: 8
-- Conflicts (ambiguous, untouched): 18
-- No qualifying listing (complete catalog): 2836
+- Provenance un-verified: 5
+- Conflicts (ambiguous, untouched): 16
+- No qualifying listing (complete catalog): 2835
 - Not checked (catalog incomplete): 0
 
 ## Outcomes
@@ -163,8 +163,8 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-teddy-swims-2027-glasgow-17uov0g62qlspvu | Teddy Swims | refresh (applied) | 107455913 | https://www.stubhub.ie/teddy-swims-tickets-glasgow-ovo-hydro-arena-glasgow-13-4-2027/event/107455913 | - |
 | tm-teddy-swims-2027-manchester-17uyv0g62pcoosz | Teddy Swims | refresh (applied) | 107455914 | https://www.stubhub.ie/teddy-swims-tickets-manchester-co-op-live-16-4-2027/event/107455914 | - |
 | tm-teddy-swims-2027-manchester-17uyv0g62m2z8vc | Teddy Swims | refresh (applied) | 107460174 | https://www.stubhub.ie/teddy-swims-tickets-manchester-co-op-live-17-4-2027/event/107460174 | - |
-| tm-teddy-swims-2027-london-17u8v0g6253xeaz | Teddy Swims | none | 107455915 | https://www.stubhub.ie/teddy-swims-tickets-london-the-o2-arena-21-4-2027/event/107455915 | ambiguous: missing or conflicting performance start evidence |
-| tm-teddy-swims-2027-london-17u8v0g623cnnvk | Teddy Swims | none | 107460173 | https://www.stubhub.ie/teddy-swims-tickets-london-the-o2-arena-22-4-2027/event/107460173 | ambiguous: missing or conflicting performance start evidence |
+| tm-teddy-swims-2027-london-17u8v0g6253xeaz | Teddy Swims | refresh (applied) | 107455915 | https://www.stubhub.ie/teddy-swims-tickets-london-the-o2-arena-21-4-2027/event/107455915 | - |
+| tm-teddy-swims-2027-london-17u8v0g623cnnvk | Teddy Swims | refresh (applied) | 107460173 | https://www.stubhub.ie/teddy-swims-tickets-london-the-o2-arena-22-4-2027/event/107460173 | - |
 | tm-teddy-swims-2027-london-17u8v0g623yvkkm | Teddy Swims | refresh (applied) | 107469438 | https://www.stubhub.ie/teddy-swims-tickets-london-the-o2-arena-24-4-2027/event/107469438 | - |
 | tm-five-finger-death-punch-2027-manchester-g5vhz_gnh6q4f | Five Finger Death Punch | refresh (applied) | 107164485 | https://www.stubhub.ie/five-finger-death-punch-tickets-manchester-manchester-ao-arena-16-1-2027/event/107164485 | - |
 | tm-five-finger-death-punch-2027-birmingham-1anzk3bgkev6s0s | Five Finger Death Punch | refresh (applied) | 107164486 | https://www.stubhub.ie/five-finger-death-punch-tickets-birmingham-bp-pulse-live-22-1-2027/event/107164486 | - |
@@ -285,8 +285,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-sombr-2027-london-1adfz_ogkwskt7w | Sombr | refresh (applied) | 107666544 | https://www.stubhub.ie/sombr-tickets-london-the-o2-arena-24-6-2027/event/107666544 | - |
 | tm-sombr-2027-london-1adfz_ogkwy2ti0 | Sombr | refresh (applied) | 107666748 | https://www.stubhub.ie/sombr-tickets-london-the-o2-arena-25-6-2027/event/107666748 | - |
 | tm-sombr-2027-london-1adfz_ogkwwynfm | Sombr | refresh (applied) | 107666815 | https://www.stubhub.ie/sombr-tickets-london-the-o2-arena-29-6-2027/event/107666815 | - |
-| tm-teddy-swims-2027-greenwich-z7r9jz1aav0v4 | Teddy Swims | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107455915 @ no start time ("Teddy Swims London") |
-| tm-teddy-swims-2027-greenwich-z7r9jz1aav0vp | Teddy Swims | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107460173 @ no start time ("Teddy Swims London") |
 | tm-polyphia-2027-phoenix-16_zkf_ofzag77fu | Polyphia | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-polyphia-2027-las-vegas-169zkfppazau15va | Polyphia | refresh (applied) | 107676192 | https://www.stubhub.ie/polyphia-las-vegas-tickets-2-6-2027/event/107676192 | - |
 | tm-polyphia-2027-san-diego-z7r9jz1aav67j | Polyphia | none | - | - | no qualifying listing (complete catalog checked) |
@@ -503,7 +501,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-yuridia-2027-seattle-vvg1hz_36ea3aq | Yuridia | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-yuridia-2027-reno-1a9zkf0gkdps324 | Yuridia | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-yuridia-2027-san-jose-g5vyz_oxvxyml | Yuridia | refresh (applied) | 107667623 | https://www.stubhub.ie/yuridia-san-jose-tickets-2-7-2027/event/107667623 | - |
-| tm-yuridia-2027-palm-desert-vvg1iz_35qkx8b | Yuridia | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Yuridia Thousand Palms; text: Yuridia Thousand Palms concerts Yuridia { country_code : US , country_name : United States , city_name : Thousand Palms , venue_name : Acris) |
+| tm-yuridia-2027-palm-desert-vvg1iz_35qkx8b | Yuridia | add (applied) | 107666046 | https://www.stubhub.ie/yuridia-thousand-palms-tickets-2-11-2027/event/107666046 | - |
 | tm-yuridia-2027-phoenix-1a_zkfxgkecvpec | Yuridia | refresh (applied) | 107666051 | https://www.stubhub.ie/yuridia-phoenix-tickets-2-13-2027/event/107666051 | - |
 | tm-yuridia-2027-highland-z7r9jz1aav-j_ | Yuridia | refresh (applied) | 107666037 | https://www.stubhub.ie/yuridia-highland-tickets-2-17-2027/event/107666037 | - |
 | tm-yuridia-2027-las-vegas-1ayzkfngkdql5vb | Yuridia | refresh (applied) | 107666031 | https://www.stubhub.ie/yuridia-las-vegas-tickets-2-18-2027/event/107666031 | - |
@@ -1057,7 +1055,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-valley-2027-seattle-vvg1hz_3nsltnp | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Mexico City Capitanes at Coachella Valley Lakers; text: Mexico City Capitanes at Coachella Valley Lakers sports Coachella Valley Lakers { country_code : US , country_name : United States , city_na) |
 | tm-valley-2027-portland-z7r9jz1aavzfs | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Bakersfield Condors at Coachella Valley Firebirds; text: Bakersfield Condors at Coachella Valley Firebirds sports Coachella Valley Firebirds { country_code : US , country_name : United States , cit) |
 | tm-valley-2027-san-francisco-z7r9jz1aavzfv | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Coachella Valley Firebirds at Ontario Reign; text: Coachella Valley Firebirds at Ontario Reign sports Ontario Reign { country_code : US , country_name : United States , city_name : Ontario , ) |
-| tm-valley-2027-los-angeles-vv1aazkf-gkdqrhdg | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Texas Legends at Coachella Valley Lakers; text: Texas Legends at Coachella Valley Lakers sports Coachella Valley Lakers { country_code : US , country_name : United States , city_name : Tho) |
+| tm-valley-2027-los-angeles-vv1aazkf-gkdqrhdg | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Tucson Roadrunners at Coachella Valley Firebirds; text: Tucson Roadrunners at Coachella Valley Firebirds sports Coachella Valley Firebirds { country_code : US , country_name : United States , city) |
 | tm-valley-2027-phoenix-z7r9jz1aavzfg | Valley | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: San Jose Barracuda at Coachella Valley Firebirds; text: San Jose Barracuda at Coachella Valley Firebirds sports Coachella Valley Firebirds { country_code : US , country_name : United States , city) |
 | tm-valley-2027-salt-lake-city-g5vzz_3bnvu2b | Valley | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-valley-2027-denver-z7r9jz1aavzfu | Valley | none | - | - | no qualifying listing (complete catalog checked) |
@@ -1912,7 +1910,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-mei-semones-2027-pittsburgh-1avbz_kgkuez9wb | Mei Semones | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-slipknot-2027-london-1anzkfggkdhuzzd | Slipknot | refresh (applied) | 107670588 | https://www.stubhub.ie/slipknot-tickets-london-wembley-stadium-3-7-2027/event/107670588 | - |
 | tm-slipknot-2027-washington-1a4zkfmgkdgza4s | Slipknot | refresh (applied) | 107669315 | https://www.stubhub.ie/slipknot-washington-tickets-7-16-2027/event/107669315 | - |
-| tm-slipknot-2027-queens-g5vvz_kci8xei | Slipknot | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Slipknot with Bring Me the Horizon and Acid Bath Flushing; text: Slipknot with Bring Me the Horizon and Acid Bath Flushing concerts Slipknot { country_code : US , country_name : United States , city_name :) |
+| tm-slipknot-2027-queens-g5vvz_kci8xei | Slipknot | add (applied) | 107669316 | https://www.stubhub.ie/slipknot-flushing-tickets-7-18-2027/event/107669316 | - |
 | tm-slipknot-2027-montreal-1ad7z_3gkln01oc | Slipknot | refresh (applied) | 107669317 | https://www.stubhub.ie/slipknot-tickets-montreal-parc-jean-drapeau-7-21-2027/event/107669317 | - |
 | tm-slipknot-2027-toronto-1k7zvpczgauvkjd | Slipknot | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-slipknot-2027-chicago-vv167zkfmpfza26gu7 | Slipknot | refresh (applied) | 107669318 | https://www.stubhub.ie/slipknot-chicago-tickets-7-25-2027/event/107669318 | - |
@@ -1952,8 +1950,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-john-mayer-2027-las-vegas-16vjz_komg7zqfu | John Mayer | refresh (applied) | 107672793 | https://www.stubhub.ie/john-mayer-las-vegas-tickets-6-2-2027/event/107672793 | - |
 | tm-john-mayer-2027-las-vegas-16vjz_komg7zcf2 | John Mayer | refresh (applied) | 107672224 | https://www.stubhub.ie/john-mayer-las-vegas-tickets-6-4-2027/event/107672224 | - |
 | tm-john-mayer-2027-las-vegas-16vjz_komg7zwf4 | John Mayer | refresh (applied) | 107672794 | https://www.stubhub.ie/john-mayer-las-vegas-tickets-6-5-2027/event/107672794 | - |
-| tm-backstreet-boys-2027-las-vegas-17ayv0g62th2fwx | Backstreet Boys | unverify (applied) | 107484115 | https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-12-31-2026/event/107484115 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-backstreet-boys-2027-las-vegas-17ayv0g62thois9 | Backstreet Boys | refresh (applied) | 107484116 | https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-1-2027/event/107484116 | - |
+| tm-backstreet-boys-2027-las-vegas-17ayv0g62thois9 | Backstreet Boys | unverify (applied) | 107484116 | https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-1-2027/event/107484116 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-backstreet-boys-2027-las-vegas-17ayv0g62th3iss | Backstreet Boys | refresh (applied) | 107484117 | https://www.stubhub.ie/backstreet-boys-las-vegas-tickets-1-2-2027/event/107484117 | - |
 | tm-backstreet-boys-2027-toronto-1avzz_kgkz7jcq4 | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-backstreet-boys-2027-toronto-1avzz_kgkz7qqq_ | Backstreet Boys | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2027,7 +2024,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-lionel-richie-2027-las-vegas-17ayv0g62k5uqjk | Lionel Richie | refresh (applied) | 107469452 | https://www.stubhub.ie/lionel-richie-las-vegas-tickets-1-8-2027/event/107469452 | - |
 | tm-lionel-richie-2027-las-vegas-17ayv0g62k5muj2 | Lionel Richie | refresh (applied) | 107472145 | https://www.stubhub.ie/lionel-richie-las-vegas-tickets-1-9-2027/event/107472145 | - |
 | tm-lionel-richie-2027-thackerville-z7r9jz1aav_-z | Lionel Richie | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-earth-wind-fire-2027-thackerville-z7r9jz1aazwqd | Earth, Wind & Fire | unverify (applied) | 107672613 | https://www.stubhub.ie/earth-wind-fire-thackerville-tickets-12-31-2026/event/107672613 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-earth-wind-fire-2027-west-palm-beach-z7r9jz1aaea-g | Earth, Wind & Fire | refresh (applied) | 107672588 | https://www.stubhub.ie/earth-wind-fire-west-palm-beach-tickets-3-6-2027/event/107672588 | - |
 | tm-earth-wind-fire-2027-brandon-g5viz_kuehuto | Earth, Wind & Fire | refresh (applied) | 107672596 | https://www.stubhub.ie/earth-wind-fire-brandon-tickets-4-17-2027/event/107672596 | - |
 | tm-earth-wind-fire-2027-southaven-g5viz_f7otpyl | Earth, Wind & Fire | refresh (applied) | 107672610 | https://www.stubhub.ie/earth-wind-fire-southaven-tickets-4-20-2027/event/107672610 | - |
@@ -2224,7 +2220,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-karan-aujla-2026-sacramento-g5vyz_3m-gnbm | Karan Aujla | refresh (applied) | 107668612 | https://www.stubhub.ie/karan-aujla-sacramento-tickets-2-21-2027/event/107668612 | - |
 | tm-karan-aujla-2026-los-angeles-g5eyz_3lgqzvb | Karan Aujla | refresh (applied) | 107668616 | https://www.stubhub.ie/karan-aujla-los-angeles-tickets-2-19-2027/event/107668616 | - |
 | tm-karan-aujla-2026-dallas-vvg1yz_3r_e2at | Karan Aujla | refresh (applied) | 107669422 | https://www.stubhub.ie/karan-aujla-dallas-tickets-2-3-2027/event/107669422 | - |
-| tm-karan-aujla-2026-atlanta-vvg1zz_3myjgwo | Karan Aujla | refresh (applied) | 107668599 | https://www.stubhub.ie/karan-aujla-atlanta-tickets-2-11-2027/event/107668599 | - |
+| tm-karan-aujla-2026-atlanta-vvg1zz_3myjgwo | Karan Aujla | unverify (applied) | 107668599 | https://www.stubhub.ie/karan-aujla-atlanta-tickets-2-11-2027/event/107668599 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-karan-aujla-2026-new-york-g5diz_3ivacnr | Karan Aujla | refresh (applied) | 107669421 | https://www.stubhub.ie/karan-aujla-new-york-tickets-2-8-2027/event/107669421 | - |
 | tm-karan-aujla-2026-washington-1a4zkftgkdhkud5 | Karan Aujla | refresh (applied) | 107668604 | https://www.stubhub.ie/karan-aujla-washington-tickets-2-6-2027/event/107668604 | - |
 | tm-jack-johnson-2027-forest-brussels-z698xzg2z1koeez-t | Jack Johnson | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: venue mismatch; listing: Jack Johnson Brussels; text: Jack Johnson Brussels concerts Jack Johnson { country_code : BE , country_name : Belgium , city_name : Brussels , venue_name : Forest Nation) |
@@ -2292,7 +2288,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-cristian-castro-2027-denver-z7r9jz1a7-boz | Cristian Castro | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-cristian-castro-2027-west-valley-city-g5vzz_aklolqq | Cristian Castro | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-cristian-castro-2027-anaheim-vv1aazkofgkeidrym | Cristian Castro | refresh (applied) | 107417431 | https://www.stubhub.ie/cristian-castro-anaheim-tickets-2-12-2027/event/107417431 | - |
-| tm-cristian-castro-2027-palm-desert-vvg1iz_1h-rylv | Cristian Castro | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Cristian Castro Thousand Palms; text: Cristian Castro Thousand Palms concerts Cristian Castro { country_code : US , country_name : United States , city_name : Thousand Palms , ve) |
+| tm-cristian-castro-2027-palm-desert-vvg1iz_1h-rylv | Cristian Castro | add (applied) | 107417432 | https://www.stubhub.ie/cristian-castro-thousand-palms-tickets-2-13-2027/event/107417432 | - |
 | tm-cristian-castro-2027-hidalgo-g5diz_a2dt_o4 | Cristian Castro | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-cristian-castro-2027-cedar-park-g5diz_ak4-aew | Cristian Castro | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-cristian-castro-2027-orlando-1kfov0fzgac5wgd | Cristian Castro | refresh (applied) | 107446233 | https://www.stubhub.ie/cristian-castro-orlando-tickets-3-12-2027/event/107446233 | - |
@@ -2364,8 +2360,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-carin-leon-2027-las-vegas-1a9zkfpgkdqtn6j | Carin Leon | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-carin-leon-2027-las-vegas-1a9zkfpgkdrskjz | Carin Leon | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-carin-leon-2027-las-vegas-1a9zkfpgkdrgsj0 | Carin Leon | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-phish-2027-new-york-g5diz_kv3mvxa | Phish | unverify (applied) | 107672200 | https://www.stubhub.ie/phish-new-york-tickets-12-31-2026/event/107672200 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-phish-2027-new-york-g5diz_kv3yvxl | Phish | refresh (applied) | 107672780 | https://www.stubhub.ie/phish-new-york-tickets-1-1-2027/event/107672780 | - |
+| tm-phish-2027-new-york-g5diz_kv3yvxl | Phish | unverify (applied) | 107672780 | https://www.stubhub.ie/phish-new-york-tickets-1-1-2027/event/107672780 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-phish-2027-new-york-g5diz_kv3dvxt | Phish | refresh (applied) | 107672781 | https://www.stubhub.ie/phish-new-york-tickets-1-2-2027/event/107672781 | - |
 | tm-rufus-du-sol-2027-san-francisco-z7r9jz1aae3qg | RUFUS DU SOL | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-death-cab-for-cutie-2027-calgary-z7r9jz1aa7k3a | Death Cab for Cutie | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2373,8 +2368,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-rod-stewart-2027-atlantic-city-vv1aezk49gkddvprj | Rod Stewart | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch, venue mismatch; listing: Rod Stewart Düsseldorf; text: Rod Stewart Düsseldorf concerts Rod Stewart { country_code : DE , country_name : Germany , city_name : Düsseldorf , venue_name : PSD Bank Do) |
 | tm-rod-stewart-2027-lincoln-g5vyz_4ho4bgw | Rod Stewart | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-weezer-2027-auckland-1fazvp4sz3z7g15d | Weezer | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-illenium-2027-san-francisco-g5vyz_kjpaqe2 | ILLENIUM | unverify (applied) | 107672779 | https://www.stubhub.ie/illenium-san-francisco-tickets-12-31-2026/event/107672779 | no qualifying listing (the complete catalog no longer lists the stored link) |
-| tm-illenium-2027-san-francisco-g5vyz_kuqzndv | ILLENIUM | refresh (applied) | 107690949 | https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949 | - |
+| tm-illenium-2027-san-francisco-g5vyz_kuqzndv | ILLENIUM | unverify (applied) | 107690949 | https://www.stubhub.ie/illenium-san-francisco-tickets-1-1-2027/event/107690949 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-lola-young-2027-nashville-z7r9jz1aaebv0 | Lola Young | refresh (applied) | 107690551 | https://www.stubhub.ie/lola-young-nashville-tickets-4-6-2027/event/107690551 | - |
 | tm-lola-young-2027-atlanta-vvg1zz_f7qhai6 | Lola Young | refresh (applied) | 107690508 | https://www.stubhub.ie/lola-young-atlanta-tickets-4-7-2027/event/107690508 | - |
 | tm-lola-young-2027-washington-1a4zk4egkeystl8 | Lola Young | refresh (applied) | 107689576 | https://www.stubhub.ie/lola-young-washington-tickets-4-9-2027/event/107689576 | - |
@@ -2542,7 +2536,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-kaleo-2027-manchester-17uov0g6ulnuuct | KALEO | refresh (applied) | 107417929 | https://www.stubhub.ie/kaleo-tickets-manchester-o2-apollo-manchester-6-4-2027/event/107417929 | - |
 | tm-kaleo-2027-glasgow-g5dzz_ujz8jhw | KALEO | refresh (applied) | 107447610 | https://www.stubhub.ie/kaleo-tickets-glasgow-o2-academy-glasgow-8-4-2027/event/107447610 | - |
 | tm-kaleo-2027-birmingham-g5dzz_u5ehmmb | KALEO | refresh (applied) | 107447611 | https://www.stubhub.ie/kaleo-tickets-birmingham-o2-academy-birmingham-9-4-2027/event/107447611 | - |
-| tm-alex-warren-2027-las-vegas-1ayzkftgkdvipgh | Alex Warren | unverify (applied) | 107668643 | https://www.stubhub.ie/alex-warren-las-vegas-tickets-12-31-2026/event/107668643 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-alex-warren-2027-cardiff-g5vhz_3c3nozb | Alex Warren | refresh (applied) | 107670719 | https://www.stubhub.ie/alex-warren-tickets-cardiff-blackweir-fields-20-6-2027/event/107670719 | - |
 | tm-alex-warren-2027-belfast-16doz_3cdg7z8me | Alex Warren | refresh (applied) | 107670720 | https://www.stubhub.ie/alex-warren-tickets-belfast-ormeau-park-21-6-2027/event/107670720 | - |
 | tm-alex-warren-2027-co-dublin-1abzkf-gkebtuoa | Alex Warren | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2561,7 +2554,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-marc-anthony-2027-las-vegas-1avjz_3gkmcwlg2 | Marc Anthony | refresh (applied) | 107672471 | https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-17-2027/event/107672471 | - |
 | tm-marc-anthony-2027-las-vegas-1avjz_3gkmctlgh | Marc Anthony | refresh (applied) | 107672463 | https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-18-2027/event/107672463 | - |
 | tm-marc-anthony-2027-las-vegas-1avjz_3gkmmv2gl | Marc Anthony | refresh (applied) | 107672020 | https://www.stubhub.ie/marc-anthony-las-vegas-tickets-9-19-2027/event/107672020 | - |
-| tm-calvin-harris-2027-las-vegas-z7r9jz1aaeaa4 | Calvin Harris | unverify (applied) | 107683130 | https://www.stubhub.ie/calvin-harris-las-vegas-tickets-12-31-2026/event/107683130 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-calvin-harris-2027-perth-1avgz_kjvv7zd8va | Calvin Harris | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-calvin-harris-2027-perth-1avgz_3gkxss4fp | Calvin Harris | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-calvin-harris-2027-bowen-hills-1avgz_3gkxc-fur | Calvin Harris | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2691,7 +2683,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-hollywood-undead-2027-manchester-g5vhz_kjdvnwu | Hollywood Undead | refresh (applied) | 107673130 | https://www.stubhub.ie/hollywood-undead-tickets-manchester-manchester-academy-26-2-2027/event/107673130 | - |
 | tm-hollywood-undead-2027-glasgow-g5dzz_kpssdt2 | Hollywood Undead | refresh (applied) | 107673154 | https://www.stubhub.ie/hollywood-undead-tickets-glasgow-o2-academy-glasgow-27-2-2027/event/107673154 | - |
 | tm-hollywood-undead-2027-leeds-g5dzz_krmlxyq | Hollywood Undead | refresh (applied) | 107673512 | https://www.stubhub.ie/hollywood-undead-tickets-leeds-o2-academy-leeds-28-2-2027/event/107673512 | - |
-| tm-lord-huron-2027-sacramento-g5vyz_2wpd5xx | Lord Huron | refresh (applied) | 107476119 | https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119 | - |
+| tm-lord-huron-2027-sacramento-g5vyz_2wpd5xx | Lord Huron | unverify (applied) | 107476119 | https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-lord-huron-2027-las-vegas-z7r9jz1aazbo8 | Lord Huron | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-lord-huron-2027-oakland-g5vyz_2mrsp3q | Lord Huron | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-lord-huron-2027-vancouver-1778v0g62bp9vz3 | Lord Huron | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2764,7 +2756,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-foreigner-2027-port-chester-g5vvz_ony3-go | Foreigner | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-foreigner-2027-westbury-k7vgf_ocs3r5v | Foreigner | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-foreigner-2027-milwaukee-vv1a6zk4agkd5heh6 | Foreigner | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-post-malone-2027-salt-lake-city-z7r9jz1aa7skb | Post Malone | unverify (applied) | 107686304 | https://www.stubhub.ie/post-malone-salt-lake-city-tickets-12-31-2026/event/107686304 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-death-cab-for-cutie-2027-morrison-z7r9jz1aa7sqe | Death Cab for Cutie | refresh (applied) | 107686396 | https://www.stubhub.ie/death-cab-for-cutie-morrison-tickets-7-8-2027/event/107686396 | - |
 | tm-dinosaur-jr-2027-saint-petersburg-z7r9jz1aavk16 | Dinosaur Jr. | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-too-many-zooz-2027-oklahoma-city-z7r9jz1aaee-e | Too Many Zooz | none | - | - | no qualifying listing (complete catalog checked) |
@@ -2828,7 +2819,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-black-stone-cherry-2027-belfast-1kczvno9gacmss6 | Black Stone Cherry | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-black-stone-cherry-2027-dublin-1avozbmgkwn1n87 | Black Stone Cherry | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-black-stone-cherry-2027-cork-1avozbzgklkguax | Black Stone Cherry | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-the-avett-brothers-2027-asheville-g5evz_38pztce | The Avett Brothers | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-kings-of-leon-2027-auckland-1kazvpfagago3z7 | Kings Of Leon | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-kings-of-leon-2027-bowen-hills-1avgz_fgkxy2l3h | Kings Of Leon | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-kings-of-leon-2027-flemington-1aefz_fgkxtcmb- | Kings Of Leon | none | - | - | no qualifying listing (complete catalog checked) |
@@ -3058,7 +3048,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-u2-2027-london-1adfz_4gkbq3_od | U2 | refresh (applied) | 107680492 | https://www.stubhub.ie/u2-tickets-london-tottenham-hotspur-stadium-25-6-2027/event/107680492 | - |
 | tm-bon-jovi-2027-toronto-1avzz_4gki76ms5 | Bon Jovi | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-bon-jovi-2027-south-bend-vv1kv8vp_zga5o3gv | Bon Jovi | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-dom-dolla-2027-miami-z7r9jz1aaavbz | Dom Dolla | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-rod-stewart-2027-hamburg-z698xzc2z16vxb1oag | Rod Stewart | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-katseye-2027-auckland-1ae8z_4gkwr-wk2 | KATSEYE | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-u2-2027-amsterdam-z698xzbpz1k7zpzb4 | U2 | refresh (applied) | 107679903 | https://www.stubhub.ie/u2-tickets-amsterdam-johan-cruijff-arena-11-6-2027/event/107679903 | - |
@@ -3164,7 +3153,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-fall-out-boy-2027-detroit-vv1afzk4jgkdvw4eb | Fall Out Boy | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-fall-out-boy-2027-toronto-1a8zk40gkdutc4w | Fall Out Boy | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-fall-out-boy-2027-chicago-vv118z_pqp44qd | Fall Out Boy | refresh (applied) | 107680891 | https://www.stubhub.ie/fall-out-boy-chicago-tickets-7-24-2027/event/107680891 | - |
-| tm-fall-out-boy-2027-queens-g5vvz_pkqtkyp | Fall Out Boy | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Fall Out Boy Flushing; text: Fall Out Boy Flushing concerts Fall Out Boy { country_code : US , country_name : United States , city_name : Flushing , venue_name : Citi Fi) |
+| tm-fall-out-boy-2027-queens-g5vvz_pkqtkyp | Fall Out Boy | add (applied) | 107680907 | https://www.stubhub.ie/fall-out-boy-flushing-tickets-8-1-2027/event/107680907 | - |
 | tm-fall-out-boy-2027-atlantic-city-vv1aezk4pgkdw5r4k | Fall Out Boy | refresh (applied) | 107680909 | https://www.stubhub.ie/fall-out-boy-atlantic-city-tickets-8-3-2027/event/107680909 | - |
 | tm-fall-out-boy-2027-hershey-vv1aezk40gkd_hdkn | Fall Out Boy | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-fall-out-boy-2027-kansas-city-1a-zk40gkd1psok | Fall Out Boy | none | - | - | no qualifying listing (complete catalog checked) |
@@ -3332,7 +3321,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-fall-out-boy-2027-sandy-z7r9jz1aaaa0a | Fall Out Boy | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-feid-2027-ciudad-de-mexico-1av8z_4gktipbpa | FEID | refresh (applied) | 107681732 | https://www.stubhub.ie/feid-tickets-mexico-city-palacio-de-los-deportes-23-5-2027/event/107681732 | - |
 | tm-kpop-demon-hunters-2027-baltimore-1a4zk40gkdlc1yp | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681024 @ no start time ("KPop Demon Hunters Baltimore"), 107682239 @ no start time ("KPop Demon Hunters Baltimore") |
-| tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682237 @ no start time ("KPop Demon Hunters Newark"), 107682238 @ no start time ("KPop Demon Hunters Newark") |
+| tm-kpop-demon-hunters-2027-newark-vv1aezk4pgkd6oqqp | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682238 @ no start time ("KPop Demon Hunters Newark"), 107682237 @ no start time ("KPop Demon Hunters Newark") |
 | tm-kpop-demon-hunters-2027-columbus-vv1aazk4pgkdbhbjx | KPop Demon Hunters | refresh (applied) | 107682240 | https://www.stubhub.ie/kpop-demon-hunters-columbus-tickets-6-16-2027/event/107682240 | - |
 | tm-kpop-demon-hunters-2027-chicago-vv1k8z_pb3g7s3vy | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681004 @ no start time ("KPop Demon Hunters Chicago"), 107681005 @ no start time ("KPop Demon Hunters Chicago") |
 | tm-kpop-demon-hunters-2027-indianapolis-vv1aazk40gkes_m63 | KPop Demon Hunters | refresh (applied) | 107681023 | https://www.stubhub.ie/kpop-demon-hunters-indianapolis-tickets-6-23-2027/event/107681023 | - |
@@ -3341,19 +3330,19 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-kpop-demon-hunters-2027-belmont-park-1kgzvpbsgag7qt4 | KPop Demon Hunters | refresh (applied) | 107681007 | https://www.stubhub.ie/kpop-demon-hunters-elmont-tickets-6-30-2027/event/107681007 | - |
 | tm-kpop-demon-hunters-2027-pittsburgh-1apzk4pgkedzz2s | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682250 @ no start time ("KPop Demon Hunters Pittsburgh"), 107682246 @ no start time ("KPop Demon Hunters Pittsburgh") |
 | tm-kpop-demon-hunters-2027-charlotte-g5evz_p39bkd- | KPop Demon Hunters | refresh (applied) | 107681027 | https://www.stubhub.ie/kpop-demon-hunters-charlotte-tickets-7-7-2027/event/107681027 | - |
-| tm-kpop-demon-hunters-2027-atlanta-vvg1zz_p9cj0zu | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682248 @ no start time ("KPop Demon Hunters Atlanta"), 107682235 @ no start time ("KPop Demon Hunters Atlanta") |
-| tm-kpop-demon-hunters-2027-orlando-1axzk4jgkdj4ft4 | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681008 @ no start time ("KPop Demon Hunters Orlando"), 107681009 @ no start time ("KPop Demon Hunters Orlando") |
+| tm-kpop-demon-hunters-2027-atlanta-vvg1zz_p9cj0zu | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682235 @ no start time ("KPop Demon Hunters Atlanta"), 107682248 @ no start time ("KPop Demon Hunters Atlanta") |
+| tm-kpop-demon-hunters-2027-orlando-1axzk4jgkdj4ft4 | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681009 @ no start time ("KPop Demon Hunters Orlando"), 107681008 @ no start time ("KPop Demon Hunters Orlando") |
 | tm-kpop-demon-hunters-2027-dallas-vvg1yz_pqm-6ap | KPop Demon Hunters | refresh (applied) | 107681010 | https://www.stubhub.ie/kpop-demon-hunters-dallas-tickets-7-20-2027/event/107681010 | - |
 | tm-kpop-demon-hunters-2027-dallas-vvg1yz_pqmd65i | KPop Demon Hunters | refresh (applied) | 107682216 | https://www.stubhub.ie/kpop-demon-hunters-dallas-tickets-7-21-2027/event/107682216 | - |
 | tm-kpop-demon-hunters-2027-phoenix-16v0z_pj9g7lsu3 | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681029 @ no start time ("KPop Demon Hunters Phoenix"), 107682247 @ no start time ("KPop Demon Hunters Phoenix") |
-| tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682236 @ no start time ("KPop Demon Hunters Tacoma"), 107681028 @ no start time ("KPop Demon Hunters Tacoma") |
+| tm-kpop-demon-hunters-2027-tacoma-vvg1hz_p9ckjih | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681028 @ no start time ("KPop Demon Hunters Tacoma"), 107682236 @ no start time ("KPop Demon Hunters Tacoma") |
 | tm-kpop-demon-hunters-2027-amsterdam-z698xzbpz16v0ozyff | KPop Demon Hunters | refresh (applied) | 107682223 | https://www.stubhub.ie/kpop-demon-hunters-tickets-amsterdam-ziggo-dome-8-9-2027/event/107682223 | - |
 | tm-kpop-demon-hunters-2027-amsterdam-z698xzbpz1krbj60f | KPop Demon Hunters | refresh (applied) | 107682224 | https://www.stubhub.ie/kpop-demon-hunters-tickets-amsterdam-ziggo-dome-9-9-2027/event/107682224 | - |
 | tm-kpop-demon-hunters-2027-fornebu-z698xzb_z1k-p0apk | KPop Demon Hunters | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: KPop Demon Hunters Oslo; text: KPop Demon Hunters Oslo concerts KPop Demon Hunters { country_code : NO , country_name : Norway , city_name : Oslo , venue_name : Unity Aren) |
-| tm-kpop-demon-hunters-2027-brussels-z698xzg2z1kup-z3o | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681020 @ no start time ("KPop Demon Hunters Brussels"), 107682231 @ no start time ("KPop Demon Hunters Brussels") |
+| tm-kpop-demon-hunters-2027-brussels-z698xzg2z1kup-z3o | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682231 @ no start time ("KPop Demon Hunters Brussels"), 107681020 @ no start time ("KPop Demon Hunters Brussels") |
 | tm-kpop-demon-hunters-2027-dublin-1avoz_pgksg3dqw | KPop Demon Hunters | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-kpop-demon-hunters-2027-glasgow-1adbz_pgkrybqvg | KPop Demon Hunters | refresh (applied) | 107683580 | https://www.stubhub.ie/kpop-demon-hunters-tickets-glasgow-ovo-hydro-arena-glasgow-12-10-2027/event/107683580 | - |
-| tm-kpop-demon-hunters-2027-birmingham-1aegz_pgkm7p-do | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682214 @ no start time ("KPop Demon Hunters Birmingham"), 107682213 @ no start time ("KPop Demon Hunters Birmingham") |
+| tm-kpop-demon-hunters-2027-birmingham-1aegz_pgkm7p-do | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682213 @ no start time ("KPop Demon Hunters Birmingham"), 107682214 @ no start time ("KPop Demon Hunters Birmingham") |
 | tm-kpop-demon-hunters-2027-london-1adfz_pgkm7wjw0 | KPop Demon Hunters | refresh (applied) | 107682215 | https://www.stubhub.ie/kpop-demon-hunters-tickets-london-the-o2-arena-22-10-2027/event/107682215 | - |
 | tm-kpop-demon-hunters-2027-london-1adfz_pgkmklpyh | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107681002 @ no start time ("KPop Demon Hunters London"), 107681003 @ no start time ("KPop Demon Hunters London") |
 | tm-the-rankin-family-2027-edmonton-1k78vpbmga2hetj | The Rankin Family | none | - | - | no qualifying listing (complete catalog checked) |
@@ -3444,7 +3433,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-melissa-etheridge-2027-wichita-vv1kbz_pfvg7sw9z | Melissa Etheridge | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-melissa-etheridge-2027-chandler-1a_zk4ngkdm2bwk | Melissa Etheridge | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-melissa-etheridge-2027-tucson-z7r9jz1aaakca | Melissa Etheridge | none | - | - | no qualifying listing (complete catalog checked) |
-| tm-two-friends-2027-tampa-vvg1vz_fhrt2gz | Two Friends | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-two-friends-2027-morrison-z7r9jz1aa76-a | Two Friends | refresh (applied) | 107686377 | https://www.stubhub.ie/two-friends-morrison-tickets-4-30-2027/event/107686377 | - |
 | tm-two-friends-2027-saint-louis-1a-zk4pgkdsvsmy | Two Friends | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-two-friends-2027-indianapolis-vv1aazk40gkd83bu9 | Two Friends | none | - | - | no qualifying listing (complete catalog checked) |
@@ -3741,7 +3729,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-kpop-demon-hunters-2027-sunrise-z7r9jz1aaa4-e | KPop Demon Hunters | refresh (applied) | 107683570 | https://www.stubhub.ie/kpop-demon-hunters-sunrise-tickets-7-14-2027/event/107683570 | - |
 | tm-kpop-demon-hunters-2027-los-angeles-z7r9jz1aaaf4w | KPop Demon Hunters | refresh (applied) | 107681011 | https://www.stubhub.ie/kpop-demon-hunters-los-angeles-tickets-7-30-2027/event/107681011 | - |
 | tm-kpop-demon-hunters-2027-los-angeles-z7r9jz1aaaf4v | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682217 @ no start time ("KPop Demon Hunters Los Angeles"), 107681012 @ no start time ("KPop Demon Hunters Los Angeles") |
-| tm-kpop-demon-hunters-2027-las-vegas-z7r9jz1aaa_kp | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682219 @ no start time ("KPop Demon Hunters Las Vegas"), 107682220 @ no start time ("KPop Demon Hunters Las Vegas") |
+| tm-kpop-demon-hunters-2027-las-vegas-z7r9jz1aaa_kp | KPop Demon Hunters | conflict | - | - | ambiguous: missing or conflicting performance start evidence; candidates: 107682220 @ no start time ("KPop Demon Hunters Las Vegas"), 107682219 @ no start time ("KPop Demon Hunters Las Vegas") |
 | tm-kpop-demon-hunters-2027-oakland-z7r9jz1aaa_ff | KPop Demon Hunters | refresh (applied) | 107681013 | https://www.stubhub.ie/kpop-demon-hunters-oakland-tickets-8-10-2027/event/107681013 | - |
 | tm-kpop-demon-hunters-2027-oakland-z7r9jz1aaa_fa | KPop Demon Hunters | refresh (applied) | 107681014 | https://www.stubhub.ie/kpop-demon-hunters-oakland-tickets-8-11-2027/event/107681014 | - |
 | tm-intocable-2027-nashville-z7r9jz1aaak0d | Intocable | refresh (applied) | 107685024 | https://www.stubhub.ie/intocable-nashville-tickets-2-27-2027/event/107685024 | - |
@@ -3889,7 +3877,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-rush-2027-london-1agzkokgkdbtjvd | Rush | refresh (applied) | 107122113 | https://www.stubhub.ie/rush-tickets-london-the-o2-arena-16-3-2027/event/107122113 | - |
 | tm-rush-2027-london-1agzkokgkdwubbc | Rush | refresh (applied) | 107120103 | https://www.stubhub.ie/rush-tickets-london-the-o2-arena-18-3-2027/event/107120103 | - |
 | tm-rush-2027-london-1agzkokgkdbmisv | Rush | refresh (applied) | 107130077 | https://www.stubhub.ie/rush-tickets-london-the-o2-arena-21-3-2027/event/107130077 | - |
-| tm-rush-2027-fornebu-z698xzb_z16v33febz | Rush | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Rush Oslo; text: Rush Oslo concerts Rush { country_code : NO , country_name : Norway , city_name : Oslo , venue_name : Unity Arena , min_section_prices :{ tr) |
+| tm-rush-2027-fornebu-z698xzb_z16v33febz | Rush | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Rush Oslo; text: Rush Oslo concerts Rush { country_code : NO , country_name : Norway , city_name : Oslo , venue_name : Unity Arena , min_section_prices :{ fe) |
 | tm-rush-2027-helsinki-z698xz8kz16vu9qkuz | Rush | refresh (applied) | 107120326 | https://www.stubhub.ie/rush-tickets-helsinki-veikkaus-arena-10-4-2027/event/107120326 | - |
 | tm-rush-2027-las-vegas-1a9zk4xgkdgo-1b | Rush | refresh (applied) | 107679979 | https://www.stubhub.ie/rush-las-vegas-tickets-5-21-2027/event/107679979 | - |
 | tm-rush-2027-las-vegas-1a9zk4xgkdgo-1h | Rush | refresh (applied) | 107679986 | https://www.stubhub.ie/rush-las-vegas-tickets-5-23-2027/event/107679986 | - |
@@ -4115,7 +4103,7 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-foo-fighters-2027-minneapolis-vv17bz_9gkdm2cky | Foo Fighters | refresh (applied) | 107690853 | https://www.stubhub.ie/foo-fighters-minneapolis-tickets-5-19-2027/event/107690853 | - |
 | tm-foo-fighters-2027-houston-g5diz_9jcdpbs | Foo Fighters | refresh (applied) | 107690854 | https://www.stubhub.ie/foo-fighters-houston-tickets-5-22-2027/event/107690854 | - |
 | tm-foo-fighters-2027-atlanta-vvg1zz_90knpdz | Foo Fighters | refresh (applied) | 107690855 | https://www.stubhub.ie/foo-fighters-atlanta-tickets-5-24-2027/event/107690855 | - |
-| tm-foo-fighters-2027-queens-g5vvz_9di-ve0 | Foo Fighters | none | - | - | no qualifying listing (complete catalog checked; closest same-date listing: city mismatch; listing: Foo Fighters Flushing; text: Foo Fighters Flushing concerts Foo Fighters { country_code : US , country_name : United States , city_name : Flushing , venue_name : Citi Fi) |
+| tm-foo-fighters-2027-queens-g5vvz_9di-ve0 | Foo Fighters | add (applied) | 107690856 | https://www.stubhub.ie/foo-fighters-flushing-tickets-7-16-2027/event/107690856 | - |
 | tm-foo-fighters-2027-pittsburgh-1apzk4ygkdvsbrr | Foo Fighters | refresh (applied) | 107690857 | https://www.stubhub.ie/foo-fighters-pittsburgh-tickets-7-18-2027/event/107690857 | - |
 | tm-foo-fighters-2027-bangor-vv1a8vpq3gac0zob | Foo Fighters | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-foo-fighters-2027-moncton-1ad7z_9gklj3fbv | Foo Fighters | none | - | - | no qualifying listing (complete catalog checked) |
@@ -4133,7 +4121,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-mico-2027-fayetteville-z7r9jz1aaaizd | Mico | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-eagles-2027-las-vegas-1avjz_fgkwrpbjf | Eagles | refresh (applied) | 107688360 | https://www.stubhub.ie/eagles-las-vegas-tickets-3-26-2027/event/107688360 | - |
 | tm-eagles-2027-las-vegas-1avjz_fgkwrbfjx | Eagles | refresh (applied) | 107688361 | https://www.stubhub.ie/eagles-las-vegas-tickets-3-27-2027/event/107688361 | - |
-| tm-journey-2027-las-vegas-1a9zk4ygkeyhgmz | Journey | unverify (applied) | 107693517 | https://www.stubhub.ie/journey-las-vegas-tickets-12-31-2026/event/107693517 | no qualifying listing (the complete catalog no longer lists the stored link) |
 | tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkb9pk-t | Backstreet Boys | refresh (applied) | 107690838 | https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-17-4-2027/event/107690838 | - |
 | tm-backstreet-boys-2027-ciudad-de-mexico-1av8z_9gkbbckep | Backstreet Boys | refresh (applied) | 107690839 | https://www.stubhub.ie/backstreet-boys-tickets-mexico-city-estadio-gnp-seguros-18-4-2027/event/107690839 | - |
 | tm-backstreet-boys-2027-london-1adfz_9gkl-o1zv | Backstreet Boys | refresh (applied) | 107690336 | https://www.stubhub.ie/backstreet-boys-tickets-london-the-o2-arena-13-6-2027/event/107690336 | - |
@@ -4547,7 +4534,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-forrest-frank-2027-anaheim-vv1aazkpfgkestbrk | Forrest Frank | refresh (applied) | 107691426 | https://www.stubhub.ie/forrest-frank-anaheim-tickets-9-16-2027/event/107691426 | - |
 | tm-forrest-frank-2027-phoenix-1kk8vpoiga5r3o5 | Forrest Frank | refresh (applied) | 107691435 | https://www.stubhub.ie/forrest-frank-phoenix-tickets-9-18-2027/event/107691435 | - |
 | tm-forrest-frank-2027-houston-g5diz_blwobwd | Forrest Frank | refresh (applied) | 107689959 | https://www.stubhub.ie/forrest-frank-houston-tickets-9-24-2027/event/107689959 | - |
-| tm-widespread-panic-2027-charlotte-g5evz_k6hpnaa | Widespread Panic | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-widespread-panic-2027-nashville-g5viz_plljegq | Widespread Panic | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-widespread-panic-2027-nashville-g5viz_pllexuf | Widespread Panic | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-widespread-panic-2027-nashville-g5viz_pllixui | Widespread Panic | none | - | - | no qualifying listing (complete catalog checked) |
@@ -4708,7 +4694,6 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-all-time-low-2027-birmingham-1anzkp6gkeinowi | All Time Low | refresh (applied) | 107691297 | https://www.stubhub.ie/all-time-low-tickets-birmingham-utilita-arena-birmingham-9-9-2027/event/107691297 | - |
 | tm-all-time-low-2027-london-1amzkp6gkei3e72 | All Time Low | refresh (applied) | 107691300 | https://www.stubhub.ie/all-time-low-tickets-london-ovo-arena-wembley-10-9-2027/event/107691300 | - |
 | tm-all-time-low-2027-manchester-1amzkpdgkeiq4yq | All Time Low | refresh (applied) | 107691298 | https://www.stubhub.ie/all-time-low-tickets-manchester-co-op-live-11-9-2027/event/107691298 | - |
-| tm-third-eye-blind-2027-las-vegas-1avjz_3gkuu8ayz | Third Eye Blind | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-third-eye-blind-2027-mountain-view-g5vyz_backkon | Third Eye Blind | refresh (applied) | 107691340 | https://www.stubhub.ie/third-eye-blind-mountain-view-tickets-6-12-2027/event/107691340 | - |
 | tm-third-eye-blind-2027-wheatland-g5vyz_b1g0uzv | Third Eye Blind | refresh (applied) | 107691432 | https://www.stubhub.ie/third-eye-blind-wheatland-tickets-6-13-2027/event/107691432 | - |
 | tm-third-eye-blind-2027-hollywood-vvg1iz_b5o2kg0 | Third Eye Blind | refresh (applied) | 107691341 | https://www.stubhub.ie/third-eye-blind-hollywood-tickets-6-15-2027/event/107691341 | - |
@@ -5047,3 +5032,17 @@ unambiguous listing whose artist, venue, city and venue-local date all agree.
 | tm-pablo-alboran-2027-inglewood-vvg1iz_gldncuz | Pablo Alboran | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-pablo-alboran-2027-houston-g5diz_82l5mfb | Pablo Alboran | none | - | - | no qualifying listing (complete catalog checked) |
 | tm-pablo-alboran-2027-grand-prairie-z7r9jz1aav4fj | Pablo Alboran | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-arlington-z7r9jz1aak4ao | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-ontario-vv1aazkfugkdnkx7x | Conjunto Primavera | add (applied) | 107683916 | https://www.stubhub.ie/conjunto-primavera-ontario-tickets-2-5-2027/event/107683916 | - |
+| tm-conjunto-primavera-2027-glendale-1av0z_3gkrqrnna | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-el-paso-vvg1yz_91lyujg | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-reno-1a9zk4zgkdd4mg2 | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-pasco-z7r9jz1aak4g9 | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-bellevue-z7r9jz1aak4a9 | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-inglewood-vvg1iz_4vcegci | Conjunto Primavera | add (applied) | 107679109 | https://www.stubhub.ie/conjunto-primavera-inglewood-tickets-2-19-2027/event/107679109 | - |
+| tm-conjunto-primavera-2027-salt-lake-city-z7r9jz1aak4_y | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-stockton-g5vyz_96q161x | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-carpentersville-z7r9jz1aakbam | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-laredo-g5diz_8cihfwu | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-conjunto-primavera-2027-rosemont-vv1a7zkpkgke02dk_ | Conjunto Primavera | none | - | - | no qualifying listing (complete catalog checked) |
+| tm-two-friends-2027-las-vegas-z7r9jz1aaavzg | Two Friends | none | - | - | no qualifying listing (complete catalog checked) |

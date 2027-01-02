@@ -1066,11 +1066,11 @@
         "availability_status": "not_listed"
       },
       "stubhub-international": {
-        "event_id": "107476119",
-        "url": "https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119",
-        "verified": true,
-        "last_verified_at": "2027-01-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticombo": {
         "event_id": null,
@@ -1085,7 +1085,7 @@
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180378",
     "ticketliquidator_url": "",
-    "stubhub_international_url": "https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119",
+    "stubhub_international_url": "",
     "organizer_names": [
       "ANOTHER PLANET"
     ],
@@ -1605,7 +1605,7 @@
         "event_id": "107469578",
         "url": "https://www.stubhub.ie/lord-huron-los-angeles-tickets-1-10-2027/event/107469578",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },
@@ -1698,7 +1698,7 @@
         "event_id": "107476120",
         "url": "https://www.stubhub.ie/lord-huron-los-angeles-tickets-1-11-2027/event/107476120",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },

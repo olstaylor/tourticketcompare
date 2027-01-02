@@ -239,7 +239,7 @@
         "primary-vs-resale-concert-tickets"
       ],
       "relatedArtists": [],
-      "wordCount": 846,
+      "wordCount": 849,
       "sections": [
         {
           "type": "intro",
@@ -253,7 +253,7 @@
         {
           "type": "section",
           "title": "Every issue",
-          "content": "| Issue | Typical lowest price | Typical change per date |\n|---|---|---|\n| [December 2026](/blog/tour-price-index-december-2026) | $76, from $81 | -3.3% |\n\nThe two columns differ for the same reason as above. Each issue page gives its readings, sample size and tables. Each issue is fixed once published, so a figure cited from it never changes. The next issue is due about a month after the latest readings."
+          "content": "| Issue | Typical lowest price, earlier to latest | Typical change per date |\n|---|---|---|\n| [December 2026](/blog/tour-price-index-december-2026) | $81 to $76 | -3.3% |\n\nThe two columns differ for the same reason as above. Each issue page gives its readings, sample size and tables. Each issue is fixed once published, so a figure cited from it never changes. The next issue is due about a month after the latest readings."
         },
         {
           "type": "section",

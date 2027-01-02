@@ -30,9 +30,9 @@ The full tables, method and same-sites check are in the [December 2026 issue](/b
 
 ## Every issue
 
-| Issue | Typical lowest price | Typical change per date |
+| Issue | Typical lowest price, earlier to latest | Typical change per date |
 |---|---|---|
-| [December 2026](/blog/tour-price-index-december-2026) | $76, from $81 | -3.3% |
+| [December 2026](/blog/tour-price-index-december-2026) | $81 to $76 | -3.3% |
 
 The two columns differ for the same reason as above. Each issue page gives its readings, sample size and tables. Each issue is fixed once published, so a figure cited from it never changes. The next issue is due about a month after the latest readings.
 

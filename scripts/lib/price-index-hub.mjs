@@ -180,9 +180,9 @@ export function renderHubPost(editions, existing = null) {
 
   const issueRow = (e) => {
     const g = e.figures;
-    return `| [${e.issue}](/blog/${e.slug}) | ${money(g.medianNowUsd)}, from ${money(g.medianThenUsd)} | ${signed(g.typicalDateChangePct)} |`;
+    return `| [${e.issue}](/blog/${e.slug}) | ${money(g.medianThenUsd)} to ${money(g.medianNowUsd)} | ${signed(g.typicalDateChangePct)} |`;
   };
-  const issues = `| Issue | Typical lowest price | Typical change per date |\n|---|---|---|\n${list.map(issueRow).join("\n")}`;
+  const issues = `| Issue | Typical lowest price, earlier to latest | Typical change per date |\n|---|---|---|\n${list.map(issueRow).join("\n")}`;
 
   const front = [
     "---",

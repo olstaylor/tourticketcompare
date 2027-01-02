@@ -821,7 +821,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   const lone = await read(VIVID_STUBHUB_DE);
   assert(lone.top === "USD 100 on StubHub International (before fees)" && lone.answer.includes("StubHub's price is before fees"), `StubHub is the one comparable seller (got ${lone.top})`);
   assert(!lone.body.includes("still the lowest") && lone.answer.includes("The one price we can compare"), "and with nothing to compare it to, it is not called lowest");
-  assert(de.body.includes("still the lowest"), "with a second comparable seller it is");
+  assert(!de.body.includes("still the lowest") && de.body.includes("the lowest of the prices we can compare, which leaves out Vivid Seats"), "with a cheaper Vivid Seats price in the list, the claim says what it covers");
 
   const only = await read(VIVID_ONLY_DE);
   assert(only.top === "USD 90 on Vivid Seats" && only.button === "vivid-seats" && !only.body.includes(LEFT_OUT), "a date only Vivid Seats prices still shows that price");

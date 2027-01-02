@@ -3200,11 +3200,12 @@ function renderPlaceBoardHtml(place, events, indexableArtistSlugs, indexableVenu
     const single = group.shows.length === 1;
     const low = lowestNight(group.shows.map((show) => rowById.get(String(show.id || ""))));
     if (low) sortCurrencies.push(low.lane.currency);
-    const priced = linksReady && group.shows.some((show) => !eventLifecycleHeld(show) && hasApprovedServerPriceSnapshot(show));
+    const links = group.shows.filter((show) => !eventLifecycleHeld(show)).flatMap(specsFor);
+    const priced = links.some((spec) => spec.priceAmount);
     const held = group.shows.every((show) => eventLifecycleHeld(show));
     const priceHtml = low
       ? `${single ? "" : "<small>lowest</small> "}${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}${low.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? '<small class="city-fee">before fees</small>' : ""}`
-      : `<small>${priced ? "Compare prices" : held ? "Not on sale" : linksReady ? "See sellers" : "No ticket link yet"}</small>`;
+      : `<small>${priced ? "Compare prices" : held ? "Not on sale" : links.length ? "See sellers" : "No ticket link yet"}</small>`;
     const nights = group.shows.map((show) => renderNightHtml(show, rowById.get(String(show.id || "")), {
       artist, availability, venueRuns, withYear,
       isIndexableArtist: linksReady,
@@ -8204,8 +8205,13 @@ function nightFeeNoteHtml(row, part = "") {
   const claim = row.claim;
   if (!claim) return `<p class="night-why"><strong>No cheapest seller named here.</strong> StubHub's ${escapeHtml(amount)} is before fees, and we can't confirm the fees on every other price.</p>`;
   if (claim.provider === STUBHUB_SLUG) {
+    // Vivid Seats can list a smaller figure outside the US and Canada, where it
+    // is not compared: say what the claim covers.
+    const standing = row.comparable.length < row.lanes.length
+      ? "it's the lowest of the prices we can compare, which leaves out Vivid Seats."
+      : "it's still the lowest.";
     return row.comparable.length > 1
-      ? `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec. Even with that added, it's still the lowest.</p>`
+      ? `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec. Even with that added, ${standing}</p>`
       : `<p class="night-why"><strong>StubHub's price is before fees.</strong> They added about 27% when we checked on 21 Dec.</p>`;
   }
   if (stubhub.price < claim.price) {
@@ -8491,7 +8497,8 @@ function renderCheapestNightHtml(artist, shows, rows, { availability, eventLinkF
   // A StubHub figure further down can be a smaller number than the headline;
   // say why it is not the cheapest before a visitor meets it.
   const smallerStubhub = STUBHUB_FEE_TEST && lane.provider !== STUBHUB_SLUG && rows.some((item) => item.currency === lane.currency && item.lanes.some((other) => other.provider === STUBHUB_SLUG && other.price < lane.price));
-  const vividLeftOut = ranked.length < rows.length;
+  const vividLeftOut = ranked.length < rows.length
+    || rows.some((item) => item.currency === lane.currency && item.comparable.length < item.lanes.length && item.lanes[0].price < lane.price);
   const scope = `${lead.pricedDates > 1 ? `Lowest of ${lead.pricedDates} priced nights on the sites we check.` : `The only night with a price${vividLeftOut ? " we can compare" : ""} on the sites we check.`}${smallerStubhub && !city ? " StubHub's lower figures are before fees, about 27% more when we checked on 21 Dec." : ""}${vividLeftOut ? " Vivid Seats prices outside the US and Canada are left out: its fees there aren't confirmed." : ""}`;
   const html = `<section class="cheap${city ? " cheap-slim" : ""}" aria-labelledby="artistCheapestTitle"><div><h2 id="artistCheapestTitle">${lead.pricedDates > 1 ? (city ? escapeHtml(`Cheapest ${artist.name} tickets in ${city.name}`) : "Cheapest night we found") : "Price we found"}</h2><p class="cheap-price">${priceFigureHtml(amount)}</p><p class="cheap-where"><strong>${escapeHtml(date)}</strong>${place ? `, ${escapeHtml(place)}` : ""}</p><p class="cheap-basis">on ${escapeHtml(lane.name)}. ${fee}, ${fee === "Says fees are included" ? "but" : "so"} check the total. ${checkedTimeHtml(lane.fetchedAt, formatServerSnapshotTime(lane.fetchedAt), true)}.${city ? ` ${escapeHtml(scope)}` : ""}</p></div><div class="cheap-act">${button}${compareHtml}${city ? "" : `<p class="cheap-basis">${escapeHtml(scope)}</p>`}${extra.length ? `<ul class="cheap-more">${extra.join("")}</ul>` : ""}</div></section>`;
   return { html, showId: row.showId };

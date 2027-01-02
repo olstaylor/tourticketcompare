@@ -92,7 +92,10 @@ body .tour-page .city-row h3 { margin: 0; font-size: 1.06rem; font-weight: 700; 
 
 /* Night rows */
 .nights { overflow: hidden; border-radius: 10px; background: #fff; }
-.night { scroll-margin-top: 80px; }
+/* An open city's heading stays on screen, so a night lands below it. The script
+   measures the real heading; this covers a one-line heading without it. */
+.night, .night summary, .night a { scroll-margin-top: 142px; }
+@media (min-width: 860px) { .night, .night summary, .night a { scroll-margin-top: 150px; } }
 .night + .night { border-top: 1px solid var(--ln); }
 .night > details { padding: 0; border: 0; }
 .night-row { display: grid; grid-template-columns: minmax(0, 1fr) auto 20px; align-items: center; gap: 10px; min-height: 56px; padding: 6px 12px; font-weight: 400; }

@@ -87018,5 +87018,17 @@
     "timezone": "America/Chicago",
     "tour_name": "",
     "status": "on-sale"
+  },
+  {
+    "id": "tm-two-friends-2027-las-vegas-z7r9jz1aaavzg",
+    "artist_slug": "two-friends",
+    "artist_name": "Two Friends",
+    "country": "United States Of America",
+    "city": "Las Vegas",
+    "venue": "XS Nightclub at Wynn Las Vegas",
+    "datetime_iso": "2027-02-27T06:30:00Z",
+    "timezone": "America/Los_Angeles",
+    "tour_name": "",
+    "status": "on-sale"
   }
 ]

@@ -5,7 +5,7 @@ description: "Carly Rae Jepsen tour: the next date in 19 cities, $50.60 in Charl
 summary: "TicketNetwork's lowest listed price for the next Carly Rae Jepsen date in each of 19 cities, each figure with the time it was captured. Snapshots 1 January 2027."
 date: 2026-10-26
 updated: 2027-01-01
-status: published
+status: draft
 tags:
   - tour-data
 related_artists:

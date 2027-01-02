@@ -2934,7 +2934,7 @@
       "summary": "Vivid Seats' lowest listed price for the next Olivia Rodrigo date in each of 8 cities, each figure with the time it was captured. Snapshots 20 November 2026.",
       "datePublished": "2026-10-30",
       "dateModified": "2026-12-22",
-      "status": "published",
+      "status": "draft",
       "author": "Tour Ticket Compare",
       "tags": [
         "tour-data"
@@ -2982,7 +2982,7 @@
       "summary": "TicketNetwork's lowest listed price for the next Carly Rae Jepsen date in each of 19 cities, each figure with the time it was captured. Snapshots 1 January 2027.",
       "datePublished": "2026-10-26",
       "dateModified": "2027-01-01",
-      "status": "published",
+      "status": "draft",
       "author": "Tour Ticket Compare",
       "tags": [
         "tour-data"
@@ -3030,7 +3030,7 @@
       "summary": "TicketNetwork's lowest listed price for the next Greta Van Fleet date in each of 36 cities, each figure with the time it was captured. Snapshots 1 January 2027.",
       "datePublished": "2026-10-26",
       "dateModified": "2027-01-01",
-      "status": "published",
+      "status": "draft",
       "author": "Tour Ticket Compare",
       "tags": [
         "tour-data"
@@ -3126,7 +3126,7 @@
       "summary": "TicketNetwork's lowest listed price for the next Lizzy McAlpine date in each of 25 cities, each figure with the time it was captured. Snapshots 1 January 2027.",
       "datePublished": "2026-10-26",
       "dateModified": "2027-01-01",
-      "status": "published",
+      "status": "draft",
       "author": "Tour Ticket Compare",
       "tags": [
         "tour-data"
@@ -3285,7 +3285,7 @@
       "summary": "TicketNetwork's lowest listed price for the next Riley Green date in each of 25 cities, each figure with the time it was captured. Snapshots 1 January 2027.",
       "datePublished": "2026-10-26",
       "dateModified": "2027-01-01",
-      "status": "published",
+      "status": "draft",
       "author": "Tour Ticket Compare",
       "tags": [
         "tour-data"
@@ -5027,7 +5027,7 @@
     {
       "slug": "tour-data",
       "label": "Tour Data",
-      "postCount": 32
+      "postCount": 27
     },
     {
       "slug": "tour-buying",

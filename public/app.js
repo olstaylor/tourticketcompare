@@ -8,9 +8,9 @@ let fallbackCatalog = { artists: [], tours: [], providers: [], ticket_links: [] 
 // byte-identical — scripts/homepage-proposition.test.mjs fails the build the
 // moment it drifts.
 // >>> homepage-proposition >>>
-const HOME_HEADLINE = "Find your show. Compare ticket prices side by side.";
-const HOME_SUBCOPY =
-  "Pick an artist and date to see each site's listed price, where available, and when it was checked. Confirm the total on the ticket site.";
+const HOME_HEADLINE = "Find the cheapest concert tickets";
+const HOME_SUBCOPY = "Compare prices across tour dates, cities and ticket sellers.";
+const HOME_NOTE = "Listed prices where available. Fees differ, so check the total on the ticket site.";
 const HOME_PRIMARY_CTA_LABEL = "Compare a show";
 const HOME_PRIMARY_CTA_HREF = "/artists";
 const HOME_STEPS = [
@@ -1430,7 +1430,7 @@ function renderTrustSection() {
   section.setAttribute("aria-labelledby", "trustTitle");
   const header = document.createElement("div");
   header.className = "section-intro";
-  text(header, "h2", "How the site stays honest").id = "trustTitle";
+  text(header, "h2", "Independent, with every link checked").id = "trustTitle";
   const panel = document.createElement("div");
   panel.className = "nested-panel";
   text(panel, "p", "Tour Ticket Compare is independent and unofficial, and doesn't sell tickets. Every link is checked before it goes up, and a link that can't be checked isn't shown.");
@@ -1455,6 +1455,7 @@ async function renderHome() {
   copy.className = "hero-copy-block";
   text(copy, "h1", HOME_HEADLINE, "hero-title").id = "heroTitle";
   text(copy, "p", HOME_SUBCOPY, "hero-subcopy");
+  text(copy, "p", HOME_NOTE, "hero-note");
   text(
     copy,
     "p",

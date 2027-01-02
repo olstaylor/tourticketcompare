@@ -9,6 +9,7 @@ function assert(condition, message) {
 }
 const load = (p) => import(pathToFileURL(path.join(root, p)));
 const { derivePriceMovers, fetchPriceMoverRows, PRICE_MOVERS_INDEXABLE } = await load("functions/_price-movers.js");
+const { HOME_DROP_READ } = await load("functions/_home-tours.js");
 const { renderPriceMoversBody } = await load("functions/[[path]].js");
 
 const now = Date.parse("2026-11-24T12:00:00Z");
@@ -64,4 +65,19 @@ assert(derivePriceMovers(fetched, events, catalog, ["amy"], now).movers.length =
 const slug = rows[0].artist_slug;
 assert((await fetchPriceMoverRows(db, now, slug)).length === 8, "one artist's rows");
 assert((await fetchPriceMoverRows(db, now, "someone-else")).length === 0, "another artist's rows are not read");
+// The homepage's narrower read: top-ranked shows only, over fewer days.
+sqlite.prepare("INSERT INTO show_priority VALUES ('gbp', 900)").run();
+const home = await fetchPriceMoverRows(db, now, "", { topRank: 250, days: 8 });
+assert(home.length === 8 && home.every((r) => r.event_id === "drop"), "a show ranked past the limit is not read");
+assert((await fetchPriceMoverRows(db, now, "", { topRank: 250, days: 3 })).length === 4, "only the days asked for are read");
+assert(derivePriceMovers(home, events, catalog, ["amy"], now).movers[0].points.at(-1) === 120, "a drop carries its daily prices, ending on the current one");
+// Collection running late: the newest reading is under 30 hours old but two
+// dates back, so its seven-day baseline is nine dates back. The homepage's read
+// must still reach it.
+const lateNow = Date.parse("2026-11-24T00:10:00Z");
+const late = ["15", "16", "17", "18", "19", "20", "21", "22"].map((d, i) => [`2026-11-${d}`, i ? 120 : 200]);
+sqlite.exec("DELETE FROM provider_pricing_daily");
+for (const r of mk("drop", late)) ins.run(r.event_id, r.artist_slug, r.provider, r.source, r.currency, r.observed_date, r.low_price_min, r.low_price_last, `${r.observed_date}T23:00:00Z`);
+const lateRows = await fetchPriceMoverRows(db, lateNow, "", HOME_DROP_READ);
+assert(derivePriceMovers(lateRows, events, catalog, ["amy"], lateNow).movers.length === 1, "a late reading keeps its seven-day baseline on the homepage");
 console.log("price-movers: ok");

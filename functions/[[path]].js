@@ -8341,7 +8341,7 @@ function renderNightHtml(show, row, options) {
 function renderNightListHtml(artist, shows, rows, options) {
   const { isIndexableArtist, availability, artistChecks = [], eventLinkFor = null, bestShowId: leadShowId = "" } = options;
   // One priced night opens but is not "the cheapest" of anything.
-  const bestShowId = rows.filter((row) => row.claim).length > 1 ? leadShowId : "";
+  const bestShowId = rankableRows(rows).filter((row) => row.claim).length > 1 ? leadShowId : "";
   const rowById = new Map(rows.map((row) => [row.showId, row]));
   const groups = groupNights(shows);
   const venueRuns = venueRunIndex(shows);

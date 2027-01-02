@@ -912,6 +912,10 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     // sellers' nights once it is outside the US and Canada, and the page says so.
     const vividAlone = text(panelOf((await render(artistPath, { events: abroad })).main));
     assert(/USD 182/.test(vividAlone) && !/USD 145/.test(vividAlone) && /Vivid Seats prices outside the US and Canada are left out/.test(vividAlone), `a Vivid Seats-only night abroad is not the cheapest (got ${vividAlone.slice(0, 400)})`);
+    // With one comparable night left, no night or chart key may say "cheapest".
+    const pairRows = PRICE_ROWS.filter((row) => row.event_id === SOLO.id || (row.event_id === RUN_A.id && row.provider === "ticketnetwork"));
+    const pair = (await render(artistPath, { events: EVENTS.map((event) => ({ ...event, country: "United Kingdom" })), priceRows: pairRows })).main;
+    assert(/Price we found/.test(text(panelOf(pair))) && !/<small>Cheapest<\/small>|Cheapest night|class="best/.test(pair), "one comparable night is not labelled cheapest anywhere on the page");
     const abroadRow = { ...PRICE_ROWS.find((row) => row.provider === "ticketnetwork"), event_id: cheapestId, low_price: 150 };
     const regionalPanel = panelOf((await render(artistPath, { events: abroad, priceRows: [...PRICE_ROWS, abroadRow] })).main);
     const ids = showIdsOf(regionalPanel);

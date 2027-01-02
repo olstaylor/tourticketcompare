@@ -13,6 +13,14 @@ on:
   schedule:
     - cron: '45 10 * * *'
   workflow_dispatch:
+    inputs:
+      major_ids:
+        description: 'Only these major tours: SeatGeek performer ids, comma separated (major-tour-watch.yml). Blank = the full daily run.'
+        required: false
+        default: ''
+
+# major-tour-watch.mjs reads the ids back from the run name to limit retries.
+run-name: Auto-promote artists${{ inputs.major_ids && format(' [{0}]', inputs.major_ids) || '' }}
 
 permissions:
   contents: write
@@ -75,7 +83,9 @@ jobs:
         if: steps.switch.outputs.on == 'true'
         env:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
-        run: node scripts/check-tm-quota.mjs --need 2200
+          # Naming the acts skips the market scan, so a few dozen lookups do.
+          NEED: ${{ inputs.major_ids && '600' || '2200' }}
+        run: node scripts/check-tm-quota.mjs --need "$NEED"
 
       - name: Capture, screen and promote
         id: promote
@@ -84,6 +94,7 @@ jobs:
           TICKETMASTER_API_KEY: ${{ secrets.TICKETMASTER_API_KEY }}
           SEATGEEK_CLIENT_ID: ${{ secrets.SEATGEEK_CLIENT_ID }}
           SEATGEEK_CLIENT_SECRET: ${{ secrets.SEATGEEK_CLIENT_SECRET }}
+          MAJOR_IDS: ${{ inputs.major_ids }}
           # Screen D6 (owner decision 2026-12-18) reads listed prices from the
           # TicketNetwork and StubHub International Impact catalogs through the
           # same read-only, token-gated proxy impact-marketplace-provider-sync.yml
@@ -107,6 +118,19 @@ jobs:
           node scripts/check-major-shows.mjs --self-test
           mkdir -p artifacts/auto
           cp functions/api/out.js artifacts/auto/out.base.js
+          screen_and_promote() {
+            if [ ! -s artifacts/auto/names.txt ]; then echo "count=0" >> "$GITHUB_OUTPUT"; return 0; fi
+            node scripts/propose-onboarding-batch.mjs --names-file artifacts/auto/names.txt --limit 40 --allow-existing-shells --output artifacts/auto/manifest.json
+            node scripts/auto-promote.mjs --manifest artifacts/auto/manifest.json --forecast artifacts/auto/forecast.json --major-tours artifacts/auto/major-tours.json --write --json artifacts/auto/promoted.json
+            echo "count=$(node -e 'console.log(require("./artifacts/auto/promoted.json").promoted.length)')" >> "$GITHUB_OUTPUT"
+          }
+          # A tour announced hours ago (major-tour-watch.yml): the same screen for those acts alone.
+          if [ -n "$MAJOR_IDS" ]; then
+            node scripts/check-major-shows.mjs --performers "$MAJOR_IDS" --tours artifacts/auto/major-tours.json --merge artifacts/auto/names.txt
+            if ! grep -q '[^[:space:]]' artifacts/auto/names.txt; then : > artifacts/auto/names.txt; fi
+            screen_and_promote
+            exit 0
+          fi
           # Owner requests (data/artist-requests.json) are screened by their own
           # direct lookups, so a failed forecast must not drop them: record the
           # failure, still merge and screen the requests, and fail the run at the
@@ -140,11 +164,7 @@ jobs:
           node scripts/check-major-shows.mjs --tours artifacts/auto/major-tours.json --merge artifacts/auto/names.txt || MAJORS_OK=false
           echo "majors_ok=$MAJORS_OK" >> "$GITHUB_OUTPUT"
           if [ "$FORECAST_OK" != true ] && [ ! -s artifacts/auto/names.txt ]; then echo "forecast failed and there are no open requests" >&2; exit 1; fi
-          if [ ! -s artifacts/auto/names.txt ]; then echo "count=0" >> "$GITHUB_OUTPUT"; exit 0; fi
-          node scripts/propose-onboarding-batch.mjs --names-file artifacts/auto/names.txt --limit 40 --allow-existing-shells --output artifacts/auto/manifest.json
-          node scripts/auto-promote.mjs --manifest artifacts/auto/manifest.json --forecast artifacts/auto/forecast.json --major-tours artifacts/auto/major-tours.json --write --json artifacts/auto/promoted.json
-          echo "count=$(node -e 'console.log(require("./artifacts/auto/promoted.json").promoted.length)')" >> "$GITHUB_OUTPUT"
-
+          screen_and_promote
 
       - name: Ingest dates, gate and validate
         if: steps.switch.outputs.on == 'true' && steps.promote.outputs.count != '0'
@@ -221,9 +241,10 @@ jobs:
           node scripts/open-automation-pr.mjs
 
       # After publishing, so the issue never claims a promotion that did not
-      # reach a PR. The same-job verdict replaces the morning screen there.
+      # reach a PR. The same-job verdict replaces the morning screen there. A run for
+      # named major tours would overwrite the day's full list, so it leaves it alone.
       - name: Publish this run's verdict to the candidates issue
-        if: always() && steps.switch.outputs.on == 'true' && hashFiles('artifacts/auto/promoted.json') != ''
+        if: always() && steps.switch.outputs.on == 'true' && inputs.major_ids == '' && hashFiles('artifacts/auto/promoted.json') != ''
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY: ${{ github.repository }}

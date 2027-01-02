@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { isStale, checkLane, run, watchBeyonce, BEYONCE_ATTRACTION_ID, LANES, STALE_AFTER_MINUTES } from "../workers/price-snapshot-cron/index.js";
+import { isStale, checkLane, run, watchBeyonce, BEYONCE_ATTRACTION_ID, startMajorTourWatch, inMajorTourHours, LANES, STALE_AFTER_MINUTES } from "../workers/price-snapshot-cron/index.js";
 
 const now = Date.parse("2026-11-16T20:00:00Z");
 const ago = (m) => new Date(now - m * 60000).toISOString();
@@ -81,5 +81,16 @@ assert.deepEqual(await watch({ listed: 12, lastDispatch: ago(60) }), [], "stands
 assert.deepEqual((await watch({ events: [future] })).map((p) => p.workflow), ["seatgeek-cta-sync.yml", "vividseats-cta-sync.yml"]);
 assert.deepEqual((await watch({ events: [{ ...future, seatgeek_url: "https://seatgeek.com/x" }] })).map((p) => p.workflow), ["vividseats-cta-sync.yml"]);
 assert.deepEqual(await watch({ events: [future], lastDispatch: ago(60) }), []);
+
+// Major-tour watch: every 30 minutes (two 15-minute ticks) from 12:00 to 02:00 UTC.
+const major = async (lastDispatch, at = now) => {
+  const { f, posts } = watchFetch({ lastDispatch });
+  const result = await startMajorTourWatch({ token: "t", fetchImpl: f, now: at });
+  return [result.action, posts];
+};
+assert.deepEqual(await major(ago(30)), ["dispatched", [{ workflow: "major-tour-watch.yml", inputs: {} }]]);
+assert.deepEqual(await major(ago(15)), ["stand-down", []]);
+assert.deepEqual(await major(null, Date.parse("2026-11-16T05:00:00Z")), ["skip", []]);
+assert.deepEqual([1, 2, 11, 12, 23].map((h) => inMajorTourHours(Date.UTC(2026, 11, 1, h))), [true, false, false, true, true]);
 
 console.log("price-snapshot-cron self-test passed");

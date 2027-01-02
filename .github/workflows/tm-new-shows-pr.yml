@@ -63,6 +63,9 @@ on:
         type: boolean
         default: false
 
+# major-tour-watch.mjs reads the artist back from the run name to limit retries.
+run-name: Ticketmaster new shows PR${{ inputs.artist && format(' [{0}]', inputs.artist) || '' }}
+
 permissions:
   contents: write
   pull-requests: write

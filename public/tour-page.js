@@ -157,8 +157,9 @@
     var row = night.querySelector(":scope > details");
     if (!row.open) openRow(row, true);
     // The city's heading stays on screen: land the date below it, not under it.
-    var head = city.querySelector(":scope > summary");
-    night.style.scrollMarginTop = Math.ceil((parseFloat(window.getComputedStyle(head).top) || 0) + head.offsetHeight + 8) + "px";
+    // One city's own page has no such heading, only the site's header.
+    var head = city && city.querySelector(":scope > summary");
+    night.style.scrollMarginTop = (head ? Math.ceil((parseFloat(window.getComputedStyle(head).top) || 0) + head.offsetHeight + 8) : 80) + "px";
     night.scrollIntoView({ block: "start", behavior: instant || calm.matches ? "instant" : "smooth" });
     return true;
   }

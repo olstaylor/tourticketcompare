@@ -8964,7 +8964,7 @@ function startingPriceMetaDescription(route, events, env) {
   const rows = deriveCityDatePrices(shows, {
     ctaSpecsFor: (show) => serverShowCtaSpecs(show, availability),
     wasChecked: pricesWereChecked,
-    leaveOutVividNonUs: route.type === "artist"
+    leaveOutVividNonUs: route.type === "artist" || route.type === "artist-city"
   }).rows;
   // When an artist's next date has no listed price (often a far-off opener in
   // another country), the artist page quotes the soonest date that has one and
@@ -10136,7 +10136,8 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     const priceAnswer = deriveCityDatePrices(shows, {
       ctaSpecsFor: (show) =>
         serverShowCtaSpecs(show, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }),
-      wasChecked: pricesWereChecked
+      wasChecked: pricesWereChecked,
+      leaveOutVividNonUs: true
     });
     // One recorded low per date, from the same gated lanes the table already
     // holds. A lane absent from `row.lanes` is a lane whose badge is withheld,
@@ -10820,19 +10821,19 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   }
   // The artist page's city and night list has its own stylesheet and script.
   if (next.includes("data-night-list")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102b" /></head>');
-    next = next.replace("</body>", '<script src="/tour-page.js?v=20270102b" defer></script></body>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102h" /></head>');
+    next = next.replace("</body>", '<script src="/tour-page.js?v=20270102h" defer></script></body>');
   }
   // Pages in the same style without a night list: the on-sale calendar.
   if (next.includes("data-tour-style") && !next.includes("data-night-list")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102b" /></head>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102h" /></head>');
   }
   if (next.includes("data-onsale-page")) {
     next = next.replace("</body>", '<script src="/on-sale.js?v=20261230a" defer></script></body>');
   }
   // The show page shares that stylesheet and has a small script for its price bar.
   if (next.includes("data-show-page")) {
-    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102b" /></head>');
+    next = next.replace("</head>", '<link rel="stylesheet" href="/tour-page.css?v=20270102h" /></head>');
     next = next.replace("</body>", '<script src="/show-page.js?v=20261229a" defer></script></body>');
   }
   // Any page with a price-history panel (artist, artist-city, city, venue,

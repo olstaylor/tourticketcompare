@@ -210,11 +210,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8311025",
-        "url": "https://www.ticketnetwork.com/en/p/8311025",
-        "verified": true,
-        "last_verified_at": "2027-01-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8311025",
@@ -234,7 +234,7 @@
     "ticketmaster_discovery_event_id": "G5diZ_KV3yvXL",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8311025",
+    "ticketnetwork_url": "",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8311025/Phish-tickets-Fri-Jan-1-2027-Madison-Square-Garden",
     "stubhub_international_url": "https://www.stubhub.ie/phish-new-york-tickets-1-1-2027/event/107672780",
     "organizer_names": [
@@ -294,7 +294,7 @@
         "event_id": "8311027",
         "url": "https://www.ticketnetwork.com/en/p/8311027",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

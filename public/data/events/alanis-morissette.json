@@ -48,11 +48,11 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8332980",
-        "url": "https://www.ticketnetwork.com/en/p/8332980",
-        "verified": true,
-        "last_verified_at": "2027-01-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
         "event_id": "8332980",
@@ -65,7 +65,7 @@
     "ticketmaster_discovery_event_id": "1A9Zk4oGkdokYiF",
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8332980",
+    "ticketnetwork_url": "",
     "organizer_names": [
       "LIVE NATION MUSIC"
     ],
@@ -125,7 +125,7 @@
         "event_id": "8344176",
         "url": "https://www.ticketnetwork.com/en/p/8344176",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

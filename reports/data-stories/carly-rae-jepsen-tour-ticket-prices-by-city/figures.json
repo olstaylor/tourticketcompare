@@ -1,6 +1,6 @@
 {
   "storyType": "artist-cities",
-  "asOf": "2027-01-01",
+  "asOf": "2027-01-02",
   "artistSlug": "carly-rae-jepsen",
   "artist": "Carly Rae Jepsen",
   "artistPageIndexable": true,
@@ -11,8 +11,8 @@
   "siteLabel": "TicketNetwork",
   "country": "United States",
   "currency": "USD",
-  "capturedFrom": "2027-01-01T20:26:51.117Z",
-  "capturedTo": "2027-01-01T20:26:51.119Z",
+  "capturedFrom": "2027-01-02T18:42:13.872Z",
+  "capturedTo": "2027-01-02T18:42:13.877Z",
   "tourDates": 27,
   "coverage": {
     "marketCities": 20,
@@ -37,7 +37,7 @@
     "localDate": "2027-05-12",
     "price": 50.6,
     "currency": "USD",
-    "capturedAt": "2027-01-01T20:26:51.118Z"
+    "capturedAt": "2027-01-02T18:42:13.872Z"
   },
   "high": {
     "city": "Chicago",
@@ -45,12 +45,12 @@
     "venue": "The Chicago Theatre",
     "eventId": "tm-carly-rae-jepsen-2027-chicago-vv17jz_kgkbbdisc",
     "localDate": "2027-05-21",
-    "price": 487.6,
+    "price": 494.5,
     "currency": "USD",
-    "capturedAt": "2027-01-01T20:26:51.118Z"
+    "capturedAt": "2027-01-02T18:42:13.872Z"
   },
   "median": 87.4,
-  "ratio": 9.6,
+  "ratio": 9.7,
   "cities": [
     {
       "city": "Charlotte",
@@ -60,7 +60,7 @@
       "localDate": "2027-05-12",
       "price": 50.6,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/charlotte-united-states"
     },
     {
@@ -71,7 +71,7 @@
       "localDate": "2027-05-01",
       "price": 54.05,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/phoenix-united-states"
     },
     {
@@ -82,7 +82,7 @@
       "localDate": "2027-05-05",
       "price": 63.25,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/irving-united-states"
     },
     {
@@ -93,7 +93,7 @@
       "localDate": "2027-05-07",
       "price": 70.15,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/austin-united-states"
     },
     {
@@ -102,9 +102,9 @@
       "venue": "Petco Park",
       "eventId": "tm-carly-rae-jepsen-2027-san-diego-vvg1iz_kmdzlco",
       "localDate": "2027-04-23",
-      "price": 73.6,
+      "price": 74.75,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/san-diego-united-states"
     },
     {
@@ -115,7 +115,7 @@
       "localDate": "2027-04-25",
       "price": 75.9,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.119Z",
+      "capturedAt": "2027-01-02T18:42:13.877Z",
       "path": "/artists/carly-rae-jepsen/tickets/morrison-united-states"
     },
     {
@@ -126,7 +126,7 @@
       "localDate": "2027-05-18",
       "price": 79.35,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/philadelphia-united-states"
     },
     {
@@ -135,9 +135,9 @@
       "venue": "Coca-Cola Roxy",
       "eventId": "tm-carly-rae-jepsen-2027-atlanta-vvg1zz_kmrbzzs",
       "localDate": "2027-05-11",
-      "price": 81.65,
+      "price": 83.95,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/atlanta-united-states"
     },
     {
@@ -148,7 +148,7 @@
       "localDate": "2027-04-22",
       "price": 85.1,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/inglewood-united-states"
     },
     {
@@ -159,19 +159,8 @@
       "localDate": "2027-05-22",
       "price": 87.4,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/detroit-united-states"
-    },
-    {
-      "city": "Boston",
-      "country": "United States",
-      "venue": "MGM Music Hall at Fenway",
-      "eventId": "tm-carly-rae-jepsen-2027-boston-vv177z_kgklscrut",
-      "localDate": "2027-05-19",
-      "price": 93.15,
-      "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
-      "path": "/artists/carly-rae-jepsen/tickets/boston-united-states"
     },
     {
       "city": "Salt Lake City",
@@ -181,7 +170,7 @@
       "localDate": "2027-04-27",
       "price": 94.3,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.119Z",
+      "capturedAt": "2027-01-02T18:42:13.877Z",
       "path": "/artists/carly-rae-jepsen/tickets/salt-lake-city-united-states"
     },
     {
@@ -192,8 +181,19 @@
       "localDate": "2027-05-15",
       "price": 98.9,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/new-york-united-states"
+    },
+    {
+      "city": "Boston",
+      "country": "United States",
+      "venue": "MGM Music Hall at Fenway",
+      "eventId": "tm-carly-rae-jepsen-2027-boston-vv177z_kgklscrut",
+      "localDate": "2027-05-19",
+      "price": 102.35,
+      "currency": "USD",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
+      "path": "/artists/carly-rae-jepsen/tickets/boston-united-states"
     },
     {
       "city": "Nashville",
@@ -203,7 +203,7 @@
       "localDate": "2027-05-10",
       "price": 105.8,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/nashville-united-states"
     },
     {
@@ -214,7 +214,7 @@
       "localDate": "2027-05-08",
       "price": 116.15,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/houston-united-states"
     },
     {
@@ -225,7 +225,7 @@
       "localDate": "2027-04-30",
       "price": 119.6,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/las-vegas-united-states"
     },
     {
@@ -236,7 +236,7 @@
       "localDate": "2027-04-21",
       "price": 119.6,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.117Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/san-francisco-united-states"
     },
     {
@@ -245,9 +245,9 @@
       "venue": "Arlene Schnitzer Concert Hall",
       "eventId": "tm-carly-rae-jepsen-2027-portland-z7r9jz1aaekuy",
       "localDate": "2027-04-19",
-      "price": 155.25,
+      "price": 151.8,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.119Z",
+      "capturedAt": "2027-01-02T18:42:13.877Z",
       "path": "/artists/carly-rae-jepsen/tickets/portland-united-states"
     },
     {
@@ -256,9 +256,9 @@
       "venue": "The Chicago Theatre",
       "eventId": "tm-carly-rae-jepsen-2027-chicago-vv17jz_kgkbbdisc",
       "localDate": "2027-05-21",
-      "price": 487.6,
+      "price": 494.5,
       "currency": "USD",
-      "capturedAt": "2027-01-01T20:26:51.118Z",
+      "capturedAt": "2027-01-02T18:42:13.872Z",
       "path": "/artists/carly-rae-jepsen/tickets/chicago-united-states"
     }
   ],
@@ -272,9 +272,9 @@
         "venue": "Arlene Schnitzer Concert Hall",
         "eventId": "tm-carly-rae-jepsen-2027-portland-z7r9jz1aaekuy",
         "localDate": "2027-04-19",
-        "price": 201,
+        "price": 196,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.029Z",
         "path": "/artists/carly-rae-jepsen/tickets/portland-united-states"
       },
       {
@@ -285,7 +285,7 @@
         "localDate": "2027-04-21",
         "price": 107,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/san-francisco-united-states"
       },
       {
@@ -296,7 +296,7 @@
         "localDate": "2027-04-22",
         "price": 66,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/inglewood-united-states"
       },
       {
@@ -307,7 +307,7 @@
         "localDate": "2027-04-23",
         "price": 54,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/san-diego-united-states"
       },
       {
@@ -316,9 +316,9 @@
         "venue": "Red Rocks Amphitheatre",
         "eventId": "tm-carly-rae-jepsen-2027-morrison-z7r9jz1aaekuz",
         "localDate": "2027-04-25",
-        "price": 84,
+        "price": 89,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.029Z",
         "path": "/artists/carly-rae-jepsen/tickets/morrison-united-states"
       },
       {
@@ -329,7 +329,7 @@
         "localDate": "2027-04-27",
         "price": 88,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.029Z",
         "path": "/artists/carly-rae-jepsen/tickets/salt-lake-city-united-states"
       },
       {
@@ -340,7 +340,7 @@
         "localDate": "2027-04-30",
         "price": 101,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/las-vegas-united-states"
       },
       {
@@ -349,9 +349,9 @@
         "venue": "Arizona Financial Theatre",
         "eventId": "tm-carly-rae-jepsen-2027-phoenix-1kk8vpc_gacbk4n",
         "localDate": "2027-05-01",
-        "price": 64,
+        "price": 59,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/phoenix-united-states"
       },
       {
@@ -360,9 +360,9 @@
         "venue": "The Pavilion at Toyota Music Factory",
         "eventId": "tm-carly-rae-jepsen-2027-irving-vvg1yz_kwbaerl",
         "localDate": "2027-05-05",
-        "price": 69,
+        "price": 71,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/irving-united-states"
       },
       {
@@ -373,7 +373,7 @@
         "localDate": "2027-05-07",
         "price": 60,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/austin-united-states"
       },
       {
@@ -384,7 +384,7 @@
         "localDate": "2027-05-08",
         "price": 99,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/houston-united-states"
       },
       {
@@ -395,7 +395,7 @@
         "localDate": "2027-05-10",
         "price": 93,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/nashville-united-states"
       },
       {
@@ -404,9 +404,9 @@
         "venue": "Coca-Cola Roxy",
         "eventId": "tm-carly-rae-jepsen-2027-atlanta-vvg1zz_kmrbzzs",
         "localDate": "2027-05-11",
-        "price": 99,
+        "price": 102,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/atlanta-united-states"
       },
       {
@@ -417,7 +417,7 @@
         "localDate": "2027-05-12",
         "price": 59,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/charlotte-united-states"
       },
       {
@@ -426,9 +426,9 @@
         "venue": "Madison Square Garden",
         "eventId": "tm-carly-rae-jepsen-2027-new-york-g5diz_krvp7ot",
         "localDate": "2027-05-15",
-        "price": 97,
+        "price": 101,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/new-york-united-states"
       },
       {
@@ -437,9 +437,9 @@
         "venue": "MGM Music Hall at Fenway",
         "eventId": "tm-carly-rae-jepsen-2027-boston-vv177z_kgklscrut",
         "localDate": "2027-05-19",
-        "price": 68,
+        "price": 85,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/boston-united-states"
       },
       {
@@ -450,7 +450,7 @@
         "localDate": "2027-05-22",
         "price": 74,
         "currency": "USD",
-        "capturedAt": "2027-01-01T19:58:12.504Z",
+        "capturedAt": "2027-01-02T17:43:35.028Z",
         "path": "/artists/carly-rae-jepsen/tickets/detroit-united-states"
       }
     ]

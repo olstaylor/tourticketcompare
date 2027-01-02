@@ -393,7 +393,6 @@ export const OG_CARDS = {
   "/artists/mercyme": {"url":"/og/artists-mercyme.png","alt":"Tickets & tour dates: MercyMe"},
   "/artists/mercyme/ticket-prices": {"url":"/og/artists-mercyme-ticket-prices.png","alt":"Ticket prices: MercyMe"},
   "/artists/meshuggah": {"url":"/og/artists-meshuggah.png","alt":"Tickets & tour dates: Meshuggah"},
-  "/artists/meshuggah/presale": {"url":"/og/artists-meshuggah-presale.png","alt":"Presale: Meshuggah"},
   "/artists/meshuggah/ticket-prices": {"url":"/og/artists-meshuggah-ticket-prices.png","alt":"Ticket prices: Meshuggah"},
   "/artists/metallica": {"url":"/og/artists-metallica.png","alt":"Tickets & tour dates: Metallica"},
   "/artists/metallica/ticket-prices": {"url":"/og/artists-metallica-ticket-prices.png","alt":"Ticket prices: Metallica"},

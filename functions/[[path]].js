@@ -3200,12 +3200,12 @@ function renderPlaceBoardHtml(place, events, indexableArtistSlugs, indexableVenu
     const single = group.shows.length === 1;
     const low = lowestNight(group.shows.map((show) => rowById.get(String(show.id || ""))));
     if (low) sortCurrencies.push(low.lane.currency);
-    const links = group.shows.filter((show) => !eventLifecycleHeld(show)).flatMap(specsFor);
-    const priced = links.some((spec) => spec.priceAmount);
+    const openSpecs = group.shows.filter((show) => !eventLifecycleHeld(show)).flatMap(specsFor);
+    const priced = openSpecs.some((spec) => spec.priceAmount);
     const held = group.shows.every((show) => eventLifecycleHeld(show));
     const priceHtml = low
       ? `${single ? "" : "<small>lowest</small> "}${priceFigureHtml(formatServerPrice(low.price, low.lane.currency))}${low.provider === STUBHUB_SLUG && STUBHUB_FEE_TEST ? '<small class="city-fee">before fees</small>' : ""}`
-      : `<small>${priced ? "Compare prices" : held ? "Not on sale" : links.length ? "See sellers" : "No ticket link yet"}</small>`;
+      : `<small>${priced ? "Compare prices" : held ? "Not on sale" : openSpecs.length ? "See sellers" : "No ticket link yet"}</small>`;
     const nights = group.shows.map((show) => renderNightHtml(show, rowById.get(String(show.id || "")), {
       artist, availability, venueRuns, withYear,
       isIndexableArtist: linksReady,

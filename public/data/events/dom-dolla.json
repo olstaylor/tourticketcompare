@@ -64,8 +64,8 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAvbz",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvbz",
-    "seatgeek_url": "https://seatgeek.com/dom-dolla-tickets/miami-florida-factory-town-2026-12-31-10-pm/concert/18750432",
-    "vividseats_url": "https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7804078",
+    "seatgeek_url": "",
+    "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAvbz",
     "last_verified_at": null,
@@ -80,18 +80,18 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": 18750432,
-        "url": "https://seatgeek.com/dom-dolla-tickets/miami-florida-factory-town-2026-12-31-10-pm/concert/18750432",
-        "verified": true,
-        "last_verified_at": "2026-12-25",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": 7804078,
-        "url": "https://www.vividseats.com/dom-dolla-tickets-miami-factory-town-12-31-2026/production/7804078",
-        "verified": true,
-        "last_verified_at": "2026-12-27",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "needs_recheck"
       },
       "stubhub": {
         "event_id": null,
@@ -101,24 +101,24 @@
         "availability_status": "not_checked"
       },
       "ticketnetwork": {
-        "event_id": "8360005",
-        "url": "https://www.ticketnetwork.com/en/p/8360005",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "ticket-liquidator": {
-        "event_id": "8360005",
-        "url": "https://www.ticketliquidator.com/tickets/8360005/Dom-Dolla-tickets-Thu-Dec-31-2026-Factory-Town",
-        "verified": true,
-        "last_verified_at": "2026-12-28",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAvbz",
     "timezone": "America/New_York",
     "status": "on-sale",
-    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8360005",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8360005/Dom-Dolla-tickets-Thu-Dec-31-2026-Factory-Town"
+    "ticketnetwork_url": "",
+    "ticketliquidator_url": ""
   }
 ]

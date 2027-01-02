@@ -5,7 +5,7 @@ description: "What Olivia Rodrigo tickets were listed at in 8 US cities on 20 No
 summary: "Vivid Seats' lowest listed price for the next Olivia Rodrigo date in each of 8 cities, each figure with the time it was captured. Snapshots 20 November 2026."
 date: 2026-10-30
 updated: 2026-12-22
-status: published
+status: draft
 tags:
   - tour-data
 related_artists:

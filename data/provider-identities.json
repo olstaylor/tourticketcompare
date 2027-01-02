@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-29",
+  "updated_at": "2027-01-01",
   "description": "Provider identity registry for provider-based event sync. One entry per artist in public/data/artists.json. Provider IDs are populated only after one-time human verification (see docs/PROVIDER_SYNC.md). This file is not served publicly and is never read at runtime.",
   "review_status_values": [
     "unverified",
@@ -3420,6 +3420,138 @@
       "last_synced_at": null,
       "review_status": "verified",
       "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 703016 and Ticketmaster attraction K8vZ917bAof captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "bigbang",
+      "ticketmaster_attraction_id": "K8vZ917-fh0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/bigbang-tickets/artist/4624626",
+      "seatgeek_performer_id": 58305,
+      "seatgeek_artist_url": "https://seatgeek.com/bigbang-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 58305 and Ticketmaster attraction K8vZ917-fh0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "matchbox-twenty",
+      "ticketmaster_attraction_id": "K8vZ91719p7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/matchbox-twenty-tickets/artist/780731",
+      "seatgeek_performer_id": 1207,
+      "seatgeek_artist_url": "https://seatgeek.com/matchbox-twenty-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 1207 and Ticketmaster attraction K8vZ91719p7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "system-of-a-down",
+      "ticketmaster_attraction_id": "K8vZ9171_N0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/system-of-a-down-tickets/artist/726146",
+      "seatgeek_performer_id": 8028,
+      "seatgeek_artist_url": "https://seatgeek.com/system-of-a-down-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 8028 and Ticketmaster attraction K8vZ9171_N0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "deftones",
+      "ticketmaster_attraction_id": "K8vZ9171pP7",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/deftones-tickets/artist/777416",
+      "seatgeek_performer_id": 2340,
+      "seatgeek_artist_url": "https://seatgeek.com/deftones-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 2340 and Ticketmaster attraction K8vZ9171pP7 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "papa-roach",
+      "ticketmaster_attraction_id": "K8vZ91710D0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/papa-roach-tickets/artist/708795",
+      "seatgeek_performer_id": 1391,
+      "seatgeek_artist_url": "https://seatgeek.com/papa-roach-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 1391 and Ticketmaster attraction K8vZ91710D0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "iron-maiden",
+      "ticketmaster_attraction_id": "K8vZ9171G4V",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/iron-maiden-tickets/artist/735341",
+      "seatgeek_performer_id": 891,
+      "seatgeek_artist_url": "https://seatgeek.com/iron-maiden-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 891 and Ticketmaster attraction K8vZ9171G4V captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "stick-figure",
+      "ticketmaster_attraction_id": "K8vZ91781_0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/stick-figure-tickets/artist/1764984",
+      "seatgeek_performer_id": 31939,
+      "seatgeek_artist_url": "https://seatgeek.com/stick-figure-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-29 (sanctioned path D): SeatGeek performer 31939 and Ticketmaster attraction K8vZ91781_0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "ricardo-arjona",
+      "ticketmaster_attraction_id": "K8vZ9171hk0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/ricardo-arjona-tickets/artist/759981",
+      "seatgeek_performer_id": 1531,
+      "seatgeek_artist_url": "https://seatgeek.com/ricardo-arjona-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 1531 and Ticketmaster attraction K8vZ9171hk0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "judas-priest",
+      "ticketmaster_attraction_id": "K8vZ91715LV",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/judas-priest-tickets/artist/807246",
+      "seatgeek_performer_id": 1009,
+      "seatgeek_artist_url": "https://seatgeek.com/judas-priest-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 1009 and Ticketmaster attraction K8vZ91715LV captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "third-day",
+      "ticketmaster_attraction_id": "K8vZ9171O9f",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/third-day-tickets/artist/779803",
+      "seatgeek_performer_id": 1895,
+      "seatgeek_artist_url": "https://seatgeek.com/third-day-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 1895 and Ticketmaster attraction K8vZ9171O9f captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "for-king-country",
+      "ticketmaster_attraction_id": "K8vZ9172rR0",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/for-king-country-tickets/artist/1696962",
+      "seatgeek_performer_id": 57788,
+      "seatgeek_artist_url": "https://seatgeek.com/for-king-country-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2026-12-30 (sanctioned path D): SeatGeek performer 57788 and Ticketmaster attraction K8vZ9172rR0 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
+    },
+    {
+      "slug": "pablo-alboran",
+      "ticketmaster_attraction_id": "K8vZ9173e80",
+      "ticketmaster_artist_url": "https://www.ticketmaster.com/pablo-alboran-tickets/artist/1948520",
+      "seatgeek_performer_id": 137166,
+      "seatgeek_artist_url": "https://seatgeek.com/pablo-alboran-tickets",
+      "sync_enabled": true,
+      "last_synced_at": null,
+      "review_status": "verified",
+      "notes": "Auto-promoted 2027-01-01 (sanctioned path D): SeatGeek performer 137166 and Ticketmaster attraction K8vZ9173e80 captured by exact name and re-fetched by id in the same job; screen D1-D5 passed; no human spot-check."
     }
   ]
 }

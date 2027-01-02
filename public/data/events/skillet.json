@@ -15,7 +15,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-shipshewana-blue-gate-performing-arts-center-2-4-2027/production/7595470",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeeOO",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -27,17 +27,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18621735,
+        "url": "https://seatgeek.com/skillet-tickets/shipshewana-indiana-blue-gate-performing-arts-center-2027-02-04-7-30-pm/concert/18621735",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7595470,
         "url": "https://www.vividseats.com/skillet-tickets-shipshewana-blue-gate-performing-arts-center-2-4-2027/production/7595470",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -46,11 +46,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8278401",
+        "url": "https://www.ticketnetwork.com/en/p/8278401",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8278401",
+        "url": "https://www.ticketliquidator.com/tickets/8278401/Skillet-tickets-Thu-Feb-4-2027-Blue-Gate-Performing-Arts-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAeeOO",
     "timezone": "America/Indiana/Indianapolis",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8278401",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8278401/Skillet-tickets-Thu-Feb-4-2027-Blue-Gate-Performing-Arts-Center",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-new-philadelphia-z7r9jz1aa7nan",
@@ -68,7 +85,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-new-philadelphia-performing-arts-center-at-kent-state-tuscarawas-2-6-2027/production/7741142",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7NAN",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -80,17 +97,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18744682,
+        "url": "https://seatgeek.com/skillet-tickets/new-philadelphia-ohio-performing-arts-center-at-kent-state-tuscarawas-2027-02-06-7-30-pm/concert/18744682",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7741142,
         "url": "https://www.vividseats.com/skillet-tickets-new-philadelphia-performing-arts-center-at-kent-state-tuscarawas-2-6-2027/production/7741142",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -99,11 +116,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8333465",
+        "url": "https://www.ticketnetwork.com/en/p/8333465",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8333465",
+        "url": "https://www.ticketliquidator.com/tickets/8333465/Skillet-tickets-Sat-Feb-6-2027-Performing-Arts-Center-at-Kent-State-Tuscarawas",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AA7NAN",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8333465",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8333465/Skillet-tickets-Sat-Feb-6-2027-Performing-Arts-Center-at-Kent-State-Tuscarawas",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-louisville-1apzkpvgkdw0gfm",
@@ -121,7 +155,7 @@
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-louisville-kentucky-03-11-2027/event/16006581F290C537",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -133,11 +167,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19039019,
+        "url": "https://seatgeek.com/skillet-tickets/louisville-kentucky-louisville-palace-2027-03-11-7-pm/concert/19039019",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -152,6 +186,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411269",
+        "url": "https://www.ticketnetwork.com/en/p/8411269",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411269",
+        "url": "https://www.ticketliquidator.com/tickets/8411269/Skillet-tickets-Thu-Mar-11-2027-Louisville-Palace",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpvGkdw0GfM",
@@ -168,7 +216,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-05T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411269",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411269/Skillet-tickets-Thu-Mar-11-2027-Louisville-Palace",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-chicago-z7r9jz1aaazz9",
@@ -186,7 +241,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-chicago-riviera-theatre---il-3-12-2027/production/8007660",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ9",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -198,17 +253,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044678,
+        "url": "https://seatgeek.com/skillet-tickets/chicago-illinois-riviera-theatre-chicago-2027-03-12-7-pm/concert/19044678",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8007660,
         "url": "https://www.vividseats.com/skillet-tickets-chicago-riviera-theatre---il-3-12-2027/production/8007660",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -217,11 +272,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415074",
+        "url": "https://www.ticketnetwork.com/en/p/8415074",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415074",
+        "url": "https://www.ticketliquidator.com/tickets/8415074/Skillet-tickets-Fri-Mar-12-2027-Riviera-Theatre-IL",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ9",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415074",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415074/Skillet-tickets-Fri-Mar-12-2027-Riviera-Theatre-IL",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-tulsa-z7r9jz1aaazzb",
@@ -239,7 +311,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-tulsa-tulsa-theater-3-14-2027/production/8002328",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZb",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -251,17 +323,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037075,
+        "url": "https://seatgeek.com/skillet-tickets/tulsa-oklahoma-tulsa-theater-2027-03-14-7-pm/concert/19037075",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002328,
         "url": "https://www.vividseats.com/skillet-tickets-tulsa-tulsa-theater-3-14-2027/production/8002328",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -270,11 +342,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410349",
+        "url": "https://www.ticketnetwork.com/en/p/8410349",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410349",
+        "url": "https://www.ticketliquidator.com/tickets/8410349/Skillet-tickets-Sun-Mar-14-2027-Tulsa-Theater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZb",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410349",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410349/Skillet-tickets-Sun-Mar-14-2027-Tulsa-Theater",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-park-city-vv1akzkpvgkdg95nk",
@@ -292,7 +381,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-park-city-heartland-credit-union-arena-3-15-2027--concerts-alternative/production/8001405",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-park-city-kansas-03-15-2027/event/06006581CC5CB8D3",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -304,17 +393,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038712,
+        "url": "https://seatgeek.com/skillet-tickets/park-city-kansas-heartland-credit-union-arena-2027-03-15-7-pm/concert/19038712",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001405,
         "url": "https://www.vividseats.com/skillet-tickets-park-city-heartland-credit-union-arena-3-15-2027--concerts-alternative/production/8001405",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -334,7 +423,11 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-03-09T04:00:00Z"
       }
-    ]
+    ],
+    "organizer_names": [
+      "PEPPER ENTERTAINMENT INC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-west-des-moines-z7r9jz1aaazz_",
@@ -352,7 +445,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-west-des-moines-val-air-ballroom-3-17-2027/production/8004582",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ_",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -364,17 +457,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044677,
+        "url": "https://seatgeek.com/skillet-tickets/west-des-moines-iowa-val-air-ballroom-2027-03-17-7-30-pm/concert/19044677",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8004582,
         "url": "https://www.vividseats.com/skillet-tickets-west-des-moines-val-air-ballroom-3-17-2027/production/8004582",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -383,11 +476,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8415223",
+        "url": "https://www.ticketnetwork.com/en/p/8415223",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8415223",
+        "url": "https://www.ticketliquidator.com/tickets/8415223/Skillet-tickets-Wed-Mar-17-2027-Val-Air-Ballroom",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ_",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8415223",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8415223/Skillet-tickets-Wed-Mar-17-2027-Val-Air-Ballroom",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-mankato-vv1akzkpegkdd15li",
@@ -405,7 +515,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-mankato-mayo-clinic-health-systems-event-center-3-19-2027--concerts-alternative/production/8001415",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-mankato-minnesota-03-19-2027/event/06006582C328BAEC",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -417,17 +527,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19040123,
+        "url": "https://seatgeek.com/skillet-tickets/mankato-minnesota-mayo-clinic-health-system-event-center-2027-03-19-7-pm/concert/19040123",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001415,
         "url": "https://www.vividseats.com/skillet-tickets-mankato-mayo-clinic-health-systems-event-center-3-19-2027--concerts-alternative/production/8001415",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -436,6 +546,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411273",
+        "url": "https://www.ticketnetwork.com/en/p/8411273",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411273",
+        "url": "https://www.ticketliquidator.com/tickets/8411273/Skillet-tickets-Fri-Mar-19-2027-Mayo-Clinic-Health-System-Event-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AkZkpeGkdd15li",
@@ -447,7 +571,13 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-03-13T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411273",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411273/Skillet-tickets-Fri-Mar-19-2027-Mayo-Clinic-Health-System-Event-Center",
+    "organizer_names": [
+      "PEPPER ENTERTAINMENT INC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-la-crosse-vv17jz_9gkmwu7dh",
@@ -465,7 +595,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-la-crosse-la-crosse-center-3-20-2027--concerts-alternative/production/8001421",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-la-crosse-wisconsin-03-20-2027/event/0700657BB2D84EDB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -477,17 +607,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038105,
+        "url": "https://seatgeek.com/skillet-tickets/la-crosse-wisconsin-la-crosse-center-2027-03-20-7-pm/concert/19038105",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001421,
         "url": "https://www.vividseats.com/skillet-tickets-la-crosse-la-crosse-center-3-20-2027--concerts-alternative/production/8001421",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -496,6 +626,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411276",
+        "url": "https://www.ticketnetwork.com/en/p/8411276",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411276",
+        "url": "https://www.ticketliquidator.com/tickets/8411276/Skillet-tickets-Sat-Mar-20-2027-La-Crosse-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv17jZ_9GkmwU7Dh",
@@ -507,7 +651,13 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-03-14T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411276",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411276/Skillet-tickets-Sat-Mar-20-2027-La-Crosse-Center",
+    "organizer_names": [
+      "PEPPER ENTERTAINMENT INC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-green-bay-z7r9jz1aaazzo",
@@ -525,7 +675,7 @@
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-green-bay-epic-event-center-3-21-2027--concerts-alternative/production/8001103",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZO",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -537,17 +687,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19042834,
+        "url": "https://seatgeek.com/skillet-tickets/green-bay-wisconsin-epic-event-center-green-bay-2027-03-21-7-pm/concert/19042834",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001103,
         "url": "https://www.vividseats.com/skillet-tickets-green-bay-epic-event-center-3-21-2027--concerts-alternative/production/8001103",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -556,11 +706,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8412264",
+        "url": "https://www.ticketnetwork.com/en/p/8412264",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8412264",
+        "url": "https://www.ticketliquidator.com/tickets/8412264/Skillet-tickets-Sun-Mar-21-2027-EPIC-Event-Center-WI",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZO",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8412264",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8412264/Skillet-tickets-Sun-Mar-21-2027-EPIC-Event-Center-WI",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-east-moline-z7r9jz1aaazz-",
@@ -574,11 +741,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzZ-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ-",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/east-moline-illinois-the-rust-belt-2027-03-24-7-pm/concert/19044675",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-east-moline-rust-belt-3-24-2027/production/8007456",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZ-",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -590,17 +757,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044675,
+        "url": "https://seatgeek.com/skillet-tickets/east-moline-illinois-the-rust-belt-2027-03-24-7-pm/concert/19044675",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8007456,
         "url": "https://www.vividseats.com/skillet-tickets-east-moline-rust-belt-3-24-2027/production/8007456",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -609,11 +776,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410396",
+        "url": "https://www.ticketnetwork.com/en/p/8410396",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410396",
+        "url": "https://www.ticketliquidator.com/tickets/8410396/Skillet-tickets-Wed-Mar-24-2027-The-Rust-Belt",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZ-",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410396",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410396/Skillet-tickets-Wed-Mar-24-2027-The-Rust-Belt",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-cincinnati-1avbz_9gkbjj0dl",
@@ -627,11 +811,11 @@
     "tour_name": "After The Storm Tour",
     "ticketmaster_event_id": "1600657EA6724EEB",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-cincinnati-ohio-03-26-2027/event/1600657EA6724EEB",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/cincinnati-ohio-andrew-j-brady-music-center-2027-03-26-7-pm/concert/19042850",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-cincinnati-andrew-j-brady-music-center-3-26-2027--concerts-alternative/production/8001423",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-cincinnati-ohio-03-26-2027/event/1600657EA6724EEB",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -643,17 +827,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19042850,
+        "url": "https://seatgeek.com/skillet-tickets/cincinnati-ohio-andrew-j-brady-music-center-2027-03-26-7-pm/concert/19042850",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8001423,
         "url": "https://www.vividseats.com/skillet-tickets-cincinnati-andrew-j-brady-music-center-3-26-2027--concerts-alternative/production/8001423",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -662,6 +846,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411279",
+        "url": "https://www.ticketnetwork.com/en/p/8411279",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411279",
+        "url": "https://www.ticketliquidator.com/tickets/8411279/Skillet-tickets-Fri-Mar-26-2027-The-Andrew-J-Brady-ICON-Music-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AvbZ_9GkBJj0Dl",
@@ -673,7 +871,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-05T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411279",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411279/Skillet-tickets-Fri-Mar-26-2027-The-Andrew-J-Brady-ICON-Music-Center",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-indianapolis-vv1aazkpdgkewj-up",
@@ -687,11 +892,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "05006583BD721365",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-indianapolis-indiana-03-27-2027/event/05006583BD721365",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-03-27-7-pm/concert/19038273",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-indianapolis-murat-theatre-at-old-national-centre-3-27-2027/production/8002190",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-indianapolis-indiana-03-27-2027/event/05006583BD721365",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -703,17 +908,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038273,
+        "url": "https://seatgeek.com/skillet-tickets/indianapolis-indiana-murat-theatre-at-old-national-centre-2027-03-27-7-pm/concert/19038273",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002190,
         "url": "https://www.vividseats.com/skillet-tickets-indianapolis-murat-theatre-at-old-national-centre-3-27-2027/production/8002190",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -722,6 +927,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411283",
+        "url": "https://www.ticketnetwork.com/en/p/8411283",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411283",
+        "url": "https://www.ticketliquidator.com/tickets/8411283/Skillet-tickets-Sat-Mar-27-2027-Murat-Theatre-at-Old-National-Centre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AAZkpdGkeWj-uP",
@@ -733,7 +952,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-21T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411283",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411283/Skillet-tickets-Sat-Mar-27-2027-Murat-Theatre-at-Old-National-Centre",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-cleveland-z7r9jz1aaazzx",
@@ -747,11 +973,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzZx",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZx",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/cleveland-ohio-agora-theatre-2027-03-29-7-pm/concert/19044676",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-cleveland-agora-theatre-3-29-2027/production/8004616",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZx",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -763,17 +989,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044676,
+        "url": "https://seatgeek.com/skillet-tickets/cleveland-ohio-agora-theatre-2027-03-29-7-pm/concert/19044676",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8004616,
         "url": "https://www.vividseats.com/skillet-tickets-cleveland-agora-theatre-3-29-2027/production/8004616",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -782,11 +1008,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8414572",
+        "url": "https://www.ticketnetwork.com/en/p/8414572",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8414572",
+        "url": "https://www.ticketliquidator.com/tickets/8414572/Skillet-tickets-Mon-Mar-29-2027-Agora-Theatre",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZx",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8414572",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8414572/Skillet-tickets-Mon-Mar-29-2027-Agora-Theatre",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-johnstown-1apzkpdgkdp-qia",
@@ -800,11 +1043,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "16006583E585DA05",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-johnstown-pennsylvania-03-31-2027/event/16006583E585DA05",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/johnstown-pennsylvania-1st-summit-arena-at-cambria-county-war-memorial-2027-03-31-7-pm/concert/19038180",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-johnstown-1st-summit-arena-at-cambria-county-war-memorial-3-31-2027/production/8002188",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-johnstown-pennsylvania-03-31-2027/event/16006583E585DA05",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -816,17 +1059,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19038180,
+        "url": "https://seatgeek.com/skillet-tickets/johnstown-pennsylvania-1st-summit-arena-at-cambria-county-war-memorial-2027-03-31-7-pm/concert/19038180",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002188,
         "url": "https://www.vividseats.com/skillet-tickets-johnstown-1st-summit-arena-at-cambria-county-war-memorial-3-31-2027/production/8002188",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -835,6 +1078,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411286",
+        "url": "https://www.ticketnetwork.com/en/p/8411286",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411286",
+        "url": "https://www.ticketliquidator.com/tickets/8411286/Skillet-tickets-Wed-Mar-31-2027-1st-Summit-Arena-at-Cambria-County-War-Memorial",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ApZkpdGkdP-qIA",
@@ -846,7 +1103,13 @@
         "start": "2026-12-11T05:00:00Z",
         "end": "2027-03-25T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411286",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411286/Skillet-tickets-Wed-Mar-31-2027-1st-Summit-Arena-at-Cambria-County-War-Memorial",
+    "organizer_names": [
+      "STAN LEVINSTONE PRESENTS"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-rochester-k7vgf_b5-in6g",
@@ -860,11 +1123,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "00006582E1A231F5",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-rochester-new-york-04-02-2027/event/00006582E1A231F5",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/rochester-new-york-kodak-center-2027-04-02-8-pm/concert/19039504",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-rochester-kodak-center-4-2-2027/production/8002216",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-rochester-new-york-04-02-2027/event/00006582E1A231F5",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -876,17 +1139,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19039504,
+        "url": "https://seatgeek.com/skillet-tickets/rochester-new-york-kodak-center-2027-04-02-8-pm/concert/19039504",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002216,
         "url": "https://www.vividseats.com/skillet-tickets-rochester-kodak-center-4-2-2027/production/8002216",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -895,11 +1158,32 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411289",
+        "url": "https://www.ticketnetwork.com/en/p/8411289",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411289",
+        "url": "https://www.ticketliquidator.com/tickets/8411289/Skillet-tickets-Fri-Apr-2-2027-Kodak-Center-Theater",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "k7vGF_b5-IN6g",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411289",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411289/Skillet-tickets-Fri-Apr-2-2027-Kodak-Center-Theater",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-reading-vv1aezkpvgkduflua",
@@ -913,11 +1197,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "02006581CD22BD89",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-reading-pennsylvania-04-03-2027/event/02006581CD22BD89",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/reading-pennsylvania-santander-arena-2027-04-03-7-pm/concert/19037912",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-reading-santander-arena-4-3-2027/production/8002218",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-reading-pennsylvania-04-03-2027/event/02006581CD22BD89",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -929,17 +1213,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037912,
+        "url": "https://seatgeek.com/skillet-tickets/reading-pennsylvania-santander-arena-2027-04-03-7-pm/concert/19037912",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002218,
         "url": "https://www.vividseats.com/skillet-tickets-reading-santander-arena-4-3-2027/production/8002218",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -948,6 +1232,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411290",
+        "url": "https://www.ticketnetwork.com/en/p/8411290",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411290",
+        "url": "https://www.ticketliquidator.com/tickets/8411290/Skillet-tickets-Sat-Apr-3-2027-Santander-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AeZkpvGkduFlUa",
@@ -959,7 +1257,14 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-28T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411290",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411290/Skillet-tickets-Sat-Apr-3-2027-Santander-Arena",
+    "organizer_names": [
+      "STAN LEVINSTONE PRESENTS"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-portland-vv177z_9gkddrn4z",
@@ -973,11 +1278,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "0100657EC3BEA578",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-portland-maine-04-06-2027/event/0100657EC3BEA578",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/portland-maine-state-theatre-portland-me-2027-04-06-7-pm/concert/19037748",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-portland-state-theatre-portland-4-6-2027--concerts-alternative/production/8002270",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-portland-maine-04-06-2027/event/0100657EC3BEA578",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -989,17 +1294,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037748,
+        "url": "https://seatgeek.com/skillet-tickets/portland-maine-state-theatre-portland-me-2027-04-06-7-pm/concert/19037748",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002270,
         "url": "https://www.vividseats.com/skillet-tickets-portland-state-theatre-portland-4-6-2027--concerts-alternative/production/8002270",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1008,6 +1313,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411294",
+        "url": "https://www.ticketnetwork.com/en/p/8411294",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411294",
+        "url": "https://www.ticketliquidator.com/tickets/8411294/Skillet-tickets-Tue-Apr-6-2027-State-Theatre-ME",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv177Z_9GkDdRn4z",
@@ -1019,7 +1338,10 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-03-31T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411294",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411294/Skillet-tickets-Tue-Apr-6-2027-State-Theatre-ME",
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-new-haven-z7r9jz1aaazzn",
@@ -1033,11 +1355,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAAzZN",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZN",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/new-haven-connecticut-college-street-music-hall-2027-04-07-7-pm/concert/19044674",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-new-haven-college-street-music-hall-4-7-2027/production/8007213",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAzZN",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1049,17 +1371,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19044674,
+        "url": "https://seatgeek.com/skillet-tickets/new-haven-connecticut-college-street-music-hall-2027-04-07-7-pm/concert/19044674",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8007213,
         "url": "https://www.vividseats.com/skillet-tickets-new-haven-college-street-music-hall-4-7-2027/production/8007213",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1068,11 +1390,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410414",
+        "url": "https://www.ticketnetwork.com/en/p/8410414",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410414",
+        "url": "https://www.ticketliquidator.com/tickets/8410414/Skillet-tickets-Wed-Apr-7-2027-College-Street-Music-Hall",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAzZN",
     "timezone": "America/New_York",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410414",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410414/Skillet-tickets-Wed-Apr-7-2027-College-Street-Music-Hall",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-nashville-g5viz_bkdgnmv",
@@ -1086,11 +1425,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "1B006581BB32AB81",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-nashville-tennessee-04-09-2027/event/1B006581BB32AB81",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/nashville-tennessee-the-truth-nashville-2027-04-09-7-pm/concert/19043718",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-nashville-the-truth-4-9-2027--concerts-alternative/production/8002296",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-nashville-tennessee-04-09-2027/event/1B006581BB32AB81",
-    "last_verified_at": null,
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1102,17 +1441,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19043718,
+        "url": "https://seatgeek.com/skillet-tickets/nashville-tennessee-the-truth-nashville-2027-04-09-7-pm/concert/19043718",
+        "verified": true,
+        "last_verified_at": "2026-12-30",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8002296,
         "url": "https://www.vividseats.com/skillet-tickets-nashville-the-truth-4-9-2027--concerts-alternative/production/8002296",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1121,6 +1460,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411295",
+        "url": "https://www.ticketnetwork.com/en/p/8411295",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411295",
+        "url": "https://www.ticketliquidator.com/tickets/8411295/Skillet-tickets-Fri-Apr-9-2027-The-Truth",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5viZ_bkDGnmv",
@@ -1136,13 +1489,15 @@
         "name": "VIP Packages Onsale",
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-04-03T03:00:00Z"
-      },
-      {
-        "name": "Ticketmaster Holiday Promo",
-        "start": "2026-12-14T16:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411295",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411295/Skillet-tickets-Fri-Apr-9-2027-The-Truth",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-spartanburg-g5evz_901-mig",
@@ -1156,11 +1511,11 @@
     "tour_name": "After The Storm Tour",
     "ticketmaster_event_id": "2D0065790A877B35",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-spartanburg-south-carolina-04-10-2027/event/2D0065790A877B35",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/spartanburg-south-carolina-the-hall-at-spartanburg-memorial-auditorium-2027-04-10-7-pm/concert/19037730",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-spartanburg-south-carolina-04-10-2027/event/2D0065790A877B35",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1172,11 +1527,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037730,
+        "url": "https://seatgeek.com/skillet-tickets/spartanburg-south-carolina-the-hall-at-spartanburg-memorial-auditorium-2027-04-10-7-pm/concert/19037730",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1191,6 +1546,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411296",
+        "url": "https://www.ticketnetwork.com/en/p/8411296",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411296",
+        "url": "https://www.ticketliquidator.com/tickets/8411296/Skillet-tickets-Sat-Apr-10-2027-The-Hall-at-Spartanburg-Memorial-Auditorium",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5eVZ_901-Mig",
@@ -1202,7 +1571,10 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-04-04T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411296",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411296/Skillet-tickets-Sat-Apr-10-2027-The-Hall-at-Spartanburg-Memorial-Auditorium",
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-birmingham-1aozkpdgkdhp4wx",
@@ -1216,11 +1588,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "20006583DB955CBE",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-birmingham-alabama-04-14-2027/event/20006583DB955CBE",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/birmingham-alabama-avondale-brewing-company-2027-04-14-6-pm/concert/19041392",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-birmingham-alabama-04-14-2027/event/20006583DB955CBE",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1232,11 +1604,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19041392,
+        "url": "https://seatgeek.com/skillet-tickets/birmingham-alabama-avondale-brewing-company-2027-04-14-6-pm/concert/19041392",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1251,6 +1623,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411297",
+        "url": "https://www.ticketnetwork.com/en/p/8411297",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411297",
+        "url": "https://www.ticketliquidator.com/tickets/8411297/Skillet-tickets-Wed-Apr-14-2027-Avondale-Brewing-Company",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1AOZkpdGkdhP4wX",
@@ -1262,7 +1648,14 @@
         "start": "2026-12-11T16:00:00Z",
         "end": "2027-04-08T03:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411297",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411297/Skillet-tickets-Wed-Apr-14-2027-Avondale-Brewing-Company",
+    "organizer_names": [
+      "RED MOUNTAIN ENTERTAINMENT",
+      "LIVE NATION MUSIC"
+    ],
+    "genre": "Rock"
   },
   {
     "id": "tm-skillet-2027-dothan-z7r9jz1aaam3b",
@@ -1276,11 +1669,11 @@
     "tour_name": "After the Storm Tour",
     "ticketmaster_event_id": "Z7r9jZ1AAAM3b",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM3b",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/dothan-alabama-dothan-civic-center-2027-04-16-7-pm/concert/19037067",
     "vividseats_url": "https://www.vividseats.com/skillet-tickets-dothan-dothan-civic-center-4-16-2027--concerts-alternative/production/8000898",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAM3b",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "needs_recheck",
     "provider_links": {
       "ticketmaster": {
@@ -1292,17 +1685,17 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037067,
+        "url": "https://seatgeek.com/skillet-tickets/dothan-alabama-dothan-civic-center-2027-04-16-7-pm/concert/19037067",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8000898,
         "url": "https://www.vividseats.com/skillet-tickets-dothan-dothan-civic-center-4-16-2027--concerts-alternative/production/8000898",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1311,11 +1704,28 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8410082",
+        "url": "https://www.ticketnetwork.com/en/p/8410082",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410082",
+        "url": "https://www.ticketliquidator.com/tickets/8410082/Skillet-tickets-Fri-Apr-16-2027-Dothan-Civic-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAAM3b",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8410082",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410082/Skillet-tickets-Fri-Apr-16-2027-Dothan-Civic-Center",
+    "genre": "Pop"
   },
   {
     "id": "tm-skillet-2027-atlanta-vvg1zz_9ykicnn",
@@ -1329,11 +1739,11 @@
     "tour_name": "",
     "ticketmaster_event_id": "0E00657C06A0E8EA",
     "ticketmaster_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-atlanta-georgia-04-18-2027/event/0E00657C06A0E8EA",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/skillet-tickets/atlanta-georgia-the-tabernacle-atlanta-2027-04-18-7-pm/concert/19037617",
     "vividseats_url": "",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/skillet-after-the-storm-tour-with-atlanta-georgia-04-18-2027/event/0E00657C06A0E8EA",
-    "last_verified_at": null,
+    "last_verified_at": "2026-12-31",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -1345,11 +1755,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 19037617,
+        "url": "https://seatgeek.com/skillet-tickets/atlanta-georgia-the-tabernacle-atlanta-2027-04-18-7-pm/concert/19037617",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": null,
@@ -1364,6 +1774,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8411298",
+        "url": "https://www.ticketnetwork.com/en/p/8411298",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8411298",
+        "url": "https://www.ticketliquidator.com/tickets/8411298/Skillet-tickets-Sun-Apr-18-2027-The-Tabernacle-GA",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1zZ_9YkICNn",
@@ -1380,6 +1804,13 @@
         "start": "2026-12-11T15:00:00Z",
         "end": "2027-04-16T02:00:00Z"
       }
-    ]
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8411298",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8411298/Skillet-tickets-Sun-Apr-18-2027-The-Tabernacle-GA",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 6,
+    "genre": "Rock"
   }
 ]

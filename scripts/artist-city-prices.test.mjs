@@ -1251,4 +1251,12 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(!/182/.test(page.description), `the search description agrees with the card (got ${page.description})`);
 }
 
+// A price guide applies the same rule to its cheapest date.
+{
+  const abroad = EVENTS.map((event) => ({ ...event, country: "United Kingdom" }));
+  const page = await render(`/artists/${ARTIST.slug}/ticket-prices`, { events: abroad });
+  const card = text((page.main.match(/<section class="cheap[\s\S]*?<\/section>/) || [])[0] || "");
+  assert(page.status === 200 && /USD 210/.test(card) && !/USD 1(45|82)/.test(card) && /Vivid Seats prices outside the US and Canada are left out/.test(card), `the guide names the cheapest comparable date and says what is left out (got ${page.status} ${card.slice(0, 300)})`);
+}
+
 console.log(`artist-city-prices: ${passed} checks passed`);

@@ -3934,7 +3934,8 @@ function isUkOrIreland(country) {
 // as that date's own button (owner decision 2026-10-30), in the artist page's
 // ticket-card style.
 function renderPriceGuideCheapestHtml(artist, rows, { showsById, eventLinkFor }) {
-  const picks = cheapestAcrossDates(rows).slice(0, 2);
+  const ranked = rankableRows(rows);
+  const picks = cheapestAcrossDates(ranked).slice(0, 2);
   if (!picks.length) return "";
   const showOf = (row) => showsById.get(row.showId) || {};
   const placeOf = (row) => [row.venue || showOf(row).venue, showOf(row).city].filter(Boolean).join(", ");
@@ -3967,9 +3968,11 @@ function renderPriceGuideCheapestHtml(artist, rows, { showsById, eventLinkFor })
     const when = formatShowDateServer(pick.row.datetimeISO, pick.row.timezone);
     extra.push(`<li><p>${escapeHtml(label)} <b>${escapeHtml(when)}</b>${escapeHtml(`, ${placeOf(pick.row)}`)}. ${checkedTimeHtml(pick.lane.fetchedAt, formatServerSnapshotTime(pick.lane.fetchedAt), true)}.</p>${buttonFor(pick, {})}</li>`);
   };
-  addLine("Cheapest in the US and Canada:", cheapestAcrossDates(rows.filter((item) => isUsOrCanada(showOf(item).country)))[0]);
+  addLine("Cheapest in the US and Canada:", cheapestAcrossDates(ranked.filter((item) => isUsOrCanada(showOf(item).country)))[0]);
   if (picks[1]) addLine(`Cheapest listed in ${picks[1].currency}:`, picks[1]);
   const smallerStubhub = STUBHUB_FEE_TEST && lane.provider !== STUBHUB_SLUG && rows.some((item) => item.currency === lane.currency && item.lanes.some((other) => other.provider === STUBHUB_SLUG && other.price < lane.price));
+  const vividLeftOut = ranked.length < rows.length
+    || rows.some((item) => item.currency === lane.currency && item.comparable.length < item.lanes.length && item.lanes[0].price < lane.price);
   return `<section class="cheap price-cheapest" aria-labelledby="priceGuideCheapestTitle"><div><h2 id="priceGuideCheapestTitle">${escapeHtml(
     `Cheapest ${artist.name} tickets`
   )}</h2><p class="cheap-price">${priceFigureHtml(amount)}</p><p class="cheap-where"><strong>${escapeHtml(date)}</strong>${place ? `, ${escapeHtml(place)}` : ""}</p><p class="cheap-basis">on ${escapeHtml(
@@ -3978,7 +3981,7 @@ function renderPriceGuideCheapestHtml(artist, rows, { showsById, eventLinkFor })
     heroLabel: true,
     dateLabel: [date, showOf(row).city].filter(Boolean).join(" \u00b7 ")
   })}<a class="cheap-compare" href="${escapeAttr(compareHref)}">Compare sellers for this show<span class="sr-only">: ${escapeHtml([artist.name, place, date].filter(Boolean).join(", "))}</span></a><p class="cheap-basis">${escapeHtml(
-    `Lowest of ${lead.pricedDates} priced dates on the ticket sites this page checks, not every site.${smallerStubhub ? " StubHub's lower figures are before fees, about 27% more when we checked on 21 Dec." : ""}`
+    `Lowest of ${lead.pricedDates} priced dates on the ticket sites this page checks, not every site.${smallerStubhub ? " StubHub's lower figures are before fees, about 27% more when we checked on 21 Dec." : ""}${vividLeftOut ? " Vivid Seats prices outside the US and Canada are left out: its fees there aren't confirmed." : ""}`
   )}</p></div>${extra.length ? `<ul class="cheap-regions">${extra.join("")}</ul>` : ""}</section>`;
 }
 
@@ -4247,8 +4250,9 @@ function renderCityReportLinkHtml(artist, report, upcomingCount = null) {
 // priced in a currency to render that currency's table.
 function renderPriceGuideCityRanking(artist, guide, rowById) {
   const byCurrency = new Map();
+  const ranked = new Set(rankableRows([...rowById.values()]));
   for (const city of guide.cities) {
-    const priced = city.shows.map((show) => rowById.get(show.id)).filter((row) => row?.lowest);
+    const priced = city.shows.map((show) => rowById.get(show.id)).filter((row) => row?.lowest && ranked.has(row));
     if (!priced.length) continue;
     // One currency per city so a city is never compared across currencies.
     const best = priced.reduce((a, b) => (comparablePrice(b.lowest.provider, b.lowest.price) < comparablePrice(a.lowest.provider, a.lowest.price) ? b : a));
@@ -4398,7 +4402,8 @@ function derivePriceGuideView(route, events, env) {
   );
   const priceAnswer = deriveCityDatePrices(shows, {
     ctaSpecsFor: (show) => specsById.get(show.id) || [],
-    wasChecked: pricesWereChecked
+    wasChecked: pricesWereChecked,
+    leaveOutVividNonUs: true
   });
   const rowById = new Map(priceAnswer.rows.map((row) => [row.showId, row]));
 

@@ -113,7 +113,7 @@ export const GUIDE_ROUTES = {
     fullContent: true,
     comparisonProviders: ["ticketmaster","seatgeek"],
     datePublished: "2026-06-11",
-    lastmod: "2026-12-29"
+    lastmod: "2027-01-02"
   },
   "/guides/concert-ticket-fees-explained": {
     title: "Concert Ticket Fees Explained: What to Check",

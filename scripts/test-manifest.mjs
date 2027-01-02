@@ -126,6 +126,8 @@ export const STEPS = [
   { id: "test:onsale-snapshot",                   lane: "quick",  run: "npm run test:onsale-snapshot" },
   { id: "test:press-pitch-rules",                 lane: "quick",  run: "npm run test:press-pitch-rules" },
   { id: "figures:check",                          lane: "quick",  run: "npm run figures:check" },
+  { id: "test:index-hub",                         lane: "quick",  run: "npm run test:index-hub" },
+  { id: "index-hub:check",                        lane: "quick",  run: "npm run index-hub:check" },
   { id: "test:price-movers",                      lane: "quick",  run: "npm run test:price-movers" },
   { id: "test:feeds",                             lane: "quick",  run: "npm run test:feeds" },
   { id: "test:tour-news",                         lane: "quick",  run: "npm run test:tour-news" },

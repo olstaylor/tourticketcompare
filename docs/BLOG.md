@@ -230,6 +230,13 @@ and `--base-rows` replay saved results. Run it from the `US Tour Price Index`
 workflow (dispatch only; opens a draft PR, never auto-merged). Re-run on the
 publish day: the figures must be from that week.
 
+`npm run index-hub:build` writes the lasting page `/blog/us-tour-price-index`, its
+SVG charts (`public/downloads/charts/`) and two CSV downloads (by month, by tour)
+from the `figures.json` of every **published** edition: no database, no new
+numbers, summary figures only (never listings, per-date prices or history).
+`index-hub:check` runs in CI. After an edition is published, re-run the build and
+commit its output in the same PR; the edition pages themselves are still never rewritten.
+
 ### Data & Insights engine: artist city research
 
 `npm run stories:build -- --story artist-cities --artist <slug>` is the first

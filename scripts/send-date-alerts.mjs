@@ -397,48 +397,93 @@ async function run(options) {
   if (!batch.length) return;
 
   const runId = `${new Date().toISOString()}-${randomBytes(4).toString("hex")}`;
-  const claimedAt = new Date().toISOString();
-  // Claim every alert in this batch. A previously failed row is re-claimed; a
-  // sent or still-claimed row is left alone and so is not in the result.
-  await runD1(
-    batch.map(
-      (alert) => `INSERT INTO email_alert_sends (email, artist_slug, alert_kind, status, run_id, unsubscribe_token, claimed_at)
+  const claim = async (chunk) => {
+    const claimedAt = new Date().toISOString();
+    // A previously failed row is re-claimed; a sent or still-claimed row is left
+    // alone and so is not in the result.
+    await runD1(
+      chunk.map(
+        (alert) => `INSERT INTO email_alert_sends (email, artist_slug, alert_kind, status, run_id, unsubscribe_token, claimed_at)
 VALUES (${sqlString(alert.email)}, ${sqlString(alert.artist.slug)}, ${sqlString(DATE_ALERT_KIND)}, 'claimed', ${sqlString(runId)}, ${sqlString(randomBytes(24).toString("hex"))}, ${sqlString(claimedAt)})
 ON CONFLICT(email, artist_slug, alert_kind) DO UPDATE SET status = 'claimed', run_id = excluded.run_id, claimed_at = excluded.claimed_at, error = NULL
 WHERE email_alert_sends.status = 'failed'`
-    ),
+      ),
+      options
+    );
+    const [claimed] = await runD1(
+      [`SELECT email, artist_slug, unsubscribe_token FROM email_alert_sends WHERE run_id = ${sqlString(runId)} AND status = 'claimed'`],
+      options
+    );
+    return new Map(claimed.map((row) => [alertKey({ email: row.email, artist: { slug: row.artist_slug } }), row.unsubscribe_token]));
+  };
+  const send = (alert, token) => sendEmail(
+    config,
+    alert.email,
+    buildEmail({ artist: alert.artist, dates: alert.dates, token, postalAddress: config.postalAddress }),
+    `ttc-date-alert-${token}`
+  );
+  const record = (results) => runD1(
+    results.map(({ alert, messageId, error }) => {
+      const where = `WHERE email = ${sqlString(alert.email)} AND artist_slug = ${sqlString(alert.artist.slug)} AND alert_kind = ${sqlString(DATE_ALERT_KIND)} AND run_id = ${sqlString(runId)}`;
+      return error
+        ? `UPDATE email_alert_sends SET status = 'failed', error = ${sqlString(error.slice(0, 300))} ${where}`
+        : `UPDATE email_alert_sends SET status = 'sent', sent_at = ${sqlString(new Date().toISOString())}, provider_message_id = ${sqlString(messageId)} ${where}`;
+    }),
     options
   );
-  const [claimed] = await runD1(
-    [`SELECT email, artist_slug, unsubscribe_token FROM email_alert_sends WHERE run_id = ${sqlString(runId)} AND status = 'claimed'`],
-    options
-  );
-  const claimedKeys = new Map(claimed.map((row) => [`${row.email}|${row.artist_slug}`, row.unsubscribe_token]));
 
+  const { sent, failed, quotaReached } = await deliverAlerts(batch, { claim, send, record });
+  console.log(`Sent ${sent}, failed ${failed}.`);
+  if (quotaReached) console.log(`The email plan's quota is used up: ${batch.length - sent} still due, and a later run sends them.`);
+  if (failed) process.exitCode = 1;
+}
+
+// ── Delivery ───────────────────────────────────────────────────────────────
+
+const CHUNK_SIZE = 25;
+
+export function alertKey(alert) {
+  return `${alert.email}|${alert.artist.slug}`;
+}
+
+// Claim, send and record a few at a time. One database command for hundreds of
+// rows is too long for the system to start, and a run cut off part-way leaves at
+// most one chunk claimed (claimed rows are never resent).
+export async function deliverAlerts(batch, { claim, send, record, chunkSize = CHUNK_SIZE }) {
   let sent = 0;
   let failed = 0;
-  for (const alert of batch) {
-    const token = claimedKeys.get(`${alert.email}|${alert.artist.slug}`);
-    if (!isUnsubscribeToken(token)) continue;
-    const where = `WHERE email = ${sqlString(alert.email)} AND artist_slug = ${sqlString(alert.artist.slug)} AND alert_kind = ${sqlString(DATE_ALERT_KIND)} AND run_id = ${sqlString(runId)}`;
-    try {
-      const message = buildEmail({ artist: alert.artist, dates: alert.dates, token, postalAddress: config.postalAddress });
-      const messageId = await sendEmail(config, alert.email, message, `ttc-date-alert-${token}`);
-      await runD1([`UPDATE email_alert_sends SET status = 'sent', sent_at = ${sqlString(new Date().toISOString())}, provider_message_id = ${sqlString(messageId)} ${where}`], options);
-      sent += 1;
-    } catch (error) {
-      failed += 1;
-      console.error(`Alert for ${alert.artist.slug} failed: ${error.message}`);
-      await runD1([`UPDATE email_alert_sends SET status = 'failed', error = ${sqlString(String(error.message).slice(0, 300))} ${where}`], options).catch(() => {});
+  let quotaReached = false;
+  for (let at = 0; at < batch.length && !quotaReached; at += chunkSize) {
+    const chunk = batch.slice(at, at + chunkSize);
+    const claimed = await claim(chunk);
+    const results = [];
+    for (const alert of chunk) {
+      const token = claimed.get(alertKey(alert));
+      if (!isUnsubscribeToken(token)) continue;
+      // After a quota refusal the rest of the chunk is released, not tried.
+      if (quotaReached) {
+        failed += 1;
+        results.push({ alert, error: "email quota reached before sending" });
+        continue;
+      }
+      try {
+        results.push({ alert, messageId: await send(alert, token) });
+        sent += 1;
+      } catch (error) {
+        failed += 1;
+        quotaReached = /quota/i.test(error.message);
+        console.error(`Alert for ${alert.artist.slug} failed: ${error.message}`);
+        results.push({ alert, error: String(error.message) });
+      }
     }
+    if (results.length) await record(results);
   }
-  console.log(`Sent ${sent}, failed ${failed}.`);
-  if (failed) process.exitCode = 1;
+  return { sent, failed, quotaReached };
 }
 
 // ── Self-test ──────────────────────────────────────────────────────────────
 
-function selfTest() {
+async function selfTest() {
   const now = Date.parse("2026-10-02T12:00:00Z");
   const event = (overrides) => ({
     id: "e",
@@ -521,6 +566,26 @@ function selfTest() {
   assert.equal(parseArgs([]).mode, "preview");
   assert.throws(() => parseArgs(["--mode", "test"]), /--test-to/);
   assert.throws(() => parseArgs(["--mode", "blast"]), /Unknown --mode/);
+  // Hundreds of sign-ups: one command for all of them is too long for the
+  // system to start (E2BIG), and the free email plan stops at 100 a day.
+  const crowd = Array.from({ length: 60 }, (_, i) => ({ email: `fan${i}@x.test`, artist: { slug: "beyonce" } }));
+  const fakes = (quota) => {
+    const log = { claims: [], status: new Map(), attempts: 0 };
+    return {
+      log,
+      claim: async (chunk) => { log.claims.push(chunk.length); return new Map(chunk.map((a) => [alertKey(a), "a".repeat(48)])); },
+      send: async () => { log.attempts += 1; if (log.attempts > quota) throw new Error("Resend returned 429: You have reached your daily email sending quota."); return "id"; },
+      record: async (results) => { for (const r of results) log.status.set(alertKey(r.alert), r.error ? "failed" : "sent"); }
+    };
+  };
+  const all = fakes(1000);
+  assert.deepEqual(await deliverAlerts(crowd, all), { sent: 60, failed: 0, quotaReached: false });
+  assert.deepEqual(all.log.claims, [25, 25, 10], "claimed in small groups");
+  const capped = fakes(30);
+  assert.deepEqual(await deliverAlerts(crowd, capped), { sent: 30, failed: 20, quotaReached: true });
+  assert.deepEqual(capped.log.claims, [25, 25], "nothing more is claimed once the quota is reached");
+  assert.equal(capped.log.attempts, 31, "no further sends are tried");
+  assert.ok([...capped.log.status.values()].filter((v) => v === "failed").length === 20, "claimed but unsent alerts stay due");
   console.log("send-date-alerts self-test passed");
 }
 
@@ -529,7 +594,7 @@ if (isMain) {
   try {
     const options = parseArgs(process.argv.slice(2));
     if (options.help) console.log(usage());
-    else if (options.selfTest) selfTest();
+    else if (options.selfTest) await selfTest();
     else await run(options);
   } catch (error) {
     console.error(error.message);

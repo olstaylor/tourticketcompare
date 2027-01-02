@@ -30,7 +30,7 @@
         "event_id": 18362997,
         "url": "https://seatgeek.com/travis-tritt-tickets/nashville-tennessee-ryman-auditorium-2027-03-12-8-pm/concert/18362997",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -170,7 +170,7 @@
         "event_id": 18105539,
         "url": "https://seatgeek.com/travis-tritt-tickets/macon-georgia-macon-city-auditorium-2027-04-22-7-30-pm/concert/18105539",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1245,7 +1245,7 @@
         "event_id": 18758681,
         "url": "https://seatgeek.com/travis-tritt-tickets/jacksonville-florida-florida-theatre-jacksonville-2027-03-10-7-30-pm/concert/18758681",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1315,7 +1315,7 @@
         "event_id": 18758679,
         "url": "https://seatgeek.com/travis-tritt-tickets/fort-worth-texas-billy-bob-s-texas-2027-03-19-10-pm/concert/18758679",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1526,7 +1526,7 @@
         "event_id": 18758682,
         "url": "https://seatgeek.com/travis-tritt-tickets/senatobia-mississippi-heindl-center-for-performing-arts-2027-04-17-7-30-pm/concert/18758682",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -1577,7 +1577,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAA3Gz",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3Gz",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/travis-tritt-tickets/renfro-valley-kentucky-new-barn-2027-05-28-8-pm/concert/18758687",
     "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-mount-vernon-new-barn-theatre-5-28-2027/production/7846792",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA3Gz",
@@ -1593,11 +1593,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18758687,
+        "url": "https://seatgeek.com/travis-tritt-tickets/renfro-valley-kentucky-new-barn-2027-05-28-8-pm/concert/18758687",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7846792,
@@ -1647,7 +1647,7 @@
     "tour_name": "",
     "ticketmaster_event_id": "Z7r9jZ1AAk4FM",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4FM",
-    "seatgeek_url": "",
+    "seatgeek_url": "https://seatgeek.com/travis-tritt-tickets/renfro-valley-kentucky-new-barn-2027-05-29-8-pm/concert/18758689",
     "vividseats_url": "https://www.vividseats.com/travis-tritt-tickets-mount-vernon-new-barn-theatre-5-29-2027/production/7851112",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4FM",
@@ -1663,11 +1663,11 @@
         "availability_status": "not_checked"
       },
       "seatgeek": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 18758689,
+        "url": "https://seatgeek.com/travis-tritt-tickets/renfro-valley-kentucky-new-barn-2027-05-29-8-pm/concert/18758689",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7851112,

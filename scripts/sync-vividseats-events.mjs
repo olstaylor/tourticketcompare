@@ -57,6 +57,7 @@
 //          --json, --log-path <path>
 
 import { writeEventShards } from "./lib/event-shards.mjs";
+import { cityMatches as sharedCityMatches, venueTokensMatch } from "./sync-impact-marketplace-events.mjs";
 import fs from "node:fs/promises";
 import { execFile } from "node:child_process";
 import path from "node:path";
@@ -192,18 +193,6 @@ function parseProductionSlug(url) {
 // marketplace matchers so all four agree on which night an event is.
 // `eventInstantMs`, `eventLocalDate` and `localDatesEqual` are imported above.
 
-const METRO_PAIRS = new Set([
-  "new york|east rutherford", "east rutherford|new york",
-  "los angeles|inglewood", "inglewood|los angeles",
-  "san francisco|santa clara", "santa clara|san francisco",
-  "dallas|arlington", "arlington|dallas",
-  "miami|miami gardens", "miami gardens|miami",
-  "boston|foxborough", "foxborough|boston",
-  "phoenix|glendale", "glendale|phoenix",
-  "washington|landover", "landover|washington",
-  "belmont park|elmont", "elmont|belmont park"
-]);
-
 function textTokens(value) {
   return normalizeText(value).split(" ").filter((token) => token.length > 1);
 }
@@ -225,16 +214,9 @@ function containsNormalized(haystack, needle) {
   return Boolean(n.trim()) && h.includes(n);
 }
 
+// Town names come from the table the resale-catalog sync uses, so one venue has one set of towns everywhere.
 function cityMatchesSlug(eventCity, locationBlob) {
-  const cityNorm = normalizeText(eventCity);
-  if (!cityNorm) return false;
-  if (containsNormalized(locationBlob, eventCity)) return true;
-  const blobNorm = normalizeText(locationBlob);
-  for (const pair of METRO_PAIRS) {
-    const [a, b] = pair.split("|");
-    if (a === cityNorm && containsNormalized(blobNorm, b)) return true;
-  }
-  return false;
+  return Boolean(normalizeText(eventCity)) && sharedCityMatches(locationBlob, eventCity);
 }
 
 // The slug is "<city>-<venue>-<date>--<category>"; strip a leading city
@@ -258,7 +240,9 @@ function venueMatchesSlug(eventVenue, locationBlob, eventCity) {
   const remainder = stripCityFromBlob(locationBlob, eventCity);
   if (!remainder) return false;
   if (containsNormalized(remainder, local)) return true;
-  return diceSimilarity(remainder, local) >= 0.5;
+  if (diceSimilarity(remainder, local) >= 0.5) return true;
+  // "Amphitheater" against "Amphitheatre - MO": every distinctive word of the venue must be in the slug.
+  return venueTokensMatch(remainder, local, eventCity);
 }
 
 // Evaluate one Marketplace Products catalog item (already parsed into a
@@ -764,6 +748,10 @@ function selfTest() {
   // City / venue slug matching
   assert("exact city contained in blob matches", cityMatchesSlug("Nashville", "nashville-bridgestone-arena-7-9-2026--floor"));
   assert("missing city fails safe", !cityMatchesSlug("", "nashville-bridgestone-arena-7-9-2026--floor"));
+  assert("a venue filed under its own town matches", cityMatchesSlug("Queens", "flushing-citi-field-7-16-2027--concerts"));
+  assert("Saint and St. are one city", cityMatchesSlug("Saint Louis", "st-louis-chaifetz-arena-7-29-2027"));
+  assert("amphitheater spelling variance matches", venueMatchesSlug("Hollywood Casino Amphitheater", "maryland-heights-hollywood-casino-amphitheatre-mo-6-8-2027--concerts-rock", "Maryland Heights"));
+  assert("a different venue in the same town is still rejected", !venueMatchesSlug("Hollywood Casino Amphitheater", "maryland-heights-saint-louis-music-park-6-8-2027--concerts-rock", "Maryland Heights"));
   assert("wrong city rejected", !cityMatchesSlug("Reno", "nashville-bridgestone-arena-7-9-2026--floor"));
   assert(
     "metro city accepted",

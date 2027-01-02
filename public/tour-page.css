@@ -544,6 +544,7 @@ body .article-page .reading-body .guide-provider-pair-card h3 { margin: 0; }
 .article-page .guide-provider-pair-actions .button { min-height: 48px; padding: 6px 10px; border-radius: 10px; font-size: .95rem; }
 @media (min-width: 641px) { .article-page .table-wordy :is(th, td):first-child { min-width: 8.5em; overflow-wrap: normal; } }
 .onsale-page .home-next-dates .price-answer-table-wrap, .onsale-page .home-next-dates table { margin: 0; }
+.onsale-page .home-next-dates :is(.price-answer-price, .price-answer-asof, .provider-cta-price, .provider-cta-check, .provider-cta-value) { font-family: inherit; }
 .onsale-page .home-next-dates .price-disclosure { margin: 8px 0 0; }
 .onsale-page .home-next-dates .money-disclosure { margin: 0; }
 .onsale-page .home-next-dates :is(th, td) { font-size: .95rem; }

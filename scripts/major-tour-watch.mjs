@@ -34,7 +34,8 @@ export const RETRY_HOURS = 3;
 export const COVERED_MIN_ARENAS = 3;
 // The screen needs 8 dates of the act's own (D3); fewer is not worth a run yet.
 const MIN_TM_DATES = 8;
-const MAX_ACTS = 8;
+// Ticketmaster questions per check, counted after acts that have had their tries are set aside.
+const MAX_QUESTIONS = 8;
 const MAX_PAGES = 45;
 const LANES = { uncovered: "auto-promote.yml", covered: "tm-new-shows-pr.yml" };
 
@@ -73,7 +74,7 @@ export function findBursts(fresh, { identities, artists, events, denylist }) {
   const covered = [...legs.values()].filter((l) => l.stadium || l.dates.size >= COVERED_MIN_ARENAS).map((l) => ({ ...l, dates: [...l.dates].sort() }));
   const uncovered = majorTours(fresh, { identities, artists, denylist, confirmed: false })
     .map((t) => ({ kind: "uncovered", tag: String(t.seatgeek_performer_id), name: t.name, dates: t.stadium_date ? [t.stadium_date] : [], stadium: t.stadiums > 0 }));
-  return [...uncovered, ...covered].slice(0, MAX_ACTS);
+  return [...uncovered, ...covered];
 }
 
 /** Ticketmaster's own local dates for the act as first-billed attraction; null when it could not be read. */
@@ -146,6 +147,7 @@ async function main() {
   console.log(`${fresh.length} US concerts listed on SeatGeek in the last ${WINDOW_HOURS} hours; ${bursts.length} major tour(s) not on the site.`);
   const runs = {};
   const ready = [];
+  let asked = 0;
   for (const burst of bursts) {
     const lane = LANES[burst.kind];
     if (dispatch) {
@@ -153,6 +155,8 @@ async function main() {
       const why = standDown(runs[lane], burst.tag, now);
       if (why) { console.log(`  ${burst.name}: ${why}`); continue; }
     }
+    if (asked >= MAX_QUESTIONS) { console.log(`  ${burst.name}: left for the next check`); continue; }
+    asked += 1;
     const dates = await ticketmasterDates(burst);
     const verdict = !dates ? "Ticketmaster could not be read" : isListed(burst, dates) ? "on Ticketmaster" : "not on Ticketmaster yet";
     console.log(`  ${burst.name} (${burst.kind}): ${verdict}`);
@@ -184,6 +188,7 @@ async function selfTest() {
   check(found(leg(1, "U2", 3)) === "covered:u2" && found(leg(1, "U2", 2)) === "" && found([show(1, "U2", 1, { venue: bowl })]) === "covered:u2", "a covered act needs three arena dates or a stadium");
   check(found(leg(1, "U2", 3), { events: [{ artist_slug: "u2", datetime_iso: "2027-07-02T23:00:00Z", timezone: "America/New_York" }] }) === "", "dates already on the site do not count");
   check(found(leg(1, "U2", 5), { identities: [{ ...ctx.identities[0], sync_enabled: false }] }) === "", "a covered act with its sync switched off is left alone");
+  check(findBursts(Array.from({ length: 12 }, (_, i) => leg(20 + i, `Act ${i}`, 10)).flat(), ctx).length === 12, "a busy day keeps every act, so held ones cannot crowd out a new one");
   const [creed] = findBursts(leg(2, "Creed", 10), ctx);
   const [u2] = findBursts(leg(1, "U2", 3), ctx);
   const tm = (name, localDate, id = "K9") => ({ dates: { start: { localDate } }, _embedded: { attractions: [{ id, name }] } });

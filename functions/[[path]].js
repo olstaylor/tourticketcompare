@@ -8413,7 +8413,7 @@ function renderNightListHtml(artist, shows, rows, options) {
 function renderCityNightListHtml(artist, shows, rows, { isIndexableArtist, availability, eventLinkFor, bestShowId: leadShowId = "" }) {
   const rowById = new Map(rows.map((row) => [row.showId, row]));
   const priced = rows.filter((row) => row.claim);
-  const bestShowId = priced.length > 1 ? leadShowId : "";
+  const bestShowId = rankableRows(priced).length > 1 ? leadShowId : "";
   const groups = groupNights(shows);
   const venueRuns = venueRunIndex(shows);
   const withYear = nightsSpanYears(shows);
@@ -8963,9 +8963,11 @@ function startingPriceMetaDescription(route, events, env) {
   // the cheapest of the tour: the same date the page's "The soonest" line
   // names. Artist-city and event snippets keep quoting their own date only.
   const row = route.type === "artist" ? rows.find((candidate) => candidate.checked && candidate.lowest) : rows[0];
-  if (!row?.checked || !row.lowest) {
-    // A multi-date city whose first date has no price can still name its
-    // cheapest priced date, as the page's own "Cheapest" panel does.
+  const unranked = route.type === "artist-city" && row && !rankableRows(rows).includes(row);
+  if (!row?.checked || !row.lowest || unranked) {
+    // A multi-date city whose first date has no price, or only a Vivid Seats
+    // price the page's card leaves out, can still name its cheapest priced
+    // date, as the page's own "Cheapest" panel does.
     if (route.type === "artist-city") {
       return artistCityCheapestSnippetCandidates(route, shows, rows)
         .find((candidate) => candidate.length <= META_DESCRIPTION_LENGTH_LIMIT) || "";

@@ -1232,6 +1232,9 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(page.status === 200 && /USD 210/.test(card) && !/USD 182/.test(card), `the card names the cheapest comparable seller (got ${page.status} ${card.slice(0, 300)})`);
   assert(/Vivid Seats prices outside the US and Canada are left out/.test(card), "and says a lower Vivid Seats price is left out");
   assert(!/182/.test(page.description), `the search description agrees with the card (got ${page.description})`);
+  const first = await render(cityPath, { events: abroad, priceRows: PRICE_ROWS.filter((row) => !(row.event_id === RUN_A.id && row.provider === "ticketnetwork")) });
+  const firstCard = text((first.main.match(/<section class="cheap[\s\S]*?<\/section>/) || [])[0] || "");
+  assert(/Price we found USD 240/.test(firstCard) && !/182/.test(first.description) && !/<small>Cheapest<\/small>/.test(first.main), `a first date priced by Vivid Seats alone is not quoted against the card (got ${first.description} | ${firstCard.slice(0, 120)})`);
 }
 
 console.log(`artist-city-prices: ${passed} checks passed`);

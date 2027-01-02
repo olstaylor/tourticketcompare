@@ -549858,5 +549858,694 @@
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8238122",
     "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8238122/Pablo-Alboran-tickets-Sun-Feb-21-2027-Texas-Trust-CU-Theatre-at-Grand-Prairie",
     "genre": "World"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-arlington-z7r9jz1aak4ao",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera Mexican Concert w/ Regios 360",
+    "city": "Arlington",
+    "country": "United States Of America",
+    "venue": "Rio Bravo Arlington",
+    "datetime_iso": "2027-01-18T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4aO",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4aO",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/arlington-texas-rio-bravo-arlington-2027-01-17-10-pm/concert/18857801",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4aO",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4aO",
+        "discovery_event_id": "Z7r9jZ1AAk4aO",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4aO",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4aO",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-ontario-vv1aazkfugkdnkx7x",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera, Banda Machos, Montez de Durango",
+    "city": "Ontario",
+    "country": "United States Of America",
+    "venue": "Toyota Arena",
+    "datetime_iso": "2027-02-06T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "09006536E34FE13E",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-ontario-california-02-05-2027/event/09006536E34FE13E",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/ontario-california-toyota-arena-ontario-2027-02-05-7-pm/concert/18617586",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-ontario-california-02-05-2027/event/09006536E34FE13E",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "09006536E34FE13E",
+        "discovery_event_id": "vv1AaZkfUGkdNKX7X",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-ontario-california-02-05-2027/event/09006536E34FE13E",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1AaZkfUGkdNKX7X",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-glendale-1av0z_3gkrqrnna",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera, Banda Machos, Montez de Durango",
+    "city": "Glendale",
+    "country": "United States Of America",
+    "venue": "Desert Diamond Arena",
+    "datetime_iso": "2027-02-07T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1900652BDDBEA8C9",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-glendale-arizona-02-06-2027/event/1900652BDDBEA8C9",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/glendale-arizona-desert-diamond-arena-2027-02-06-7-pm/concert/18590098",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-glendale-arizona-02-06-2027/event/1900652BDDBEA8C9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1900652BDDBEA8C9",
+        "discovery_event_id": "1Av0Z_3GkRqRnNa",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-glendale-arizona-02-06-2027/event/1900652BDDBEA8C9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1Av0Z_3GkRqRnNa",
+    "timezone": "America/Phoenix",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-el-paso-vvg1yz_91lyujg",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera - Amor Y Exitos",
+    "city": "El Paso",
+    "country": "United States Of America",
+    "venue": "Abraham Chavez Theatre",
+    "datetime_iso": "2027-02-08T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0C0065729FE7698C",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-amor-y-exitos-el-paso-texas-02-07-2027/event/0C0065729FE7698C",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/el-paso-texas-abraham-chavez-theatre-2027-02-07-7-pm/concert/18793057",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-amor-y-exitos-el-paso-texas-02-07-2027/event/0C0065729FE7698C",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0C0065729FE7698C",
+        "discovery_event_id": "vvG1YZ_91LyUJG",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-amor-y-exitos-el-paso-texas-02-07-2027/event/0C0065729FE7698C",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1YZ_91LyUJG",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-reno-1a9zk4zgkdd4mg2",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera, Banda Machos, Montez de Durango",
+    "city": "Reno",
+    "country": "United States Of America",
+    "venue": "Reno Events Center",
+    "datetime_iso": "2027-02-13T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "17006578FB56ED4F",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-reno-nevada-02-12-2027/event/17006578FB56ED4F",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/reno-nevada-reno-events-center-2027-02-12-7-pm/concert/18995957",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-reno-nevada-02-12-2027/event/17006578FB56ED4F",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "17006578FB56ED4F",
+        "discovery_event_id": "1A9Zk4zGkdD4mg2",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-reno-nevada-02-12-2027/event/17006578FB56ED4F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "1A9Zk4zGkdD4mg2",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-pasco-z7r9jz1aak4g9",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera Mexican Concert w/ Banda Machos",
+    "city": "Pasco",
+    "country": "United States Of America",
+    "venue": "HAPO Center",
+    "datetime_iso": "2027-02-14T03:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4G9",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4G9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4G9",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4G9",
+        "discovery_event_id": "Z7r9jZ1AAk4G9",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4G9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4G9",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-bellevue-z7r9jz1aak4a9",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera Mexican Concert w/ Banda Machos",
+    "city": "Bellevue",
+    "country": "United States Of America",
+    "venue": "Meydenbauer Center",
+    "datetime_iso": "2027-02-15T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4a9",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4a9",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4a9",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4a9",
+        "discovery_event_id": "Z7r9jZ1AAk4a9",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4a9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4a9",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-inglewood-vvg1iz_4vcegci",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera",
+    "city": "Inglewood",
+    "country": "United States Of America",
+    "venue": "YouTube Theater",
+    "datetime_iso": "2027-02-20T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0A00655D2D08C3AC",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/inglewood-california-youtube-theater-2027-02-19-8-pm/concert/18739190",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0A00655D2D08C3AC",
+        "discovery_event_id": "vvG1IZ_4VceGCi",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1IZ_4VceGCi",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-salt-lake-city-z7r9jz1aak4_y",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera Mexican Concert w/ Banda Machos",
+    "city": "Salt Lake City",
+    "country": "United States Of America",
+    "venue": "801 Event Center",
+    "datetime_iso": "2027-02-21T02:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAk4_Y",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4_Y",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4_Y",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAk4_Y",
+        "discovery_event_id": "Z7r9jZ1AAk4_Y",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk4_Y",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4_Y",
+    "timezone": "America/Denver",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-stockton-g5vyz_96q161x",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera",
+    "city": "Stockton",
+    "country": "United States Of America",
+    "venue": "Bob Hope Theatre",
+    "datetime_iso": "2027-02-22T04:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "1C006571DA2872A2",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-stockton-california-02-21-2027/event/1C006571DA2872A2",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/stockton-california-bob-hope-theatre-2027-02-21-8-pm/concert/18803363",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-stockton-california-02-21-2027/event/1C006571DA2872A2",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "1C006571DA2872A2",
+        "discovery_event_id": "G5vYZ_96Q161x",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-stockton-california-02-21-2027/event/1C006571DA2872A2",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5vYZ_96Q161x",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-carpentersville-z7r9jz1aakbam",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Mayo de Fiesta: Conjunto Primavera & Mas",
+    "city": "Carpentersville",
+    "country": "United States Of America",
+    "venue": "Carpenter Park",
+    "datetime_iso": "2027-05-08T17:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "Z7r9jZ1AAkbaM",
+    "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkbaM",
+    "seatgeek_url": "",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkbaM",
+    "last_verified_at": null,
+    "verification_status": "needs_recheck",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "Z7r9jZ1AAkbaM",
+        "discovery_event_id": "Z7r9jZ1AAkbaM",
+        "url": "https://www.ticketmaster.com/event/Z7r9jZ1AAkbaM",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "Z7r9jZ1AAkbaM",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-laredo-g5diz_8cihfwu",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera, La Firma, Banda Machos, Cadetes de Linares",
+    "city": "Laredo",
+    "country": "United States Of America",
+    "venue": "Sames Auto Arena",
+    "datetime_iso": "2027-06-20T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "3A006503AC6C8C8D",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-la-firma-banda-machos-laredo-texas-06-19-2027/event/3A006503AC6C8C8D",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/laredo-texas-sames-auto-arena-2027-06-19-8-pm/concert/18423929",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-la-firma-banda-machos-laredo-texas-06-19-2027/event/3A006503AC6C8C8D",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "3A006503AC6C8C8D",
+        "discovery_event_id": "G5dIZ_8CihFwu",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-la-firma-banda-machos-laredo-texas-06-19-2027/event/3A006503AC6C8C8D",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "G5dIZ_8CihFwu",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
+  },
+  {
+    "id": "tm-conjunto-primavera-2027-rosemont-vv1a7zkpkgke02dk_",
+    "artist_slug": "conjunto-primavera",
+    "artist_name": "Conjunto Primavera",
+    "event_name": "Conjunto Primavera",
+    "city": "Rosemont",
+    "country": "United States Of America",
+    "venue": "Rosemont Theatre",
+    "datetime_iso": "2027-09-12T01:00:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "04006586A43C34D9",
+    "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-rosemont-illinois-09-11-2027/event/04006586A43C34D9",
+    "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/rosemont-illinois-rosemont-theatre-2027-09-11-8-pm/concert/19038834",
+    "vividseats_url": "",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/conjunto-primavera-rosemont-illinois-09-11-2027/event/04006586A43C34D9",
+    "last_verified_at": null,
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "04006586A43C34D9",
+        "discovery_event_id": "vv1A7ZkpkGke02dK_",
+        "url": "https://www.ticketmaster.com/conjunto-primavera-rosemont-illinois-09-11-2027/event/04006586A43C34D9",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "vivid-seats": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vv1A7ZkpkGke02dK_",
+    "timezone": "America/Chicago",
+    "status": "on-sale"
   }
 ]

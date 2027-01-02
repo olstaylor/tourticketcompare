@@ -2,7 +2,7 @@
 title: "US Tour Price Index: latest figures, charts and free data"
 seo_title: "US Tour Price Index: latest data"
 description: "The monthly US Tour Price Index: how the typical lowest listed resale price for big US concert tours moved, with charts, free data and how to quote it."
-summary: "Latest issue, December 2026: the typical lowest listed resale price was $76 across 2,138 US concert dates on 124 tours, against $81 on the same dates a month earlier. Charts, a free download and how to quote the figures."
+summary: "Latest issue, December 2026: the typical lowest listed resale price was $76 across 2,138 US concert dates on 124 tours, against $81 on the same dates a month earlier."
 date: 2026-12-20
 status: published
 review: automated
@@ -18,23 +18,23 @@ editorial_score: 81
 editorial_reviewer: "automated review (claude-sonnet-5-5)"
 ---
 
-The US Tour Price Index is a monthly measure of how the typical lowest listed resale price for the biggest US concert tours moved over about 30 days. This page is the lasting home for the Index: the latest figures, charts, free data and how to quote them. Each monthly issue keeps its own permanent page.
+The typical lowest listed resale price for a US concert date was $76 in December 2026, and a typical date's own price moved -3.3% over the month. Every monthly issue of the US Tour Price Index is here, with reusable charts, free data and how to quote them.
 
 ## Latest issue: December 2026
 
 - **$76** was the typical lowest listed resale price across 2,138 US dates on 124 tours, in US dollars as listed. The same dates stood at $81 a month earlier.
-- **-3.3%** was the typical change for a single date. The lowest listed price was lower at 1,202 dates (56%), higher at 547 (26%) and about the same at 389 (18%).
+- **-3.3%** was the typical change for a single date. The lowest listed price was lower at 1,202 dates (56%), higher at 547 (26%) and about the same at 389 (18%). The two headline numbers differ because the dollar figures are the middle price across all dates in each month, while this is the middle of each date's own change.
 - Readings are from 20 November 2026 and 20 December 2026.
 
 The full tables, method and same-sites check are in the [December 2026 issue](/blog/tour-price-index-december-2026).
 
 ## Every issue
 
-| Issue | Readings | Dates compared | Tours | Typical lowest price, earlier | Typical lowest price, latest | Typical change per date |
-|---|---|---|---|---|---|---|
-| [December 2026](/blog/tour-price-index-december-2026) | 20 November 2026 and 20 December 2026 | 2,138 | 124 | $81 | $76 | -3.3% |
+| Issue | Typical lowest price | Typical change per date |
+|---|---|---|
+| [December 2026](/blog/tour-price-index-december-2026) | $76, from $81 | -3.3% |
 
-Each issue is fixed once published, so a figure cited from it never changes. The next issue is due about a month after the latest readings.
+The two columns differ for the same reason as above. Each issue page gives its readings, sample size and tables. Each issue is fixed once published, so a figure cited from it never changes. The next issue is due about a month after the latest readings.
 
 ## If you are buying
 

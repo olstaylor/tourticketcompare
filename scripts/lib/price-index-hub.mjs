@@ -99,7 +99,7 @@ const sourceLine = (edition) => `Source: Tour Ticket Compare, US Tour Price Inde
 export function renderDirectionChart(edition) {
   const f = edition.figures;
   const width = 760;
-  const height = 236;
+  const height = 252;
   const left = 20;
   const barWidth = width - 40;
   const total = f.matchedDates;
@@ -180,16 +180,16 @@ export function renderHubPost(editions, existing = null) {
 
   const issueRow = (e) => {
     const g = e.figures;
-    return `| [${e.issue}](/blog/${e.slug}) | ${longDate(g.baseNewestReading)} and ${longDate(g.newestReading)} | ${num(g.matchedDates)} | ${g.tourCount} | ${money(g.medianThenUsd)} | ${money(g.medianNowUsd)} | ${signed(g.typicalDateChangePct)} |`;
+    return `| [${e.issue}](/blog/${e.slug}) | ${money(g.medianNowUsd)}, from ${money(g.medianThenUsd)} | ${signed(g.typicalDateChangePct)} |`;
   };
-  const issues = `| Issue | Readings | Dates compared | Tours | Typical lowest price, earlier | Typical lowest price, latest | Typical change per date |\n|---|---|---|---|---|---|---|\n${list.map(issueRow).join("\n")}`;
+  const issues = `| Issue | Typical lowest price | Typical change per date |\n|---|---|---|\n${list.map(issueRow).join("\n")}`;
 
   const front = [
     "---",
     'title: "US Tour Price Index: latest figures, charts and free data"',
     'seo_title: "US Tour Price Index: latest data"',
     `description: "The monthly US Tour Price Index: how the typical lowest listed resale price for big US concert tours moved, with charts, free data and how to quote it."`,
-    `summary: "Latest issue, ${latest.issue}: the typical lowest listed resale price was ${money(f.medianNowUsd)} across ${num(total)} US concert dates on ${f.tourCount} tours, against ${money(f.medianThenUsd)} on the same dates a month earlier. Charts, a free download and how to quote the figures."`,
+    `summary: "Latest issue, ${latest.issue}: the typical lowest listed resale price was ${money(f.medianNowUsd)} across ${num(total)} US concert dates on ${f.tourCount} tours, against ${money(f.medianThenUsd)} on the same dates a month earlier."`,
     `date: ${date}`,
     ...(updated ? [`updated: ${updated}`] : []),
     `status: ${status}`,
@@ -207,12 +207,12 @@ export function renderHubPost(editions, existing = null) {
     "---"
   ].join("\n");
 
-  const body = `The US Tour Price Index is a monthly measure of how the typical lowest listed resale price for the biggest US concert tours moved over about 30 days. This page is the lasting home for the Index: the latest figures, charts, free data and how to quote them. Each monthly issue keeps its own permanent page.
+  const body = `The typical lowest listed resale price for a US concert date was ${money(f.medianNowUsd)} in ${latest.issue}, and a typical date's own price moved ${signed(f.typicalDateChangePct)} over the month. Every monthly issue of the US Tour Price Index is here, with reusable charts, free data and how to quote them.
 
 ## Latest issue: ${latest.issue}
 
 - **${money(f.medianNowUsd)}** was the typical lowest listed resale price across ${num(total)} US dates on ${f.tourCount} tours, in US dollars as listed. The same dates stood at ${money(f.medianThenUsd)} a month earlier.
-- **${signed(f.typicalDateChangePct)}** was the typical change for a single date. The lowest listed price was lower at ${num(f.lower)} dates (${share(f.lower, total)}), higher at ${num(f.higher)} (${share(f.higher, total)}) and about the same at ${num(f.same)} (${share(f.same, total)}).
+- **${signed(f.typicalDateChangePct)}** was the typical change for a single date. The lowest listed price was lower at ${num(f.lower)} dates (${share(f.lower, total)}), higher at ${num(f.higher)} (${share(f.higher, total)}) and about the same at ${num(f.same)} (${share(f.same, total)}). The two headline numbers differ because the dollar figures are the middle price across all dates in each month, while this is the middle of each date's own change.
 - Readings are from ${longDate(f.baseNewestReading)} and ${longDate(f.newestReading)}.
 
 The full tables, method and same-sites check are in the [${latest.issue} issue](/blog/${latest.slug}).
@@ -221,7 +221,7 @@ The full tables, method and same-sites check are in the [${latest.issue} issue](
 
 ${issues}
 
-Each issue is fixed once published, so a figure cited from it never changes. The next issue is due about a month after the latest readings.
+The two columns differ for the same reason as above. Each issue page gives its readings, sample size and tables. Each issue is fixed once published, so a figure cited from it never changes. The next issue is due about a month after the latest readings.
 
 ## If you are buying
 

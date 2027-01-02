@@ -9418,6 +9418,32 @@
         "primary-vs-resale-concert-tickets",
         "how-to-avoid-overpaying-for-concert-tickets"
       ]
+    },
+    {
+      "slug": "conjunto-primavera",
+      "name": "Conjunto Primavera",
+      "short_description": "World act listed on Ticketmaster.",
+      "image_alt": "Conjunto Primavera artist ticket information",
+      "factual_summary": "Conjunto Primavera is listed by Ticketmaster under World. The dates on this page come from Ticketmaster and are checked nightly for changes.",
+      "ticket_buying_notes": "These links go to the Conjunto Primavera page on each ticket provider. Prices, fees and availability are set by the provider, so check the final total on their site before you pay.",
+      "seo_title": "Conjunto Primavera Tickets & Dates | Tour Ticket Compare",
+      "meta_description": "Conjunto Primavera tour dates and checked ticket links, updated as new shows are confirmed. Compare options, then confirm the final total with the provider.",
+      "faq": [
+        {
+          "question": "Where can I find Conjunto Primavera tour dates?",
+          "answer": "Check the verified ticket platform links on this page for the latest tour announcements and availability. Ticket provider sites are the source for current dates and pricing."
+        },
+        {
+          "question": "Is Tour Ticket Compare official?",
+          "answer": "No. Tour Ticket Compare is independent and unofficial. It links to verified ticketing platforms so you can check current information directly with the provider."
+        }
+      ],
+      "related_guides": [
+        "how-to-compare-concert-ticket-prices",
+        "when-is-the-best-time-to-buy-concert-tickets",
+        "primary-vs-resale-concert-tickets",
+        "how-to-avoid-overpaying-for-concert-tickets"
+      ]
     }
   ],
   "tours": [],
@@ -18843,6 +18869,34 @@
       "last_checked_at": "2027-01-01",
       "disclosure_required": true,
       "url": "https://seatgeek.com/pablo-alboran-tickets"
+    },
+    {
+      "link_id": "tm-artist-conjunto-primavera",
+      "artist_slug": "conjunto-primavera",
+      "tour_slug": null,
+      "provider": "ticketmaster",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "global",
+      "last_checked_at": "2027-01-02",
+      "disclosure_required": true,
+      "url": "https://www.ticketmaster.com/conjunto-primavera-tickets/artist/830462"
+    },
+    {
+      "link_id": "sg-artist-conjunto-primavera",
+      "artist_slug": "conjunto-primavera",
+      "tour_slug": null,
+      "provider": "seatgeek",
+      "destination_type": "artist_page",
+      "affiliate_enabled": true,
+      "verified": true,
+      "public_enabled": true,
+      "market": "us",
+      "last_checked_at": "2027-01-02",
+      "disclosure_required": true,
+      "url": "https://seatgeek.com/conjunto-primavera-tickets"
     }
   ],
   "safety_rules": [

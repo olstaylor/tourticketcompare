@@ -4647,6 +4647,20 @@ const VERIFIED_TICKET_LINKS = {
     linkId: "sg-artist-pablo-alboran",
     redirectUrl: "https://seatgeek.com/pablo-alboran-tickets",
     verified: true
+  },
+  "conjunto-primavera:ticketmaster": {
+    artistSlug: "conjunto-primavera",
+    provider: "ticketmaster",
+    linkId: "tm-artist-conjunto-primavera",
+    redirectUrl: "https://www.ticketmaster.com/conjunto-primavera-tickets/artist/830462",
+    verified: true
+  },
+  "conjunto-primavera:seatgeek": {
+    artistSlug: "conjunto-primavera",
+    provider: "seatgeek",
+    linkId: "sg-artist-conjunto-primavera",
+    redirectUrl: "https://seatgeek.com/conjunto-primavera-tickets",
+    verified: true
   }
 };
 

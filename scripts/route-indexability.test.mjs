@@ -637,6 +637,10 @@ const priced = {
   // Ticketmaster gave, and an unlisted city or another country is untouched.
   assert(metroCity("Docklands", "Australia") === "Melbourne", "Docklands folds into Melbourne");
   assert(metroCity("Burswood", "Australia") === "Perth", "Burswood folds into Perth");
+  assert(metroCity("St. Paul", "United States Of America") === "Saint Paul", "St. and Saint Paul are one city");
+  assert(metroCity("Ft Lauderdale", "United States Of America") === "Fort Lauderdale", "Ft and Fort Lauderdale are one city");
+  assert(metroCity("Praha 9", "Czech Republic") === "Prague", "Prague districts are one city");
+  assert(metroSlugRedirect("m-xico-mexico") === "ciudad-de-m-xico-mexico", "the old Mexico City URL maps to the kept one");
   assert(metroCity("Milton", "United States") === "Milton", "a same-named suburb abroad is not folded");
   assert(citySlug("Sydney Olympic Park", "Australia") === "sydney-australia", "suburb slug is the metro slug");
   assert(metroSlugRedirect("docklands-australia") === "melbourne-australia", "old suburb slug maps to the metro slug");

@@ -4096,7 +4096,7 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
     : ticketOptions
     ? `Pick a date to compare its ticket sites${singleVenue ? `, all at ${singleVenue}` : ""}.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
     : priceAnswer?.cheapestFirst
-    ? `The five dates with the lowest listed price, cheapest first${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing each. Every date is listed below. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`
+    ? `The five dates with the lowest listed price, cheapest first${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing each. Every date is listed below. Other sites with a price are listed beside it.${priceAnswer?.rows?.some((row) => [row.lowest, row.claim].some((lane) => lane?.provider === STUBHUB_SLUG)) ? " StubHub's price is before fees, so it is ranked as if about 27% higher." : ""}${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`
     : `${intro}${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing it, in date order. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`;
   // A panel nested under another section's heading (the guide buy path) uses h3.
   const headingTag = surface?.headingLevel === 3 ? "h3" : "h2";
@@ -9771,7 +9771,7 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     // For a long run, the five cheapest nights (lowest first) answer "which night
     // is cheapest" better than the first five in date order. Same rows and rules
     // as the Cheapest box; switched on per artist until it is widened.
-    const nightsFirst = CHEAPEST_NIGHTS_FIRST_ALL || CHEAPEST_NIGHTS_FIRST_SLUGS.has(artist.slug) ? cheapestNightsFirst(priceAnswer?.rows) : null;
+    const nightsFirst = CHEAPEST_NIGHTS_FIRST_ALL || CHEAPEST_NIGHTS_FIRST_SLUGS.has(artist.slug) ? cheapestNightsFirst(deriveCityDatePrices(shows, { ctaSpecsFor: (show) => serverShowCtaSpecs(show, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }), wasChecked: pricesWereChecked, leaveOutVividNonUs: true }).rows) : null;
     const quickAnswer = nightsFirst
       ? { ...priceAnswer, rows: nightsFirst.rows, cheapestFirst: true }
       : priceAnswer?.rows?.length > 6

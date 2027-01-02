@@ -39,7 +39,7 @@ import { ARTIST_CHEAPEST_SNIPPET_PATHS, ARTIST_FOCUS_PATHS, PRESALE_FOCUS_PATHS,
 import { buildArtistContentModel, artistTicketHelp } from "./_artist-content.js";
 import { artistPageIndexable, artistHasUpcomingShow, splitArtistsByUpcoming } from "./_artist-indexability.js";
 import { relatedArtistsBySharedCity } from "./_related-artists.js";
-import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComparable, COMPARISON_MIN_PRICE_PROVIDERS, EVENT_LIFECYCLE, PRESALE_PAGE_FRESH_DAYS, TICKETMASTER_STATUS_FIELD } from "./_route-indexability.js";
+import { publicOnsalePending, eventLifecycle, eventLifecycleHeld, eventPriceComparable, COMPARISON_MIN_PRICE_PROVIDERS, EVENT_LIFECYCLE, PRESALE_PAGE_FRESH_DAYS, TICKETMASTER_STATUS_FIELD, canonicalTwinTarget } from "./_route-indexability.js";
 import { deriveOnsaleCalendar, ONSALE_LOOKAHEAD_DAYS, ONSALE_MAX_HORIZON_DAYS, ONSALE_RECENT_DAYS } from "./_onsale-calendar.js";
 import { deriveThisWeek, renderThisWeekHtml, THIS_WEEK_GUIDE_PATHS } from "./_this-week.js";
 import { derivePlayingSoon, renderPlayingSoonHtml } from "./_playing-soon.js";
@@ -10288,7 +10288,9 @@ function injectRoute(html, route, origin, catalog, events = [], guideContent = {
   // always emit noindex so they cannot compete with the apex.
   const hostIndexable = isIndexableOrigin(origin);
   origin = canonicalOrigin(origin);
-  const canonicalUrl = `${origin}${route.path}`;
+  // A canonical twin (CANONICAL_TWIN_PATHS, owner decision 2026-12-21) names the
+  // page it duplicates as canonical; every other page is self-canonical.
+  const canonicalUrl = `${origin}${(route.indexable && canonicalTwinTarget(route.path)) || route.path}`;
   const metaDescription = startingPriceMetaDescription(route, events, env) || route.description;
   const metaTitle = priceGuideCheapestTitle(route, events, env) || route.title;
   const robots =

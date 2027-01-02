@@ -8,6 +8,7 @@ import { artistPageIndexable } from "./_artist-indexability.js";
 import { deriveOnsaleCalendar } from "./_onsale-calendar.js";
 import { deriveIndexablePriceGuides } from "./_price-guides.js";
 import { deriveIndexablePresalePages } from "./_presales.js";
+import { canonicalTwinTarget } from "./_route-indexability.js";
 import { isUpcomingShow } from "./_upcoming.js";
 import { deriveToursHub, TOURS_HUB_PATH } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
@@ -78,7 +79,8 @@ async function loadIndexableVenues(env) {
   try {
     const events = await loadEvents(env);
     if (!Array.isArray(events)) return [];
-    return deriveVenues(events).filter((venue) => venue.indexable);
+    // A canonical twin names another page as canonical, so it stays out of the sitemap.
+    return deriveVenues(events).filter((venue) => venue.indexable && !canonicalTwinTarget(`/venues/${venue.slug}`));
   } catch (error) {
     return [];
   }
@@ -88,7 +90,7 @@ async function loadIndexableCities(env) {
   try {
     const events = await loadEvents(env);
     if (!Array.isArray(events)) return [];
-    return deriveCities(events).filter((city) => city.indexable);
+    return deriveCities(events).filter((city) => city.indexable && !canonicalTwinTarget(`/cities/${city.slug}`));
   } catch (error) {
     return [];
   }

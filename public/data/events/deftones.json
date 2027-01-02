@@ -51,7 +51,7 @@
         "event_id": "8367269",
         "url": "https://www.ticketnetwork.com/en/p/8367269",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -140,7 +140,7 @@
         "event_id": "8367270",
         "url": "https://www.ticketnetwork.com/en/p/8367270",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -230,7 +230,7 @@
         "event_id": "8367271",
         "url": "https://www.ticketnetwork.com/en/p/8367271",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -319,7 +319,7 @@
         "event_id": "8367272",
         "url": "https://www.ticketnetwork.com/en/p/8367272",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -408,7 +408,7 @@
         "event_id": "8367273",
         "url": "https://www.ticketnetwork.com/en/p/8367273",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -497,7 +497,7 @@
         "event_id": "8367274",
         "url": "https://www.ticketnetwork.com/en/p/8367274",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -586,7 +586,7 @@
         "event_id": "8367275",
         "url": "https://www.ticketnetwork.com/en/p/8367275",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -681,7 +681,7 @@
         "event_id": "8376521",
         "url": "https://www.ticketnetwork.com/en/p/8376521",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -776,7 +776,7 @@
         "event_id": "8367276",
         "url": "https://www.ticketnetwork.com/en/p/8367276",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -865,7 +865,7 @@
         "event_id": "8367277",
         "url": "https://www.ticketnetwork.com/en/p/8367277",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -954,7 +954,7 @@
         "event_id": "8367278",
         "url": "https://www.ticketnetwork.com/en/p/8367278",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1038,6 +1038,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8367280",
+        "url": "https://www.ticketnetwork.com/en/p/8367280",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1A-Zk4JGkd3Aoqo",
@@ -1059,7 +1066,8 @@
       "LIVE NATION MUSIC"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8367280"
   },
   {
     "id": "tm-deftones-2027-maryland-heights-vv1kvovp_bgacdi2f",
@@ -1113,7 +1121,7 @@
         "event_id": "8367281",
         "url": "https://www.ticketnetwork.com/en/p/8367281",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1202,7 +1210,7 @@
         "event_id": "8367282",
         "url": "https://www.ticketnetwork.com/en/p/8367282",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1283,7 +1291,7 @@
         "event_id": "8367283",
         "url": "https://www.ticketnetwork.com/en/p/8367283",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1372,7 +1380,7 @@
         "event_id": "8367291",
         "url": "https://www.ticketnetwork.com/en/p/8367291",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1460,7 +1468,7 @@
         "event_id": "8367292",
         "url": "https://www.ticketnetwork.com/en/p/8367292",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1549,7 +1557,7 @@
         "event_id": "8367298",
         "url": "https://www.ticketnetwork.com/en/p/8367298",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1630,7 +1638,7 @@
         "event_id": "8367299",
         "url": "https://www.ticketnetwork.com/en/p/8367299",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1719,7 +1727,7 @@
         "event_id": "8367300",
         "url": "https://www.ticketnetwork.com/en/p/8367300",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1808,7 +1816,7 @@
         "event_id": "8367301",
         "url": "https://www.ticketnetwork.com/en/p/8367301",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1897,7 +1905,7 @@
         "event_id": "8367302",
         "url": "https://www.ticketnetwork.com/en/p/8367302",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
@@ -1978,7 +1986,7 @@
         "event_id": "8376574",
         "url": "https://www.ticketnetwork.com/en/p/8376574",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "ticket-liquidator": {

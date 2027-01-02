@@ -962,6 +962,7 @@ export const OG_CARDS = {
   "/venues/mohegan-sun-arena-uncasville": {"url":"/og/venues-mohegan-sun-arena-uncasville.png","alt":"Concerts at: Mohegan Sun Arena"},
   "/venues/moody-center-atx-austin": {"url":"/og/venues-moody-center-atx-austin.png","alt":"Concerts at: Moody Center ATX"},
   "/venues/mortgage-matchup-center-phoenix": {"url":"/og/venues-mortgage-matchup-center-phoenix.png","alt":"Concerts at: Mortgage Matchup Center"},
+  "/venues/morton-amphitheater-kansas-city": {"url":"/og/venues-morton-amphitheater-kansas-city.png","alt":"Concerts at: Morton Amphitheater"},
   "/venues/movistar-arena-madrid": {"url":"/og/venues-movistar-arena-madrid.png","alt":"Concerts at: Movistar Arena"},
   "/venues/mtelus-montreal": {"url":"/og/venues-mtelus-montreal.png","alt":"Concerts at: MTELUS"},
   "/venues/mvp-arena-albany": {"url":"/og/venues-mvp-arena-albany.png","alt":"Concerts at: MVP Arena"},

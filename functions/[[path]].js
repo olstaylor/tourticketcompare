@@ -45,6 +45,7 @@ import { deriveThisWeek, renderThisWeekHtml, THIS_WEEK_GUIDE_PATHS } from "./_th
 import { derivePlayingSoon, renderPlayingSoonHtml } from "./_playing-soon.js";
 import { eventLocalDateParts } from "./_event-local-date.js";
 import { deriveLastMinute, renderLastMinuteHtml } from "./_last-minute.js";
+import { cheapestNightsFirst } from "./_cheapest-answers.js";
 import { deriveToursHub, deriveToursHubCityRuns, deriveHomeCityRuns, TOURS_HUB_PATH, TOURS_HUB_YEAR } from "./_tours-hub.js";
 import { deriveRumouredTours, RUMOURED_TOURS_PATH } from "./_rumoured-tours.js";
 import { PRICE_MOVERS_PATH, fetchPriceMoverRows, derivePriceMovers } from "./_price-movers.js";
@@ -4094,6 +4095,8 @@ function renderArtistCityPriceAnswer(artist, artistCity, priceAnswer, priceLowBy
     ? ""
     : ticketOptions
     ? `Pick a date to compare its ticket sites${singleVenue ? `, all at ${singleVenue}` : ""}.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}`
+    : priceAnswer?.cheapestFirst
+    ? `The five dates with the lowest listed price, cheapest first${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing each. Every date is listed below. Other sites with a price are listed beside it.${priceAnswer?.rows?.some((row) => [row.lowest, row.claim].some((lane) => lane?.provider === STUBHUB_SLUG)) ? " StubHub's price is before fees, so it is ranked as if about 27% higher." : ""}${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`
     : `${intro}${singleVenue ? `, all at ${singleVenue}` : ""}, and the site listing it, in date order. Other sites with a price are listed beside it.${showPrices ? ` ${PRICE_BOARD_FEE_SENTENCE}` : ""}${surface?.note ? ` ${surface.note}` : ""}`;
   // A panel nested under another section's heading (the guide buy path) uses h3.
   const headingTag = surface?.headingLevel === 3 ? "h3" : "h2";
@@ -6984,6 +6987,11 @@ function toursHubArtistMeta(artist) {
 }
 
 const TOURS_HUB_LEAD_NAMES = 8;
+
+// Long runs: five cheapest nights first (see functions/_cheapest-answers.js).
+// Step one is an allowlist; step two flips ALL to true for every qualifying run.
+const CHEAPEST_NIGHTS_FIRST_ALL = false;
+const CHEAPEST_NIGHTS_FIRST_SLUGS = new Set(["metallica", "olivia-rodrigo", "eagles"]);
 const TOURS_HUB_PRICE_GUIDE_LINKS = 6;
 
 export function renderToursHubBody(route) {
@@ -9760,7 +9768,15 @@ function renderMainContent(route, catalog, events = [], guideContent = {}, env =
     }
     // The date cards below list every date; this table is the quick read, so a
     // long run shows its first five dates here rather than repeating them all.
-    const quickAnswer = priceAnswer?.rows?.length > 6 ? { ...priceAnswer, rows: priceAnswer.rows.slice(0, 5) } : priceAnswer;
+    // For a long run, the five cheapest nights (lowest first) answer "which night
+    // is cheapest" better than the first five in date order. Same rows and rules
+    // as the Cheapest box; switched on per artist until it is widened.
+    const nightsFirst = CHEAPEST_NIGHTS_FIRST_ALL || CHEAPEST_NIGHTS_FIRST_SLUGS.has(artist.slug) ? cheapestNightsFirst(deriveCityDatePrices(shows, { ctaSpecsFor: (show) => serverShowCtaSpecs(show, { seatGeekAvailable, vividSeatsAvailable, marketplaceAvailability }), wasChecked: pricesWereChecked, leaveOutVividNonUs: true }).rows) : null;
+    const quickAnswer = nightsFirst
+      ? { ...priceAnswer, rows: nightsFirst.rows, cheapestFirst: true }
+      : priceAnswer?.rows?.length > 6
+      ? { ...priceAnswer, rows: priceAnswer.rows.slice(0, 5) }
+      : priceAnswer;
     const priceAnswerHtml = renderArtistCityPriceAnswer(artist, artistCity, quickAnswer, priceLowByShowId, weeklyChangeByShowId, null, priceMoveByShowId);
     const venueCount = new Set(priceAnswer.rows.map((row) => row.venue).filter(Boolean)).size;
     const cheapestHtml = renderCheapestAcrossDatesHtml(artist, priceAnswer.rows, {

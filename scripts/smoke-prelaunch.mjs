@@ -1987,7 +1987,7 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102b") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102b") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
+assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102g") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102g") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
 // Every date is in the HTML, in a city row that opens without JavaScript.
 {
   const nights = (serverMorganWithSeatGeek.text.match(/<article class="night[ "]/g) || []).length;

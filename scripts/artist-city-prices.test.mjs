@@ -1231,4 +1231,17 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(noStubhub.row.showId === "a" && noStubhub.lane.provider === "ticket-liquidator", "no StubHub in play: plain minimum, unchanged");
 }
 
+// Outside the US and Canada a city's own page leaves Vivid Seats out of its
+// cheapest night, in the card and in the search description (2 Jan 2027).
+{
+  const abroad = EVENTS.map((event) => (event.city === RUN_A.city ? { ...event, country: "United Kingdom" } : event));
+  const home = await render(`/artists/${ARTIST.slug}`, { events: abroad });
+  const cityPath = home.html.match(new RegExp(`/artists/${ARTIST.slug}/tickets/[a-z0-9-]*kingdom`))?.[0] || RUN_PATH;
+  const page = await render(cityPath, { events: abroad });
+  const card = text((page.main.match(/<section class="cheap[\s\S]*?<\/section>/) || [])[0] || "");
+  assert(page.status === 200 && /USD 210/.test(card) && !/USD 182/.test(card), `the card names the cheapest comparable seller (got ${page.status} ${card.slice(0, 300)})`);
+  assert(/Vivid Seats prices outside the US and Canada are left out/.test(card), "and says a lower Vivid Seats price is left out");
+  assert(!/182/.test(page.description), `the search description agrees with the card (got ${page.description})`);
+}
+
 console.log(`artist-city-prices: ${passed} checks passed`);

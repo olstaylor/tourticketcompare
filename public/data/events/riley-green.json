@@ -1526,7 +1526,7 @@
     "ticketmaster_event_id": "1B00652BD77C4C44",
     "ticketmaster_url": "https://www.ticketmaster.com/riley-green-thats-just-me-tour-lafayette-louisiana-05-22-2027/event/1B00652BD77C4C44",
     "seatgeek_url": "https://seatgeek.com/riley-green-tickets/lafayette-louisiana-cajundome-2027-05-22-7-pm/concert/18626529",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/riley-green-tickets-lafayette-cajundome-5-22-2027/production/7618202",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/riley-green-thats-just-me-tour-lafayette-louisiana-05-22-2027/event/1B00652BD77C4C44",
     "last_verified_at": "2026-11-07",
@@ -1548,11 +1548,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7618202,
+        "url": "https://www.vividseats.com/riley-green-tickets-lafayette-cajundome-5-22-2027/production/7618202",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3003,7 +3003,7 @@
     "ticketmaster_event_id": "060065329769AA44",
     "ticketmaster_url": "https://www.ticketmaster.com/riley-green-thats-just-me-tour-maryland-heights-missouri-07-30-2027/event/060065329769AA44",
     "seatgeek_url": "https://seatgeek.com/riley-green-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-07-30-7-pm/concert/18626549",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/riley-green-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-7-30-2027/production/7618212",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/riley-green-thats-just-me-tour-maryland-heights-missouri-07-30-2027/event/060065329769AA44",
     "last_verified_at": "2026-11-07",
@@ -3025,11 +3025,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7618212,
+        "url": "https://www.vividseats.com/riley-green-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-7-30-2027/production/7618212",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

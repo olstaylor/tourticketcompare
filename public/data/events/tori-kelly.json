@@ -995,7 +995,7 @@
     "ticketmaster_event_id": "0D00656CAC759B97",
     "ticketmaster_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-st-petersburg-florida-03-31-2027/event/0D00656CAC759B97",
     "seatgeek_url": "https://seatgeek.com/tori-kelly-tickets/saint-petersburg-florida-jannus-live-2027-03-31-7-pm/concert/18778539",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tori-kelly-tickets-saint-petersburg-jannus-live-3-31-2027/production/7880629",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-st-petersburg-florida-03-31-2027/event/0D00656CAC759B97",
     "last_verified_at": "2026-11-23",
@@ -1017,11 +1017,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7880629,
+        "url": "https://www.vividseats.com/tori-kelly-tickets-saint-petersburg-jannus-live-3-31-2027/production/7880629",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1171,7 +1171,7 @@
     "ticketmaster_event_id": "0D00656D21DEAEE5",
     "ticketmaster_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-ft-lauderdale-florida-04-03-2027/event/0D00656D21DEAEE5",
     "seatgeek_url": "https://seatgeek.com/tori-kelly-tickets/fort-lauderdale-florida-revolution-live-2027-04-03-7-pm/concert/18778545",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tori-kelly-tickets-fort-lauderdale-revolution-live-4-3-2027/production/7880626",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-ft-lauderdale-florida-04-03-2027/event/0D00656D21DEAEE5",
     "last_verified_at": "2026-11-23",
@@ -1193,11 +1193,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7880626,
+        "url": "https://www.vividseats.com/tori-kelly-tickets-fort-lauderdale-revolution-live-4-3-2027/production/7880626",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2531,7 +2531,7 @@
     "ticketmaster_event_id": "0600656B98336929",
     "ticketmaster_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-saint-louis-missouri-05-04-2027/event/0600656B98336929",
     "seatgeek_url": "https://seatgeek.com/tori-kelly-tickets/st-louis-missouri-the-pageant-st-louis-2027-05-04-8-pm/concert/18778571",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tori-kelly-tickets-st-louis-the-pageant-5-4-2027/production/7880670",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tori-kelly-god-must-really-love-saint-louis-missouri-05-04-2027/event/0600656B98336929",
     "last_verified_at": "2026-11-23",
@@ -2553,11 +2553,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7880670,
+        "url": "https://www.vividseats.com/tori-kelly-tickets-st-louis-the-pageant-5-4-2027/production/7880670",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

@@ -1386,7 +1386,7 @@
     "ticketmaster_event_id": "1D00657EE88740A4",
     "ticketmaster_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-queens-new-york-07-16-2027/event/1D00657EE88740A4",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-flushing-citi-field-7-16-2027--concerts-rock/production/7962223",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/foo-fighters-take-cover-tour-2027-queens-new-york-07-16-2027/event/1D00657EE88740A4",
     "last_verified_at": "2026-12-10",
@@ -1408,11 +1408,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962223,
+        "url": "https://www.vividseats.com/foo-fighters-tickets-flushing-citi-field-7-16-2027--concerts-rock/production/7962223",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2295,7 +2295,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAI_S",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
     "seatgeek_url": "https://seatgeek.com/foo-fighters-tickets/st-charles-iowa-roaming-hills-2027-05-16-5-30-pm/concert/19007288",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/foo-fighters-tickets-st-charles-roaming-hills-5-16-2027--concerts-rock/production/7962203",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAI_S",
     "last_verified_at": "2026-12-10",
@@ -2317,11 +2317,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7962203,
+        "url": "https://www.vividseats.com/foo-fighters-tickets-st-charles-roaming-hills-5-16-2027--concerts-rock/production/7962203",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

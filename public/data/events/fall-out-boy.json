@@ -1271,7 +1271,7 @@
     "ticketmaster_event_id": "1D006564DAFD3C25",
     "ticketmaster_url": "https://www.ticketmaster.com/fall-out-boy-twilight-of-the-queens-new-york-08-01-2027/event/1D006564DAFD3C25",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fall-out-boy-tickets-flushing-citi-field-8-1-2027--concerts-rock/production/7835310",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/fall-out-boy-twilight-of-the-queens-new-york-08-01-2027/event/1D006564DAFD3C25",
     "last_verified_at": "2026-11-13",
@@ -1293,11 +1293,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835310,
+        "url": "https://www.vividseats.com/fall-out-boy-tickets-flushing-citi-field-8-1-2027--concerts-rock/production/7835310",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2381,7 +2381,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAkZ9",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkZ9",
     "seatgeek_url": "https://seatgeek.com/fall-out-boy-tickets/st-charles-iowa-roaming-hills-2027-08-06-6-30-pm/concert/18753421",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fall-out-boy-tickets-st-charles-roaming-hills-8-6-2027--concerts-rock/production/7835316",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAkZ9",
     "last_verified_at": "2026-11-13",
@@ -2403,11 +2403,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835316,
+        "url": "https://www.vividseats.com/fall-out-boy-tickets-st-charles-roaming-hills-8-6-2027--concerts-rock/production/7835316",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

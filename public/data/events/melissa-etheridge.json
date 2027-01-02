@@ -774,7 +774,7 @@
     "ticketmaster_event_id": "07006563D70C77C0",
     "ticketmaster_url": "https://www.ticketmaster.com/melissa-etheridge-rise-again-2027-madison-wisconsin-04-03-2027/event/07006563D70C77C0",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/melissa-etheridge-tickets-madison-orpheum-theatre---madison-4-3-2027--concerts-pop/production/7835256",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/melissa-etheridge-rise-again-2027-madison-wisconsin-04-03-2027/event/07006563D70C77C0",
     "last_verified_at": "2026-11-16",
@@ -796,11 +796,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7835256,
+        "url": "https://www.vividseats.com/melissa-etheridge-tickets-madison-orpheum-theatre---madison-4-3-2027--concerts-pop/production/7835256",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

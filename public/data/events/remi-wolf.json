@@ -977,7 +977,7 @@
     "ticketmaster_event_id": "21006547370B9836",
     "ticketmaster_url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-saint-louis-missouri-03-16-2027/event/21006547370B9836",
     "seatgeek_url": "https://seatgeek.com/remi-wolf-tickets/chesterfield-missouri-the-factory-stl-2027-03-16-7-30-pm/concert/18664772",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/remi-wolf-tickets-chesterfield-the-factory---chesterfield-3-16-2027--concerts-pop/production/7679312",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-saint-louis-missouri-03-16-2027/event/21006547370B9836",
     "last_verified_at": "2026-11-07",
@@ -999,11 +999,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7679312,
+        "url": "https://www.vividseats.com/remi-wolf-tickets-chesterfield-the-factory---chesterfield-3-16-2027--concerts-pop/production/7679312",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

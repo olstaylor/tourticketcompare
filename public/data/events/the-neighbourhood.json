@@ -1263,7 +1263,7 @@
     "ticketmaster_event_id": "060065588A494782",
     "ticketmaster_url": "https://www.ticketmaster.com/the-neighbourhood-wourld-tour-ii-saint-louis-missouri-03-04-2027/event/060065588A494782",
     "seatgeek_url": "https://seatgeek.com/the-neighbourhood-tickets/st-louis-missouri-chaifetz-arena-2027-03-04-7-pm/concert/18726901",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/the-neighbourhood-tickets-st-louis-chaifetz-arena-3-4-2027--concerts-rock/production/7767785",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-neighbourhood-wourld-tour-ii-saint-louis-missouri-03-04-2027/event/060065588A494782",
     "last_verified_at": "2026-11-07",
@@ -1285,11 +1285,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7767785,
+        "url": "https://www.vividseats.com/the-neighbourhood-tickets-st-louis-chaifetz-arena-3-4-2027--concerts-rock/production/7767785",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

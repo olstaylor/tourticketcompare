@@ -1444,7 +1444,7 @@
     "ticketmaster_event_id": "370065709B4F2DE6",
     "ticketmaster_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-tunbridge-wells-14-05-2027/event/370065709B4F2DE6",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/10cc-tickets-tunbridge-wells-assembly-hall-theatre-5-14-2027/production/7895125",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.co.uk/10cc-another-bloody-greatest-hits-tour-tunbridge-wells-14-05-2027/event/370065709B4F2DE6",
     "last_verified_at": "2026-11-27",
@@ -1466,11 +1466,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7895125,
+        "url": "https://www.vividseats.com/10cc-tickets-tunbridge-wells-assembly-hall-theatre-5-14-2027/production/7895125",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

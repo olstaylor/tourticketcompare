@@ -1293,7 +1293,7 @@
     "ticketmaster_event_id": "0600656697EEA023",
     "ticketmaster_url": "https://www.ticketmaster.com/grace-potter-the-trespassers-saint-louis-missouri-02-04-2027/event/0600656697EEA023",
     "seatgeek_url": "https://seatgeek.com/grace-potter-the-nocturnals-tickets/st-louis-missouri-the-pageant-st-louis-2027-02-04-8-pm/concert/18755522",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/grace-potter-tickets-st-louis-the-pageant-2-4-2027/production/7845827",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/grace-potter-the-trespassers-saint-louis-missouri-02-04-2027/event/0600656697EEA023",
     "last_verified_at": "2026-11-20",
@@ -1315,11 +1315,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7845827,
+        "url": "https://www.vividseats.com/grace-potter-tickets-st-louis-the-pageant-2-4-2027/production/7845827",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2907,7 +2907,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAA64I",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA64I",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/grace-potter-tickets-redding-cascade-theatre-3-14-2027/production/7847559",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAA64I",
     "last_verified_at": "2026-11-20",
@@ -2929,11 +2929,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7847559,
+        "url": "https://www.vividseats.com/grace-potter-tickets-redding-cascade-theatre-3-14-2027/production/7847559",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

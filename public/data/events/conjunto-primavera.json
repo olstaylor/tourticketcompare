@@ -65,7 +65,7 @@
     "ticketmaster_event_id": "09006536E34FE13E",
     "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-ontario-california-02-05-2027/event/09006536E34FE13E",
     "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/ontario-california-toyota-arena-ontario-2027-02-05-7-pm/concert/18617586",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/conjunto-primavera-tickets-ontario-toyota-arena---ca-2-5-2027/production/7605083",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-ontario-california-02-05-2027/event/09006536E34FE13E",
     "last_verified_at": null,
@@ -87,11 +87,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7605083,
+        "url": "https://www.vividseats.com/conjunto-primavera-tickets-ontario-toyota-arena---ca-2-5-2027/production/7605083",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -126,7 +126,7 @@
     "ticketmaster_event_id": "1900652BDDBEA8C9",
     "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-glendale-arizona-02-06-2027/event/1900652BDDBEA8C9",
     "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/glendale-arizona-desert-diamond-arena-2027-02-06-7-pm/concert/18590098",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/conjunto-primavera-tickets-glendale-desert-diamond-arena-2-6-2027/production/7554930",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-glendale-arizona-02-06-2027/event/1900652BDDBEA8C9",
     "last_verified_at": null,
@@ -148,11 +148,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7554930,
+        "url": "https://www.vividseats.com/conjunto-primavera-tickets-glendale-desert-diamond-arena-2-6-2027/production/7554930",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -187,7 +187,7 @@
     "ticketmaster_event_id": "0C0065729FE7698C",
     "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-amor-y-exitos-el-paso-texas-02-07-2027/event/0C0065729FE7698C",
     "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/el-paso-texas-abraham-chavez-theatre-2027-02-07-7-pm/concert/18793057",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/conjunto-primavera-tickets-el-paso-abraham-chavez-theatre-2-7-2027/production/7896304",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/conjunto-primavera-amor-y-exitos-el-paso-texas-02-07-2027/event/0C0065729FE7698C",
     "last_verified_at": null,
@@ -209,11 +209,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7896304,
+        "url": "https://www.vividseats.com/conjunto-primavera-tickets-el-paso-abraham-chavez-theatre-2-7-2027/production/7896304",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -248,7 +248,7 @@
     "ticketmaster_event_id": "17006578FB56ED4F",
     "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-reno-nevada-02-12-2027/event/17006578FB56ED4F",
     "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/reno-nevada-reno-events-center-2027-02-12-7-pm/concert/18995957",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/conjunto-primavera-tickets-reno-reno-events-center-2-12-2027--concerts-latin-music/production/7972124",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/conjunto-primavera-banda-machos-montez-de-reno-nevada-02-12-2027/event/17006578FB56ED4F",
     "last_verified_at": null,
@@ -270,11 +270,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7972124,
+        "url": "https://www.vividseats.com/conjunto-primavera-tickets-reno-reno-events-center-2-12-2027--concerts-latin-music/production/7972124",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -415,7 +415,7 @@
     "ticketmaster_event_id": "0A00655D2D08C3AC",
     "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC",
     "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/inglewood-california-youtube-theater-2027-02-19-8-pm/concert/18739190",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/conjunto-primavera-tickets-inglewood-youtube-theater-2-19-2027/production/7795721",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/conjunto-primavera-inglewood-california-02-19-2027/event/0A00655D2D08C3AC",
     "last_verified_at": null,
@@ -437,11 +437,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7795721,
+        "url": "https://www.vividseats.com/conjunto-primavera-tickets-inglewood-youtube-theater-2-19-2027/production/7795721",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -537,7 +537,7 @@
     "ticketmaster_event_id": "1C006571DA2872A2",
     "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-stockton-california-02-21-2027/event/1C006571DA2872A2",
     "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/stockton-california-bob-hope-theatre-2027-02-21-8-pm/concert/18803363",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/conjunto-primavera-tickets-stockton-bob-hope-theatre---ca-2-21-2027/production/7897699",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/conjunto-primavera-stockton-california-02-21-2027/event/1C006571DA2872A2",
     "last_verified_at": null,
@@ -559,11 +559,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7897699,
+        "url": "https://www.vividseats.com/conjunto-primavera-tickets-stockton-bob-hope-theatre---ca-2-21-2027/production/7897699",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -712,7 +712,7 @@
     "ticketmaster_event_id": "04006586A43C34D9",
     "ticketmaster_url": "https://www.ticketmaster.com/conjunto-primavera-rosemont-illinois-09-11-2027/event/04006586A43C34D9",
     "seatgeek_url": "https://seatgeek.com/conjunto-primavera-tickets/rosemont-illinois-rosemont-theatre-2027-09-11-8-pm/concert/19038834",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/conjunto-primavera-tickets-rosemont-rosemont-theatre-9-11-2027/production/8003885",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/conjunto-primavera-rosemont-illinois-09-11-2027/event/04006586A43C34D9",
     "last_verified_at": null,
@@ -734,11 +734,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8003885,
+        "url": "https://www.vividseats.com/conjunto-primavera-tickets-rosemont-rosemont-theatre-9-11-2027/production/8003885",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

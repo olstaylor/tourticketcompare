@@ -1424,7 +1424,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAvzfU",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzfU",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/valley-the-band-tickets-denver-bluebird-theater-3-6-2027/production/7580194",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvzfU",
     "last_verified_at": null,
@@ -1446,11 +1446,11 @@
         "availability_status": "needs_recheck"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7580194,
+        "url": "https://www.vividseats.com/valley-the-band-tickets-denver-bluebird-theater-3-6-2027/production/7580194",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1493,7 +1493,7 @@
     "ticketmaster_event_id": "06006528946B8E73",
     "ticketmaster_url": "https://www.ticketmaster.com/valley-do-you-need-to-be-saint-louis-missouri-03-09-2027/event/06006528946B8E73",
     "seatgeek_url": "https://seatgeek.com/valley-tickets/st-louis-missouri-delmar-hall-2027-03-09-8-pm/concert/18606492",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/valley-the-band-tickets-st-louis-delmar-hall-3-9-2027--concerts-rock/production/7579394",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/valley-do-you-need-to-be-saint-louis-missouri-03-09-2027/event/06006528946B8E73",
     "last_verified_at": "2026-11-07",
@@ -1515,11 +1515,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7579394,
+        "url": "https://www.vividseats.com/valley-the-band-tickets-st-louis-delmar-hall-3-9-2027--concerts-rock/production/7579394",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

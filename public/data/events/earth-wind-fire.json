@@ -1679,7 +1679,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAeb-p",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb-p",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-04-14-7-30-pm/concert/18664856",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-st-augustine-st-augustine-amphitheatre-4-14-2027/production/7653655",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAeb-p",
     "last_verified_at": "2026-11-07",
@@ -1701,11 +1701,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7653655,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-st-augustine-st-augustine-amphitheatre-4-14-2027/production/7653655",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1897,7 +1897,7 @@
     "ticketmaster_event_id": "06006588A25A65B6",
     "ticketmaster_url": "https://www.ticketmaster.com/earth-wind-fire-maryland-heights-missouri-06-09-2027/event/06006588A25A65B6",
     "seatgeek_url": "https://seatgeek.com/earth-wind-fire-tickets/maryland-heights-missouri-hollywood-casino-amphitheatre-mo-2027-06-09-8-pm/concert/19079395",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/earth-wind-and-fire-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-9-2027/production/8041683",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/earth-wind-fire-maryland-heights-missouri-06-09-2027/event/06006588A25A65B6",
     "last_verified_at": "2026-12-19",
@@ -1919,11 +1919,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 8041683,
+        "url": "https://www.vividseats.com/earth-wind-and-fire-tickets-maryland-heights-hollywood-casino-amphitheatre---st-louis-6-9-2027/production/8041683",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

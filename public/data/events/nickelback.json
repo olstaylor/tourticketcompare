@@ -652,7 +652,7 @@
     "ticketmaster_event_id": "06006546E8CA5350",
     "ticketmaster_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-saint-louis-missouri-02-20-2027/event/06006546E8CA5350",
     "seatgeek_url": "https://seatgeek.com/nickelback-tickets/saint-louis-missouri-enterprise-center-2027-02-20-6-30-pm/concert/18664583",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/nickelback-tickets-st-louis-enterprise-center-2-20-2027--concerts-rock/production/7678970",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/nickelback-everything-under-the-sun-tour-saint-louis-missouri-02-20-2027/event/06006546E8CA5350",
     "last_verified_at": "2026-11-07",
@@ -674,11 +674,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7678970,
+        "url": "https://www.vividseats.com/nickelback-tickets-st-louis-enterprise-center-2-20-2027--concerts-rock/production/7678970",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3796,7 +3796,7 @@
     "ticketmaster_event_id": "853192859",
     "ticketmaster_url": "https://www.ticketmaster.de/event/nickelback-everything-under-the-sun-tour-tickets/853192859?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/nickelback-tickets-munchen-olympiahalle---munchen-6-19-2027--concerts-rock/production/7679034",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/nickelback-everything-under-the-sun-tour-tickets/853192859?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -3818,11 +3818,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7679034,
+        "url": "https://www.vividseats.com/nickelback-tickets-munchen-olympiahalle---munchen-6-19-2027--concerts-rock/production/7679034",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

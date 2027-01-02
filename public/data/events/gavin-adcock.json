@@ -852,7 +852,7 @@
     "ticketmaster_event_id": "21006547D4CB69E8",
     "ticketmaster_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
     "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-02-7-30-pm/concert/18674453",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gavin-adcock-tickets-chesterfield-the-factory---chesterfield-4-2-2027--concerts-country-and-folk/production/7688341",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
     "last_verified_at": "2026-11-07",
@@ -874,11 +874,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7688341,
+        "url": "https://www.vividseats.com/gavin-adcock-tickets-chesterfield-the-factory---chesterfield-4-2-2027--concerts-country-and-folk/production/7688341",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -932,7 +932,7 @@
     "ticketmaster_event_id": "21006547D4CE69EA",
     "ticketmaster_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-03-2027/event/21006547D4CE69EA",
     "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/chesterfield-missouri-the-factory-stl-2027-04-03-7-30-pm/concert/18674452",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gavin-adcock-tickets-chesterfield-the-factory---chesterfield-4-3-2027--concerts-country-and-folk/production/7688293",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-03-2027/event/21006547D4CE69EA",
     "last_verified_at": "2026-11-07",
@@ -954,11 +954,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7688293,
+        "url": "https://www.vividseats.com/gavin-adcock-tickets-chesterfield-the-factory---chesterfield-4-3-2027--concerts-country-and-folk/production/7688293",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1012,7 +1012,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A7-Y8-",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Y8-",
     "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/oxford-mississippi-sjb-pavilion-at-ole-miss-2027-04-10-7-pm/concert/18122597",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gavin-adcock-tickets-oxford-the-sandy-and-john-black-pavilion-at-ole-miss-4-10-2027/production/7608330",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7-Y8-",
     "last_verified_at": "2026-11-07",
@@ -1034,11 +1034,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7608330,
+        "url": "https://www.vividseats.com/gavin-adcock-tickets-oxford-the-sandy-and-john-black-pavilion-at-ole-miss-4-10-2027/production/7608330",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1163,7 +1163,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA76Gg",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA76Gg",
     "seatgeek_url": "https://seatgeek.com/gavin-adcock-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-05-01-7-pm/concert/18676336",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/gavin-adcock-tickets-st-augustine-st-augustine-amphitheatre-5-1-2027/production/7688423",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA76Gg",
     "last_verified_at": "2026-11-07",
@@ -1185,11 +1185,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7688423,
+        "url": "https://www.vividseats.com/gavin-adcock-tickets-st-augustine-st-augustine-amphitheatre-5-1-2027/production/7688423",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

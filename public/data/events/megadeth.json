@@ -1394,7 +1394,7 @@
     "ticketmaster_event_id": "1E006569B5954513",
     "ticketmaster_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-west-valley-city-utah-05-24-2027/event/1E006569B5954513",
     "seatgeek_url": "https://seatgeek.com/megadeth-tickets/salt-lake-city-utah-utah-first-credit-union-amphitheatre-2027-05-24-7-pm/concert/18778370",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/megadeth-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-5-24-2027/production/7880015",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/megadeth-vaccination-of-the-nations-tour-west-valley-city-utah-05-24-2027/event/1E006569B5954513",
     "last_verified_at": "2026-12-11",
@@ -1416,11 +1416,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7880015,
+        "url": "https://www.vividseats.com/megadeth-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-5-24-2027/production/7880015",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

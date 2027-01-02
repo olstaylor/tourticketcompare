@@ -93,7 +93,7 @@
     "ticketmaster_event_id": "Z7r9jZ1A7PdZg",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PdZg",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-greenwood-village-fiddlers-green-amphitheatre-6-5-2027/production/7105884",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PdZg",
     "last_verified_at": "2026-12-30",
@@ -115,11 +115,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105884,
+        "url": "https://www.vividseats.com/stick-figure-tickets-greenwood-village-fiddlers-green-amphitheatre-6-5-2027/production/7105884",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -1155,7 +1155,7 @@
     "ticketmaster_event_id": "1E0064BC2208F6FB",
     "ticketmaster_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-west-valley-city-utah-07-08-2027/event/1E0064BC2208F6FB",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/stick-figure-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-7-8-2027/production/7105769",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/stick-figure-enjoy-the-ride-tour-west-valley-city-utah-07-08-2027/event/1E0064BC2208F6FB",
     "last_verified_at": "2026-12-30",
@@ -1177,11 +1177,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7105769,
+        "url": "https://www.vividseats.com/stick-figure-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-7-8-2027/production/7105769",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

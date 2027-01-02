@@ -2121,7 +2121,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AA7dQk",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7dQk",
     "seatgeek_url": "https://seatgeek.com/leon-bridges-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-07-18-7-pm/concert/18662703",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-st-augustine-st-augustine-amphitheatre-7-18-2027--concerts-pop/production/7673764",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7dQk",
     "last_verified_at": "2026-11-07",
@@ -2143,11 +2143,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7673764,
+        "url": "https://www.vividseats.com/leon-bridges-tickets-st-augustine-st-augustine-amphitheatre-7-18-2027--concerts-pop/production/7673764",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -3179,7 +3179,7 @@
     "ticketmaster_event_id": "21006578DD38178F",
     "ticketmaster_url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-saint-louis-missouri-04-25-2027/event/21006578DD38178F",
     "seatgeek_url": "https://seatgeek.com/leon-bridges-tickets/chesterfield-missouri-the-factory-stl-2027-04-25-8-pm/concert/19035864",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/leon-bridges-tickets-chesterfield-the-factory---chesterfield-4-25-2027--concerts-pop/production/7998581",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/leon-bridges-presents-the-happiness-anytime-saint-louis-missouri-04-25-2027/event/21006578DD38178F",
     "last_verified_at": "2026-12-11",
@@ -3201,11 +3201,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7998581,
+        "url": "https://www.vividseats.com/leon-bridges-tickets-chesterfield-the-factory---chesterfield-4-25-2027--concerts-pop/production/7998581",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

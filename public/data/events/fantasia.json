@@ -877,7 +877,7 @@
     "ticketmaster_event_id": "0600652FF4422764",
     "ticketmaster_url": "https://www.ticketmaster.com/the-love-of-soul-tour-saint-louis-missouri-04-09-2027/event/0600652FF4422764",
     "seatgeek_url": "https://seatgeek.com/fantasia-tickets/saint-louis-missouri-enterprise-center-2027-04-09-8-pm/concert/18629228",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/fantasia-barrino-tickets-st-louis-enterprise-center-4-9-2027/production/7620701",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/the-love-of-soul-tour-saint-louis-missouri-04-09-2027/event/0600652FF4422764",
     "last_verified_at": "2026-11-07",
@@ -899,11 +899,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7620701,
+        "url": "https://www.vividseats.com/fantasia-barrino-tickets-st-louis-enterprise-center-4-9-2027/production/7620701",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

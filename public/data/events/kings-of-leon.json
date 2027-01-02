@@ -1689,7 +1689,7 @@
     "ticketmaster_event_id": "1E006563EC6968C8",
     "ticketmaster_url": "https://www.ticketmaster.com/kings-of-leon-west-valley-city-utah-09-11-2027/event/1E006563EC6968C8",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/kings-of-leon-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-9-11-2027/production/7824400",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/kings-of-leon-west-valley-city-utah-09-11-2027/event/1E006563EC6968C8",
     "last_verified_at": "2026-11-14",
@@ -1711,11 +1711,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7824400,
+        "url": "https://www.vividseats.com/kings-of-leon-tickets-salt-lake-city-utah-first-credit-union-amphitheatre-9-11-2027/production/7824400",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

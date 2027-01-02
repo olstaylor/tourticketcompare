@@ -382,7 +382,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7Ae",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ae",
     "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-03-19-7-pm/concert/19031859",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-st-augustine-st-augustine-amphitheatre-3-19-2027--concerts-rock/production/7991017",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ae",
     "last_verified_at": "2026-12-27",
@@ -404,11 +404,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991017,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-st-augustine-st-augustine-amphitheatre-3-19-2027--concerts-rock/production/7991017",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -452,7 +452,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAAUPJ",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUPJ",
     "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-03-20-7-pm/concert/19031858",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-st-augustine-st-augustine-amphitheatre-3-20-2027--concerts-rock/production/7991019",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAUPJ",
     "last_verified_at": "2026-12-27",
@@ -474,11 +474,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991019,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-st-augustine-st-augustine-amphitheatre-3-20-2027--concerts-rock/production/7991019",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -522,7 +522,7 @@
     "ticketmaster_event_id": "Z7r9jZ1AAk7Ak",
     "ticketmaster_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ak",
     "seatgeek_url": "https://seatgeek.com/widespread-panic-tickets/saint-augustine-florida-st-augustine-amphitheatre-2027-03-21-6-30-pm/concert/19031857",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/widespread-panic-tickets-st-augustine-st-augustine-amphitheatre-3-21-2027--concerts-rock/production/7991021",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAk7Ak",
     "last_verified_at": "2026-12-27",
@@ -544,11 +544,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7991021,
+        "url": "https://www.vividseats.com/widespread-panic-tickets-st-augustine-st-augustine-amphitheatre-3-21-2027--concerts-rock/production/7991021",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

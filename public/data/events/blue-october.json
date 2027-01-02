@@ -4722,7 +4722,7 @@
     "ticketmaster_event_id": "2100652A02B0B47E",
     "ticketmaster_url": "https://www.ticketmaster.com/blue-october-saint-louis-missouri-03-13-2027/event/2100652A02B0B47E",
     "seatgeek_url": "https://seatgeek.com/blue-october-tickets/chesterfield-missouri-the-factory-stl-2027-03-13-7-30-pm/concert/18594687",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/blue-october-tickets-chesterfield-the-factory---chesterfield-3-13-2027--concerts-rock/production/7561466",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/blue-october-saint-louis-missouri-03-13-2027/event/2100652A02B0B47E",
     "last_verified_at": "2026-11-07",
@@ -4744,11 +4744,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7561466,
+        "url": "https://www.vividseats.com/blue-october-tickets-chesterfield-the-factory---chesterfield-3-13-2027--concerts-rock/production/7561466",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

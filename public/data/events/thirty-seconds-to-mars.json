@@ -244,7 +244,7 @@
     "ticketmaster_event_id": "1534454956",
     "ticketmaster_url": "https://www.ticketmaster.de/event/thirty-seconds-to-mars-presents-a-beautiful-lie-vs-this-is-war-tickets/1534454956?language=en-us",
     "seatgeek_url": "",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/thirty-seconds-to-mars-tickets-munchen-olympiahalle---munchen-4-12-2027--concerts-rock/production/6900069",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.de/event/thirty-seconds-to-mars-presents-a-beautiful-lie-vs-this-is-war-tickets/1534454956?language=en-us",
     "last_verified_at": "2026-11-07",
@@ -266,11 +266,11 @@
         "availability_status": "not_checked"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 6900069,
+        "url": "https://www.vividseats.com/thirty-seconds-to-mars-tickets-munchen-olympiahalle---munchen-4-12-2027--concerts-rock/production/6900069",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

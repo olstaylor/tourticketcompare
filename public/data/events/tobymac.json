@@ -578,7 +578,7 @@
     "ticketmaster_event_id": "1B0064FE94017915",
     "ticketmaster_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-lafayette-louisiana-01-31-2027/event/1B0064FE94017915",
     "seatgeek_url": "https://seatgeek.com/tobymac-tickets/lafayette-louisiana-cajundome-2027-01-31-6-30-pm/concert/18542726",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tobymac-tickets-lafayette-cajundome-1-31-2027/production/7491835",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-lafayette-louisiana-01-31-2027/event/1B0064FE94017915",
     "last_verified_at": "2026-12-01",
@@ -600,11 +600,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7491835,
+        "url": "https://www.vividseats.com/tobymac-tickets-lafayette-cajundome-1-31-2027/production/7491835",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,
@@ -2156,7 +2156,7 @@
     "ticketmaster_event_id": "06006519CD409316",
     "ticketmaster_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-saint-louis-missouri-03-20-2027/event/06006519CD409316",
     "seatgeek_url": "https://seatgeek.com/tobymac-tickets/st-louis-missouri-chaifetz-arena-2027-03-20-7-pm/concert/18542857",
-    "vividseats_url": "",
+    "vividseats_url": "https://www.vividseats.com/tobymac-tickets-st-louis-chaifetz-arena-3-20-2027/production/7491827",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/tobymac-with-jeremy-camp-seph-schlueter-saint-louis-missouri-03-20-2027/event/06006519CD409316",
     "last_verified_at": "2027-01-01",
@@ -2178,11 +2178,11 @@
         "availability_status": "listed"
       },
       "vivid-seats": {
-        "event_id": null,
-        "url": null,
-        "verified": false,
-        "last_verified_at": null,
-        "availability_status": "not_checked"
+        "event_id": 7491827,
+        "url": "https://www.vividseats.com/tobymac-tickets-st-louis-chaifetz-arena-3-20-2027/production/7491827",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       },
       "stubhub": {
         "event_id": null,

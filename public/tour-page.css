@@ -1,0 +1,334 @@
+/* Artist page (Dec 2026 design): the cheapest night, then every night by city.
+   Loaded only where the page carries [data-night-list]. The closed rows are
+   native <details>, so everything opens without the script. */
+body:has(.tour-page) { background: #fff; }
+.tour-page {
+  --mut: #5d584f; --pale: #e8f0ea; --hot: #bf4a2c; --ln: #e3e1dc; --bd: #c9c5bc; --ease: cubic-bezier(.2, .7, .2, 1);
+}
+body main .content-page.tour-page { display: grid; gap: 0; padding: 0 0 24px; }
+body .tour-page .breadcrumbs { margin: 0; }
+.tour-page .breadcrumbs ol { gap: 6px; font-size: .88rem; flex-wrap: nowrap; }
+.tour-page .breadcrumbs li[aria-current="page"], .tour-page .breadcrumbs li:nth-last-child(2)::after { display: none; }
+.tour-page .breadcrumbs a { display: inline-flex; align-items: center; min-height: 44px; }
+body .content-page.tour-page h1 { margin: 0; max-width: none; font-size: clamp(1.9rem, 5vw, 2.9rem); line-height: 1.1; letter-spacing: -.02em; text-wrap: balance; }
+body .tour-page .lead { margin: 6px 0 0; max-width: 70ch; font-size: 1rem; line-height: 1.45; color: var(--mut); }
+.tour-page small { font-size: .82rem; font-weight: 400; color: var(--mut); }
+.tour-page .chev { width: 20px; height: 20px; flex: none; color: var(--green); transition: transform .3s var(--ease); }
+.tour-page summary { list-style: none; cursor: pointer; }
+.tour-page summary::-webkit-details-marker { display: none; }
+
+/* The cheapest night */
+.cheap { display: grid; gap: 14px; margin-top: 18px; padding: 18px 16px; border-radius: 14px; background: var(--pale); }
+body .tour-page .cheap h2 { margin: 0; font-size: .95rem; font-weight: 600; line-height: 1.4; letter-spacing: 0; }
+.tour-page .cheap p { margin: 0; max-width: none; font-size: 1rem; line-height: 1.45; color: var(--ink); }
+.tour-page .cheap .cheap-price { margin: 2px 0 4px; font-size: clamp(2.6rem, 6vw, 3.6rem); font-weight: 800; line-height: 1.05; letter-spacing: -.03em; color: var(--green); font-variant-numeric: tabular-nums; }
+.tour-page .cheap .cheap-basis { font-size: .86rem; color: var(--mut); }
+.cheap-act { display: grid; gap: 4px; align-content: center; }
+.tour-page .provider-cta-hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; min-height: 50px; padding: 8px 22px; border: 0; border-radius: 10px; background: var(--green); color: #fff; font-weight: 700; text-decoration: none; transition: background .15s, transform .15s; }
+.tour-page .provider-cta-hero:hover, .tour-page .provider-cta-hero:focus-visible { background: #2c5646; }
+.tour-page .provider-cta-hero:active { transform: scale(.98); }
+.tour-page .provider-cta-hero .provider-cta-name { grid-column: auto; color: #fff; text-align: center; text-transform: none; letter-spacing: 0; font-size: 1.02rem; font-weight: 700; }
+.cheap-compare { display: grid; place-items: center; min-height: 46px; font-weight: 650; text-underline-offset: 4px; }
+.cheap-more { margin: 8px 0 0; padding: 6px 0 0; border-top: 1px solid #c8d8cd; list-style: none; }
+body .content-page.tour-page .cheap-more a { display: flex; flex-wrap: wrap; align-items: center; gap: 0 6px; min-height: 44px; font-size: .92rem; font-weight: 400; color: var(--ink); }
+
+/* City rows */
+.night-list { margin-top: 32px; }
+.night-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 14px; }
+body .tour-page .night-head h2 { margin: 0; font-size: 1.4rem; font-weight: 750; line-height: 1.2; letter-spacing: -.01em; }
+.night-filters { display: flex; flex: 1 1 280px; gap: 8px; justify-content: flex-end; }
+.night-filters[hidden] { display: none; }
+.night-filters select, .night-filters input { min-width: 0; min-height: 44px; padding: 0 12px; border: 1px solid var(--bd); border-radius: 10px; background: #fff; color: var(--ink); font: 600 1rem/1.2 var(--body); }
+.night-filters input { flex: 1 1 120px; width: 100%; max-width: 300px; font-weight: 400; }
+.night-filters select { flex: 0 1 auto; max-width: 52%; }
+.night-filters:has(input) select { flex: 0 1 45%; max-width: 180px; }
+.tour-page .night-key, .tour-page .night-note { margin: 8px 0 10px; max-width: none; font-size: .86rem; line-height: 1.45; color: var(--mut); }
+.night-key span { white-space: nowrap; }
+/* Beside the sort button the first sentence has to wrap on a phone. */
+.night-tools .night-key span:first-child { white-space: normal; }
+.night-key span:first-child { margin-right: 6px; }
+.night-tools { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 6px 0; }
+.tour-page .night-tools .night-key { margin: 0; }
+.tour-page .night-sort { flex: none; width: auto; min-height: 44px; margin: 0; padding: 0 14px; border: 1px solid var(--bd); border-radius: 999px; background: #fff; color: var(--ink); font: 600 .9rem/1.2 var(--body); cursor: pointer; }
+.tour-page .night-sort[aria-pressed="true"] { border-color: var(--green); background: var(--green); color: #fff; }
+.tour-page .night-sort[hidden] { display: none; }
+/* The script reveals these a moment after the page is drawn; holding their
+   place from the start stops the list below from jumping. */
+@media (scripting: enabled) {
+  .night-filters[hidden] { display: flex; }
+  .tour-page .night-sort[hidden] { display: inline-block; }
+}
+.night-key i { display: inline-block; width: 8px; height: 12px; margin: 0 5px 0 0; border-radius: 2px; background: var(--hot); vertical-align: -1px; }
+.city-list { border-bottom: 1px solid var(--ln); }
+.tour-page .city { padding: 0 16px; margin: 0 -16px; border-top: 1px solid var(--ln); transition: background .3s; scroll-margin-top: 80px; }
+.tour-page .city[hidden] { display: none; }
+.tour-page .city[open] { background: var(--pale); }
+.tour-page .city[open] > summary .chev, .night > details[open] > summary .chev { transform: rotate(90deg); }
+.tour-page .city.closing { background: transparent; }
+.tour-page .city.closing > summary .chev, .night > details.closing > summary .chev { transform: none; }
+.tour-page .city-row { display: grid; grid-template-columns: minmax(0, 1fr) 52px 96px 20px; align-items: center; gap: 10px; min-height: 66px; padding: 6px 0; font-weight: 400; }
+.tour-page .city-row-plain { grid-template-columns: minmax(0, 1fr) auto 20px; }
+body .tour-page .city-row h3 { margin: 0; font-size: 1.06rem; font-weight: 700; line-height: 1.25; letter-spacing: 0; }
+.city-name small { display: block; line-height: 1.3; }
+.city-twin { display: block; }
+.city-span { white-space: nowrap; }
+.city-price { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1.25; }
+.tour-page .city-price small { display: block; }
+/* Chart positions in 2% steps: the CSP blocks inline styles. */
+.at-0 { --at: 0%; } .at-1 { --at: 2%; } .at-2 { --at: 4%; } .at-3 { --at: 6%; } .at-4 { --at: 8%; } .at-5 { --at: 10%; } .at-6 { --at: 12%; } .at-7 { --at: 14%; } .at-8 { --at: 16%; } .at-9 { --at: 18%; } .at-10 { --at: 20%; } .at-11 { --at: 22%; } .at-12 { --at: 24%; } .at-13 { --at: 26%; } .at-14 { --at: 28%; } .at-15 { --at: 30%; } .at-16 { --at: 32%; } .at-17 { --at: 34%; } .at-18 { --at: 36%; } .at-19 { --at: 38%; } .at-20 { --at: 40%; } .at-21 { --at: 42%; } .at-22 { --at: 44%; } .at-23 { --at: 46%; } .at-24 { --at: 48%; } .at-25 { --at: 50%; } .at-26 { --at: 52%; } .at-27 { --at: 54%; } .at-28 { --at: 56%; } .at-29 { --at: 58%; } .at-30 { --at: 60%; } .at-31 { --at: 62%; } .at-32 { --at: 64%; } .at-33 { --at: 66%; } .at-34 { --at: 68%; } .at-35 { --at: 70%; } .at-36 { --at: 72%; } .at-37 { --at: 74%; } .at-38 { --at: 76%; } .at-39 { --at: 78%; } .at-40 { --at: 80%; } .at-41 { --at: 82%; } .at-42 { --at: 84%; } .at-43 { --at: 86%; } .at-44 { --at: 88%; } .at-45 { --at: 90%; } .at-46 { --at: 92%; } .at-47 { --at: 94%; } .at-48 { --at: 96%; } .at-49 { --at: 98%; } .at-50 { --at: 100%; }
+.city-bars { display: flex; align-items: flex-end; gap: 3px; height: 30px; }
+.city-bars-many { gap: 1px; }
+.city-bars i { flex: 1 1 0; min-width: 1px; max-width: 9px; height: var(--at); border-radius: 2px 2px 0 0; background: #8fae9d; transform-origin: bottom; }
+.city-bars i.best { background: var(--hot); }
+.city-bars i.none { background: #cfcbc2; }
+.night-list.grow .city-bars i { animation: bar-grow .6s var(--ease) both; }
+@keyframes bar-grow { from { transform: scaleY(0); } }
+/* A long city keeps its heading, so it can be closed without scrolling back */
+.tour-page .city[open] > .city-row { position: sticky; top: 64px; z-index: 5; background: var(--pale); }
+@media (min-width: 860px) { .tour-page .city[open] > .city-row { top: 72px; } }
+.city-body, .night-body { overflow: hidden; }
+.city-body { padding-bottom: 14px; }
+.tour-page .city-venue { margin: 0 0 8px; max-width: none; font-size: .9rem; line-height: 1.4; color: var(--mut); }
+
+/* Night rows */
+.nights { overflow: hidden; border-radius: 10px; background: #fff; }
+/* An open city's heading stays on screen, so a night lands below it. The script
+   measures the real heading; this covers a one-line heading without it. */
+.night, .night summary, .night a { scroll-margin-top: 142px; }
+@media (min-width: 860px) { .night, .night summary, .night a { scroll-margin-top: 150px; } }
+.night + .night { border-top: 1px solid var(--ln); }
+.night > details { padding: 0; border: 0; }
+.night-row { display: grid; grid-template-columns: minmax(0, 1fr) auto 20px; align-items: center; gap: 10px; min-height: 56px; padding: 6px 12px; font-weight: 400; }
+.night-when b { display: block; font-weight: 700; line-height: 1.3; }
+.night-when small { display: block; line-height: 1.3; }
+.night-price { text-align: right; font-weight: 750; font-variant-numeric: tabular-nums; }
+.tour-page .night-price small { display: block; line-height: 1.3; }
+.tour-page .night-best .night-price small:last-child { color: var(--hot); font-weight: 700; }
+.night-price-none { font-size: .92rem; font-weight: 600; color: var(--green); }
+.night-best .night-price { color: var(--hot); }
+.night-body { padding: 0 12px 6px; }
+.tour-page .night-facts, .tour-page .night-why, .tour-page .night-body .disclosure-note, .tour-page .night-body .show-card-sub { margin: 0 0 8px; max-width: 70ch; font-size: .88rem; line-height: 1.45; color: var(--mut); }
+.tour-page .night-why { margin-top: 10px; color: var(--ink); }
+.tour-page .provider-cta-notes { margin: 8px 0 0; padding: 0; border: 0; }
+
+/* Sellers: one list, the site's usual order */
+.tour-page .night .provider-cta-group { display: block; margin: 0; overflow: hidden; border: 1px solid var(--bd); border-radius: 10px; }
+.tour-page .night .provider-cta { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0 10px; min-height: 58px; padding: 7px 38px 7px 12px; border: 0; border-radius: 0; background: #fff; box-shadow: none; color: var(--ink); text-decoration: none; transition: background .15s; }
+.tour-page .night .provider-cta + .provider-cta { border-top: 1px solid var(--ln); }
+.tour-page .night .provider-cta:hover { background: #f6f8f6; }
+.tour-page .night .provider-cta-win, .tour-page .night .provider-cta-win:hover { background: var(--pale); }
+.tour-page .night .provider-cta:focus-visible { outline-offset: -3px; }
+.tour-page .night .provider-cta::after { content: ""; position: absolute; right: 16px; top: 50%; width: 8px; height: 8px; border: solid var(--green); border-width: 2px 2px 0 0; transform: translateY(-50%) rotate(45deg); }
+.tour-page .night .provider-cta-name { grid-column: 1; grid-row: 1; color: var(--ink); font-size: 1rem; font-weight: 650; line-height: 1.25; letter-spacing: 0; text-transform: none; }
+.tour-page .night .provider-cta-role { grid-column: 1; grid-row: 2; margin: 0; font-size: .82rem; font-weight: 400; line-height: 1.3; color: var(--mut); }
+.tour-page .night .provider-cta-value { grid-column: 2; grid-row: 1 / span 2; font-family: inherit; font-size: 1rem; font-weight: 750; color: var(--ink); font-variant-numeric: tabular-nums; }
+.tour-page .night .provider-cta-tag { grid-column: 1; grid-row: 3; font-size: .82rem; font-weight: 700; line-height: 1.35; color: var(--green); }
+.tour-page .night .provider-cta-win .provider-cta-value { grid-row: 1 / span 3; }
+.tour-page .night .provider-cta-check { font-size: .92rem; font-weight: 600; color: var(--green); }
+
+/* Under the sellers */
+.night-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0 18px; margin-top: 4px; }
+.tour-page .night-links > * { flex: 0 0 auto; width: auto; }
+.night-links > a, .tour-page .night-links button { display: inline-flex; align-items: center; min-height: 44px; margin: 0; padding: 0; border: 0; background: none; color: var(--ink); font: 500 .92rem/1.3 var(--body); text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.tour-page .night-links > .night-open { font-weight: 700; }
+.night-links > [hidden] { display: none; }
+.tour-page .night .price-history { display: contents; }
+.tour-page .night .price-history-panel:not([hidden]) { flex: 1 0 100%; order: 9; padding: 6px 0 10px; }
+.tour-page .night .price-history-panel button { width: auto; }
+.tour-page .night .price-history-panel .button { padding: 0 16px; border-radius: 8px; background: var(--green); color: #fff; font-weight: 700; text-decoration: none; }
+
+/* Everything below the list folds away on the same rules */
+.tour-page .money-disclosure { margin: 6px 0 0; padding: 0; border: 0; }
+.tour-page .money-disclosure > summary { display: inline-flex; align-items: center; min-height: 44px; font-size: .86rem; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.tour-page .price-disclosure { margin: 10px 0 0; font-size: .86rem; line-height: 1.45; color: var(--mut); }
+.tour-more { margin-top: 26px; }
+.tour-fold, body .tour-page .page-more { margin: 0; padding: 0; border: 0; border-top: 1px solid var(--ln); border-radius: 0; background: none; box-shadow: none; }
+.tour-more > :last-child { border-bottom: 1px solid var(--ln); }
+.tour-fold > summary, body .tour-page .page-more > summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 60px; padding: 8px 0; font-size: 1.06rem; font-weight: 700; }
+.tour-fold > summary::after, body .tour-page .page-more > summary::after { content: ""; flex: none; width: 9px; height: 9px; margin: 0 6px; border: solid var(--green); border-width: 2.2px 2.2px 0 0; background: none; transform: rotate(45deg); transition: transform .3s var(--ease); }
+.tour-fold[open] > summary::after, body .tour-page .page-more[open] > summary::after { transform: rotate(135deg); }
+.tour-fold > div, body .tour-page .page-more__body { display: grid; gap: 18px; padding: 0 0 20px; }
+body .tour-page .page-more__body > *, body .tour-page .tour-fold > div > * { margin: 0; }
+body .content-page.tour-page .nested-panel, body .tour-page .provider-panel, body .tour-page .faq-panel, body .tour-page .split-section > div { padding: 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+body .tour-page .nested-panel h2, body .tour-page .provider-panel h2, body .tour-page .split-section h2 { margin: 0 0 6px; font-size: 1.15rem; }
+.tour-page .provider-panel > .muted { margin: 0 0 10px; }
+.tour-page .provider-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.tour-page .provider-card { display: block; padding: 0; border: 0; background: none; box-shadow: none; }
+.tour-page .provider-card .eyebrow, .tour-page .provider-card h3 { display: none; }
+.tour-page .provider-card .button { display: inline-flex; align-items: center; min-height: 46px; padding: 0 16px; border: 1px solid var(--bd); border-radius: 10px; background: #fff; color: var(--ink); font-size: .95rem; font-weight: 650; }
+.tour-page .provider-card .button:hover { border-color: var(--green); }
+.tour-page .faq-panel details { padding: 0; border-top: 1px solid var(--ln); }
+.tour-page .faq-panel details:first-of-type { border-top: 0; }
+.tour-page .faq-panel summary { display: flex; align-items: center; min-height: 48px; padding: 6px 0; font-weight: 650; }
+.tour-page .faq-panel details p { margin: 0 0 14px; max-width: 72ch; }
+body .content-page.tour-page .price-guide-link, body .content-page.tour-page .artist-city-report-link { margin: 6px 0 0; font-size: .95rem; }
+.tour-page .last-minute { margin-top: 18px; }
+
+@media (min-width: 860px) {
+  .cheap { grid-template-columns: 1.1fr 1fr; gap: 14px 48px; align-items: center; padding: 24px 28px; }
+  .tour-page .city { margin: 0; padding: 0 14px; }
+  .tour-page .city-row { grid-template-columns: minmax(0, 1fr) 110px 170px 20px; gap: 16px; }
+  .tour-page .city-row-plain { grid-template-columns: minmax(0, 1fr) auto 20px; }
+  .tour-page .city-price small:not(.city-fee) { display: inline; }
+  .night-row { padding-inline: 16px; }
+  .night-body { padding-inline: 16px; }
+}
+@media (max-width: 620px) { .tour-page .city { margin-inline: -14px; padding-inline: 14px; } }
+@media (max-width: 859px) { .night-filters:has(input) { flex-basis: 100%; } .night-filters input { max-width: none; } }
+@media (prefers-reduced-motion: reduce) { .tour-page *, .tour-page *::after { animation: none !important; transition: none !important; } }
+.tour-page .tour-more li > a, .tour-page .price-guide-link a, .tour-page .artist-city-report-link a, .tour-page .artist-embed-link a { display: inline-flex; align-items: center; min-height: 44px; }
+/* A single night has no filters or key between its heading and the list. */
+.tour-page .night-head + .city-list { margin-top: 12px; }
+/* Price history inside a night: charts side by side where there is room. */
+.tour-page .night .price-history-panel:not([hidden]) { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 18px 24px; border: 0; background: none; }
+.tour-page .night .price-history-panel > :not(.price-history-provider) { grid-column: 1 / -1; margin: 0; }
+.tour-page .night .price-history-panel .price-history-provider { margin: 0; padding: 0; border: 0; }
+.tour-page .night .price-history-panel :is(.price-history-caption, .price-chart-y, .price-chart-axis) { font-family: inherit; }
+.tour-page .tour-more #artistPriceData { display: grid; gap: 22px; }
+.tour-page .night .price-alert-interest:not([hidden]) { max-width: 640px; }
+.tour-page .night .price-alert-interest input:is([type=email], [type=number], [type=text]) { min-height: 44px; padding: 0 12px; border: 1px solid var(--bd); border-radius: 8px; background: #fff; font: inherit; }
+.tour-page .night .price-alert-target:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 8px 0; }
+
+/* Show page */
+.show-page .show-date { display: block; margin-top: 6px; font-size: 1.1rem; font-weight: 500; line-height: 1.4; letter-spacing: 0; color: var(--ink); }
+.show-page .event-meta { display: flex; flex-wrap: wrap; gap: 0 18px; margin: 0; padding: 0; list-style: none; font-size: .95rem; line-height: 1.5; color: var(--mut); }
+.show-page .show-presale { margin: 8px 0 0; }
+.show-page .cheap { margin-top: 16px; }
+.gauge { display: grid; gap: 6px; padding: 12px 14px; border-radius: 10px; background: #fff; }
+.tour-page .gauge p { margin: 0; font-size: .95rem; }
+.gauge-track { position: relative; height: 8px; margin: 6px 8px; border-radius: 4px; background: linear-gradient(90deg, var(--green), #cfd8d1); }
+.gauge-track i { position: absolute; top: 50%; left: var(--at); width: 18px; height: 18px; border: 3px solid #fff; border-radius: 50%; background: var(--hot); box-shadow: 0 0 0 1.5px var(--hot); transform: translate(-50%, -50%); }
+.tour-page .gauge .gauge-ends { display: flex; justify-content: space-between; gap: 12px; font-size: .86rem; }
+.show-page .cheap-act { gap: 12px; }
+.show-page .cheap .night-why { margin: 0; font-size: .9rem; }
+.show-split { display: grid; gap: 28px 56px; margin-top: 30px; }
+.show-split > * { min-width: 0; }
+body .show-page .show-split h2, body .show-page > .event-alert > h2, body .show-page .show-links h2, body .show-page > .nested-panel > h2 { margin: 0 0 12px; font-size: 1.4rem; font-weight: 750; line-height: 1.2; letter-spacing: -.01em; }
+.show-page .show-sellers { scroll-margin-top: 80px; }
+.show-page .commission-note { margin: 8px 0 0; font-size: .86rem; color: var(--mut); }
+.show-side { display: grid; gap: 28px; align-content: start; }
+.alt { display: grid; grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); gap: 8px; margin: 0; padding: 0; list-style: none; }
+.alt li { min-width: 0; margin: 0; }
+.show-page .alt a, .alt div { display: block; height: 100%; min-height: 78px; padding: 10px 12px; border: 1px solid var(--bd); border-radius: 10px; background: #fff; color: var(--ink); font-weight: 400; text-decoration: none; }
+.show-page .alt a { transition: border-color .2s, transform .2s; }
+.show-page .alt a:hover, .show-page .alt a:focus-visible { border-color: var(--green); transform: translateY(-2px); }
+.alt div { border: 2px solid var(--green); padding: 9px 11px; }
+.alt span, .alt b, .show-page .alt small { display: block; }
+.alt b { font-size: 1.16rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+.alt .alt-none { font-size: .95rem; font-weight: 600; color: var(--green); }
+.alt .best b, .show-page .alt .best small { color: var(--hot); font-weight: 700; }
+.show-page .event-alert > p { margin: 0 0 10px; font-size: .92rem; line-height: 1.45; color: var(--mut); }
+.show-page .event-alert input:is([type=email], [type=number], [type=text]):not(.hp-field) { min-height: 48px; width: 100%; padding: 0 12px; border: 1px solid var(--bd); border-radius: 10px; background: #fff; font: inherit; font-size: 1rem; }
+.show-page .price-alert-interest-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.show-page .price-alert-interest-row input[type=email] { flex: 1 1 180px; width: auto; }
+.show-page .event-alert .button { min-height: 48px; padding: 0 18px; border: 0; border-radius: 10px; background: var(--green); color: #fff; font-weight: 700; text-transform: none; letter-spacing: 0; }
+.show-page .price-alert-target { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 10px 0 0; font-size: .92rem; }
+.show-page .price-alert-target input { flex: 0 1 120px; }
+.show-page > .nested-panel, .show-page > .event-price-sentence { margin-top: 36px; }
+.show-page > .event-price-sentence { font-size: .95rem; }
+.show-page .event-verdict { margin-top: 4px; }
+.show-page .show-links { margin-top: 28px; }
+.show-page .event-facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 6px 20px; margin: 0; }
+.show-page .event-facts :is(dt, dd) { margin: 0; }
+.show-page .event-facts dd a { display: inline-flex; align-items: center; min-height: 24px; }
+.show-page .event-facts dt { color: var(--mut); }
+/* The recorded prices: readings beside the chart where there is room */
+body .content-page.show-page > .nested-panel { display: block; }
+.show-page .price-readings { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.show-page .price-readings > div { display: block; padding: 8px 10px; }
+.show-page .price-readings dd { font-size: .95rem; overflow-wrap: normal; }
+.show-page .price-readings .price-reading-note { overflow-wrap: break-word; }
+.tour-page :is(.price-chart-unit, .price-chart-y, .price-chart-axis, .price-chart-tip, .price-history-caption, .price-readings dd, .price-readings .price-reading-note) { font-family: inherit; }
+.show-page .price-chart-figure { margin: 0; padding: 14px 16px; border: 1px solid var(--bd); border-radius: 14px; background: #fff; }
+.show-page .price-readings > * { background: var(--pale); }
+.show-page .price-chart-y { background: none; }
+/* The high and low figures sit clear of the line, not over it */
+.show-page .price-chart-plot { margin: 16px 0 24px; }
+.show-page .price-chart-y--hi { top: -14px; }
+.show-page .price-chart-y--lo { bottom: -14px; }
+.show-page .price-chart-figure > figcaption { display: none; }
+.show-page :is(.price-chart-y, .price-chart-axis, .price-readings .price-reading-note) { font-size: .78rem; }
+.show-page .price-readings dd { white-space: normal; font-variant-numeric: tabular-nums; }
+.show-page .price-chart-view { max-width: none; }
+.show-page .price-chart-range button { min-height: 44px; }
+.show-page .price-compare-details { margin: 12px 0 0; border: 0; background: none; }
+.show-page .price-compare-details > summary { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; padding: 0; font-weight: 700; list-style: none; cursor: pointer; }
+.show-page .price-compare-details > summary::-webkit-details-marker { display: none; }
+.show-page .price-compare-details > summary::after { content: ""; width: 8px; height: 8px; border: solid var(--green); border-width: 2.2px 2.2px 0 0; background: none; transform: rotate(135deg) translate(-3px, 3px); transition: transform .25s var(--ease); }
+.show-page .price-compare-details[open] > summary::after { transform: rotate(-45deg); }
+.city-nights .night-why { margin: 10px 0 0; }
+.tour-page .price-chart-note, .show-page > .nested-panel > .disclosure-note, .show-page .price-compare-details p { margin: 8px 0 0; max-width: 78ch; font-size: .86rem; line-height: 1.45; color: var(--mut); }
+.show-page .show-links .mini-link-grid { display: flex; flex-wrap: wrap; gap: 0 22px; }
+body .content-page.show-page .show-links .mini-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; box-shadow: none; color: var(--ink); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+body .show-page .event-alert { display: block; }
+@media (min-width: 860px) { body .show-page > .event-alert { display: grid; grid-template-columns: 1fr 1.1fr; gap: 0 56px; align-items: start; padding: 26px 28px; } .show-page > .event-alert > form { grid-column: 2; grid-row: 1 / span 2; margin: 0; } }
+
+/* Phones: the price and its button stay in reach once the top has scrolled away */
+.show-bar { position: fixed; z-index: 20; right: 0; bottom: 0; left: 0; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); border-top: 1px solid var(--ln); background: #fff; box-shadow: 0 -6px 20px rgba(0, 0, 0, .07); transform: translateY(110%); visibility: hidden; transition: transform .3s var(--ease), visibility 0s .3s; }
+.show-bar.on { transform: none; visibility: visible; transition: transform .3s var(--ease); }
+.show-bar b { display: block; font-size: 1.2rem; font-weight: 800; line-height: 1.2; }
+.show-bar .provider-cta-hero { flex: 0 0 auto; padding: 8px 24px; }
+@media (min-width: 860px) {
+  .show-bar { display: none; }
+  .show-split { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); }
+  .show-split-one { grid-template-columns: minmax(0, 720px); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .gauge-track.wait i { left: 0; }
+  .gauge-track i { transition: left .9s var(--ease); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .show-bar, .show-bar.on, .show-page .alt a { transition: none; }
+}
+/* The fold's own label already says this heading */
+.page-more[open] :is(#eventFactsTitle, #eventKnowTitle) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+/* Phones: one fixed strip at a time, so the page keeps the room */
+@media (max-width: 859px) {
+  body:has(.cookie-consent:not([hidden])) .show-bar { display: none; }
+  body:has(.show-bar.on) .ttc-hd { position: static; }
+}
+
+/* The currency code is set small so the figure reads first */
+.tour-page .cur { font-size: .74em; font-weight: 600; letter-spacing: 0; }
+.tour-page .cheap-price .cur { margin-right: 2px; font-size: .42em; font-weight: 700; vertical-align: .72em; }
+
+/* Where to buy: every ticket site the page can open for this artist */
+.where-to-buy { margin-top: 32px; }
+body .tour-page .where-to-buy h2 { margin: 0; font-size: 1.4rem; font-weight: 750; line-height: 1.2; letter-spacing: -.01em; }
+@media (min-width: 860px) {
+  .tour-page .where-to-buy .provider-cta-group { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--ln); }
+  .tour-page .where-to-buy .provider-cta + .provider-cta { border-top: 0; }
+}
+
+/* The price card is a ticket: a perforated line and two notches between the
+   price and the button. */
+.cheap { position: relative; }
+.cheap-act { position: relative; padding-top: 16px; border-top: 2px dashed #b9cdc0; }
+.cheap-act::before, .cheap-act::after { content: ""; position: absolute; top: -11px; width: 20px; height: 20px; border-radius: 50%; background: #fff; }
+.cheap-act::before { left: -26px; }
+.cheap-act::after { right: -26px; }
+.cheap-more { border-top: 0; margin: 0; padding: 0; }
+@media (min-width: 860px) {
+  .cheap-act { align-self: stretch; padding: 0 0 0 40px; border-top: 0; border-left: 2px dashed #b9cdc0; }
+  .cheap-act::before, .cheap-act::after { right: auto; left: -11px; }
+  .cheap-act::before { top: -34px; }
+  .cheap-act::after { top: auto; bottom: -34px; }
+  .cheap { grid-template-columns: 1.1fr 1fr; gap: 14px 32px; }
+}
+
+/* Show page: the price history sits beside the sellers */
+.show-page .show-side > .nested-panel { display: block; }
+body .content-page.show-page > .event-alert { margin-top: 32px; padding: 20px 16px; border-radius: 14px; background: #f6f5f2; }
+
+/* Phones: the price starts higher on the first screen */
+@media (max-width: 620px) {
+  .tour-page .breadcrumbs { margin-top: -14px; }
+  .tour-page .breadcrumbs ol { overflow: hidden; }
+  body .content-page.tour-page h1 { font-size: 1.75rem; }
+  .cheap { margin-top: 14px; }
+}
+.show-page .show-side > .nested-panel > .disclosure-note { margin: 8px 0 0; font-size: .86rem; line-height: 1.45; color: var(--mut); }
+.alt :is(a, div) > span { font-size: .95rem; }
+body main:has(> .tour-page) { padding-bottom: 0; }
+body .page-shell:has(.tour-page) { padding-bottom: 8px; }
+body .content-page.tour-page > h1 + .lead { margin-top: -6px; }

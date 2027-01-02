@@ -172,6 +172,8 @@ const VIVID_LOW_US = fixtureEvent("fixture-vivid-low-us", "2026-11-26T01:00:00Z"
 const VIVID_LOW_DE = fixtureEvent("fixture-vivid-low-de", "2026-11-27T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
 const VIVID_PAIR_DE = fixtureEvent("fixture-vivid-pair-de", "2026-11-28T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
 const VIVID_ONLY_DE = fixtureEvent("fixture-vivid-only-de", "2026-11-29T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+const VIVID_STUBHUB_DE = fixtureEvent("fixture-vivid-stubhub-de", "2026-12-01T01:00:00Z", { city: "Berlin", country: "Germany", venue: "Uber Arena", timezone: "Europe/Berlin" });
+PRICE_ROWS.push(cacheRow(VIVID_STUBHUB_DE, "vivid-seats", 30, "vividseats_impact_marketplace_api"), cacheRow(VIVID_STUBHUB_DE, "stubhub-international", 100, "stubhub_international_impact_marketplace_api"));
 for (const [event, sellers] of [[VIVID_LOW_US, 3], [VIVID_LOW_DE, 3], [VIVID_PAIR_DE, 2], [VIVID_ONLY_DE, 1]]) {
   for (const [provider, price, source] of [["vivid-seats", 90, "vividseats_impact_marketplace_api"], ["ticketnetwork", 150, "ticketnetwork_impact_marketplace_api"], ["stubhub-international", 110, "stubhub_international_impact_marketplace_api"]].slice(0, sellers)) {
     PRICE_ROWS.push(cacheRow(event, provider, price, source));
@@ -267,7 +269,10 @@ async function render(pathname, events = EVENTS, tmChecks) {
     next: () => new Response("static-asset", { status: 200 })
   });
   const location = response.headers.get("location") || "";
-  return { status: response.status, location: location.replace(ORIGIN, ""), html: await response.text() };
+  const html = await response.text();
+  // style-src 'self' drops inline styles in the browser, so a chart that uses one draws nothing.
+  assert(!/<[a-z][^>]*\sstyle="/i.test(html), `${pathname} carries no inline style`);
+  return { status: response.status, location: location.replace(ORIGIN, ""), html };
 }
 
 const pathOf = (event) => eventPages.eventPath(event);
@@ -276,8 +281,11 @@ const robots = (html) => meta(html, /<meta name="robots" content="([^"]+)"/);
 const canonical = (html) => meta(html, /<link rel="canonical" href="([^"]+)"/);
 const title = (html) => meta(html, /<title>([^<]*)<\/title>/);
 const description = (html) => meta(html, /<meta name="description" content="([^"]*)"/);
-const h1 = (html) => meta(html, /<h1[^>]*>([^<]*)<\/h1>/).replace(/&amp;/g, "&");
+const h1 = (html) => meta(html, /<h1[^>]*>([\s\S]*?)<\/h1>/).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&");
 const text = (html) => String(html).replace(/<[^>]+>/g, " ").replace(/&#39;/g, "'").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+// One seller button as link, price and nothing else: the line under the name
+// is worded differently on the show page and the cards.
+const sellerFacts = (cardHtml) => buttons(cardHtml).map((b) => `${b.split(" :: ")[0]} ${/(?:From \S+\s+[\d.,]+|See tickets|Check prices)$/.exec(b)?.[0]}`);
 const mainOf = (html) => html.slice(html.indexOf("<main"), html.indexOf("</main>"));
 const graphOf = (html) => JSON.parse(meta(html, /<script type="application\/ld\+json">([\s\S]*?)<\/script>/) || "{}")["@graph"] || [];
 const musicEventOf = (html) => graphOf(html).filter((node) => node?.["@type"] === "MusicEvent");
@@ -326,7 +334,7 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   assert(page.status === 200, `the canonical live event URL serves 200 (got ${page.status})`);
   assert(robots(page.html) === "noindex,follow", "an event page is noindex,follow");
   assert(canonical(page.html) === `${ORIGIN}${pathOf(PRICED)}`, "an event page's canonical is its own current path");
-  assert(new Set(queriedIds).size === 1 && queriedIds[0] === PRICED.id, `only this one event's prices are queried (got ${[...new Set(queriedIds)].join(", ")})`);
+  assert(queriedIds[0] === PRICED.id && [PRICED, STALE, RESCHEDULED].every((e) => queriedIds.includes(e.id)) && !queriedIds.some((id) => HELD.some((e) => e.id === id)), `the page prices this date and the artist's other live nights in the city, never a held one (got ${[...new Set(queriedIds)].join(", ")})`);
 
   const localDate = resolveEventLocalDate(PRICED).iso;
   assert(localDate === "2026-09-10" && PRICED.datetime_iso.startsWith("2026-09-11"), "the fixture's venue-local date differs from its UTC date");
@@ -348,20 +356,20 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   // Buyer-journey trim (2026-12-21): no five-tile glance block repeating the title and price, the way back to the
   // other dates is the pill row under the title, and details/price notes are folded into the closed group.
   assert(!/class="glance/.test(page.html), "no glance tile block repeats the title, date and price");
-  assert(mainOf(page.html).indexOf("aria-label=\"Related pages\"") > mainOf(page.html).indexOf("</h1>") && mainOf(page.html).indexOf("aria-label=\"Related pages\"") < mainOf(page.html).indexOf("eventAnswerTitle"), "the links to the artist's other dates sit under the title, above the price answer");
-  assert(/<details[^>]*>[\s\S]*?<summary[^>]*>[^<]*Event details[^<]*<\/summary>[\s\S]*eventFactsTitle/.test(mainOf(page.html)) || mainOf(page.html).indexOf("eventFactsTitle") > mainOf(page.html).indexOf("Price notes, event details"), "event details sit inside the folded group");
+  assert(mainOf(page.html).indexOf(`href="/artists/${ARTIST.slug}"`) < mainOf(page.html).indexOf("eventAnswerTitle"), "the way back to the artist's other dates sits in the breadcrumb, above the price answer");
+  assert(/<details[^>]*>[\s\S]*?<summary[^>]*>[^<]*Event details[^<]*<\/summary>[\s\S]*eventFactsTitle/.test(mainOf(page.html)), "event details sit inside the folded group");
   // Revenue-per-visitor test 1 (2026-10-23): the cheapest listed price as a
   // button right under the lead, above the card, with its own cta_location.
   const answer = meta(page.html, /(<section[^>]*aria-labelledby="eventAnswerTitle"[\s\S]*?<\/section>)/);
   assert(answer && mainOf(page.html).indexOf("eventAnswerTitle") < mainOf(page.html).indexOf(`id="eventTicketsTitle"`), "a priced date opens with its cheapest-price answer, above the card");
-  assert(/Lowest listed price/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
+  assert(/Lowest comparable price/.test(answer) && /USD\s+182/.test(text(answer)) && /Vivid Seats/.test(text(answer)), `the answer's button is the card's cheapest lane (got ${text(answer).slice(0, 200)})`);
   const sentence = meta(page.html, /(<p class="lead event-price-sentence"[\s\S]*?<\/p>)/);
   assert(sentence && /lowest listed starting price we have is USD\s+182/.test(text(sentence)) && /Vivid Seats/.test(text(sentence)) && /checked .* UTC/.test(text(sentence)) && !/cheapest|save/i.test(text(sentence)), `a priced date states one dated, attributed price in plain words (got ${text(sentence || "").slice(0, 200)})`);
   assert(mainOf(page.html).indexOf("event-price-sentence") > mainOf(page.html).indexOf("eventAnswerTitle"), "the plain price sentence sits under the seller buttons, not above them");
   const answerOut = [...answer.matchAll(/href="(\/api\/out\?[^"]+)"/g)].map((m) => m[1]);
   assert(answerOut.length === 1 && answerOut[0].includes("ctaLocation=event_answer"), "the answer has one ticket button, reported as event_answer");
   assert(CTA_LOCATIONS.includes("event_answer"), "event_answer is in the allowlist, or /api/out discards it");
-  assert(answer.includes(`href="#show-${PRICED.id}"`) && page.html.includes(`id="show-${PRICED.id}"`), "its all-sites link points at the card on the same page");
+  assert(page.html.includes(`id="show-${PRICED.id}"`) && /Compare sellers/.test(page.html), "every seller for the date is listed on the same page, under its #show- anchor");
   assert(page.html.split("About prices, seller order").length === 2, "still one money disclosure");
   const pageGraph = graphOf(page.html);
   const webPage = pageGraph.find((node) => node["@type"] === "WebPage");
@@ -374,14 +382,17 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   const eventButtons = buttons(card(page.html, PRICED.id));
   const parentButtons = buttons(card(parent.html, PRICED.id));
   assert(eventButtons.length >= 4, `the event page has the date's ticket buttons (got ${eventButtons.length})`);
-  assert(JSON.stringify(eventButtons) === JSON.stringify(parentButtons), `event and parent cards carry identical buttons, hrefs and prices\n  event:  ${eventButtons.join("\n          ")}\n  parent: ${parentButtons.join("\n          ")}`);
+  // Same sellers, links, order and prices. The show page's list words the line
+  // under each seller's name differently (it states the fee basis).
+  const facts = (list) => list.map((b) => `${b.split(" :: ")[0]} ${/(?:From \S+\s+[\d.,]+|See tickets|Check prices)$/.exec(b)?.[0]}`);
+  assert(JSON.stringify(facts(eventButtons)) === JSON.stringify(facts(parentButtons)), `event and parent cards carry identical buttons, hrefs and prices\n  event:  ${eventButtons.join("\n          ")}\n  parent: ${parentButtons.join("\n          ")}`);
   assert(eventButtons.some((b) => /USD\s+182/.test(b)) && eventButtons.some((b) => /USD\s+190/.test(b)), "the approved snapshots print on both");
   const artistPage = await render(`/artists/${ARTIST.slug}`);
   // The artist page alone adds generic "Check prices" buttons (event_card_check)
   // for a resale site with no matched link on the date; the matched buttons are
   // the same, so compare those.
   const matchedArtistButtons = buttons(card(artistPage.html, PRICED.id)).filter((b) => !b.includes("ctaLocation=event_card_check"));
-  assert(JSON.stringify(matchedArtistButtons) === JSON.stringify(eventButtons), "the artist page's card matches too");
+  assert(JSON.stringify(facts(matchedArtistButtons)) === JSON.stringify(facts(eventButtons)), "the artist page's night matches too");
 
   // Recorded prices: the same figures the artist-city price answer states.
   const prices = text(meta(page.html, /(<section[^>]*aria-labelledby="eventPricesTitle"[\s\S]*?<\/section>)/));
@@ -407,13 +418,16 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   assert(/This is date 2 of 6 upcoming dates on the \u201cFixture Tour\u201d listed here/.test(tour), `the schedule position is stated (got ${tour.slice(0, 240)})`);
   assert(/in 2 cities across 2 countries, between Aug 30, 2026 and Sep 17, 2026/.test(tour), "the schedule's span is stated");
   assert(/Merkur Spiel-Arena, Düsseldorf \(date before\)/.test(tour) && /\(date after\)/.test(tour), "the dates either side are listed");
-  const sameCity = text(meta(page.html, /(<section[^>]*aria-labelledby="eventSameCityTitle"[\s\S]*?<\/section>)/));
-  assert(/Other .+ dates in Springfield/.test(sameCity) && /\(same venue\)/.test(sameCity), `the artist's other Springfield dates are listed (got ${sameCity.slice(0, 240)})`);
+  // Up to a dozen of the artist's nights in the city sit beside the sellers,
+  // priced on the comparison's own basis; a longer list falls back to text.
+  const sameCityHtml = meta(page.html, /(<section[^>]*aria-labelledby="eventNightsTitle"[\s\S]*?<\/section>)/);
+  const sameCity = text(sameCityHtml);
+  assert(/nights in Springfield/.test(sameCity) && /<div aria-current="page">[^]*?This show/.test(sameCityHtml) && sameCityHtml.includes(`href="/artists/${ARTIST.slug}#show-${STALE.id}"`), `the artist's other Springfield dates are listed (got ${sameCity.slice(0, 240)})`);
   for (const heldEvent of HELD) {
     const heldDate = resolveEventLocalDate(heldEvent).iso;
     assert(!mainOf(page.html).includes(eventPages.eventPath(heldEvent)), `a held date (${heldDate}) is never linked from the context`);
   }
-  assert(!/Sep 14, 2026|Sep 15, 2026/.test(sameCity + tour), "cancelled and postponed dates are not listed as other dates");
+  assert(!/Sep 14|Sep 15/.test(sameCity + tour), "cancelled and postponed dates are not listed as other dates");
 
   // Structured data: the site graph, the breadcrumb, and one MusicEvent for
   // this performance, identified by this page, with an Offer for each price
@@ -437,7 +451,7 @@ const ARTIST_CITY = `/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`;
   // Stale snapshot: invisible on both surfaces.
   const stale = await render(pathOf(STALE));
   assert(!/(?:\$|USD\s+)99/.test(stale.html) && !/(?:\$|USD\s+)99/.test(card(parent.html, STALE.id)), "an expired snapshot past the last-seen window shows on neither surface");
-  assert(JSON.stringify(buttons(card(stale.html, STALE.id))) === JSON.stringify(buttons(card(parent.html, STALE.id))), "the stale date's buttons match the parent's");
+  assert(JSON.stringify(sellerFacts(card(stale.html, STALE.id))) === JSON.stringify(sellerFacts(card(parent.html, STALE.id))), "the stale date's buttons match the parent's");
 }
 
 // ─── the 7-day change close to show day ─────────────────────────────────────
@@ -579,8 +593,8 @@ for (const event of HELD) {
 const CITY_PATH = `/cities/${CITY_SLUG}`;
 const VENUE_PATH = "/venues/fixture-arena-springfield";
 const PARENTS = [`/artists/${ARTIST.slug}`, ARTIST_CITY, CITY_PATH, VENUE_PATH];
-const detailsLinks = (html) => [...mainOf(html).matchAll(/<a class="text-link show-details-link" href="([^"]+)"/g)].map((m) => m[1]);
-const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-details-link" href="([^"]+)"/)?.[1] || "";
+const detailsLinks = (html) => [...mainOf(html).matchAll(/<a class="text-link show-details-link(?: night-open)?" href="([^"]+)"/g)].map((m) => m[1]);
+const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-details-link(?: night-open)?" href="([^"]+)"/)?.[1] || "";
 {
   const pages = new Map();
   for (const parent of PARENTS) {
@@ -594,7 +608,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
       const eventCard = card(page.html, event.id);
       assert(Boolean(eventCard), `${parent}: ${event.id} has a card`);
       assert(detailsLinkOf(eventCard) === pathOf(event), `${parent}: ${event.id} links its canonical event page (got "${detailsLinkOf(eventCard)}")`);
-      assert(/>Compare ticket options<span class="sr-only">/.test(eventCard), `${parent}: the link reads "Show details"`);
+      assert(/>(?:Compare ticket options|Open this show)<span class="sr-only">/.test(eventCard), `${parent}: the link says what it opens`);
       // The fragment anchor stays the card's id, whatever else links to it.
       assert(eventCard.includes(`id="show-${event.id}"`), `${parent}: ${event.id} keeps its #show- anchor`);
     }
@@ -622,7 +636,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   assert(buttons(pricedCard).length >= 4 && buttons(pricedCard).some((b) => /USD\s+182/.test(b)), "the priced card keeps every ticket button and its price inline");
   assert(text(artistCity.html).includes("30-day low USD 150 · Vivid Seats"), "the artist-city price answer still compares the dates inline");
   const eventPage = await render(pathOf(PRICED));
-  assert(JSON.stringify(buttons(pricedCard)) === JSON.stringify(buttons(card(eventPage.html, PRICED.id))), "parent and event cards still carry identical buttons");
+  assert(JSON.stringify(sellerFacts(pricedCard)) === JSON.stringify(sellerFacts(card(eventPage.html, PRICED.id))), "parent and event cards still carry identical buttons");
   for (const parent of PARENTS) {
     const page = pages.get(parent);
     for (const event of [PRICED, STALE, RESCHEDULED]) {
@@ -636,10 +650,9 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
     assert(detailsLinkOf(heldCard) === pathOf(event) && outLinks(heldCard, event.id) === 0 && !/(?:\$|USD\s+)\d/.test(heldCard), `${event.id}: linked, with no ticket button or price`);
   }
 
-  // The artist board keeps its fragment deep links and copy-link action.
-  const artistPage = pages.get(`/artists/${ARTIST.slug}`);
-  const artistCard = card(artistPage.html, PRICED.id);
-  assert(artistCard.includes(`data-copy-show-link="show-${PRICED.id}"`) && artistCard.includes(`href="#show-${PRICED.id}"`), "the copy-link action still targets the card's #show- anchor");
+  // The artist page's nights keep their #show- anchors, which other pages and
+  // structured data link to. The show's own page is the link to share.
+  assert(pages.get(`/artists/${ARTIST.slug}`).html.includes(`<article class="night" id="show-${PRICED.id}"`) || pages.get(`/artists/${ARTIST.slug}`).html.includes(`<article class="night night-best" id="show-${PRICED.id}"`), "a night keeps its card's #show- anchor");
 
   // City cards: one "details" link. The artist-page link keeps its fragment
   // and is named for what it adds.
@@ -775,7 +788,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
 // ─── the top of the page and the card name the same lowest seller ───────────
 
 {
-  const list = [...EVENTS, VIVID_LOW_US, VIVID_LOW_DE, VIVID_PAIR_DE, VIVID_ONLY_DE];
+  const list = [...EVENTS, VIVID_LOW_US, VIVID_LOW_DE, VIVID_PAIR_DE, VIVID_ONLY_DE, VIVID_STUBHUB_DE];
   const read = async (event) => {
     const page = await render(pathOf(event), list);
     const main = mainOf(page.html);
@@ -785,7 +798,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
       top: text(main).match(/lowest listed starting price we have is (.+?), checked/)?.[1],
       button: answer.match(/provider=([a-z-]+)/)?.[1],
       answer: text(answer),
-      card: text(main.match(/<p class="provider-cta-lowest">[^]*?<\/p>/)?.[0] || "")
+      card: text(main.match(/<a[^>]*class="[^"]*provider-cta-win[^"]*"[^]*?<\/a>/)?.[0] || "").replace(/^(.+?) (?:Resale|Marketplace).*? From (.+)$/, "$2 on $1")
     };
   };
   const LEFT_OUT = "Vivid Seats is not included";
@@ -793,6 +806,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   const us = await read(VIVID_LOW_US);
   assert(us.top === "USD 90 on Vivid Seats" && us.button === "vivid-seats" && us.card.includes("USD 90 on Vivid Seats"), `in the US Vivid Seats is still named lowest (got ${us.top}, ${us.card})`);
   assert(!us.body.includes(LEFT_OUT), "and nothing is said to be left out");
+  assert(us.body.includes("StubHub prices are before fees") && !us.answer.includes("StubHub"), "a StubHub fee note about another seller sits under the list, not in the price card");
 
   const de = await read(VIVID_LOW_DE);
   assert(de.card.includes("USD 110 on StubHub International"), `outside the US and Canada the card leaves Vivid Seats out (got ${de.card})`);
@@ -804,8 +818,26 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   assert(pair.card === "" && pair.top === "USD 150 on TicketNetwork" && pair.button === "ticketnetwork", `with one other priced seller, that seller is named (got ${pair.top}, ${pair.button})`);
   assert(pair.body.includes(LEFT_OUT), "and the page says Vivid Seats is left out");
 
+  const lone = await read(VIVID_STUBHUB_DE);
+  assert(lone.top === "USD 100 on StubHub International (before fees)" && lone.answer.includes("StubHub's price is before fees"), `StubHub is the one comparable seller (got ${lone.top})`);
+  assert(!lone.body.includes("still the lowest") && lone.answer.includes("The one price we can compare"), "and with nothing to compare it to, it is not called lowest");
+  assert(!de.body.includes("still the lowest") && de.body.includes("the lowest of the prices we can compare, which leaves out Vivid Seats"), "with a cheaper Vivid Seats price in the list, the claim says what it covers");
+
   const only = await read(VIVID_ONLY_DE);
   assert(only.top === "USD 90 on Vivid Seats" && only.button === "vivid-seats" && !only.body.includes(LEFT_OUT), "a date only Vivid Seats prices still shows that price");
+}
+
+// ─── the venue's own seller is named as the official one ────────────────────
+
+{
+  const OFFICIAL = fixtureEvent("fixture-official-seatgeek", "2026-11-30T01:00:00Z", { official_seller: "seatgeek" }, { ticketmaster: false });
+  const list = [...EVENTS, OFFICIAL];
+  for (const target of [pathOf(OFFICIAL), `/artists/${ARTIST.slug}`]) {
+    const cardHtml = card((await render(target, list)).html, OFFICIAL.id);
+    assert(/SeatGeek Official seller, may include resale/.test(text(cardHtml)), `SeatGeek is named the official seller on ${target}`);
+    assert(!/(?:StubHub International|TicketNetwork|Vivid Seats) Official seller/.test(text(cardHtml)), "and no other site is");
+  }
+  assert(!/Official seller/.test(text(card((await render(pathOf(PRICED), list)).html, PRICED.id))), "a date without that record names none");
 }
 
 // ─── richer-page pilot ──────────────────────────────────────────────────────
@@ -815,7 +847,7 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
   const page = await render(pathOf(PILOT), list);
   assert(page.status === 200, "a pilot date renders");
   const body = text(mainOf(page.html));
-  assert(body.includes("Listed price range since tracking began"), "a pilot date states how its listed prices have ranged");
+  assert(body.includes("Price history"), "a pilot date states how its listed prices have ranged");
   assert(body.includes("Vivid Seats: USD 150 to USD 210 · 40 days"), "each site's range names the site, the currency and the days it covers");
   assert(!/TicketNetwork: USD 190 to/.test(body), "a site with fewer than 7 tracked days has no range");
   assert(body.includes("not final totals"), "the range is qualified as listed prices, not totals");
@@ -858,5 +890,9 @@ const detailsLinkOf = (cardHtml) => cardHtml.match(/<a class="text-link show-det
 
 assert(classifyPageType(pathOf(PRICED)) === "event", "analytics classifies an event page as its own page type");
 assert(classifyPageType("/events") === "other", "the bare prefix is not an event page");
+
+// The cookie banner is hidden, not removed, once answered: the phone price bar
+// must come back then.
+assert((await fs.readFile(path.join(root, "public/tour-page.css"), "utf8")).includes("body:has(.cookie-consent:not([hidden])) .show-bar"), "only a visible cookie banner hides the phone price bar");
 
 console.log(`event-page: ${passed} checks passed`);

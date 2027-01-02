@@ -92,10 +92,10 @@ async function render(pathname, events, runtime = {}) {
     next: () => new Response("static-asset", { status: 200 })
   });
   const html = await response.text();
-  return { status: response.status, html, board: (html.match(/<section class="section-grid show-board"[\s\S]*?<\/section>/) || [""])[0] };
+  return { status: response.status, html, board: (html.match(/<section class="night-list"[\s\S]*?<\/section>/) || [""])[0] };
 }
 
-const cards = (board) => board.split('<article class="info-card show-card').slice(1).map((part) => part.split("</article>")[0]);
+const cards = (board) => board.split('<article class="night').slice(1).map((part) => part.split("</article>")[0]);
 const checkLinks = (html) => [...html.matchAll(/<a class="provider-cta[^"]*"[^>]*href="([^"]*)"[^>]*data-cta-location="event_card_check"/g)].map((m) => m[1].replace(/&amp;/g, "&"));
 
 // One date with no matched SeatGeek link, one with a matched link.
@@ -116,7 +116,7 @@ assert(!url.searchParams.has("showId"), "it carries no showId, so it can never p
 assert(url.searchParams.get("ctaLocation") === "event_card_check", "it reports its own cta_location");
 assert(/Check prices/.test(unmatchedCard) && /SeatGeek/.test(unmatchedCard), "it reads Check prices on SeatGeek");
 assert(/not this date/.test(unmatchedCard), "it says it is not this date");
-assert(/provider-cta-general/.test(unmatchedCard) && /Artist page · not this date/.test(unmatchedCard), "the button itself says it opens the artist page, not this date");
+assert(/provider-cta-general/.test(unmatchedCard) && /Opens the artist page, not this date/.test(unmatchedCard), "the button itself says it opens the artist page, not this date");
 assert(!/\$\s?\d|From \d|lowest|cheapest/i.test(unmatchedCard.replace(/data-[a-z-]+="[^"]*"/g, "")), "it makes no price claim");
 assert(unmatchedCard.includes("data-cta-provider=\"seatgeek\"") && unmatchedCard.includes(`data-cta-artist="${withSg.slug}"`), "analytics attributes name the provider and artist");
 
@@ -125,8 +125,15 @@ assert(checkLinks(matchedCard).length === 0, "a date with a matched SeatGeek lin
 assert(/showId=fixture-matched-event/.test(matchedCard.replace(/&amp;/g, "&")), "the matched date keeps its own event-level link");
 assert(!/not this date/.test(matchedCard), "the matched date shows no artist-page note");
 
-// The board carries the link for the client re-render.
-assert(/data-artist-checks="[^"]*artistSlug=/.test(page.board.replace(/&amp;/g, "&")), "the board publishes the verified link for hydration");
+
+// "Where to buy" (owner request 2026-12-29) lists every site the page can open
+// for this artist, each through /api/out, none posing as a date match.
+const everySite = await render(`/artists/${withSg.slug}`, [UNMATCHED, MATCHED], { TICKETNETWORK_PUBLIC_ENABLED: "true", TICKETLIQUIDATOR_PUBLIC_ENABLED: "true", STUBHUB_INTERNATIONAL_PUBLIC_ENABLED: "true" });
+const whereToBuy = (everySite.html.match(/<section class="where-to-buy"[\s\S]*?<\/section>/) || [""])[0];
+const whereLinks = [...whereToBuy.matchAll(/<a class="provider-cta" href="([^"]*)"/g)].map((m) => new URL(m[1].replace(/&amp;/g, "&"), ORIGIN));
+assert(["seatgeek", "ticketnetwork", "ticket-liquidator", "stubhub-international"].every((site) => whereLinks.some((link) => link.searchParams.get("provider") === site)), `Where to buy lists every site we can open (got ${whereLinks.map((link) => link.searchParams.get("provider"))})`);
+assert(whereLinks.every((link) => link.pathname === "/api/out" && !link.searchParams.has("showId") && link.searchParams.get("ctaLocation") === "artist_provider_panel"), "every Where to buy link goes through /api/out and names no date");
+assert(/not one date/.test(whereToBuy) && !/\$\s?\d|lowest|cheapest/i.test(whereToBuy.replace(/<[^>]+>/g, " ")), "Where to buy says it is not one date and claims no price");
 
 // Without SeatGeek configured the button never renders (it would be refused).
 const unconfigured = await render(`/artists/${withSg.slug}`, [UNMATCHED], { IMPACT_SEATGEEK_ACCOUNT_SID: "", IMPACT_SEATGEEK_AUTH_TOKEN: "", IMPACT_SEATGEEK_CAMPAIGN_ID: "" });
@@ -158,10 +165,9 @@ assert(multiLinks.map((u) => u.searchParams.get("provider")).join() === "seatgee
 for (const link of multiLinks.slice(1)) {
   assert(link.searchParams.get("linkType") === "search" && !link.searchParams.has("showId") && !link.searchParams.has("destinationUrl"), "a search button names no show and carries no destination");
 }
-assert(!multiUnmatched.includes("data-artist-check-note") && /Site search · not this date/.test(multiUnmatched), "a card with matched sellers drops the repeated search sentence: each button already says it is not this date");
+assert(!multiUnmatched.includes("data-artist-check-note") && /Opens a search, not this date/.test(multiUnmatched), "a card with matched sellers drops the repeated search sentence: each button already says it is not this date");
 assert(checkLinks(multiMatched).length === 4 && !/SeatGeek, /.test(multiMatched), "a matched SeatGeek date still gets the four search buttons but not SeatGeek's");
-const published = JSON.parse((multi.board.match(/data-artist-checks="([^"]*)"/)[1]).replace(/&quot;/g, '"').replace(/&amp;/g, "&"));
-assert(published.length === 5 && published.every((check) => check.href.startsWith("/api/out?")), "the board publishes all five links for hydration");
+assert(multiLinks.every((link) => link.pathname === "/api/out"), "every check button goes through /api/out");
 
 // /api/out builds the search destination itself and wraps it with Impact.
 const outEnv = { ...MARKETPLACE_ENV, ASSETS: { fetch: async (req) => new URL(req.url).pathname === "/data/artists.json" ? Response.json(artistList) : new Response("nf", { status: 404 }) } };

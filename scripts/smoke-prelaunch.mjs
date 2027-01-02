@@ -70,8 +70,8 @@ const homepageDescription = "Compare ticket prices for the show you want. Choose
 const APP_ASSET_VERSION = "20261229a";
 const TTC_HOME_ASSET_VERSION = "20261023b";
 const TTC_HOME_JS_ASSET_VERSION = "20261127a";
-const TTC_SHELL_ASSET_VERSION = "20261227a";
-const SHELL_SCRIPT_ASSET_VERSION = "20261222c";
+const TTC_SHELL_ASSET_VERSION = "20261229b";
+const SHELL_SCRIPT_ASSET_VERSION = "20261229a";
 const EXPECTED_CSP = "default-src 'self'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.clarity.ms https://c.bing.com; style-src 'self'; script-src 'self' 'sha256-kHeWCj29Ws6APptXbU360N2/swJwl7jTRo//eaLVdFc=' 'sha256-hiafP48B+IbaRS4eV8ZCLKMYQrIQfcpz4poJ/k9QCwk=' https://*.googletagmanager.com https://utt.impactcdn.com https://emrldtp.cc https://static.cloudflareinsights.com https://www.clarity.ms https://scripts.clarity.ms; connect-src 'self' https://*.google-analytics.com https://analytics.google.com https://*.analytics.google.com https://*.googletagmanager.com https://stats.g.doubleclick.net https://www.google.com https://utt.impactcdn.com https://emrldtp.cc https://cloudflareinsights.com https://*.clarity.ms https://c.bing.com; base-uri 'self'; frame-ancestors 'none'; object-src 'none'";
 const CONTROLLED_SEATGEEK_SHOW_ID = "tm-morgan-wallen-2026-gainesville-2200635d19f97a46";
 const CONTROLLED_SEATGEEK_URL = "https://seatgeek.com/morgan-wallen-tickets/gainesville-florida-ben-hill-griffin-stadium-2026-05-15-5-30-pm/concert/17873112";
@@ -1566,11 +1566,12 @@ const renderedMorganSeatGeekCtas = (serverMorganWithSeatGeek.text.match(/provide
 assert(renderedMorganSeatGeekCtas > 0 && renderedMorganSeatGeekCtas <= expectedMorganSeatGeekCtas, "server-rendered Morgan Wallen page should show SeatGeek CTAs only for rendered shows with event-level SeatGeek URLs when configured");
 assert(serverMorganWithSeatGeek.text.includes(RENDERED_SG_EVENT_OUT_HREF), "server-rendered SeatGeek CTA should route the controlled show through /api/out");
 assert(!serverMorganWithSeatGeek.text.includes(CONTROLLED_SEATGEEK_URL), "server-rendered SeatGeek CTA must not expose the raw affiliate URL; it routes through /api/out");
-assert(serverMorganWithSeatGeek.text.includes("Some links earn TTC a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.") && !serverMorganWithSeatGeek.text.includes("never affects your price"), "server-rendered show board should include the one How-we-make-money disclosure (P4) and no unverifiable no-effect claim");
+assert(serverMorganWithSeatGeek.text.includes("Some links earn Tour Ticket Compare a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.") && !serverMorganWithSeatGeek.text.includes("never affects your price"), "server-rendered show board should include the one How-we-make-money disclosure (P4) and no unverifiable no-effect claim");
 assert(!serverMorganWithSeatGeek.text.includes("SeatGeek controls prices, fees, availability, and checkout terms for this link."), "server-rendered cards should not repeat provider caution copy per SeatGeek link");
 // Primary ticketing precedes marketplaces, independent of commission.
 const controlledCardCtaGroup = serverMorganWithSeatGeek.text
   .split("<div class=\"provider-cta-group\">")
+  .slice(1)
   .find((chunk) => chunk.includes(RENDERED_SG_EVENT_OUT_HREF));
 assert(controlledCardCtaGroup, "controlled show card should render a provider-cta-group when both providers are available");
 const sgIndexInGroup = controlledCardCtaGroup.indexOf("provider-cta-name\">SeatGeek<");
@@ -1672,7 +1673,7 @@ assert(seatGeekGateFunction[0].includes('if (!providerEventPublishable(show, "se
 assert(seatGeekGateFunction[0].includes("return show.provider_ctas.seatgeek === true && hasValidSeatGeekEventUrl;"), "SeatGeek CTA gate should require both the provider flag and a valid stored SeatGeek event URL");
 assert(!seatGeekGateFunction[0].includes("return show.provider_ctas.seatgeek === true;"), "SeatGeek CTA gate should not trust the provider flag on its own");
 assert(appJs.includes('name: "SeatGeek"'), "hydration should preserve the SeatGeek CTA for the controlled event when configured");
-assert(appJs.includes("Some links earn TTC a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.") && appJs.includes("function renderMoneyDisclosure("), "hydration should preserve the how-this-site-makes-money show-board disclosure (P4)");
+assert(appJs.includes("Some links earn Tour Ticket Compare a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.") && appJs.includes("function renderMoneyDisclosure("), "hydration should preserve the how-this-site-makes-money show-board disclosure (P4)");
 assert(!appJs.includes("Event last checked:"), "hydration should rely on the consolidated verification panel instead of repeating check dates on every show card");
 assert(!appJs.includes("SeatGeek controls prices, fees, availability, and checkout terms for this link."), "hydration should not repeat provider caution copy on every SeatGeek card");
 assert(!appJs.includes("Vivid Seats controls prices, fees, availability, and checkout terms for this link."), "hydration should not repeat provider caution copy on every Vivid Seats card");
@@ -1942,8 +1943,10 @@ for (const testCase of dateRenderCases) {
     }
   };
   const datedPage = await routeResponse("/artists/morgan-wallen", datedEnv);
-  const badge = `<span class="show-date-weekday">${testCase.weekday}</span><span class="show-date-day">${testCase.day}</span><span class="show-date-monthyear">${testCase.monthYear}</span>`;
-  assert(datedPage.text.includes(badge), `${testCase.label} (expected badge ${testCase.weekday} ${testCase.day} ${testCase.monthYear} for ${testCase.iso} / ${testCase.timezone || "no timezone"})`);
+  // Rows carry the year only when the listed nights span more than one.
+  const [month, year] = testCase.monthYear.split(" ");
+  const badge = new RegExp(`<span class="night-when"><b>${testCase.weekday}, ${month} ${testCase.day}(?:, ${year})?</b>`);
+  assert(badge.test(datedPage.text), `${testCase.label} (expected badge ${testCase.weekday} ${testCase.day} ${testCase.monthYear} for ${testCase.iso} / ${testCase.timezone || "no timezone"})`);
 }
 
 // 3. Whole-page guard: no public artist page should ever ship the recheck-hidden
@@ -1984,21 +1987,12 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/artist-board.js?v=20261222d"), "artist routes must load only the artist-board route module");
-// Shorter board (trial 2026-12-06, rolled out 2026-12-20): artists with 20+ dates
-// open at 10 dates. Every card stays in the HTML.
+assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102a") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102a") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
+// Every date is in the HTML, in a city row that opens without JavaScript.
 {
-  const olivia = await routeResponse("/artists/olivia-rodrigo", seatGeekBaseTrackingEnv);
-  const oliviaCards = (olivia.text.match(/<article class="info-card show-card/g) || []).length;
-  assert(
-    olivia.text.includes('data-board-limit="6"') === (oliviaCards >= 9),
-    "Olivia Rodrigo's board carries the 10-date trial limit exactly when it has 20+ dates"
-  );
-  const morganCards = (serverMorganWithSeatGeek.text.match(/<article class="info-card show-card/g) || []).length;
-  assert(
-    serverMorganWithSeatGeek.text.includes('data-board-limit="6"') === (morganCards >= 9),
-    "since the 2026-12-20 rollout every artist board with 20+ dates opens at 10"
-  );
+  const nights = (serverMorganWithSeatGeek.text.match(/<article class="night[ "]/g) || []).length;
+  assert(nights === morganShows.length, `the night list renders every upcoming date (${nights} of ${morganShows.length})`);
+  assert(/<details class="city" data-city/.test(serverMorganWithSeatGeek.text), "nights sit in native city folds");
 }
 assert(!serverMorganWithSeatGeek.text.includes("/app.js?v="), "artist routes must not load the universal app bundle");
 const converterAssets = await routeResponse("/currency-converter");
@@ -2396,8 +2390,8 @@ const serverPricedMorgan = await routeResponse("/artists/morgan-wallen", envWith
   IMPACT_SEATGEEK_BASE_TRACKING_URL: CONTROLLED_SEATGEEK_BASE_TRACKING_URL,
   IMPACT_VIVIDSEATS_BASE_TRACKING_URL: "https://example.test/vivid?u="
 }));
-assert(serverPricedMorgan.text.includes("provider-cta-price") && serverPricedMorgan.text.includes('<p class="disclosure-note">Checked <time') && /Checked <time datetime="[^"]+" title="[^"]+">[^<]+<\/time>/.test(serverPricedMorgan.text), "server-rendered artist cards should show eligible provider snapshots with one unified note before client hydration");
-for (const card of serverPricedMorgan.text.split('<article class="info-card show-card').slice(1)) {
+assert(serverPricedMorgan.text.includes("provider-cta-price") && /Checked <time datetime="[^"]+" title="[^"]+">[^<]+<\/time>/.test(serverPricedMorgan.text), "server-rendered artist cards should show eligible provider snapshots with one unified note before client hydration");
+for (const card of serverPricedMorgan.text.split('<article class="night').slice(1)) {
   if (card.includes("provider-cta-lowest")) {
     assert((card.match(/provider-cta-value provider-cta-price/g) || []).length >= 2, "a 'Lowest listed' line needs at least two priced buttons on the card");
   }
@@ -2406,7 +2400,7 @@ assert(appJs.includes("provider-cta-lowest") && pathSource.includes("provider-ct
 assert((serverPricedMorgan.text.match(/<a\b[^>]*data-cta-provider="seatgeek"[^>]*>[\s\S]*?<\/a>/g) || []).some((cta) => /USD\s+123\.45/.test(cta) && cta.includes("provider=seatgeek")), "a fresh approved SeatGeek snapshot should appear on its attributed CTA");
 // Ticketmaster never carries a price, so a card mixing it with a priced lane
 // must never claim a price "on each" button.
-for (const card of serverPricedMorgan.text.split('<article class="info-card show-card').slice(1)) {
+for (const card of serverPricedMorgan.text.split('<article class="night').slice(1)) {
   if (card.includes("provider-cta-check")) {
     assert(!card.includes("Lowest listed price on each"), "a card with an unpriced button must never say 'lowest listed price on each'");
   }
@@ -3229,6 +3223,7 @@ const vsAndSgEnv = withVividSeatsEventsFixture({
 const vsAndSgPage = await routeResponse("/artists/morgan-wallen", vsAndSgEnv);
 const vsAndSgGroup = vsAndSgPage.text
   .split("<div class=\"provider-cta-group\">")
+  .slice(1)
   .find((chunk) => chunk.includes(RENDERED_VS_EVENT_OUT_HREF));
 assert(vsAndSgGroup, "controlled show card should render a provider-cta-group including the Vivid Seats CTA when both affiliate providers are configured");
 const sgIdx = vsAndSgGroup.indexOf("provider-cta-name\">SeatGeek<");
@@ -3433,7 +3428,7 @@ if (fullyPricedBoard.response.status === 200) {
   const boardCards = fullyPricedBoard.text
     .split("<article")
     .map((card) => card.split("</article>")[0])
-    .filter((card) => card.includes("info-card show-card"));
+    .filter((card) => /^ class="night[ "]/.test(card));
   const cardsWithButtons = boardCards.filter((card) => card.includes('class="provider-cta-group"'));
   // Only a card with a button on a price-supplying lane gets a note
   // (2026-10-06); a Ticketmaster/SeatGeek-only card is silent by design.
@@ -3603,7 +3598,7 @@ function futureIso(daysFromNow, hourUtc = 23) {
 
 async function renderSyntheticArtistBoard(shows) {
   const { text: html } = await routeResponse("/artists/bruno-mars", envWithEventsJson(JSON.stringify(shows)));
-  return { html, cards: (html.match(/<article class="info-card show-card/g) || []).length };
+  return { html, cards: (html.match(/<article class="night[ "]/g) || []).length };
 }
 
 // (1) Many events, several cities and countries, with multi-night runs.
@@ -3623,55 +3618,20 @@ assert(manyBoard.cards === manyShows.length, "a large artist board should render
 assert(manyBoard.html.includes("9 upcoming dates in 7 cities and 5 countries"), "a large board's lead should count its own dates");
 assert(manyBoard.html.includes("7 cities") && manyBoard.html.includes("5 countries"), "a large board's lead should state its geographic spread");
 assert(!manyBoard.html.includes("data-artist-facts"), "a large board goes from its lead sentence straight to the dates, with no fact strip");
-// Search/filter affordances appear only when the number of dates warrants them,
-// and the month jump list works with JavaScript off.
-assert(manyBoard.html.includes('class="show-board-jump"'), "a long board should render a no-JS month jump list");
-const firstJumpAnchor = manyBoard.html.match(/<nav class="show-board-jump"[\s\S]*?href="#(show-[a-z0-9-]+)"/);
-assert(firstJumpAnchor, "the month jump list should link to a show anchor");
-assert(manyBoard.html.includes(`id="${firstJumpAnchor[1]}"`), "every month jump target must exist on the page");
-// The search box, the country/city selects and the date sort in
-// public/artist-board.js run entirely off each card's data-show-json payload —
-// the script never refetches event data. A payload missing a field it reads
-// leaves the selects empty, makes every search term match nothing and turns the
-// sort into a no-op, and it fails silently: no error, just controls that do
-// nothing. So check the served payload against the fields the script actually
-// reads, scanned from its source rather than from a list kept by hand here.
-// The fixture populates every field, so a field missing below is the renderer
-// dropping it, not a source record that never carried it.
+// The country select and the city search in public/tour-page.js run off each
+// city row's data-country and data-search: check the served rows carry them, or
+// the controls would silently match nothing.
 {
-  const boardScript = await read("public/artist-board.js");
-  const readFields = [...new Set([...boardScript.matchAll(/\bshow\.([A-Za-z_]+)/g)].map((match) => match[1]))];
-  assert(readFields.length > 0, "the artist-board.js payload-field scan should find the fields it filters and sorts on");
-  const unescapeAttr = (value) =>
-    value.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
-  const filterPayloads = [...manyBoard.html.matchAll(/data-show-json="([^"]*)"/g)].map((match) => JSON.parse(unescapeAttr(match[1])));
-  assert(filterPayloads.length === manyShows.length, "every rendered date card should carry a parsable filter payload");
-  for (const field of readFields) {
-    // The script reads either spelling of the date; the server emits dateTimeISO.
-    if (field === "datetime_iso" && readFields.includes("dateTimeISO")) continue;
-    assert(
-      filterPayloads.every((payload) => String(payload[field] || "").trim()),
-      `data-show-json must carry "${field}" on every card — public/artist-board.js filters or sorts on it`
-    );
-  }
-  // The selects are built from the payloads, so their option lists are only as
-  // complete as the payload spread: one country per country actually on the board.
-  assert(
-    new Set(filterPayloads.map((payload) => payload.country)).size === 5,
-    "the payloads must offer every country on the board to the country filter"
-  );
-  assert(
-    new Set(filterPayloads.map((payload) => payload.city)).size === 7,
-    "the payloads must offer every city on the board to the city filter"
-  );
-  assert(
-    filterPayloads.every((payload) => Number.isFinite(Date.parse(payload.dateTimeISO))),
-    "the payload date must parse, or the board's soonest/latest sort silently stops reordering"
-  );
+  const rows = [...manyBoard.html.matchAll(/<details class="city" data-city data-country="([^"]*)" data-search="([^"]*)"/g)];
+  assert(rows.length === 7 && rows.every((row) => row[1] && row[2]), "every city row carries its country and search text");
+  assert(new Set(rows.map((row) => row[1])).size === 5, "the city rows cover every country on the board");
+  const options = manyBoard.html.match(/<select id="nightCountry"[\s\S]*?<\/select>/)?.[0] || "";
+  assert((options.match(/<option>/g) || []).length === 5, "a board in several countries offers a country filter");
+  assert(manyBoard.html.includes('data-night-filters hidden'), "the filters stay hidden until the script that runs them has loaded");
 }
 // Dates come before generic help in the source order.
 assert(
-  manyBoard.html.indexOf('class="section-grid show-board"') < manyBoard.html.indexOf("How prices and links work here"),
+  manyBoard.html.indexOf('data-night-list') < manyBoard.html.indexOf("How prices and links work here"),
   "dates and provider options must precede the generic price/fee help"
 );
 assert(
@@ -3685,8 +3645,7 @@ const oneBoard = await renderSyntheticArtistBoard([
 ]);
 assert(oneBoard.cards === 1, "a single-date board should render exactly one card");
 assert(oneBoard.html.includes("One upcoming Bruno Mars date is verified"), "a single-date lead should read as one date");
-assert(!oneBoard.html.includes('class="show-filter-intro"'), "a single-date board should not offer filter controls");
-assert(!oneBoard.html.includes('class="show-board-jump"'), "a single-date board should not offer a month jump list");
+assert(!oneBoard.html.includes("data-night-filters"), "a single-date board should not offer filter controls");
 assert(!/All 1 dates/.test(oneBoard.html), "a single-date board must not render pluralised counts");
 
 // (3) Multi-night run at one venue: the differing date must be prominent.
@@ -3695,23 +3654,15 @@ const runBoard = await renderSyntheticArtistBoard([
   syntheticShow({ id: "syn-run-2", city: "Toronto", venue: "Rogers Stadium", country: "Canada", iso: futureIso(51), timezone: "America/Toronto" })
 ]);
 assert(runBoard.html.includes("Night 1 of 2") && runBoard.html.includes("Night 2 of 2"), "multi-night runs should number each night");
-assert(runBoard.html.includes('class="show-run-chip"'), "the night number should render as a visible chip, not a muted aside");
 // The run line must add only the night number — the full date is already
 // shown by the date badge and meta line above, so restating it here is
 // clutter (and previously read "... at this venue — this card is <date>").
 assert(!runBoard.html.includes("this card is "), "multi-night run text must not repeat the full date already shown in the card's meta line");
-const runParagraphs = runBoard.html.match(/<p class="show-card-run">[\s\S]*?<\/p>/g) || [];
-assert(runParagraphs.length === 2, "each night in a run should render exactly one run line");
-for (const runParagraph of runParagraphs) {
-  assert(
-    /^<p class="show-card-run"><span class="show-run-chip">Night \d+ of \d+<\/span> at this venue<\/p>$/.test(runParagraph),
-    `multi-night run text should contain only the night chip and venue context, not a restated date: ${runParagraph}`
-  );
-}
+const runFacts = runBoard.html.match(/<p class="night-facts">[\s\S]*?<\/p>/g) || [];
+assert(runFacts.length === 2 && runFacts.every((line) => (line.match(/Night \d+ of \d+/g) || []).length === 1), "each night in a run states its number once, inside the opened row");
 assert(!runBoard.html.includes("nights at Rogers Stadium"), "a multi-night run is shown by each card's night chip, not restated in the lead");
 // Every card carries the facts that identify one date apart from another.
-assert((runBoard.html.match(/class="show-card-meta"/g) || []).length === 2, "each date card should carry a meta line");
-assert(/class="show-card-meta">[\s\S]*?Canada/.test(runBoard.html), "the card meta line should include the country");
+assert(/<details class="city"[\s\S]*?Rogers Stadium[\s\S]*?Canada/.test(runBoard.html), "the city row names the venue and country");
 assert(/\d{1,2}:\d{2}\s?(AM|PM) local/.test(runBoard.html), "the card meta line should include the venue-local start time when the source has one");
 
 // The provider-button row's uppercase "Compare ticket options for this date"

@@ -31,7 +31,7 @@ export const PRICE_SUMMARY = "Starting prices only. Seats and fees vary, and you
 
 /** How this site makes money, stated the same way wherever ticket buttons show. */
 export const MONEY_DISCLOSURE =
-  "Some links earn TTC a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.";
+  "Some links earn Tour Ticket Compare a commission at no extra cost to you. The primary ticket site appears first, then marketplaces in alphabetical or reverse-alphabetical order, which varies by date. Commission does not determine the order.";
 
 /** Under a card's "Lowest listed" line, after "Checked <age>". The per-card
  *  "fees not confirmed" was removed on 2026-12-19 (owner); the page-level

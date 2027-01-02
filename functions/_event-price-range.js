@@ -168,6 +168,33 @@ export function renderPriceChartSvg(points, label, minPoints = PRICE_RANGE_MIN_D
   return `<svg class="price-history-spark price-chart" viewBox="0 0 ${width} ${height}" role="img" aria-label="${safeLabel}">${guides}${lines}${dots}<circle class="price-history-spark-dot" cx="${lx.toFixed(1)}" cy="${ly.toFixed(1)}" r="4"/></svg>`;
 }
 
+// The marker on a show page covers this many days of one seller's own prices.
+export const PRICE_GAUGE_DAYS = 30;
+
+/**
+ * Where a seller's current price sits between its own lowest and highest listed
+ * price over the last 30 days. Null when fewer than PRICE_RANGE_MIN_DAYS days
+ * were recorded in that window or the price has not moved.
+ *
+ * @param {{provider: string, price: number, currency: string}|null} lane
+ * @param {{sites: PriceRangeSite[]}|null} range from deriveEventPriceRange
+ * @param {number} [now]
+ */
+export function derivePriceGauge(lane, range, now = Date.now()) {
+  const site = lane && range?.sites.find((entry) => entry.provider === lane.provider && entry.currency === lane.currency);
+  if (!site || !lane) return null;
+  const from = new Date(now - PRICE_GAUGE_DAYS * DAY_MS).toISOString().slice(0, 10);
+  const points = (site.points || []).filter((point) => point.day >= from);
+  if (points.length < PRICE_RANGE_MIN_DAYS) return null;
+  const prices = [...points.map((point) => point.price), lane.price];
+  const low = Math.min(...prices);
+  const high = Math.max(...prices);
+  if (!(high > low)) return null;
+  const firstDay = points[0].day;
+  const days = Math.min(PRICE_GAUGE_DAYS, Math.max(1, Math.round((now - Date.parse(`${firstDay}T00:00:00Z`)) / DAY_MS)));
+  return { low, high, position: (lane.price - low) / (high - low), firstDay, days };
+}
+
 /**
  * @typedef {Object} PriceRangeSite
  * @property {string} provider

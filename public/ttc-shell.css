@@ -564,3 +564,13 @@ body :is(.city-page,.venue-page) .location-money-foot > p{margin:0;font-size:.85
 /* Guide and blog sections are cards here, so their text needs inner space. */
 body .reading-body > .nested-panel { padding: var(--s4); }
 .watchlist-signup .name-fields { margin-top: 8px; }
+
+/* Phones: two short columns of links instead of one long one (Dec 2026) */
+@media (max-width: 620px) {
+  .ttc-ft { margin-top: 32px; padding: 32px 0 24px; }
+  .ttc-ft__cols { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
+  .ttc-ft__about, .ttc-ft__cols nav:last-child { grid-column: 1 / -1; }
+  .ttc-ft__cols nav:last-child { flex-flow: row wrap; gap: 0 20px; }
+  .ttc-ft__cols nav:last-child h2 { flex: 1 0 100%; }
+  .ttc-ft__legal { margin-top: 16px; }
+}

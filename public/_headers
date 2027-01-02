@@ -43,6 +43,15 @@
 /artist-board.js
   Cache-Control: public, max-age=31536000, immutable
 
+/tour-page.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/tour-page.js
+  Cache-Control: public, max-age=31536000, immutable
+
+/show-page.js
+  Cache-Control: public, max-age=31536000, immutable
+
 /currency-converter.js
   Cache-Control: public, max-age=31536000, immutable
 

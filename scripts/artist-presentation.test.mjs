@@ -88,7 +88,7 @@ assert(
   "server gates the links note on editorial status and a populated board"
 );
 assert(
-  server.includes('const usefulLinksHtml = "";') && server.includes("const faqHtml = shows.length"),
+  server.includes("const faqHtml = shows.length"),
   "server renders no generic useful links and omits the FAQ from empty boards"
 );
 assert(

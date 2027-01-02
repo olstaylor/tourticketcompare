@@ -547,12 +547,13 @@ for (const page of rendered) {
     const { status, location } = await statusOfEventLink(target);
     problems.push(`event link: ${page.path} links ${target}, which is not a served canonical event page (${status}${location ? ` → ${location}` : ""})`);
   }
-  // Card contract on the parent boards: a card links its date's page exactly
+  // Card contract on the parent boards: a card (or a night on the artist
+  // page) links its date's page exactly
   // when the router serves it, and only at its canonical path.
   if (!EVENT_PARENT_SURFACES.includes(surface)) continue;
-  for (const match of page.mainHtml.matchAll(/<article class="info-card show-card[^"]*"[^>]*\sdata-event-id="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)) {
+  for (const match of page.mainHtml.matchAll(/<article class="(?:info-card show-card|night)(?: [^"]*)?"[^>]*\sdata-event-id="([^"]+)"[^>]*>([\s\S]*?)<\/article>/g)) {
     const id = decodeEntities(match[1]);
-    const linked = decodeEntities(match[2].match(/<a class="text-link show-details-link" href="([^"]+)"/)?.[1] || "");
+    const linked = decodeEntities(match[2].match(/<a class="(?:text-link )?show-details-link[^"]*" href="([^"]+)"/)?.[1] || "");
     const expected = servedPathById.get(id) || "";
     if (linked !== expected) {
       problems.push(

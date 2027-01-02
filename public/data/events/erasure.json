@@ -96,7 +96,7 @@
         "event_id": 7632431,
         "url": "https://www.vividseats.com/erasure-tickets-bournemouth-bournemouth-international-centre-4-26-2027/production/7632431",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -110,21 +110,21 @@
         "event_id": "107671328",
         "url": "https://www.stubhub.ie/erasure-tickets-bournemouth-bournemouth-international-centre-26-4-2027/event/107671328",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticketnetwork": {
         "event_id": "8397813",
         "url": "https://www.ticketnetwork.com/en/p/8397813",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8397813",
         "url": "https://www.ticketliquidator.com/tickets/8397813/Erasure-tickets-Mon-Apr-26-2027-Windsor-Hall-At-Bournemouth-International-Centre",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -178,7 +178,7 @@
         "event_id": 7636060,
         "url": "https://www.vividseats.com/erasure-tickets-liverpool-ms-bank-arena-liverpool-4-28-2027/production/7636060",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -236,7 +236,7 @@
         "event_id": 7636490,
         "url": "https://www.vividseats.com/erasure-tickets-birmingham-utilita-arena-birmingham-4-30-2027/production/7636490",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -252,6 +252,20 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_listed"
+      },
+      "ticketnetwork": {
+        "event_id": "8448547",
+        "url": "https://www.ticketnetwork.com/en/p/8448547",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8448547",
+        "url": "https://www.ticketliquidator.com/tickets/8448547/Erasure-tickets-Fri-Apr-30-2027-Utilita-Arena-Birmingham",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1ANZkfzGkdMiv17",
@@ -262,7 +276,9 @@
       "KMJ ENTERTAINMENT LTD"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8448547",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8448547/Erasure-tickets-Fri-Apr-30-2027-Utilita-Arena-Birmingham"
   },
   {
     "id": "tm-erasure-2027-manchester-g5vhz_k6qxkzy",
@@ -302,7 +318,7 @@
         "event_id": 7630274,
         "url": "https://www.vividseats.com/erasure-tickets-manchester-ao-arena-5-1-2027/production/7630274",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -316,7 +332,7 @@
         "event_id": "107671331",
         "url": "https://www.stubhub.ie/erasure-tickets-manchester-manchester-ao-arena-1-5-2027/event/107671331",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -428,7 +444,7 @@
         "event_id": 7636791,
         "url": "https://www.vividseats.com/erasure-tickets-nottingham-motorpoint-arena---nottingham-5-5-2027/production/7636791",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -486,7 +502,7 @@
         "event_id": 7632465,
         "url": "https://www.vividseats.com/erasure-tickets-hull-connexin-live-5-6-2027/production/7632465",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -500,7 +516,7 @@
         "event_id": "107670586",
         "url": "https://www.stubhub.ie/erasure-tickets-hull-connexin-live-6-5-2027/event/107670586",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -552,7 +568,7 @@
         "event_id": 7632443,
         "url": "https://www.vividseats.com/erasure-tickets-leeds-first-direct-arena---leeds-5-8-2027/production/7632443",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -610,7 +626,7 @@
         "event_id": 7630270,
         "url": "https://www.vividseats.com/erasure-tickets-glasgow-ovo-hydro-5-9-2027/production/7630270",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -624,7 +640,7 @@
         "event_id": "107670587",
         "url": "https://www.stubhub.ie/erasure-tickets-glasgow-ovo-hydro-arena-glasgow-9-5-2027/event/107670587",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -686,6 +702,13 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "stubhub-international": {
+        "event_id": "107694467",
+        "url": "https://www.stubhub.ie/erasure-tickets-brighton-brighton-centre-11-5-2027/event/107694467",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dzZ_KwfHS5r",
@@ -696,7 +719,8 @@
       "THE BRIGHTON CENTRE (BRIGHTON & HOVE CITY COUNCIL)"
     ],
     "ticket_limit": 8,
-    "genre": "Rock"
+    "genre": "Rock",
+    "stubhub_international_url": "https://www.stubhub.ie/erasure-tickets-brighton-brighton-centre-11-5-2027/event/107694467"
   },
   {
     "id": "tm-erasure-2027-london-1agzkfmgkdxoix5",
@@ -736,7 +760,7 @@
         "event_id": 7636488,
         "url": "https://www.vividseats.com/erasure-tickets-london-the-o2---london-5-12-2027/production/7636488",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -750,7 +774,7 @@
         "event_id": "107671326",
         "url": "https://www.stubhub.ie/erasure-tickets-london-the-o2-arena-12-5-2027/event/107671326",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

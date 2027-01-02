@@ -33,7 +33,7 @@ tribute/collision pattern, and Ticketmaster must classify the act as music and
 not as a tribute (D2). Both artist pages must exist: a 404/410 fails, a
 401/403/429 bot block does not. The title must fit and be unique (D5). A
 request **skips** the volume thresholds that forecast candidates need (eight
-Ticketmaster dates at 80% headliner share, three dates in two cities). It only
+Ticketmaster dates at 80% headliner share (festival slots left out), three dates in two cities). It only
 needs one upcoming date on either provider. Naming the artist is the human
 judgement those thresholds stand in for. Code:
 `scripts/lib/artist-screen.mjs` (`requested`), `scripts/artist-requests.mjs`.

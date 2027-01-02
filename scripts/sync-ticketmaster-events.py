@@ -530,8 +530,12 @@ def normalized_listing_name(name):
 def start_instant_key(instant, city):
     """Same-show key: exact start instant in one city. City matters: an act
     with two touring companies (Trans-Siberian Orchestra) can start two
-    different shows at the same instant in two cities."""
-    city = normalized_listing_name(city)
+    different shows at the same instant in two cities. Ticketmaster spells one
+    city both ways ("Ft Lauderdale" / "Fort Lauderdale"), so abbreviations are
+    folded for comparison only; the stored city is untouched."""
+    city = " ".join(re.sub(r"[.\-]", " ", normalized_listing_name(city)).split())
+    for short, full in (("ft", "fort"), ("saint", "st"), ("mt", "mount")):
+        city = re.sub(rf"\b{short}\b", full, city)
     return f"{instant}|{city}" if instant and city else ""
 
 
@@ -1760,6 +1764,10 @@ def self_test():
           classify_with(renamed_venue, existing_start_instants={"2027-06-02T19:00:00Z|london"}) == [])
     check("the same instant in another city is another show (two touring companies)",
           classify_with(renamed_venue, existing_start_instants={"2027-06-01T19:00:00Z|manchester"}) == [])
+    check("one city spelt two ways is one city",
+          start_instant_key("T", "Ft. Lauderdale") == start_instant_key("T", "Fort Lauderdale")
+          and start_instant_key("T", "Saint Louis") == start_instant_key("T", "St. Louis")
+          and start_instant_key("T", "Fort Worth") != start_instant_key("T", "Fort Lauderdale"))
     instants = set()
     classify_with(make_event(), batch_start_instants=instants)
     check("in-batch same instant under another venue name emits duplicate_start_instant",

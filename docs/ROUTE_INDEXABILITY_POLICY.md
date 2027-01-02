@@ -244,6 +244,22 @@ combination needs `ARTIST_CITY_NEW_PAGE_MIN_SHOWS` (3) publishable upcoming
 shows. Never regenerate the established set; a page that later earns demand is
 added only in a reviewed PR.
 
+**2 Jan 2027 confirmation.** The 21 Dec weak-page list was re-tested on 2 Jan
+2027 against a test fixed in advance (under 5 Search Console impressions in 3
+months and under 2 in 28 days, no Google click, no human seller click since
+1 Sep, no matched sale, no new dates), plus Bing (under 2 impressions in 28
+days) and no real visit from any search engine since 2 Oct. 47 quiet artist-city
+pages still met it and moved from `ARTIST_CITY_ESTABLISHED_KEYS` (now 136) into
+`ARTIST_CITY_SEARCH_HOLDOUT_KEYS`; 13 venues and 1 city joined their holdouts.
+
+**Canonical twins (owner decision 2026-12-21).** A page that lists 80% or more
+of the same dated shows as another page names that page in `rel=canonical`
+(`CANONICAL_TWIN_PATHS` in `functions/_route-indexability.js`). Google's advice
+for duplicates within one site is a canonical or a redirect, not `noindex`, so
+a twin stays `index,follow` and reachable but leaves the sitemap and
+`llms.txt`. The list is frozen: changes need the owner's OK in a reviewed PR,
+and an entry whose target stops being indexable is removed in the same PR.
+
 **Why one price lane is enough here (owner-approved 2026-10-17).** The
 two-lane comparison rule (Comparison data, above) still governs city, venue,
 price-guide and event pages. An artist-city run answers "<artist> tickets in

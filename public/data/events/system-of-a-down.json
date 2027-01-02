@@ -1,0 +1,326 @@
+[
+  {
+    "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_fhdshbp",
+    "artist_slug": "system-of-a-down",
+    "artist_name": "System Of A Down",
+    "event_name": "System Of A Down: Live At The Rose Bowl",
+    "city": "Pasadena",
+    "country": "United States Of America",
+    "venue": "Rose Bowl",
+    "datetime_iso": "2027-06-06T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0B00654F03C7CE96",
+    "ticketmaster_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96",
+    "seatgeek_url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-05-6-30-pm/concert/18696576",
+    "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-5-2027/production/7720912",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0B00654F03C7CE96",
+        "discovery_event_id": "vvG1iZ_fHdsHBp",
+        "url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-05-2027/event/0B00654F03C7CE96",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18696576,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-05-6-30-pm/concert/18696576",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7720912,
+        "url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-5-2027/production/7720912",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8329616",
+        "url": "https://www.ticketnetwork.com/en/p/8329616",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8329616",
+        "url": "https://www.ticketliquidator.com/tickets/8329616/System-of-a-Down-tickets-Sat-Jun-5-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1iZ_fHdsHBp",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-10-26T17:00:00Z",
+        "end": "2027-06-01T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8329616",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8329616/System-of-a-Down-tickets-Sat-Jun-5-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
+  },
+  {
+    "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qcapgz",
+    "artist_slug": "system-of-a-down",
+    "artist_name": "System Of A Down",
+    "event_name": "System Of A Down: Live At The Rose Bowl",
+    "city": "Pasadena",
+    "country": "United States Of America",
+    "venue": "Rose Bowl",
+    "datetime_iso": "2027-06-07T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0B006556AD256338",
+    "ticketmaster_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338",
+    "seatgeek_url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-06-6-30-pm/concert/18715521",
+    "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-6-2027/production/7748371",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0B006556AD256338",
+        "discovery_event_id": "vvG1iZ_4QcapGz",
+        "url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-06-2027/event/0B006556AD256338",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18715521,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-06-6-30-pm/concert/18715521",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7748371,
+        "url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-6-2027/production/7748371",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8338959",
+        "url": "https://www.ticketnetwork.com/en/p/8338959",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8338959",
+        "url": "https://www.ticketliquidator.com/tickets/8338959/System-of-a-Down-tickets-Sun-Jun-6-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1iZ_4QcapGz",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-10-26T17:00:00Z",
+        "end": "2027-06-01T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8338959",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8338959/System-of-a-Down-tickets-Sun-Jun-6-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
+  },
+  {
+    "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qc5juv",
+    "artist_slug": "system-of-a-down",
+    "artist_name": "System Of A Down",
+    "event_name": "System Of A Down: Live At The Rose Bowl",
+    "city": "Pasadena",
+    "country": "United States Of America",
+    "venue": "Rose Bowl",
+    "datetime_iso": "2027-06-11T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0B006556AD2E6341",
+    "ticketmaster_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-10-2027/event/0B006556AD2E6341",
+    "seatgeek_url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-10-6-30-pm/concert/18715555",
+    "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-10-2027/production/7748825",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-10-2027/event/0B006556AD2E6341",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0B006556AD2E6341",
+        "discovery_event_id": "vvG1iZ_4Qc5Juv",
+        "url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-10-2027/event/0B006556AD2E6341",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18715555,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-10-6-30-pm/concert/18715555",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7748825,
+        "url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-10-2027/production/7748825",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8339326",
+        "url": "https://www.ticketnetwork.com/en/p/8339326",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8339326",
+        "url": "https://www.ticketliquidator.com/tickets/8339326/System-of-a-Down-tickets-Thu-Jun-10-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1iZ_4Qc5Juv",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-10-26T17:00:00Z",
+        "end": "2027-06-06T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8339326",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8339326/System-of-a-Down-tickets-Thu-Jun-10-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
+  },
+  {
+    "id": "tm-system-of-a-down-2027-pasadena-vvg1iz_4qccku2",
+    "artist_slug": "system-of-a-down",
+    "artist_name": "System Of A Down",
+    "event_name": "System Of A Down: Live At The Rose Bowl",
+    "city": "Pasadena",
+    "country": "United States Of America",
+    "venue": "Rose Bowl",
+    "datetime_iso": "2027-06-13T01:30:00Z",
+    "tour_name": "",
+    "ticketmaster_event_id": "0B006556AD38634F",
+    "ticketmaster_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-12-2027/event/0B006556AD38634F",
+    "seatgeek_url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-12-6-30-pm/concert/18724616",
+    "vividseats_url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-12-2027/production/7759163",
+    "source_type": "ticketmaster",
+    "source_url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-12-2027/event/0B006556AD38634F",
+    "last_verified_at": "2026-12-30",
+    "verification_status": "machine_high_confidence",
+    "provider_links": {
+      "ticketmaster": {
+        "event_id": "0B006556AD38634F",
+        "discovery_event_id": "vvG1iZ_4QcCku2",
+        "url": "https://www.ticketmaster.com/system-of-a-down-live-at-pasadena-california-06-12-2027/event/0B006556AD38634F",
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "seatgeek": {
+        "event_id": 18724616,
+        "url": "https://seatgeek.com/system-of-a-down-tickets/pasadena-california-rose-bowl-stadium-2027-06-12-6-30-pm/concert/18724616",
+        "verified": true,
+        "last_verified_at": "2026-12-29",
+        "availability_status": "listed"
+      },
+      "vivid-seats": {
+        "event_id": 7759163,
+        "url": "https://www.vividseats.com/system-of-a-down-tickets-pasadena-rose-bowl-stadium-6-12-2027/production/7759163",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "stubhub": {
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_checked"
+      },
+      "ticketnetwork": {
+        "event_id": "8342819",
+        "url": "https://www.ticketnetwork.com/en/p/8342819",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      },
+      "ticket-liquidator": {
+        "event_id": "8342819",
+        "url": "https://www.ticketliquidator.com/tickets/8342819/System-of-a-Down-tickets-Sat-Jun-12-2027-Rose-Bowl-Stadium-Pasadena",
+        "verified": true,
+        "last_verified_at": "2027-01-01",
+        "availability_status": "listed"
+      }
+    },
+    "ticketmaster_discovery_event_id": "vvG1iZ_4QcCku2",
+    "timezone": "America/Los_Angeles",
+    "status": "on-sale",
+    "presales": [
+      {
+        "name": "VIP Packages Public Onsale",
+        "start": "2026-10-27T19:00:00Z",
+        "end": "2027-06-08T19:00:00Z"
+      }
+    ],
+    "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8342819",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8342819/System-of-a-Down-tickets-Sat-Jun-12-2027-Rose-Bowl-Stadium-Pasadena",
+    "organizer_names": [
+      "LIVE NATION MUSIC"
+    ],
+    "ticket_limit": 8,
+    "genre": "Metal"
+  }
+]

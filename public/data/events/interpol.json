@@ -378,7 +378,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-hidalgo-payne-arena-3-19-2027/production/7745164",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-hidalgo-texas-03-19-2027/event/3A006554F23A7AF3",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -400,7 +400,7 @@
         "event_id": 7745164,
         "url": "https://www.vividseats.com/interpol-tickets-hidalgo-payne-arena-3-19-2027/production/7745164",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -414,21 +414,21 @@
         "event_id": "8337023",
         "url": "https://www.ticketnetwork.com/en/p/8337023",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8337023",
         "url": "https://www.ticketliquidator.com/tickets/8337023/Interpol-tickets-Fri-Mar-19-2027-Payne-Arena",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107675936",
         "url": "https://www.stubhub.ie/interpol-hidalgo-tickets-3-19-2027/event/107675936",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -441,14 +441,7 @@
     "organizer_names": [
       "AEG LIVE"
     ],
-    "genre": "Rock",
-    "presales": [
-      {
-        "name": "2 for 1",
-        "start": "2026-11-27T16:00:00Z",
-        "end": "2027-01-01T04:00:00Z"
-      }
-    ]
+    "genre": "Rock"
   },
   {
     "id": "tm-interpol-2027-memphis-g5viz_4agmgrr",
@@ -488,7 +481,7 @@
         "event_id": 7745553,
         "url": "https://www.vividseats.com/interpol-tickets-memphis-satellite-music-hall-3-22-2027--concerts-rock/production/7745553",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -502,14 +495,14 @@
         "event_id": "8337024",
         "url": "https://www.ticketnetwork.com/en/p/8337024",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8337024",
         "url": "https://www.ticketliquidator.com/tickets/8337024/Interpol-tickets-Mon-Mar-22-2027-Satellite-Music-Hall",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -540,7 +533,7 @@
     "vividseats_url": "https://www.vividseats.com/interpol-tickets-asheville-harrahs-cherokee-center-asheville-3-23-2027--concerts-rock/production/7745555",
     "source_type": "ticketmaster",
     "source_url": "https://www.ticketmaster.com/interpol-north-america-tour-2027-asheville-north-carolina-03-23-2027/event/2D00655440543977",
-    "last_verified_at": "2026-11-13",
+    "last_verified_at": "2027-01-01",
     "verification_status": "machine_high_confidence",
     "provider_links": {
       "ticketmaster": {
@@ -562,7 +555,7 @@
         "event_id": 7745555,
         "url": "https://www.vividseats.com/interpol-tickets-asheville-harrahs-cherokee-center-asheville-3-23-2027--concerts-rock/production/7745555",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -576,14 +569,14 @@
         "event_id": "8337025",
         "url": "https://www.ticketnetwork.com/en/p/8337025",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8337025",
         "url": "https://www.ticketliquidator.com/tickets/8337025/Interpol-tickets-Tue-Mar-23-2027-Thomas-Wolfe-Auditorium-at-Harrahs-Cherokee-Center",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -595,14 +588,7 @@
     ],
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8337025",
     "genre": "Rock",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8337025/Interpol-tickets-Tue-Mar-23-2027-Thomas-Wolfe-Auditorium-at-Harrahs-Cherokee-Center",
-    "presales": [
-      {
-        "name": "Ticket Deals Offer",
-        "start": "2026-11-27T15:00:00Z",
-        "end": "2027-01-01T04:59:00Z"
-      }
-    ]
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8337025/Interpol-tickets-Tue-Mar-23-2027-Thomas-Wolfe-Auditorium-at-Harrahs-Cherokee-Center"
   },
   {
     "id": "tm-interpol-2027-washington-1a4zk4kgkd5cf0g",
@@ -642,7 +628,7 @@
         "event_id": 7745557,
         "url": "https://www.vividseats.com/interpol-tickets-washington-dc-the-anthem-3-24-2027--concerts-rock/production/7745557",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -656,21 +642,21 @@
         "event_id": "8337026",
         "url": "https://www.ticketnetwork.com/en/p/8337026",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8337026",
         "url": "https://www.ticketliquidator.com/tickets/8337026/Interpol-tickets-Wed-Mar-24-2027-The-Anthem-DC",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107675937",
         "url": "https://www.stubhub.ie/interpol-washington-tickets-3-24-2027/event/107675937",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -735,14 +721,14 @@
         "event_id": "8337027",
         "url": "https://www.ticketnetwork.com/en/p/8337027",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8337027",
         "url": "https://www.ticketliquidator.com/tickets/8337027/Interpol-tickets-Fri-Mar-26-2027-The-Met-Presented-by-Highmark",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -802,7 +788,7 @@
         "event_id": 7745551,
         "url": "https://www.vividseats.com/interpol-tickets-dallas-the-bomb-factory-3-20-2027--concerts-rock/production/7745551",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -816,14 +802,14 @@
         "event_id": "8338176",
         "url": "https://www.ticketnetwork.com/en/p/8338176",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8338176",
         "url": "https://www.ticketliquidator.com/tickets/8338176/Interpol-tickets-Sat-Mar-20-2027-The-Bomb-Factory",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -872,7 +858,7 @@
         "event_id": 7745549,
         "url": "https://www.vividseats.com/interpol-tickets-san-antonio-the-espee-pavilion-at-st-paul-square-3-18-2027--concerts-rock/production/7745549",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -886,14 +872,14 @@
         "event_id": "8338175",
         "url": "https://www.ticketnetwork.com/en/p/8338175",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8338175",
         "url": "https://www.ticketliquidator.com/tickets/8338175/Interpol-tickets-Thu-Mar-18-2027-The-Espee-St-Paul-Square",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -935,7 +921,7 @@
         "event_id": 18710358,
         "url": "https://seatgeek.com/interpol-tickets/sayreville-new-jersey-starland-ballroom-2027-03-27-8-pm/concert/18710358",
         "verified": true,
-        "last_verified_at": "2026-12-25",
+        "last_verified_at": "2026-12-30",
         "availability_status": "listed"
       },
       "vivid-seats": {
@@ -956,14 +942,14 @@
         "event_id": "8338177",
         "url": "https://www.ticketnetwork.com/en/p/8338177",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8338177",
         "url": "https://www.ticketliquidator.com/tickets/8338177/Interpol-tickets-Sat-Mar-27-2027-Starland-Ballroom",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1071,14 +1057,14 @@
         "event_id": 18780190,
         "url": "https://seatgeek.com/interpol-tickets/los-angeles-california-bmo-stadium-2027-05-14-6-pm/concert/18780190",
         "verified": true,
-        "last_verified_at": "2026-12-24",
+        "last_verified_at": "2026-12-29",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 7880209,
         "url": "https://www.vividseats.com/interpol-tickets-los-angeles-bmo-stadium-5-14-2027/production/7880209",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1092,21 +1078,21 @@
         "event_id": "8374089",
         "url": "https://www.ticketnetwork.com/en/p/8374089",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8374089",
         "url": "https://www.ticketliquidator.com/tickets/8374089/Interpol-tickets-Fri-May-14-2027-BMO-Stadium",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub-international": {
         "event_id": "107683333",
         "url": "https://www.stubhub.ie/interpol-los-angeles-tickets-5-14-2027/event/107683333",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1214,7 +1200,7 @@
         "event_id": 8054386,
         "url": "https://www.vividseats.com/interpol-tickets-seattle-5th-avenue-theatre-5-8-2027/production/8054386",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1228,14 +1214,14 @@
         "event_id": "8424876",
         "url": "https://www.ticketnetwork.com/en/p/8424876",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8424876",
         "url": "https://www.ticketliquidator.com/tickets/8424876/Interpol-tickets-Sat-May-8-2027-5th-Avenue-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1285,7 +1271,7 @@
         "event_id": 8055892,
         "url": "https://www.vividseats.com/interpol-tickets-vancouver-orpheum-theatre---vancouver-5-10-2027/production/8055892",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1299,14 +1285,14 @@
         "event_id": "8425707",
         "url": "https://www.ticketnetwork.com/en/p/8425707",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8425707",
         "url": "https://www.ticketliquidator.com/tickets/8425707/Interpol-tickets-Mon-May-10-2027-Orpheum-Theatre-Vancouver",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1362,7 +1348,7 @@
         "event_id": 8056306,
         "url": "https://www.vividseats.com/interpol-tickets-reno-grand-theatre-at-grand-sierra-resort-5-12-2027/production/8056306",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1376,14 +1362,14 @@
         "event_id": "8425810",
         "url": "https://www.ticketnetwork.com/en/p/8425810",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8425810",
         "url": "https://www.ticketliquidator.com/tickets/8425810/Interpol-tickets-Wed-May-12-2027-Grand-Sierra-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },
@@ -1429,14 +1415,14 @@
         "event_id": 19102524,
         "url": "https://seatgeek.com/interpol-tickets/seattle-washington-5th-avenue-theatre-2027-05-07-7-30-pm/concert/19102524",
         "verified": true,
-        "last_verified_at": "2026-12-26",
+        "last_verified_at": "2026-12-31",
         "availability_status": "listed"
       },
       "vivid-seats": {
         "event_id": 8070493,
         "url": "https://www.vividseats.com/interpol-tickets-seattle-5th-avenue-theatre-5-7-2027/production/8070493",
         "verified": true,
-        "last_verified_at": "2026-12-29",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "stubhub": {
@@ -1450,14 +1436,14 @@
         "event_id": "8436718",
         "url": "https://www.ticketnetwork.com/en/p/8436718",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       },
       "ticket-liquidator": {
         "event_id": "8436718",
         "url": "https://www.ticketliquidator.com/tickets/8436718/Interpol-tickets-Fri-May-7-2027-5th-Avenue-Theatre",
         "verified": true,
-        "last_verified_at": "2026-12-28",
+        "last_verified_at": "2027-01-01",
         "availability_status": "listed"
       }
     },

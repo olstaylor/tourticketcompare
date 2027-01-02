@@ -567,6 +567,30 @@ function describeCatalogShape(item, offer) {
 // callers must never treat an incomplete catalog's zero-match as
 // confirmed-gone evidence.
 async function fetchArtistCatalog(artistName, accountSid, authToken, options, runState) {
+  // Every spelling is read and the listings pooled. Complete only if every read was.
+  const pooled = { candidates: [], complete: true, stopReason: "", authFailure: false };
+  const seen = new Set();
+  for (const name of catalogNames(artistName)) {
+    const result = await fetchCatalogForName(name, accountSid, authToken, options, runState);
+    if (result.authFailure || result.stopReason) return result;
+    for (const candidate of result.candidates) {
+      if (seen.has(candidate.sku)) continue;
+      seen.add(candidate.sku);
+      pooled.candidates.push(candidate);
+    }
+    pooled.complete = pooled.complete && result.complete;
+  }
+  return pooled;
+}
+
+// The Name query is an exact match, and Vivid Seats files acts under "and" where our name has
+// "&" or "+" ("For King and Country"), so both spellings are asked for.
+export function catalogNames(artistName) {
+  const spelled = artistName.replace(/\s*[&+]\s*/g, " and ").trim();
+  return /\S\s*[&+]\s*\S/.test(artistName) ? [artistName, spelled] : [artistName];
+}
+
+async function fetchCatalogForName(artistName, accountSid, authToken, options, runState) {
   if (!artistName.includes("'")) return fetchArtistCatalogWithStyle(artistName, accountSid, authToken, options, runState, "backslash");
   let last = null;
   for (const style of QUOTE_ESCAPE_STYLES) {
@@ -705,6 +729,8 @@ function selfTest() {
   assert("valid production URL accepted", isValidVividSeatsEventUrl("https://vividseats.com/x-tickets-city-venue-7-9-2026--floor/production/12345"));
   assert("performer URL rejected", !isValidVividSeatsEventUrl("https://vividseats.com/performers/123"));
   assert("http rejected", !isValidVividSeatsEventUrl("http://vividseats.com/x/production/1"));
+  assert("an ampersand or plus name is also asked for as 'and'", catalogNames("For King & Country").join("|") === "For King & Country|For King and Country" && catalogNames("Dan + Shay")[1] === "Dan and Shay" && catalogNames("Earth, Wind & Fire")[1] === "Earth, Wind and Fire");
+  assert("other names are asked for once", catalogNames("Judas Priest").length === 1 && catalogNames("Blink+").length === 1);
   assert(
     "normalize strips query/hash and trailing slash",
     normalizeVividSeatsUrl("https://www.vividseats.com/x-tickets-y/production/999/?utm_term=abc#frag") === "https://www.vividseats.com/x-tickets-y/production/999"

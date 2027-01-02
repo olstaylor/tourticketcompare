@@ -1059,11 +1059,11 @@
         "availability_status": "listed"
       },
       "ticket-liquidator": {
-        "event_id": "8180378",
-        "url": "https://www.ticketliquidator.com/tickets/8180378/Lord-Huron-tickets-Fri-Jan-1-2027-Channel-24",
-        "verified": true,
-        "last_verified_at": "2027-01-01",
-        "availability_status": "listed"
+        "event_id": null,
+        "url": null,
+        "verified": false,
+        "last_verified_at": null,
+        "availability_status": "not_listed"
       },
       "stubhub-international": {
         "event_id": "107476119",
@@ -1084,7 +1084,7 @@
     "timezone": "America/Los_Angeles",
     "status": "on-sale",
     "ticketnetwork_url": "https://www.ticketnetwork.com/en/p/8180378",
-    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180378/Lord-Huron-tickets-Fri-Jan-1-2027-Channel-24",
+    "ticketliquidator_url": "",
     "stubhub_international_url": "https://www.stubhub.ie/lord-huron-sacramento-tickets-1-1-2027/event/107476119",
     "organizer_names": [
       "ANOTHER PLANET"
@@ -1152,7 +1152,7 @@
         "event_id": "8180380",
         "url": "https://www.ticketliquidator.com/tickets/8180380/Lord-Huron-tickets-Sat-Jan-2-2027-The-Theater-at-Virgin-Hotels-Las-Vegas",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },
@@ -1222,7 +1222,7 @@
         "event_id": "8180382",
         "url": "https://www.ticketliquidator.com/tickets/8180382/Lord-Huron-tickets-Sun-Jan-3-2027-Fox-Theater-Oakland",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },
@@ -1295,7 +1295,7 @@
         "event_id": "8180385",
         "url": "https://www.ticketliquidator.com/tickets/8180385/Lord-Huron-tickets-Tue-Jan-5-2027-Orpheum-Theatre-Vancouver",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },
@@ -1372,7 +1372,7 @@
         "event_id": "8180387",
         "url": "https://www.ticketliquidator.com/tickets/8180387/Lord-Huron-tickets-Wed-Jan-6-2027-Orpheum-Theatre-Vancouver",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },
@@ -1449,7 +1449,7 @@
         "event_id": "8180388",
         "url": "https://www.ticketliquidator.com/tickets/8180388/Lord-Huron-tickets-Thu-Jan-7-2027-Paramount-Theatre-Seattle",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },
@@ -1527,7 +1527,7 @@
         "event_id": "8180389",
         "url": "https://www.ticketliquidator.com/tickets/8180389/Lord-Huron-tickets-Fri-Jan-8-2027-Paramount-Theatre-Seattle",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },
@@ -1598,7 +1598,7 @@
         "event_id": "8180391",
         "url": "https://www.ticketliquidator.com/tickets/8180391/Lord-Huron-tickets-Sun-Jan-10-2027-The-Wiltern",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1691,7 +1691,7 @@
         "event_id": "8180392",
         "url": "https://www.ticketliquidator.com/tickets/8180392/Lord-Huron-tickets-Mon-Jan-11-2027-The-Wiltern",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       },
       "stubhub-international": {
@@ -1784,7 +1784,7 @@
         "event_id": "8196845",
         "url": "https://www.ticketliquidator.com/tickets/8196845/Lord-Huron-tickets-Tue-Jan-12-2027-The-Wiltern",
         "verified": true,
-        "last_verified_at": "2027-01-01",
+        "last_verified_at": "2027-01-02",
         "availability_status": "listed"
       }
     },

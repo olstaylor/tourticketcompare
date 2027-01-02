@@ -99,11 +99,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8308496",
+        "url": "https://www.ticketliquidator.com/tickets/8308496/Conjunto-Primavera-tickets-Fri-Feb-5-2027-Toyota-Arena-Ontario",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1AaZkfUGkdNKX7X",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8308496/Conjunto-Primavera-tickets-Fri-Feb-5-2027-Toyota-Arena-Ontario"
   },
   {
     "id": "tm-conjunto-primavera-2027-glendale-1av0z_3gkrqrnna",
@@ -152,11 +160,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8269263",
+        "url": "https://www.ticketliquidator.com/tickets/8269263/Conjunto-Primavera-tickets-Sat-Feb-6-2027-Desert-Diamond-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "1Av0Z_3GkRqRnNa",
     "timezone": "America/Phoenix",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8269263/Conjunto-Primavera-tickets-Sat-Feb-6-2027-Desert-Diamond-Arena"
   },
   {
     "id": "tm-conjunto-primavera-2027-el-paso-vvg1yz_91lyujg",
@@ -205,11 +221,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8379590",
+        "url": "https://www.ticketliquidator.com/tickets/8379590/Conjunto-Primavera-tickets-Sun-Feb-7-2027-Abraham-Chavez-Theatre",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1YZ_91LyUJG",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379590/Conjunto-Primavera-tickets-Sun-Feb-7-2027-Abraham-Chavez-Theatre"
   },
   {
     "id": "tm-conjunto-primavera-2027-reno-1a9zk4zgkdd4mg2",
@@ -364,11 +388,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8439817",
+        "url": "https://www.ticketliquidator.com/tickets/8439817/Conjunto-Primavera-tickets-Sun-Feb-14-2027-Meydenbauer-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4a9",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8439817/Conjunto-Primavera-tickets-Sun-Feb-14-2027-Meydenbauer-Center"
   },
   {
     "id": "tm-conjunto-primavera-2027-inglewood-vvg1iz_4vcegci",
@@ -417,11 +449,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8353435",
+        "url": "https://www.ticketliquidator.com/tickets/8353435/Conjunto-Primavera-tickets-Fri-Feb-19-2027-YouTube-Theater-at-Hollywood-Park",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vvG1IZ_4VceGCi",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8353435/Conjunto-Primavera-tickets-Fri-Feb-19-2027-YouTube-Theater-at-Hollywood-Park"
   },
   {
     "id": "tm-conjunto-primavera-2027-salt-lake-city-z7r9jz1aak4_y",
@@ -470,11 +510,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8439840",
+        "url": "https://www.ticketliquidator.com/tickets/8439840/Conjunto-Primavera-tickets-Sat-Feb-20-2027-801-Event-Center",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "Z7r9jZ1AAk4_Y",
     "timezone": "America/Denver",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8439840/Conjunto-Primavera-tickets-Sat-Feb-20-2027-801-Event-Center"
   },
   {
     "id": "tm-conjunto-primavera-2027-stockton-g5vyz_96q161x",
@@ -523,11 +571,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8379591",
+        "url": "https://www.ticketliquidator.com/tickets/8379591/Conjunto-Primavera-tickets-Sun-Feb-21-2027-Bob-Hope-Theatre-CA",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5vYZ_96Q161x",
     "timezone": "America/Los_Angeles",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8379591/Conjunto-Primavera-tickets-Sun-Feb-21-2027-Bob-Hope-Theatre-CA"
   },
   {
     "id": "tm-conjunto-primavera-2027-carpentersville-z7r9jz1aakbam",
@@ -629,11 +685,19 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8180615",
+        "url": "https://www.ticketliquidator.com/tickets/8180615/Conjunto-Primavera-tickets-Sat-Jun-19-2027-Sames-Auto-Arena",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "G5dIZ_8CihFwu",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8180615/Conjunto-Primavera-tickets-Sat-Jun-19-2027-Sames-Auto-Arena"
   },
   {
     "id": "tm-conjunto-primavera-2027-rosemont-vv1a7zkpkgke02dk_",
@@ -682,10 +746,18 @@
         "verified": false,
         "last_verified_at": null,
         "availability_status": "not_checked"
+      },
+      "ticket-liquidator": {
+        "event_id": "8410316",
+        "url": "https://www.ticketliquidator.com/tickets/8410316/Conjunto-Primavera-tickets-Sat-Sep-11-2027-Rosemont-Theatre",
+        "verified": true,
+        "last_verified_at": "2027-01-02",
+        "availability_status": "listed"
       }
     },
     "ticketmaster_discovery_event_id": "vv1A7ZkpkGke02dK_",
     "timezone": "America/Chicago",
-    "status": "on-sale"
+    "status": "on-sale",
+    "ticketliquidator_url": "https://www.ticketliquidator.com/tickets/8410316/Conjunto-Primavera-tickets-Sat-Sep-11-2027-Rosemont-Theatre"
   }
 ]

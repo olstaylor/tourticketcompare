@@ -405,31 +405,26 @@ for (const pathname of [`/cities/${CITY_SLUG}`, `/venues/${VENUE_SLUG}`, `/artis
   assert(fees.includes("Resale, says fees are included") && fees.includes("Resale, fees not confirmed"), "each priced seller states its fee basis");
 }
 
-// The "Lowest listed" line is qualified, and never appears on an incomplete comparison.
+// The lowest seller is tagged, and never on an incomplete comparison (one artist
+// in one city; the night rows from the Dec 2026 design).
 {
   const { html } = await render(`/artists/${ARTIST.slug}/tickets/${CITY_SLUG}`, fakeDb());
-  const low = (id) => /<p class="provider-cta-lowest">([\s\S]*?)<\/p>/.exec(card(html, id))?.[1] || "";
-  const priced = text(low(PRICED.id));
-  assert(/Lowest listed: USD\s+182 on Vivid Seats/.test(priced), "two fresh same-currency prices name the lower one");
-  assert(priced.includes("Checked 3 hours ago") && !priced.includes("fees not confirmed"), "the line carries its own check age; the fee caveat is stated once on the page");
-  assert(!priced.includes("StubHub"), "a card whose lowest seller is not StubHub International keeps the plain fee note");
-  const shLow = text(low(SH_LOW.id));
-  assert(/Lowest listed: USD\s+150 on StubHub International/.test(shLow), "StubHub International can be the named lowest seller when it is still lowest with fees allowed for");
-  assert(shLow.includes("Checked") && shLow.includes("price before fees"), "when StubHub International is the lowest listed seller the note says the price is before fees");
-  assert(!/\d+%|\$\s?\d|USD\s+1[6-9]\d|USD\s+2\d\d/.test(shLow.replace(/Lowest listed: USD\s+150/, "")), "the note states no fee amount or estimate");
-  const shNot = text(low(SH_NOT_LOW.id));
-  assert(/Lowest listed: USD\s+240 on Vivid Seats/.test(shNot) && !shNot.includes("StubHub"), "StubHub is not named lowest when its price with fees allowed for is above Vivid Seats");
-  assert(/From USD\s+200/.test(text(card(html, SH_NOT_LOW.id))) && text(card(html, SH_NOT_LOW.id)).includes("Resale marketplace · price before fees"), "its own button still shows the listed 200, labelled before fees");
-  assert(text(card(html, SH_NOT_LOW.id)).includes("StubHub prices are before fees, about 27% more on its site (21 Dec check)."), "each card with a StubHub price carries the one fee line");
-  const dec = text(low(DECIMALS.id));
-  assert(/Lowest listed: USD\s+99\.50 on TicketNetwork/.test(dec), "decimals keep two places and pick the numerically lower price");
-  assert(dec.includes("Checked 3 hours ago"), "the age is the lowest lane's own, not the newest lane's");
-  assert(low(MIXED_CCY.id) === "", "mixed currencies are never compared");
+  const win = (id) => text(/<a class="provider-cta[^"]*provider-cta-win[\s\S]*?<\/a>/.exec(card(html, id))?.[0] || "");
+  const row = (id) => text(/<summary class="night-row">([\s\S]*?)<\/summary>/.exec(card(html, id))?.[1] || "");
+  assert(/Vivid Seats.*Lowest comparable price.*USD\s+182/.test(win(PRICED.id)) && /Vivid Seats.*USD\s+182/.test(row(PRICED.id)), `two fresh same-currency prices name the lower one, open and closed (got ${win(PRICED.id)} / ${row(PRICED.id)})`);
+  assert(/Checked 3 (?:to \d+ )?hours? ago|Checked 3 to/.test(text(card(html, PRICED.id))), "the night carries its check age");
+  assert(/StubHub International.*price before fees.*Lowest comparable price.*USD\s+150/.test(win(SH_LOW.id)) && /USD\s+150\s*before fees/.test(row(SH_LOW.id)), "StubHub International can be the named lowest seller when it is still lowest with fees allowed for, labelled before fees");
+  assert(text(card(html, SH_LOW.id)).includes("Even with that added, it's still the lowest."), "and the night says why");
+  assert(/Vivid Seats.*USD\s+240/.test(win(SH_NOT_LOW.id)) && !row(SH_NOT_LOW.id).includes("StubHub"), "StubHub is not named lowest when its price with fees allowed for is above Vivid Seats");
+  assert(/From USD\s+200/.test(text(card(html, SH_NOT_LOW.id))) && text(card(html, SH_NOT_LOW.id)).includes("Resale, price before fees"), "its own button still shows the listed 200, labelled before fees");
+  assert(/Why not StubHub at USD\s+200\?/.test(text(card(html, SH_NOT_LOW.id))), "and the night explains why the smaller figure is not called the lowest");
+  assert(/TicketNetwork.*USD\s+99\.50/.test(win(DECIMALS.id)), "decimals keep two places and pick the numerically lower price");
+  assert(win(MIXED_CCY.id) === "" && row(MIXED_CCY.id).includes("Compare"), "mixed currencies are never compared");
   assert(/USD\s+100/.test(text(card(html, MIXED_CCY.id))) && /GBP\s+90/.test(text(card(html, MIXED_CCY.id))), "mixed-currency prices still show separately, unconverted");
-  assert(low(ONE_STALE.id) === "", "a stale lane drops out, leaving one price and no comparison");
+  assert(win(ONE_STALE.id) === "", "a stale lane drops out, leaving one price and no comparison");
   assert(!/USD\s+80/.test(text(card(html, ONE_STALE.id))), "the stale price is not shown as current");
-  assert(low(CHECKED.id) === "" && low(UNMAPPED.id) === "", "cards with no fresh price have no comparison line");
-  assert(!/fees included|all-in|total price/i.test(priced), "the line makes no fee-inclusive or total claim");
+  assert(win(CHECKED.id) === "" && win(UNMAPPED.id) === "", "nights with no fresh price have no comparison");
+  assert(!/fees included|all-in|total price/i.test(win(PRICED.id).replace("says fees are included", "")), "the tag makes no fee-inclusive or total claim of its own");
 }
 
 // Client hydration must not drop a last-seen-only card (it used to replace

@@ -452,18 +452,20 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
   );
   // Owner decision 2026-10-30: the cheapest date is named, with its site,
   // date and check time, as that date's own tracked button.
-  const cheapest = page.main.match(/<section class="nested-panel price-cheapest"[\s\S]*?<\/section>/)?.[0] || "";
+  // 29 Dec 2026 design: a slim card under the title, then the night list.
+  const cheapest = page.main.match(/<section class="cheap cheap-slim"[\s\S]*?<\/section>/)?.[0] || "";
   assert(cheapest.includes(`>Cheapest ${ARTIST.name} tickets in ${RUN_CITY}</h2>`), "the multi-date page names the cheapest under a search-wording heading");
-  assert(/Cheapest listed price of 2 priced dates: USD\s182 on Vivid Seats for /.test(text(cheapest)) && !/USD\s240/.test(cheapest) && /<time datetime=/.test(cheapest), "the cheapest names its figure, site, date and check time");
-  assert(page.main.indexOf("artistCityCheapestTitle") < page.main.indexOf("artistCityPriceTitle"), "the cheapest sits above the per-date table");
-  const cheapestRole = cheapest.match(/<span class="provider-cta-role">([^<]*)<\/span>/)?.[1] || "";
-  assert(/^Resale marketplace · \w{3}, \w{3} \d{1,2}, \d{4}$/.test(cheapestRole), "the cheapest button repeats its date so the tap target names which date it opens");
-  // 26 Nov 2026: the fee caveat travels with the first price a phone shows, not
-  // only the board disclosure far below it. Same owner-approved wording as the
-  // card's "Lowest listed" line; nothing says or implies fees are included.
-  assert(/<time [^>]*>Checked [^<]+<\/time><\/span>/.test(cheapest), "the cheapest panel shows its check time without a repeated fee caveat");
+  assert(/USD\s+182/.test(text(cheapest)) && /on Vivid Seats\./.test(text(cheapest)) && /Lowest of 2 priced nights/.test(text(cheapest)) && !/USD\s+240/.test(text(cheapest)), "the cheapest names its figure, site and how many nights were compared");
+  assert(/<time [^>]*title="[^"]*UTC">Checked [^<]+<\/time>/.test(cheapest) && /<strong>\w{3}, \w{3} \d{1,2}, \d{4}<\/strong>/.test(cheapest), "the cheapest carries its night and its check time");
+  const cheapestHref = cheapest.match(/href="(\/api\/out\?[^"]+)"/)?.[1] || "";
+  assert(/ctaLocation=artist_city_answer/.test(cheapestHref) && /provider=vivid-seats/.test(cheapestHref), "the card's button is that night's own tracked link");
+  const cheapestNightId = cheapest.match(/class="cheap-compare" href="#(show-[^"]+)"/)?.[1];
+  assert(cheapestNightId && page.main.includes(`id="${cheapestNightId}"`), "comparing its sellers stays on the page, at that night");
+  const nightList = page.main.match(/<section class="night-list city-night-list[\s\S]*?<\/section>/)?.[0] || "";
+  assert((nightList.match(/<article class="night/g) || []).length === 3 && /<article class="night[^>]*><details open>/.test(nightList) && (nightList.match(/<details open>/g) || []).length === 1, "every night is listed once and only the first is open");
+  assert(page.main.indexOf('class="cheap ') < page.main.indexOf("data-night-list") && page.main.indexOf("data-night-list") < page.main.indexOf("artistCityPriceTitle"), "the card, then the nights, then the per-date table");
+  assert(/ctaLocation=event_card/.test(nightList), "seller buttons in the list keep the date card's tracking label");
   assert(/Fees not confirmed; the final total is set at checkout\./.test(text(page.main.match(/<section class="nested-panel artist-city-price-answer"[\s\S]*?<\/section>/)?.[0] || "")), "the priced table says once that fees are not confirmed");
-  assert(!/fees (?:are )?included|all-in|incl\. fees/i.test(cheapest), "no fee-inclusion claim in the cheapest panel");
   assert(
     !body.includes("USD 145"),
     "a price from a different city never reaches this page"
@@ -822,7 +824,7 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
 // Separate starting prices must not award a winner without equivalent seats/fees.
 {
   const page = await render(RUN_PATH);
-  const card = (id) => (page.main.match(new RegExp(`<article class="info-card show-card[^\"]*"[^>]*data-event-id="${id}"[\\s\\S]*?</article>`)) || [""])[0];
+  const card = (id) => (page.main.match(new RegExp(`<article class="night[^\"]*"[^>]*data-event-id="${id}"[\\s\\S]*?</article>`)) || [""])[0];
   for (const id of [RUN_A.id, RUN_B.id]) {
     const html = card(id);
     assert(Boolean(html), "the date still renders");
@@ -832,15 +834,12 @@ const SOLO_PATH = `/artists/${ARTIST.slug}/tickets/${SOLO_CITY_SLUG}`;
     const alphabetical = ["ticketmaster", "seatgeek", "stubhub-international", "ticket-liquidator", "ticketnetwork", "vivid-seats"];
     const expected = arm === "reverse" ? [alphabetical[0], ...alphabetical.slice(1).reverse()] : alphabetical;
     assert(providers.join(",") === expected.join(","), "primary first, then marketplaces in the date's arm order");
-    // Owner decision 2026-11-16: a card may name its lowest listed price as one
-    // plain line (provider and amount), never a ranking badge or a savings claim.
-    assert(!/data-cta-lowest|provider-cta-badge/.test(html), "no ranking badge markup on a card");
-    const lowLine = html.match(/<p class="provider-cta-lowest">([\s\S]*?)<\/p>/);
-    if (lowLine) {
-      assert(/^<strong>Lowest listed: USD\s[\d.,]+<\/strong> on [A-Za-z ]+<span class="provider-cta-lowest-note"(?: title="[^"]*")?>Checked [^<]+<\/span>$/.test(lowLine[1]), "the lowest-listed line names an amount, a provider, its check age and that fees are unconfirmed");
-      assert(!/best|deal|save|cheapest/i.test(lowLine[1]), "the lowest-listed line makes no savings or best-deal claim");
-    }
-    assert(html.includes("Primary seller · may include resale") && html.includes("Resale marketplace"), "seller roles are explicit");
+    // Owner decision 2026-11-16: a night may name its lowest comparable price in
+    // plain words, never a ranking badge or a savings claim.
+    assert(!/data-cta-lowest|provider-cta-badge/.test(html), "no ranking badge markup on a night");
+    assert((html.match(/Lowest comparable price/g) || []).length <= 1, "at most one seller is named lowest");
+    assert(!/\bbest\b|deal|\bsaving|cheaper than/i.test(text(html)), "the night makes no savings or best-deal claim");
+    assert(html.includes("Primary seller, may include resale") && html.includes("Resale marketplace"), "seller roles are explicit");
     assert(html.includes("From USD") && html.includes('data-cta-price-snapshot="present"'), "starting prices retain their currency and analytics");
   }
   assert(!page.main.includes("USD 3.8") && !page.main.includes("USD 12<"), "withheld prices remain hidden");
@@ -1220,6 +1219,22 @@ assert(cityLinks.some((href) => /runville/i.test(href)), "a multi-date run links
   assert(safe.row.showId === "b" && safe.lane.provider === "vivid-seats", "fees-included seller beating StubHub x1.27 is still named");
   const noStubhub = run({ a: [spec("ticket-liquidator", 100), spec("vivid-seats", 200)], b: [spec("vivid-seats", 150), spec("ticket-liquidator", 170)] })[0];
   assert(noStubhub.row.showId === "a" && noStubhub.lane.provider === "ticket-liquidator", "no StubHub in play: plain minimum, unchanged");
+}
+
+// Outside the US and Canada a city's own page leaves Vivid Seats out of its
+// cheapest night, in the card and in the search description (2 Jan 2027).
+{
+  const abroad = EVENTS.map((event) => (event.city === RUN_A.city ? { ...event, country: "United Kingdom" } : event));
+  const home = await render(`/artists/${ARTIST.slug}`, { events: abroad });
+  const cityPath = home.html.match(new RegExp(`/artists/${ARTIST.slug}/tickets/[a-z0-9-]*kingdom`))?.[0] || RUN_PATH;
+  const page = await render(cityPath, { events: abroad });
+  const card = text((page.main.match(/<section class="cheap[\s\S]*?<\/section>/) || [])[0] || "");
+  assert(page.status === 200 && /USD 210/.test(card) && !/USD 182/.test(card), `the card names the cheapest comparable seller (got ${page.status} ${card.slice(0, 300)})`);
+  assert(/Vivid Seats prices outside the US and Canada are left out/.test(card), "and says a lower Vivid Seats price is left out");
+  assert(!/182/.test(page.description), `the search description agrees with the card (got ${page.description})`);
+  const first = await render(cityPath, { events: abroad, priceRows: PRICE_ROWS.filter((row) => !(row.event_id === RUN_A.id && row.provider === "ticketnetwork")) });
+  const firstCard = text((first.main.match(/<section class="cheap[\s\S]*?<\/section>/) || [])[0] || "");
+  assert(/Price we found USD 240/.test(firstCard) && !/182/.test(first.description) && !/<small>Cheapest<\/small>/.test(first.main), `a first date priced by Vivid Seats alone is not quoted against the card (got ${first.description} | ${firstCard.slice(0, 120)})`);
 }
 
 console.log(`artist-city-prices: ${passed} checks passed`);

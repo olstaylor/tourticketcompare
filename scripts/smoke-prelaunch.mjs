@@ -1987,7 +1987,7 @@ const lightweightGuide = await routeResponse("/guides/seatgeek-vs-ticketmaster")
 assert(lightweightGuide.text.includes(`/shell.js?v=${SHELL_SCRIPT_ASSET_VERSION}`), "guide routes must load the shared shell");
 assert(!lightweightGuide.text.includes("/app.js?v="), "guide routes must not load the universal app bundle");
 assert(!lightweightGuide.text.includes("/ttc-home.css?v="), "guide routes must not download homepage presentation CSS");
-assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102a") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102a") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
+assert(serverMorganWithSeatGeek.text.includes("/tour-page.js?v=20270102f") && serverMorganWithSeatGeek.text.includes("/tour-page.css?v=20270102f") && !serverMorganWithSeatGeek.text.includes("/artist-board.js?v="), "artist routes with dates load only the night-list module and its styles");
 // Every date is in the HTML, in a city row that opens without JavaScript.
 {
   const nights = (serverMorganWithSeatGeek.text.match(/<article class="night[ "]/g) || []).length;
@@ -4158,7 +4158,7 @@ assert(
   extractCanonical(artistCityPage.text) === `https://tourticketcompare.com${artistCityPath}`,
   "artist-city canonical should be self-referencing"
 );
-assert(/<h1[^>]*>[^<]*Tickets in /.test(artistCityPage.text), "artist-city page should render the '[Artist] Tickets in [City]' H1");
+assert(/<h1[^>]*>[^<]* tickets in /.test(artistCityPage.text), "artist-city page should render the '[Artist] tickets in [City]' H1");
 // The title mirrors the query ("<artist> <city> tickets <year>") and then says
 // what the page does: "| Compare Prices at <venue>" for a single-venue run,
 // "| Compare Prices & Dates" otherwise; a run with one listed-price lane
@@ -4172,9 +4172,9 @@ assert(
 );
 // Every rung keeps "<artist> <city> Tickets", so the ladder check above cannot
 // be satisfied by a title that lost the query it exists to match. The artist
-// name is read off the H1 ("<artist> Tickets in <city>") asserted above.
+// name is read off the H1 ("<artist> tickets in <city>") asserted above.
 const smokeArtistCityArtist = decodeHtmlEntities(
-  artistCityPage.text.match(/<h1[^>]*>([^<]*) Tickets in /)?.[1] || ""
+  artistCityPage.text.match(/<h1[^>]*>([^<]*) tickets in /)?.[1] || ""
 ).trim();
 const smokeArtistCityName = smokeArtistCity.city.replace(/\s*\([^()]*\)\s*$/, "").trim();
 assert(
@@ -4239,7 +4239,7 @@ if (smokeSingleDateArtistCity) {
   assert(!singleDatePage.text.includes('"@type":"FAQPage"'), "single-date artist-city page must not emit FAQPage structured data");
   assert(!singleDatePage.text.includes('"@type":"MusicEvent"'), "single-date artist-city page must not emit MusicEvent structured data");
   assert(!singleDatePage.text.includes("<details>"), "single-date artist-city page must not render the repeated FAQ block");
-  assert(/<div class="show-date-badge">/.test(singleDatePage.text), "single-date artist-city page must still render its show card");
+  assert(/<article class="night"[^>]*><details open>/.test(singleDatePage.text), "single-date artist-city page must still render its night, open");
   assert(
     /href="\/artists\/[a-z0-9-]+"/.test(singleDatePage.text),
     "single-date artist-city page must still link back to the artist hub"

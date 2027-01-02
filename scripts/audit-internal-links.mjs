@@ -409,7 +409,7 @@ for (const entry of artistCityEntries) {
   // Required on every artist-city page, indexable or not: the local facts and
   // the crawl path back to the artist hub.
   const requiredCopy = [
-    "Tickets in",
+    " tickets in ",
     "At a glance:",
     `href="/artists/${entry.artistSlug}"`
   ];
@@ -418,9 +418,9 @@ for (const entry of artistCityEntries) {
       problems.push(`artist-city quality: ${entry.path} is missing "${marker}"`);
     }
   }
-  const renderedDates = [...page.mainHtml.matchAll(/<div class="show-date-badge">/g)].length;
+  const renderedDates = [...page.mainHtml.matchAll(/<article class="night(?: [^"]*)?"[^>]*\sdata-event-id="/g)].length;
   if (renderedDates < 1) {
-    problems.push(`artist-city quality: ${entry.path} renders no dated show cards`);
+    problems.push(`artist-city quality: ${entry.path} lists no dated nights`);
   }
 
   if (expectedIndexable) {
@@ -439,7 +439,7 @@ for (const entry of artistCityEntries) {
         problems.push(`artist-city quality: noindex page ${entry.path} still emits ${type} structured data`);
       }
     }
-    if (page.mainHtml.includes("<details>")) {
+    if (page.mainHtml.includes("faq-panel")) {
       problems.push(`artist-city quality: noindex page ${entry.path} still renders the repeated FAQ block`);
     }
     // A noindex page that nothing links to cannot be re-crawled, so the
